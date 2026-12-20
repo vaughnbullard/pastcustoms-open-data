@@ -1,0 +1,33 @@
+name: Publish Open Data Release
+
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Release tag
+        required: true
+        default: v2027.1
+      title:
+        description: Release title
+        required: true
+        default: "v2027.1: Past Customs 2027 US Expat Open Data (37 Countries, 10 Datasets)"
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Create or update GitHub Release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          TAG="${{ github.event.inputs.tag }}"
+          TITLE="${{ github.event.inputs.title }}"
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            echo "Release $TAG already exists"
+          else
+            gh release create "$TAG" --title "$TITLE" --notes "Initial v2027.1 open-data release for Past Customs (pastcustoms.com): 37 countries across 10 structured US expat datasets (CC BY 4.0)."
+          fi
