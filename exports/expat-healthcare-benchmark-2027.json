@@ -127,7 +127,7 @@
    {
     "title": "Healthcare in Denmark",
     "authority": "Life in Denmark (borger.dk)",
-    "url": "https://lifeindenmark.borger.dk/healthcare/healthcare-in-denmark",
+    "url": "https://lifeindenmark.borger.dk/healthcare/the-danish-healthcare-system",
     "verified_date": "2026-12-20"
    },
    {
@@ -187,7 +187,7 @@
    {
     "title": "Medical Care When Moving to Finland",
     "authority": "Kela (Social Insurance Institution of Finland)",
-    "url": "https://www.kela.fi/from-other-countries-to-finland-medical-care",
+    "url": "https://www.kela.fi/medical-care-entitlement-finland",
     "verified_date": "2026-12-20"
    },
    {
@@ -211,7 +211,7 @@
    {
     "title": "The German Healthcare System",
     "authority": "Federal Ministry of Health (BMG)",
-    "url": "https://www.bundesgesundheitsministerium.de/en/topics/health-guide-for-asylum-seekers/german-healthcare-system.html",
+    "url": "https://www.bundesgesundheitsministerium.de/en/topics/health-insurance",
     "verified_date": "2026-12-20"
    },
    {
@@ -283,13 +283,13 @@
    {
     "title": "State-Paid Health Care Services Eligibility",
     "authority": "National Health Service of Latvia (NVD)",
-    "url": "https://www.vmnvd.gov.lv/en/state-paid-health-care-services",
+    "url": "https://www.vmnvd.gov.lv/en",
     "verified_date": "2026-12-20"
    },
    {
     "title": "Health Insurance for Residence Permits",
     "authority": "Office of Citizenship and Migration Affairs (PMLP)",
-    "url": "https://www.pmlp.gov.lv/en/health-insurance",
+    "url": "https://www.pmlp.gov.lv/en/insurance-policy",
     "verified_date": "2026-12-20"
    },
    {
@@ -391,7 +391,7 @@
    {
     "title": "Ubezpieczenie Dobrowolne w NFZ (Voluntary Health Insurance)",
     "authority": "Narodowy Fundusz Zdrowia (NFZ)",
-    "url": "https://www.nfz.gov.pl/dla-pacjenta/ubezpieczenia-w-nfz/ubezpieczenie-dobrowolne/",
+    "url": "https://www.nfz.gov.pl/dla-pacjenta/ubezpieczenia-w-nfz/jak-sie-ubezpieczyc-dobrowolnie/",
     "verified_date": "2026-12-20"
    },
    {
@@ -403,7 +403,7 @@
    {
     "title": "Numero de Utente de Saude (SNS Registration)",
     "authority": "SNS 24 Portugal",
-    "url": "https://www.sns24.gov.pt/guia/numero-de-utente-de-saude/",
+    "url": "https://www.sns24.gov.pt/pt/servico/registo-nacional-de-utentes-rnu/",
     "verified_date": "2026-12-20"
    },
    {
@@ -680,7 +680,7 @@
    "public_eligibility_notes": "Once a legal resident receives their AIMA residence card and registers at their local Centro de Saude for a Numero de Utente, they receive universal access to Portugal's public SNS.",
    "private_insurance_notes": "Private Portuguese insurers (Medis, Multicare, Allianz PT) are widely used alongside SNS for faster English-speaking appointments at CUF or Hospital da Luz.",
    "visa_insurance_notes": "D7 Passive Income and D8 Digital Nomad visas require private travel/health insurance (min EUR 30,000) for consular approval prior to SNS registration.",
-   "primary_source_url": "https://www.sns24.gov.pt/guia/numero-de-utente-de-saude/",
+   "primary_source_url": "https://www.sns24.gov.pt/pt/servico/registo-nacional-de-utentes-rnu/",
    "primary_source_authority": "SNS 24 Portugal",
    "verified_date": "2026-12-20"
   },
@@ -709,7 +709,7 @@
    "public_eligibility_notes": "Foreigners moving to Finland on a 1+ year residence permit who register a municipality of residence (kotikunta) gain immediate access to public healthcare and Kela reimbursements.",
    "private_insurance_notes": "Private clinics (Mehilainen, Terveystalo) offer fast specialist care; optional private insurance covers private consultations and diagnostics.",
    "visa_insurance_notes": "Not required for residence permits qualifying for kotikunta; private health insurance is required for students or short stays without municipal residency rights.",
-   "primary_source_url": "https://www.kela.fi/from-other-countries-to-finland-medical-care",
+   "primary_source_url": "https://www.kela.fi/medical-care-entitlement-finland",
    "primary_source_authority": "Kela (Social Insurance Institution of Finland)",
    "verified_date": "2026-12-20"
   },
@@ -738,7 +738,7 @@
    "public_eligibility_notes": "Legal residents with a residence permit register in the Civil Registration System (CPR) and receive the yellow health card (Sundhedskortet) for tax-funded public healthcare (6-week wait applies only to specific non-exempt arrivals).",
    "private_insurance_notes": "Private supplemental insurance (such as Sygeforsikringen danmark) is optional and mainly covers dental, prescription copays, and physiotherapy.",
    "visa_insurance_notes": "Residence permit holders receive public healthcare coverage via CPR registration without needing a private visa policy.",
-   "primary_source_url": "https://lifeindenmark.borger.dk/healthcare/healthcare-in-denmark",
+   "primary_source_url": "https://lifeindenmark.borger.dk/healthcare/the-danish-healthcare-system",
    "primary_source_authority": "Life in Denmark (borger.dk)",
    "verified_date": "2026-12-20"
   },
@@ -1028,7 +1028,7 @@
    "public_eligibility_notes": "Non-EU legal residents can sign a voluntary NFZ health insurance contract paying 9% of Poland's GUS average enterprise wage (~PLN 820/mo in 2026); back-pay penalties apply if enrolling after an uninsured gap in Poland.",
    "private_insurance_notes": "Expats often pair NFZ or inpatient IPMI with private outpatient networks (LuxMed, Medicover) for English-speaking doctors.",
    "visa_insurance_notes": "Non-EU temporary residence permits require proof of NFZ enrollment or private health insurance covering hospitalization in Poland.",
-   "primary_source_url": "https://www.nfz.gov.pl/dla-pacjenta/ubezpieczenia-w-nfz/ubezpieczenie-dobrowolne/",
+   "primary_source_url": "https://www.nfz.gov.pl/dla-pacjenta/ubezpieczenia-w-nfz/jak-sie-ubezpieczyc-dobrowolnie/",
    "primary_source_authority": "Narodowy Fundusz Zdrowia (NFZ)",
    "verified_date": "2026-12-20"
   },
@@ -1260,7 +1260,7 @@
    "public_eligibility_notes": "Health insurance is legally mandatory for all residents from Day 1; salaried employees join statutory GKV (~17.5% + 3.6% care split with employer), while non-EU freelancers and retirees without prior EU statutory coverage typically must purchase compliant private PKV.",
    "private_insurance_notes": "Comprehensive German PKV is age- and health-underwritten and can be expensive after age 55; verify GKV eligibility before relocating.",
    "visa_insurance_notes": "Section 5 of the Residence Act (AufenthG) requires comprehensive GKV or PKV-equivalent German health insurance for all residence permits.",
-   "primary_source_url": "https://www.bundesgesundheitsministerium.de/en/topics/health-guide-for-asylum-seekers/german-healthcare-system.html",
+   "primary_source_url": "https://www.bundesgesundheitsministerium.de/en/topics/health-insurance",
    "primary_source_authority": "Federal Ministry of Health (BMG)",
    "verified_date": "2026-12-20"
   },
@@ -1579,7 +1579,7 @@
    "public_eligibility_notes": "Under Latvia's Health Care Financing Law, state-paid NVD healthcare covers citizens, permanent residents, and insured employees; non-EU temporary residents without local employment must use private insurance.",
    "private_insurance_notes": "Local Latvian policies (Balta, BTA, Gjensidige) or European IPMI easily satisfy the EUR 42,600 residence permit mandate.",
    "visa_insurance_notes": "All non-EU temporary residence permits and Digital Nomad Visas require private health insurance with at least EUR 42,600 coverage.",
-   "primary_source_url": "https://www.vmnvd.gov.lv/en/state-paid-health-care-services",
+   "primary_source_url": "https://www.vmnvd.gov.lv/en",
    "primary_source_authority": "National Health Service of Latvia (NVD)",
    "verified_date": "2026-12-20"
   },
