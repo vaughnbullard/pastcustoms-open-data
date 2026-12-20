@@ -1,5 +1,7 @@
 # Past Customs Open Data and Research
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25455776.svg)](https://doi.org/10.5281/zenodo.25455776)
+
 Decision-grade, primary-sourced datasets for Americans moving and living abroad, covering the 37 Expat Abroad Country Guides destinations on [pastcustoms.com](https://pastcustoms.com/expat).
 
 Canonical home: https://pastcustoms.com/research
@@ -43,10 +45,16 @@ CC BY 4.0. See `LICENSE`. You may share and adapt the data, including commercial
 
 Bullard, V. (2026). Past Customs Open Data and Research. Past Customs: The Professional Expat. https://pastcustoms.com/research
 
-If a DOI is minted through Zenodo, cite the DOI version as well.
+Archived on Zenodo (CC BY 4.0):
+
+- Version DOI (v2027.1): [10.5281/zenodo.25455776](https://doi.org/10.5281/zenodo.25455776)
+- Concept DOI (always resolves to the latest version): [10.5281/zenodo.25455775](https://doi.org/10.5281/zenodo.25455775)
+- Zenodo record: https://zenodo.org/records/25455776
+- GitHub release: https://github.com/vaughnbullard/pastcustoms-open-data/releases/tag/v2027.1
+
+Bullard, V. (2026). Past Customs Open Data and Research (v2027.1) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25455776
 
 ## Publishing to GitHub and Zenodo
 
 1. Push the contents of this directory to the open-data repository.
-2. In Zenodo, enable the repository under GitHub settings.
-3. Create a GitHub release. Zenodo archives it and mints a DOI.
+2. Release v2027.1 is archived on Zenodo at https://zenodo.org/records/25455776 (DOI 10.5281/zenodo.25455776).
