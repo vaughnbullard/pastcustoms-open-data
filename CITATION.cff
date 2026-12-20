@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use Past Customs Open Data, please cite it as below and link the canonical URL."
+title: "Past Customs Open Data and Research"
+type: dataset
+authors:
+  - family-names: Bullard
+    given-names: Vaughn
+    affiliation: "Past Customs: The Professional Expat"
+abstract: "Decision-grade, primary-sourced datasets for Americans moving and living abroad, covering 37 Expat Abroad Country Guides destinations."
+url: "https://pastcustoms.com/research"
+repository-artifact: "https://pastcustoms.com/research"
+license: CC-BY-4.0
+date-released: "2026-12-20"
+keywords:
+  - expat
+  - Americans abroad
+  - cost of living
+  - visas
+  - US taxes
