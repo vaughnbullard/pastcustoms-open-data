@@ -1,0 +1,557 @@
+{
+  "slug": "colombia",
+  "name": "Colombia",
+  "iso2": "CO",
+  "region": "South America",
+  "hub_url": "https://pastcustoms.com/expat/colombia",
+  "last_verified": "2026-12-20",
+  "datasets": {
+    "tax_treaty": {
+      "irs_income_tax_treaty": "No",
+      "treaty_in_force_date": null,
+      "saving_clause_notes": "No US-Colombia income tax treaty. US citizens resident 183+ days in any 365-day period rely on FEIE and Foreign Tax Credit.",
+      "ssa_totalization": "No",
+      "totalization_in_force_date": null,
+      "tax_system": "Worldwide",
+      "special_expat_regimes": [],
+      "roth_ira_treatment": "No treaty recognition; foreign pensions receive a statutory exemption up to 1,000 UVT/month in Colombia, but Roth IRA accounts lack explicit statutory tax-free recognition.",
+      "sources": [
+        {
+          "url": "https://www.irs.gov/businesses/international-businesses/united-states-income-tax-treaties-a-to-z",
+          "authority": "IRS",
+          "title": "United States Income Tax Treaties - A to Z",
+          "verified_date": "2026-12-20",
+          "notes": "Confirmed no US-Colombia income tax treaty"
+        },
+        {
+          "url": "https://www.ssa.gov/international/agreements_overview.html",
+          "authority": "SSA",
+          "title": "U.S. International Social Security Agreements",
+          "verified_date": "2026-12-20",
+          "notes": "Confirmed no US-Colombia totalization agreement"
+        },
+        {
+          "url": "https://www.dian.gov.co/",
+          "authority": "DIAN (Colombia)",
+          "title": "Direccion de Impuestos y Aduanas Nacionales",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "visa_thresholds": {
+      "fx_rate_date": "2026-12-20",
+      "has_digital_nomad_visa": true,
+      "has_passive_retirement_visa": true,
+      "has_active_investor_visa": true,
+      "lowest_monthly_income_usd": 1514,
+      "yoy_change_note": "Colombia's 2026 SMMLV rose to COP 1,750,905/mo (Decreto 1469/2025, confirmed Feb 2026), lifting all SMMLV-indexed visa minimums by ~23% in COP terms vs. 2025.",
+      "pathways": [
+        {
+          "visa_name": "Visa V Nomadas Digitales (Resolucion 5477/2022)",
+          "category": "digital_nomad",
+          "status": "Active",
+          "min_monthly_income_local": 5252715,
+          "min_annual_income_local": 63032580,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": "COP",
+          "min_monthly_income_usd": 1514,
+          "min_annual_income_usd": 18165,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": "2026-12-20",
+          "dependent_addon_notes": "Beneficiaries permitted with proof of economic dependence and health insurance",
+          "max_duration_notes": "Up to 2 years",
+          "effective_date": "2026-01-01",
+          "yoy_change_pct": 23.0,
+          "notes": "3x 2026 SMMLV (COP 1,750,905/mo) verified over prior 3 months."
+        },
+        {
+          "visa_name": "Visa M Pensionado (3x SMMLV) / Visa V Rentista (10x SMMLV)",
+          "category": "retirement_passive",
+          "status": "Active",
+          "min_monthly_income_local": 5252715,
+          "min_annual_income_local": 63032580,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": "COP",
+          "min_monthly_income_usd": 1514,
+          "min_annual_income_usd": 18165,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": "2026-12-20",
+          "dependent_addon_notes": "Beneficiaries eligible under Visa M Pensionado",
+          "max_duration_notes": "Up to 3 years (Visa M Pensionado counts toward 5-yr PR); Rentista up to 2 years",
+          "effective_date": "2026-01-01",
+          "yoy_change_pct": 23.0,
+          "notes": "Pensionado = 3x SMMLV (COP 5,252,715/mo); non-pension Rentista = 10x SMMLV (COP 17,509,050/mo)."
+        },
+        {
+          "visa_name": "Visa M Socio/Propietario (Business 100x / Real Estate 350x SMMLV)",
+          "category": "investor",
+          "status": "Active",
+          "min_monthly_income_local": null,
+          "min_annual_income_local": null,
+          "min_savings_local": null,
+          "min_investment_local": 175090500,
+          "local_currency": "COP",
+          "min_monthly_income_usd": null,
+          "min_annual_income_usd": null,
+          "min_savings_usd": null,
+          "min_investment_usd": 50457,
+          "fx_rate_date": "2026-12-20",
+          "dependent_addon_notes": null,
+          "max_duration_notes": "Up to 3 years; counts toward PR",
+          "effective_date": "2026-01-01",
+          "yoy_change_pct": 23.0,
+          "notes": "100x SMMLV (COP 175,090,500) business equity OR 350x SMMLV (COP 612,816,750) real estate."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://cancilleria.gov.co/node/26950",
+          "authority": "Cancilleria de Colombia",
+          "title": "Visa V Nomadas Digitales",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://cancilleria.gov.co/node/26976",
+          "authority": "Cancilleria de Colombia",
+          "title": "Visa M Pensionado",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://cancilleria.gov.co/node/26959",
+          "authority": "Cancilleria de Colombia",
+          "title": "Visa V Rentista",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "social_security": {
+      "ssa_year": 2027,
+      "ssa_cola_pct": 3.6,
+      "ssa_single_avg_usd": 2170,
+      "ssa_couple_avg_usd": 3355,
+      "benchmark_cities": "Medellin / Bogota",
+      "solo_monthly_cost_usd": 917,
+      "couple_monthly_cost_usd": 1657,
+      "single_monthly_surplus_usd": 1253,
+      "single_pct_of_ssa_required": 42.3,
+      "single_ssa_covers_100pct": true,
+      "couple_monthly_surplus_usd": 1698,
+      "couple_pct_of_ssa_required": 49.4,
+      "couple_ssa_covers_100pct": true,
+      "retirement_visa_program": "Visa M Pensionado (3x SMMLV) / Visa V Rentista (10x SMMLV)",
+      "retirement_visa_floor_usd": 1514,
+      "retirement_visa_gap_usd": 656,
+      "single_ssa_qualifies_retirement_visa": "Yes",
+      "ssa_payments_abroad_allowed": true,
+      "ssa_idd_available": true,
+      "local_tax_category": "Taxable Locally (Worldwide, No Treaty)",
+      "local_tax_exempt": false,
+      "local_tax_notes": "No US-Colombia income tax treaty. Tax residents (183+ days) face worldwide taxation, though Colombia offers a statutory pension exemption cap under Art. 206 ET.",
+      "sources": [
+        {
+          "url": "https://www.ssa.gov/cola/factsheets/2027.html",
+          "authority": "Social Security Administration (SSA)",
+          "title": "2027 Cost-of-Living Adjustment (COLA) Fact Sheet (3.6% COLA; $2,170 Single / $3,355 Couple)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ssa.gov/international/countrylist6.htm",
+          "authority": "Social Security Administration (SSA)",
+          "title": "Country List 6: International Direct Deposit (IDD) Eligible Countries",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ssa.gov/pubs/EN-05-10137.pdf",
+          "authority": "Social Security Administration (SSA)",
+          "title": "Your Payments While You Are Outside the United States (Pub. EN-05-10137)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "authority": "Past Customs Research",
+          "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (World Bank PPP + BLS + BEA)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "citizenship_clock": {
+      "years_to_permanent_residency": 5,
+      "pr_notes": "5 continuous yrs on Migrant (M) visa to qualify for Resident (R) visa under Res. 5477/2022 (2 yrs for spouse/parent of Colombian).",
+      "years_to_citizenship": 10,
+      "citizenship_clock_notes": "5 yrs on M visa to Resident (R) visa + 5 yrs holding R visa for US citizens (Law 43/1993); 2 yrs on R visa with Colombian spouse or child.",
+      "physical_presence_days_per_year": 183,
+      "physical_presence_rule": "Max 180 consecutive days abroad on M visa; Resident (R) visa lapses after 2 consecutive yrs outside Colombia.",
+      "language_level_required": "Basic Spanish (Civics & Language Exam)",
+      "language_cefr_tier": "Oral / Basic",
+      "dual_citizenship_allowed": "Yes",
+      "dual_citizenship_notes": "Constitution Art. 96 permits full dual citizenship for US citizens.",
+      "citizenship_by_descent": "Parent (Constitution Art. 96; born abroad to Colombian mother or father).",
+      "citizenship_test_required": "Yes",
+      "recent_law_change_2024_2026": null,
+      "sources": [
+        {
+          "title": "Nacionalidad Colombiana por Adopcion (Ley 43 de 1993)",
+          "authority": "Cancilleria de Colombia",
+          "url": "https://www.cancilleria.gov.co/tramites_servicios/nacionalidad/adquisicion",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "title": "Resolucion 5477 de 2022 (Visas de Residente)",
+          "authority": "Cancilleria de Colombia",
+          "url": "https://www.cancilleria.gov.co/tramites_servicios/visa",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "healthcare": {
+      "public_healthcare_system": "Sistema General de Seguridad Social en Salud (EPS)",
+      "public_access_tier": "Contributory / Buy-In",
+      "public_eligibility_wait_label": "Immediate on Cedula de Extranjeria",
+      "public_eligibility_wait_months": 0,
+      "public_eligibility_notes": "Residents with a Cedula de Extranjeria can affiliate with a public-system EPS (such as Sura, Sanitas, or Nueva EPS) as independent contributors.",
+      "statutory_buy_in_type": "Voluntary Buy-In",
+      "statutory_buy_in_local": "12.5% of 40% declared income (~5% effective; min ~COP 178,000/mo)",
+      "statutory_buy_in_usd_monthly": 51,
+      "private_insurance_monthly_usd_age_40": [
+        85,
+        185
+      ],
+      "private_insurance_monthly_usd_age_60": [
+        210,
+        430
+      ],
+      "private_insurance_notes": "Expats commonly pair mandatory EPS with local Medicina Prepagada (Sura, Colsanitas) for direct specialist access and private hospitals.",
+      "visa_private_insurance_mandate": "Yes",
+      "visa_insurance_notes": "M-11 Pensionado, M-Rentista, and V-Digital Nomad visas require active health insurance covering Colombia at application.",
+      "medicare_abroad_covered": false,
+      "sources": [
+        {
+          "title": "Ministerio de Salud y Proteccion Social",
+          "authority": "Government of Colombia",
+          "url": "https://www.minsalud.gov.co/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "title": "Visa Health Insurance Requirements",
+          "authority": "Cancilleria de Colombia",
+          "url": "https://www.cancilleria.gov.co/tramites_servicios/visa",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "banking_fatca": {
+      "fatca_iga_model": "Model 1",
+      "fatca_iga_status": "Model 1 - In Force",
+      "fatca_iga_date": "2015-08-27",
+      "fatca_iga_notes": "Model 1 IGA in force Aug 27, 2015 (reported via DIAN).",
+      "eu_basic_payment_account_right": false,
+      "local_tax_id_required": "Partial",
+      "local_tax_id_name": "Cedula de Extranjeria (CE) / RUT (if tax-registered)",
+      "residency_card_required": "Yes (Resident Only)",
+      "non_resident_account_possible": false,
+      "w9_or_fatca_self_cert_required": "Yes",
+      "fatca_friction_tier": "Moderate",
+      "retail_checking_friction": "Moderate",
+      "investment_brokerage_friction": "High",
+      "typical_days_to_open": "5-10 days",
+      "typical_days_to_open_min": 5,
+      "typical_days_to_open_max": 10,
+      "fbar_and_8938_applicable": true,
+      "us_citizen_friction_notes": "Major banks (Bancolombia, Davivienda, BBVA) require a Cedula de Extranjeria residency card and W-9. Retail savings/checking is straightforward once resident, though incoming international wires require FX declaration forms.",
+      "friction_score": 3,
+      "sources": [
+        {
+          "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
+          "authority": "U.S. Department of the Treasury",
+          "title": "Foreign Account Tax Compliance Act (FATCA) Intergovernmental Agreement (IGA) Archive",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.fincen.gov/report-foreign-bank-and-financial-accounts",
+          "authority": "Financial Crimes Enforcement Network (FinCEN)",
+          "title": "Report of Foreign Bank and Financial Accounts (FBAR, FinCEN Form 114 - $10,000 Aggregate Threshold)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.irs.gov/businesses/corporations/summary-of-fatca-reporting-for-us-taxpayers",
+          "authority": "Internal Revenue Service (IRS)",
+          "title": "Summary of FATCA Reporting for U.S. Taxpayers (Form 8938 Thresholds & Comparison to FBAR)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.superfinanciera.gov.co/",
+          "authority": "Superintendencia Financiera de Colombia",
+          "title": "Financial Consumer & Banking Regulations",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "paperwork_apostille": {
+      "hague_apostille_member": "Yes",
+      "hague_apostille_party": "Yes",
+      "hague_apostille_date": "2001-01-30",
+      "hague_status_note": "Apostille Convention in force; US federal and state apostilles replace consular legalization.",
+      "fbi_background_check_required": "Yes",
+      "fbi_check_validity_days": null,
+      "fbi_background_check_validity_days": null,
+      "fbi_check_validity_note": "No fixed validity window published",
+      "fbi_federal_apostille_required": "Yes: FBI Identity History Summary is a federal document and needs a U.S. Department of State apostille (not a state apostille)",
+      "fbi_check_notes": "Visa rules (Resolución 5477 de 2022) require a criminal, judicial, or police record certificate from countries of stay in the last 3 years, apostilled and translated per Art. 21.",
+      "sworn_translation_required": "Yes",
+      "sworn_translator_term": "Traductor oficial",
+      "translation_notes": "Foreign-language documents require an official Spanish translation.",
+      "consular_filing_required": "Both",
+      "consular_filing_notes": "Visas are applied for online with the Cancillería from abroad or in Colombia.",
+      "post_arrival_registration_days": 15,
+      "post_arrival_registration_note": "Register the visa and apply for the cédula de extranjería with Migración Colombia within 15 calendar days.",
+      "biometrics_card_wait_weeks": "Varies",
+      "us_license_exchange": "No Exchange",
+      "us_license_exchange_notes": "Ministerio de Transporte convalidation agreements cover Argentina, Korea, Spain, Peru, Paraguay, and Portugal; the United States is not included.",
+      "paperwork_friction_tier": "High",
+      "paperwork_friction_score": 4.25,
+      "friction_score_breakdown": {
+        "fbi_background_check": 1.0,
+        "tight_validity_window": 0.0,
+        "sworn_translation": 1.0,
+        "consular_filing": 0.25,
+        "us_license_exchange": 1.0
+      },
+      "sources": [
+        {
+          "url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+          "authority": "HCCH (Hague Conference on Private International Law)",
+          "title": "Status Table: Convention of 5 October 1961 Abolishing the Requirement of Legalisation for Foreign Public Documents (Apostille Convention)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.fbi.gov/services/cjis/identity-history-summary-checks",
+          "authority": "FBI, Criminal Justice Information Services (CJIS)",
+          "title": "Identity History Summary Checks (FBI Background Check)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/office-of-authentications.html",
+          "authority": "U.S. Department of State, Office of Authentications",
+          "title": "Office of Authentications: Federal Apostilles for FBI and Other Federal Documents",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://cancilleria.gov.co/atencion-y-servicio-al-ciudadano/tramites-y-servicios/visa/necesito-un-visa",
+          "authority": "Cancillería de Colombia",
+          "title": "Visa requirements (Resolución 5477 de 2022)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://mintransporte.gov.co/publicaciones/12382/convenios-de-convalidacion-de-licencias-de-conduccion/",
+          "authority": "Ministerio de Transporte (Colombia)",
+          "title": "Convenios de Convalidación de Licencias de Conducción",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "family_schools": {
+      "school_hub_city": "Bogota / Medellin",
+      "intl_school_tuition_low_usd": 15128,
+      "intl_school_tuition_median_usd": 16185,
+      "intl_school_tuition_high_usd": 16410,
+      "intl_school_tuition_bands": {
+        "band_1": 15128,
+        "band_2": 16185,
+        "band_3": 16410
+      },
+      "benchmark_school_examples": [
+        "Colegio Nueva Granada, Bogota"
+      ],
+      "tuition_school_year": "2026 (State Dept fact sheet, data current April 2026)",
+      "tuition_currency_original": "USD",
+      "public_school_access": "Free for Legal Residents",
+      "public_school_language": "Spanish",
+      "public_school_notes": "Public schools are free for children of legal residents and teach in the local language; English-language international schools are the usual choice for newly arrived US families.",
+      "childcare_monthly_usd": 435,
+      "childcare_monthly_usd_range": [
+        115,
+        576
+      ],
+      "childcare_subsidy_notes": "No national fee cap applied to the figure; reported private full-day preschool fees in the hub city.",
+      "family_4_baseline_source_usd": 2439,
+      "family_4_monthly_cost_no_school_usd": 2439,
+      "family_4_monthly_cost_with_2_intl_schools_usd": 5137,
+      "family_cost_formula": "family_comfortable_usd 2,439 (Past Customs 2027 Affordability Index) + 2 x median tuition 16,185 / 12 = 2,439 + 2,698 = 5,137",
+      "dependent_visa_addon_notes": "Pensionado and digital nomad visas: beneficiaries allowed with proof of economic dependence and health insurance.",
+      "family_affordability_tier": "Moderate",
+      "fx_rate_date": "2026-12-20",
+      "verified_date": "2026-12-20",
+      "intl_school_annual_tuition_usd_range": [
+        15128,
+        16410
+      ],
+      "dependent_income_addon_notes": "Pensionado and digital nomad visas: beneficiaries allowed with proof of economic dependence and health insurance.",
+      "sources": [
+        {
+          "url": "https://www.state.gov/wp-content/uploads/2026/07/Bogota-2026-Fact-Sheet-Colombia.pdf",
+          "authority": "U.S. Department of State, Office of Overseas Schools",
+          "title": "Colegio Nueva Granada, Bogota: 2026 Fact Sheet tuition by division",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Bogota",
+          "authority": "Numbeo Cost of Living (crowdsourced)",
+          "title": "Bogota: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "authority": "Past Customs",
+          "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (family_comfortable_usd)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.irs.gov/businesses/international-businesses/united-states-income-tax-treaties-a-to-z",
+      "authority": "IRS",
+      "title": "United States Income Tax Treaties - A to Z",
+      "verified_date": "2026-12-20",
+      "notes": "Confirmed no US-Colombia income tax treaty"
+    },
+    {
+      "url": "https://www.ssa.gov/international/agreements_overview.html",
+      "authority": "SSA",
+      "title": "U.S. International Social Security Agreements",
+      "verified_date": "2026-12-20",
+      "notes": "Confirmed no US-Colombia totalization agreement"
+    },
+    {
+      "url": "https://www.dian.gov.co/",
+      "authority": "DIAN (Colombia)",
+      "title": "Direccion de Impuestos y Aduanas Nacionales",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://cancilleria.gov.co/node/26950",
+      "authority": "Cancilleria de Colombia",
+      "title": "Visa V Nomadas Digitales",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://cancilleria.gov.co/node/26976",
+      "authority": "Cancilleria de Colombia",
+      "title": "Visa M Pensionado",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://cancilleria.gov.co/node/26959",
+      "authority": "Cancilleria de Colombia",
+      "title": "Visa V Rentista",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/cola/factsheets/2027.html",
+      "authority": "Social Security Administration (SSA)",
+      "title": "2027 Cost-of-Living Adjustment (COLA) Fact Sheet (3.6% COLA; $2,170 Single / $3,355 Couple)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/international/countrylist6.htm",
+      "authority": "Social Security Administration (SSA)",
+      "title": "Country List 6: International Direct Deposit (IDD) Eligible Countries",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/pubs/EN-05-10137.pdf",
+      "authority": "Social Security Administration (SSA)",
+      "title": "Your Payments While You Are Outside the United States (Pub. EN-05-10137)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+      "authority": "Past Customs Research",
+      "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (World Bank PPP + BLS + BEA)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "title": "Nacionalidad Colombiana por Adopcion (Ley 43 de 1993)",
+      "publisher": "Cancilleria de Colombia",
+      "url": "https://www.cancilleria.gov.co/tramites_servicios/nacionalidad/adquisicion",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "title": "Resolucion 5477 de 2022 (Visas de Residente)",
+      "publisher": "Cancilleria de Colombia",
+      "url": "https://www.cancilleria.gov.co/tramites_servicios/visa",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
+      "authority": "U.S. Department of the Treasury",
+      "title": "Foreign Account Tax Compliance Act (FATCA) Intergovernmental Agreement (IGA) Archive",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.fincen.gov/report-foreign-bank-and-financial-accounts",
+      "authority": "Financial Crimes Enforcement Network (FinCEN)",
+      "title": "Report of Foreign Bank and Financial Accounts (FBAR, FinCEN Form 114 - $10,000 Aggregate Threshold)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.irs.gov/businesses/corporations/summary-of-fatca-reporting-for-us-taxpayers",
+      "authority": "Internal Revenue Service (IRS)",
+      "title": "Summary of FATCA Reporting for U.S. Taxpayers (Form 8938 Thresholds & Comparison to FBAR)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.superfinanciera.gov.co/",
+      "authority": "Superintendencia Financiera de Colombia",
+      "title": "Financial Consumer & Banking Regulations",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+      "authority": "HCCH (Hague Conference on Private International Law)",
+      "title": "Status Table: Convention of 5 October 1961 Abolishing the Requirement of Legalisation for Foreign Public Documents (Apostille Convention)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.fbi.gov/services/cjis/identity-history-summary-checks",
+      "authority": "FBI, Criminal Justice Information Services (CJIS)",
+      "title": "Identity History Summary Checks (FBI Background Check)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/office-of-authentications.html",
+      "authority": "U.S. Department of State, Office of Authentications",
+      "title": "Office of Authentications: Federal Apostilles for FBI and Other Federal Documents",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://cancilleria.gov.co/atencion-y-servicio-al-ciudadano/tramites-y-servicios/visa/necesito-un-visa",
+      "authority": "Cancillería de Colombia",
+      "title": "Visa requirements (Resolución 5477 de 2022)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://mintransporte.gov.co/publicaciones/12382/convenios-de-convalidacion-de-licencias-de-conduccion/",
+      "authority": "Ministerio de Transporte (Colombia)",
+      "title": "Convenios de Convalidación de Licencias de Conducción",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.state.gov/wp-content/uploads/2026/07/Bogota-2026-Fact-Sheet-Colombia.pdf",
+      "authority": "U.S. Department of State, Office of Overseas Schools",
+      "title": "Colegio Nueva Granada, Bogota: 2026 Fact Sheet tuition by division",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.numbeo.com/cost-of-living/in/Bogota",
+      "authority": "Numbeo Cost of Living (crowdsourced)",
+      "title": "Bogota: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+      "verified_date": "2026-12-20"
+    }
+  ]
+}

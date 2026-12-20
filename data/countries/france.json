@@ -1,0 +1,568 @@
+{
+  "slug": "france",
+  "name": "France",
+  "iso2": "FR",
+  "region": "Europe",
+  "hub_url": "https://pastcustoms.com/expat/france",
+  "last_verified": "2026-12-20",
+  "datasets": {
+    "tax_treaty": {
+      "irs_income_tax_treaty": "Yes",
+      "treaty_in_force_date": "1994 (in force Dec 30, 1995; protocols 2004, 2009)",
+      "saving_clause_notes": "One of the most favorable US treaties for American retirees: Art. 18 taxes US pensions, IRAs, and Social Security exclusively in the US, and Art. 24 grants a French tax credit equal to French tax on US-source passive income and pensions.",
+      "ssa_totalization": "Yes",
+      "totalization_in_force_date": "1988-07-01",
+      "tax_system": "Worldwide",
+      "special_expat_regimes": [
+        {
+          "name": "Impatriate Tax Regime (Art. 155 B CGI)",
+          "summary": "Up to 30% of salary (or actual impatriation bonus) exempt from French income tax, plus 50% exemption on qualifying foreign passive income and capital gains, for up to 8 years.",
+          "duration_years": 8,
+          "eligibility": "Foreign employees recruited from abroad or transferred to a French company who were non-resident in France for the prior 5 calendar years"
+        }
+      ],
+      "roth_ira_treatment": "Effectively tax-free in France under Articles 18 and 24 of the US-France treaty (US-source IRA/pension distributions receive a French tax credit equal to French tax).",
+      "sources": [
+        {
+          "url": "https://www.irs.gov/businesses/international-businesses/france-tax-treaty-documents",
+          "authority": "IRS",
+          "title": "France Tax Treaty Documents (1994 Convention & 2004/2009 Protocols)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ssa.gov/international/agreements_overview.html",
+          "authority": "SSA",
+          "title": "U.S. International Social Security Agreements",
+          "verified_date": "2026-12-20",
+          "notes": "France entry into force: July 1, 1988"
+        },
+        {
+          "url": "https://www.impots.gouv.fr/international-particulier/questions/le-regime-des-impatries",
+          "authority": "DGFiP (France)",
+          "title": "impots.gouv.fr - Le regime des impatries (Article 155 B CGI)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "visa_thresholds": {
+      "fx_rate_date": "2026-12-20",
+      "has_digital_nomad_visa": false,
+      "has_passive_retirement_visa": true,
+      "has_active_investor_visa": true,
+      "lowest_monthly_income_usd": 1524,
+      "yoy_change_note": "Indexed to France's statutory net SMIC (EUR 1,426.30/mo net in 2026, stepping up to ~EUR 1,502/mo / EUR 18,023 net/yr for 2027).",
+      "pathways": [
+        {
+          "visa_name": "None",
+          "category": "digital_nomad",
+          "status": "None",
+          "min_monthly_income_local": null,
+          "min_annual_income_local": null,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": null,
+          "min_monthly_income_usd": null,
+          "min_annual_income_usd": null,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": null,
+          "dependent_addon_notes": null,
+          "max_duration_notes": null,
+          "effective_date": null,
+          "yoy_change_pct": null,
+          "notes": "No Digital Nomad Visa; remote work is prohibited on the VLS-TS Visiteur."
+        },
+        {
+          "visa_name": "VLS-TS Visiteur (Long-Stay Visitor Visa, CESEDA Art. L426-20)",
+          "category": "retirement_passive",
+          "status": "Active",
+          "min_monthly_income_local": 1426.3,
+          "min_annual_income_local": 17115.6,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": "EUR",
+          "min_monthly_income_usd": 1524,
+          "min_annual_income_usd": 18294,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": "2026-12-20",
+          "dependent_addon_notes": "Additional resources required for spouse/dependents (consulates typically expect ~EUR 2,500+/mo for a couple)",
+          "max_duration_notes": "1 year, renewable annually; 10-year resident card after 5 years",
+          "effective_date": "2026-01-01",
+          "yoy_change_pct": null,
+          "notes": "100% net French SMIC (EUR 1,426.30/mo in 2026; ~EUR 1,502/mo in 2027) plus private health insurance and no-work undertaking."
+        },
+        {
+          "visa_name": "Passport Talent - Economic Investor (Investisseur Economique)",
+          "category": "investor",
+          "status": "Active",
+          "min_monthly_income_local": null,
+          "min_annual_income_local": null,
+          "min_savings_local": null,
+          "min_investment_local": 300000,
+          "local_currency": "EUR",
+          "min_monthly_income_usd": null,
+          "min_annual_income_usd": null,
+          "min_savings_usd": null,
+          "min_investment_usd": 320648,
+          "fx_rate_date": "2026-12-20",
+          "dependent_addon_notes": null,
+          "max_duration_notes": "Up to 4 years, renewable",
+          "effective_date": null,
+          "yoy_change_pct": null,
+          "notes": "EUR 300,000 direct investment in tangible/intangible assets of a French company + job creation/protection commitment."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042776442",
+          "authority": "Legifrance (France)",
+          "title": "CESEDA Article L426-20 (Carte de sejour visiteur - Net SMIC)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F302",
+          "authority": "Service-Public.gouv.fr (France)",
+          "title": "Carte de sejour temporaire visiteur",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://france-visas.gouv.fr/web/france-visas/sejour-touristique-de-plus-de-3-mois",
+          "authority": "France-Visas",
+          "title": "Long-Stay Visitor Visa (VLS-TS)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "social_security": {
+      "ssa_year": 2027,
+      "ssa_cola_pct": 3.6,
+      "ssa_single_avg_usd": 2170,
+      "ssa_couple_avg_usd": 3355,
+      "benchmark_cities": "Paris / Lyon",
+      "solo_monthly_cost_usd": 1899,
+      "couple_monthly_cost_usd": 3421,
+      "single_monthly_surplus_usd": 271,
+      "single_pct_of_ssa_required": 87.5,
+      "single_ssa_covers_100pct": true,
+      "couple_monthly_surplus_usd": -66,
+      "couple_pct_of_ssa_required": 102.0,
+      "couple_ssa_covers_100pct": false,
+      "retirement_visa_program": "VLS-TS Visiteur (Long-Stay Visitor Visa, CESEDA Art. L426-20)",
+      "retirement_visa_floor_usd": 1524,
+      "retirement_visa_gap_usd": 646,
+      "single_ssa_qualifies_retirement_visa": "Yes",
+      "ssa_payments_abroad_allowed": true,
+      "ssa_idd_available": true,
+      "local_tax_category": "Exempt Locally (Treaty - US Only)",
+      "local_tax_exempt": true,
+      "local_tax_notes": "US-France Treaty Art. 18 taxes US Social Security exclusively in the US, and Art. 24 grants a French tax credit equal to French tax on US pensions.",
+      "sources": [
+        {
+          "url": "https://www.ssa.gov/cola/factsheets/2027.html",
+          "authority": "Social Security Administration (SSA)",
+          "title": "2027 Cost-of-Living Adjustment (COLA) Fact Sheet (3.6% COLA; $2,170 Single / $3,355 Couple)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ssa.gov/international/countrylist6.htm",
+          "authority": "Social Security Administration (SSA)",
+          "title": "Country List 6: International Direct Deposit (IDD) Eligible Countries",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ssa.gov/pubs/EN-05-10137.pdf",
+          "authority": "Social Security Administration (SSA)",
+          "title": "Your Payments While You Are Outside the United States (Pub. EN-05-10137)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "authority": "Past Customs Research",
+          "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (World Bank PPP + BLS + BEA)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "citizenship_clock": {
+      "years_to_permanent_residency": 5,
+      "pr_notes": "5 yrs legal residence (+ A2/B1 French) for 10-year Carte de Resident permanent residence card.",
+      "years_to_citizenship": 5,
+      "citizenship_clock_notes": "5 yrs habitual legal residence (Code civil Art. 21-17); reduced to 2 yrs after completing 2 yrs of French higher education.",
+      "physical_presence_days_per_year": 183,
+      "physical_presence_rule": "Primary home and center of economic and family interests in France for 5 continuous years.",
+      "language_level_required": "B2 (DELF / TCF / TEF, raised Jan 2026)",
+      "language_cefr_tier": "B1+",
+      "dual_citizenship_allowed": "Yes",
+      "dual_citizenship_notes": "France permits full dual citizenship for US citizens.",
+      "citizenship_by_descent": "Parent (at least one French citizen parent; 50-year desuetude rule if family lived abroad without ties).",
+      "citizenship_test_required": "Yes",
+      "recent_law_change_2024_2026": "Loi 2024-42 and Arrete of Dec 22, 2025 raised the French language level for naturalization from B1 to B2 effective Jan 1, 2026, and added a formal civic exam.",
+      "sources": [
+        {
+          "title": "Nationalite Francaise: Niveau de Francais Requis (Jan 2026)",
+          "authority": "Service-Public.gouv.fr",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F11926",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "title": "Arrete du 22 decembre 2025 (Niveau B2)",
+          "authority": "Legifrance",
+          "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000053164463/2026-01-14",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "healthcare": {
+      "public_healthcare_system": "Protection Universelle Maladie (PUMA / Assurance Maladie)",
+      "public_access_tier": "Wait Period Required",
+      "public_eligibility_wait_label": "3 months (stable residence)",
+      "public_eligibility_wait_months": 3,
+      "public_eligibility_notes": "Legal residents (including VLS-TS Visiteur holders) may apply for PUMA after 3 months of stable, continuous residence in France; administrative issuance of a Carte Vitale typically takes several additional months.",
+      "statutory_buy_in_type": "Mandatory Resident Fee",
+      "statutory_buy_in_local": "6.5% CSM on passive income > EUR 24,030/yr (50% of 2026 PASS; EUR 0 below)",
+      "statutory_buy_in_usd_monthly": null,
+      "private_insurance_monthly_usd_age_40": [
+        145,
+        285
+      ],
+      "private_insurance_monthly_usd_age_60": [
+        350,
+        640
+      ],
+      "private_insurance_notes": "Year 1 requires full private visa health insurance; once enrolled in PUMA (~70% reimbursement), expats add a French Mutuelle (~$60-$180/mo) for the remaining 30%.",
+      "visa_private_insurance_mandate": "Yes",
+      "visa_insurance_notes": "VLS-TS Visiteur long-stay visas strictly require full private medical insurance covering the entire first 12 months in France.",
+      "medicare_abroad_covered": false,
+      "sources": [
+        {
+          "title": "Beneficiaire de la Protection Universelle Maladie (PUMA & CSM)",
+          "authority": "Urssaf France",
+          "url": "https://www.urssaf.fr/accueil/particulier/beneficiaire-puma.html",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "title": "Protection Universelle Maladie (PUMA)",
+          "authority": "Assurance Maladie (Ameli)",
+          "url": "https://www.ameli.fr/assure/droits-demarches/principes/protection-universelle-maladie",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "banking_fatca": {
+      "fatca_iga_model": "Model 1",
+      "fatca_iga_status": "Model 1 - In Force",
+      "fatca_iga_date": "2014-10-14",
+      "fatca_iga_notes": "Model 1 IGA in force Oct 14, 2014 (reported via DGFiP).",
+      "eu_basic_payment_account_right": true,
+      "local_tax_id_required": "No",
+      "local_tax_id_name": "Numero Fiscal (SPI - assigned after first tax filing)",
+      "residency_card_required": "Resident Strongly Preferred",
+      "non_resident_account_possible": true,
+      "w9_or_fatca_self_cert_required": "Yes",
+      "fatca_friction_tier": "High",
+      "retail_checking_friction": "Moderate",
+      "investment_brokerage_friction": "High",
+      "typical_days_to_open": "7-15 days",
+      "typical_days_to_open_min": 7,
+      "typical_days_to_open_max": 15,
+      "fbar_and_8938_applicable": true,
+      "us_citizen_friction_notes": "French Droit au Compte (Banque de France) plus EU Directive 2014/92/EU guarantees legal residents a basic bank account even if a bank refuses. However, French banks frequently reject US citizens for PEA, Assurance Vie, and brokerage accounts due to FATCA and PRIIPs.",
+      "friction_score": 4,
+      "sources": [
+        {
+          "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
+          "authority": "U.S. Department of the Treasury",
+          "title": "Foreign Account Tax Compliance Act (FATCA) Intergovernmental Agreement (IGA) Archive",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://eur-lex.europa.eu/eli/dir/2014/92/oj",
+          "authority": "European Union (EUR-Lex)",
+          "title": "Directive 2014/92/EU on Payment Accounts (Basic Payment Account Right for Legal Residents)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.fincen.gov/report-foreign-bank-and-financial-accounts",
+          "authority": "Financial Crimes Enforcement Network (FinCEN)",
+          "title": "Report of Foreign Bank and Financial Accounts (FBAR, FinCEN Form 114 - $10,000 Aggregate Threshold)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.irs.gov/businesses/corporations/summary-of-fatca-reporting-for-us-taxpayers",
+          "authority": "Internal Revenue Service (IRS)",
+          "title": "Summary of FATCA Reporting for U.S. Taxpayers (Form 8938 Thresholds & Comparison to FBAR)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.banque-france.fr/en/a-votre-service/particuliers/droit-au-compte",
+          "authority": "Banque de France",
+          "title": "Right to an Account (Droit au Compte)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "paperwork_apostille": {
+      "hague_apostille_member": "Yes",
+      "hague_apostille_party": "Yes",
+      "hague_apostille_date": "1965-01-24",
+      "hague_status_note": "Apostille Convention in force; US federal and state apostilles replace consular legalization.",
+      "fbi_background_check_required": "No",
+      "fbi_check_validity_days": null,
+      "fbi_background_check_validity_days": null,
+      "fbi_check_validity_note": "Not required",
+      "fbi_federal_apostille_required": "Not applicable: no FBI certificate required for the standard long-stay route",
+      "fbi_check_notes": "France-Visas long-stay visitor checklist does not require a criminal record certificate.",
+      "sworn_translation_required": "Yes",
+      "sworn_translator_term": "Traducteur assermenté",
+      "translation_notes": "Foreign civil documents generally need a sworn translation by a traducteur assermenté.",
+      "consular_filing_required": "Consular Required",
+      "consular_filing_notes": "Long-stay visas are applied for at the French consulate.",
+      "post_arrival_registration_days": 90,
+      "post_arrival_registration_note": "Validate the VLS-TS long-stay visa online within 3 months of arrival.",
+      "biometrics_card_wait_weeks": "Varies",
+      "us_license_exchange": "Partial",
+      "us_license_exchange_notes": "French Interior Ministry reciprocity list (May 2026) allows exchange for licenses from 18 US states: Arkansas, South Carolina, Colorado, Connecticut, Delaware, Florida, Illinois, Iowa, Maryland, Massachusetts, Michigan, New Hampshire, Ohio, Oklahoma, Pennsylvania, Texas, Virginia, Wisconsin.",
+      "paperwork_friction_tier": "Moderate",
+      "paperwork_friction_score": 3.0,
+      "friction_score_breakdown": {
+        "fbi_background_check": 0.0,
+        "tight_validity_window": 0.0,
+        "sworn_translation": 1.0,
+        "consular_filing": 0.5,
+        "us_license_exchange": 0.5
+      },
+      "sources": [
+        {
+          "url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+          "authority": "HCCH (Hague Conference on Private International Law)",
+          "title": "Status Table: Convention of 5 October 1961 Abolishing the Requirement of Legalisation for Foreign Public Documents (Apostille Convention)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.fbi.gov/services/cjis/identity-history-summary-checks",
+          "authority": "FBI, Criminal Justice Information Services (CJIS)",
+          "title": "Identity History Summary Checks (FBI Background Check)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/office-of-authentications.html",
+          "authority": "U.S. Department of State, Office of Authentications",
+          "title": "Office of Authentications: Federal Apostilles for FBI and Other Federal Documents",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://france-visas.gouv.fr/web/france-visas/sejour-touristique-de-plus-de-3-mois",
+          "authority": "France-Visas",
+          "title": "Séjour touristique de plus de 3 mois (visa long séjour visiteur)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.securite-routiere.gouv.fr/sites/default/files/2026-04/liste_reciprocite_hors_ue_et_eee_au_1er_mai_2026.pdf",
+          "authority": "Ministère de l'Intérieur (France)",
+          "title": "Liste des États hors UE/EEE dont les permis peuvent être échangés (1er mai 2026)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "family_schools": {
+      "school_hub_city": "Paris / Lyon",
+      "intl_school_tuition_low_usd": 39770,
+      "intl_school_tuition_median_usd": 45937,
+      "intl_school_tuition_high_usd": 47069,
+      "intl_school_tuition_bands": {
+        "band_1": 39770,
+        "band_2": 45937,
+        "band_3": 47069
+      },
+      "benchmark_school_examples": [
+        "American School of Paris"
+      ],
+      "tuition_school_year": "2026 (State Dept fact sheet, data current April 2026)",
+      "tuition_currency_original": "USD",
+      "public_school_access": "Free for Legal Residents",
+      "public_school_language": "French",
+      "public_school_notes": "Public schools are free for children of legal residents and teach in the local language; English-language international schools are the usual choice for newly arrived US families.",
+      "childcare_monthly_usd": 1826,
+      "childcare_monthly_usd_range": [
+        1598,
+        2208
+      ],
+      "childcare_subsidy_notes": "Public creche fees follow the CAF income-based scale; the figure reflects private preschool pricing in Paris.",
+      "family_4_baseline_source_usd": 5044,
+      "family_4_monthly_cost_no_school_usd": 5044,
+      "family_4_monthly_cost_with_2_intl_schools_usd": 12700,
+      "family_cost_formula": "family_comfortable_usd 5,044 (Past Customs 2027 Affordability Index) + 2 x median tuition 45,937 / 12 = 5,044 + 7,656 = 12,700",
+      "dependent_visa_addon_notes": "VLS-TS Visiteur: additional resources required for spouse/dependents (consulates typically expect about EUR 2,500+/mo for a couple).",
+      "family_affordability_tier": "Ultra-Premium",
+      "fx_rate_date": "2026-12-20",
+      "verified_date": "2026-12-20",
+      "intl_school_annual_tuition_usd_range": [
+        39770,
+        47069
+      ],
+      "dependent_income_addon_notes": "VLS-TS Visiteur: additional resources required for spouse/dependents (consulates typically expect about EUR 2,500+/mo for a couple).",
+      "sources": [
+        {
+          "url": "https://www.state.gov/wp-content/uploads/2026/07/Paris-2026-Fact-Sheet-France.pdf",
+          "authority": "U.S. Department of State, Office of Overseas Schools",
+          "title": "American School of Paris: 2026 Fact Sheet tuition by division",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Paris",
+          "authority": "Numbeo Cost of Living (crowdsourced)",
+          "title": "Paris: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "authority": "Past Customs",
+          "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (family_comfortable_usd)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.irs.gov/businesses/international-businesses/france-tax-treaty-documents",
+      "authority": "IRS",
+      "title": "France Tax Treaty Documents (1994 Convention & 2004/2009 Protocols)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/international/agreements_overview.html",
+      "authority": "SSA",
+      "title": "U.S. International Social Security Agreements",
+      "verified_date": "2026-12-20",
+      "notes": "France entry into force: July 1, 1988"
+    },
+    {
+      "url": "https://www.impots.gouv.fr/international-particulier/questions/le-regime-des-impatries",
+      "authority": "DGFiP (France)",
+      "title": "impots.gouv.fr - Le regime des impatries (Article 155 B CGI)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042776442",
+      "authority": "Legifrance (France)",
+      "title": "CESEDA Article L426-20 (Carte de sejour visiteur - Net SMIC)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F302",
+      "authority": "Service-Public.gouv.fr (France)",
+      "title": "Carte de sejour temporaire visiteur",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://france-visas.gouv.fr/web/france-visas/sejour-touristique-de-plus-de-3-mois",
+      "authority": "France-Visas",
+      "title": "Long-Stay Visitor Visa (VLS-TS)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/cola/factsheets/2027.html",
+      "authority": "Social Security Administration (SSA)",
+      "title": "2027 Cost-of-Living Adjustment (COLA) Fact Sheet (3.6% COLA; $2,170 Single / $3,355 Couple)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/international/countrylist6.htm",
+      "authority": "Social Security Administration (SSA)",
+      "title": "Country List 6: International Direct Deposit (IDD) Eligible Countries",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/pubs/EN-05-10137.pdf",
+      "authority": "Social Security Administration (SSA)",
+      "title": "Your Payments While You Are Outside the United States (Pub. EN-05-10137)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+      "authority": "Past Customs Research",
+      "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (World Bank PPP + BLS + BEA)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "title": "Nationalite Francaise: Niveau de Francais Requis (Jan 2026)",
+      "publisher": "Service-Public.gouv.fr",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F11926",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "title": "Arrete du 22 decembre 2025 (Niveau B2)",
+      "publisher": "Legifrance",
+      "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000053164463/2026-01-14",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
+      "authority": "U.S. Department of the Treasury",
+      "title": "Foreign Account Tax Compliance Act (FATCA) Intergovernmental Agreement (IGA) Archive",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://eur-lex.europa.eu/eli/dir/2014/92/oj",
+      "authority": "European Union (EUR-Lex)",
+      "title": "Directive 2014/92/EU on Payment Accounts (Basic Payment Account Right for Legal Residents)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.fincen.gov/report-foreign-bank-and-financial-accounts",
+      "authority": "Financial Crimes Enforcement Network (FinCEN)",
+      "title": "Report of Foreign Bank and Financial Accounts (FBAR, FinCEN Form 114 - $10,000 Aggregate Threshold)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.irs.gov/businesses/corporations/summary-of-fatca-reporting-for-us-taxpayers",
+      "authority": "Internal Revenue Service (IRS)",
+      "title": "Summary of FATCA Reporting for U.S. Taxpayers (Form 8938 Thresholds & Comparison to FBAR)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.banque-france.fr/en/a-votre-service/particuliers/droit-au-compte",
+      "authority": "Banque de France",
+      "title": "Right to an Account (Droit au Compte)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+      "authority": "HCCH (Hague Conference on Private International Law)",
+      "title": "Status Table: Convention of 5 October 1961 Abolishing the Requirement of Legalisation for Foreign Public Documents (Apostille Convention)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.fbi.gov/services/cjis/identity-history-summary-checks",
+      "authority": "FBI, Criminal Justice Information Services (CJIS)",
+      "title": "Identity History Summary Checks (FBI Background Check)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/office-of-authentications.html",
+      "authority": "U.S. Department of State, Office of Authentications",
+      "title": "Office of Authentications: Federal Apostilles for FBI and Other Federal Documents",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.securite-routiere.gouv.fr/sites/default/files/2026-04/liste_reciprocite_hors_ue_et_eee_au_1er_mai_2026.pdf",
+      "authority": "Ministère de l'Intérieur (France)",
+      "title": "Liste des États hors UE/EEE dont les permis peuvent être échangés (1er mai 2026)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.state.gov/wp-content/uploads/2026/07/Paris-2026-Fact-Sheet-France.pdf",
+      "authority": "U.S. Department of State, Office of Overseas Schools",
+      "title": "American School of Paris: 2026 Fact Sheet tuition by division",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.numbeo.com/cost-of-living/in/Paris",
+      "authority": "Numbeo Cost of Living (crowdsourced)",
+      "title": "Paris: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+      "verified_date": "2026-12-20"
+    }
+  ]
+}

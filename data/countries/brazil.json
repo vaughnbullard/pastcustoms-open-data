@@ -1,0 +1,545 @@
+{
+  "slug": "brazil",
+  "name": "Brazil",
+  "iso2": "BR",
+  "region": "South America",
+  "hub_url": "https://pastcustoms.com/expat/brazil",
+  "last_verified": "2026-12-20",
+  "datasets": {
+    "tax_treaty": {
+      "irs_income_tax_treaty": "No",
+      "treaty_in_force_date": null,
+      "saving_clause_notes": "No US-Brazil income tax treaty. US citizens rely on statutory Foreign Tax Credit reciprocity (recognized by both IRS and Receita Federal) and FEIE, while the 2018 SSA Totalization Agreement eliminates dual social security taxes.",
+      "ssa_totalization": "Yes",
+      "totalization_in_force_date": "2018-10-01",
+      "tax_system": "Worldwide",
+      "special_expat_regimes": [],
+      "roth_ira_treatment": "No treaty recognition; Brazil taxes residents on worldwide income and generally treats foreign retirement distributions and realized investment gains as taxable.",
+      "sources": [
+        {
+          "url": "https://www.irs.gov/businesses/international-businesses/united-states-income-tax-treaties-a-to-z",
+          "authority": "IRS",
+          "title": "United States Income Tax Treaties - A to Z",
+          "verified_date": "2026-12-20",
+          "notes": "Confirmed no US-Brazil income tax treaty"
+        },
+        {
+          "url": "https://www.ssa.gov/international/agreements_overview.html",
+          "authority": "SSA",
+          "title": "U.S. International Social Security Agreements",
+          "verified_date": "2026-12-20",
+          "notes": "Brazil entry into force: October 1, 2018"
+        },
+        {
+          "url": "https://www.gov.br/receitafederal/pt-br",
+          "authority": "Receita Federal (Brazil)",
+          "title": "Secretaria Especial da Receita Federal do Brasil",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "visa_thresholds": {
+      "fx_rate_date": "2026-12-20",
+      "has_digital_nomad_visa": true,
+      "has_passive_retirement_visa": true,
+      "has_active_investor_visa": true,
+      "lowest_monthly_income_usd": 1500,
+      "yoy_change_note": "Dollar-denominated VITEM XIV thresholds ($1,500/mo DNV or $18,000 savings; $2,000/mo Retirement) held steady through 2026.",
+      "pathways": [
+        {
+          "visa_name": "VITEM XIV Digital Nomad Visa (RN 45/2021)",
+          "category": "digital_nomad",
+          "status": "Active",
+          "min_monthly_income_local": 1500,
+          "min_annual_income_local": 18000,
+          "min_savings_local": 18000,
+          "min_investment_local": null,
+          "local_currency": "USD",
+          "min_monthly_income_usd": 1500,
+          "min_annual_income_usd": 18000,
+          "min_savings_usd": 18000,
+          "min_investment_usd": null,
+          "fx_rate_date": "2026-12-20",
+          "dependent_addon_notes": "Family reunification permitted separately; consulates verify sufficient household funds",
+          "max_duration_notes": "1 year, renewable for 1 additional year",
+          "effective_date": null,
+          "yoy_change_pct": null,
+          "notes": "$1,500/mo remote income OR $18,000 USD available bank balance."
+        },
+        {
+          "visa_name": "VITEM XIV Retirement / Pension Visa (RN 40/2019)",
+          "category": "retirement_passive",
+          "status": "Active",
+          "min_monthly_income_local": 2000,
+          "min_annual_income_local": 24000,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": "USD",
+          "min_monthly_income_usd": 2000,
+          "min_annual_income_usd": 24000,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": "2026-12-20",
+          "dependent_addon_notes": "Covers up to 2 dependents; +$1,000/mo USD per additional dependent beyond 2",
+          "max_duration_notes": "2 years, renewable (leads to indefinite residency)",
+          "effective_date": null,
+          "yoy_change_pct": null,
+          "notes": "Requires transferable foreign retirement pension or survivor benefit of at least $2,000/mo USD."
+        },
+        {
+          "visa_name": "Investor Residence Permit (RN 13/2017 & RN 36/2018)",
+          "category": "investor",
+          "status": "Active",
+          "min_monthly_income_local": null,
+          "min_annual_income_local": null,
+          "min_savings_local": null,
+          "min_investment_local": 500000,
+          "local_currency": "BRL",
+          "min_monthly_income_usd": null,
+          "min_annual_income_usd": null,
+          "min_savings_usd": null,
+          "min_investment_usd": 88159,
+          "fx_rate_date": "2026-12-20",
+          "dependent_addon_notes": null,
+          "max_duration_notes": "2 to 4 years, renewable to indefinite residency",
+          "effective_date": null,
+          "yoy_change_pct": null,
+          "notes": "BRL 500,000 business investment (BRL 150,000 innovation startup) OR BRL 1,000,000 urban real estate (BRL 700,000 North/Northeast)."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.gov.br/mre/pt-br/consulado-boston/servicos/visa/types-of-visa/vitem-xiv",
+          "authority": "Ministerio das Relacoes Exteriores (Brazil)",
+          "title": "VITEM XIV - Retirement Visa and Digital Nomad Visa",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.gov.br/mj/pt-br/assuntos/seus-direitos/migracoes/portal-de-imigracao-laboral/navegacao-guiada-1/possui-autorizacao-de-residencia/o-que-deseja/qual-a-finalidade-desejada-1/investidor-pessoa-fisica/investidor-pessoa-fisica",
+          "authority": "Ministerio da Justica e Seguranca Publica (Brazil)",
+          "title": "Investidor - Pessoa Fisica (RN 13/2017 & RN 36/2018)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "social_security": {
+      "ssa_year": 2027,
+      "ssa_cola_pct": 3.6,
+      "ssa_single_avg_usd": 2170,
+      "ssa_couple_avg_usd": 3355,
+      "benchmark_cities": "Sao Paulo / Rio de Janeiro",
+      "solo_monthly_cost_usd": 1036,
+      "couple_monthly_cost_usd": 1870,
+      "single_monthly_surplus_usd": 1134,
+      "single_pct_of_ssa_required": 47.7,
+      "single_ssa_covers_100pct": true,
+      "couple_monthly_surplus_usd": 1485,
+      "couple_pct_of_ssa_required": 55.7,
+      "couple_ssa_covers_100pct": true,
+      "retirement_visa_program": "VITEM XIV Retirement / Pension Visa (RN 40/2019)",
+      "retirement_visa_floor_usd": 2000,
+      "retirement_visa_gap_usd": 170,
+      "single_ssa_qualifies_retirement_visa": "Yes",
+      "ssa_payments_abroad_allowed": true,
+      "ssa_idd_available": true,
+      "local_tax_category": "Taxable Locally (Worldwide, No Treaty)",
+      "local_tax_exempt": false,
+      "local_tax_notes": "No US-Brazil income tax treaty. Tax residents are taxed on worldwide income with statutory Foreign Tax Credit reciprocity.",
+      "sources": [
+        {
+          "url": "https://www.ssa.gov/cola/factsheets/2027.html",
+          "authority": "Social Security Administration (SSA)",
+          "title": "2027 Cost-of-Living Adjustment (COLA) Fact Sheet (3.6% COLA; $2,170 Single / $3,355 Couple)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ssa.gov/international/countrylist6.htm",
+          "authority": "Social Security Administration (SSA)",
+          "title": "Country List 6: International Direct Deposit (IDD) Eligible Countries",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ssa.gov/pubs/EN-05-10137.pdf",
+          "authority": "Social Security Administration (SSA)",
+          "title": "Your Payments While You Are Outside the United States (Pub. EN-05-10137)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "authority": "Past Customs Research",
+          "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (World Bank PPP + BLS + BEA)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "citizenship_clock": {
+      "years_to_permanent_residency": 4,
+      "pr_notes": "4 yrs standard temporary residence (2 yrs for retirement/Mercosur; direct indefinite residency on qualifying investor or family routes).",
+      "years_to_citizenship": 4,
+      "citizenship_clock_notes": "4 yrs indefinite residence (Lei 13.445/2017 Art. 65); reduced to 1 yr with a Brazilian child or spouse.",
+      "physical_presence_days_per_year": 183,
+      "physical_presence_rule": "Continuous indefinite residence in Brazil; absences over 90-180 days/yr can interrupt the qualifying clock.",
+      "language_level_required": "B1+ (CELPE-Bras)",
+      "language_cefr_tier": "B1+",
+      "dual_citizenship_allowed": "Yes",
+      "dual_citizenship_notes": "Constitutional Amendment EC 131/2023 removed automatic loss of Brazilian nationality; US citizens retain US citizenship.",
+      "citizenship_by_descent": "Parent (Constitution Art. 12(I)(c); registration at consulate or residence in Brazil).",
+      "citizenship_test_required": "No",
+      "recent_law_change_2024_2026": "Constitutional Amendment EC 131/2023 (implemented in 2024) eliminated automatic loss of Brazilian nationality upon acquiring another citizenship.",
+      "sources": [
+        {
+          "title": "Naturalizacao Ordinaria (Lei 13.445/2017)",
+          "authority": "Gov.br Ministry of Justice",
+          "url": "https://www.gov.br/pt-br/servicos/solicitar-naturalizacao-ordinaria",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "title": "Emenda Constitucional 131/2023",
+          "authority": "Planalto Brazil",
+          "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc131.htm",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "healthcare": {
+      "public_healthcare_system": "Sistema Unico de Saude (SUS)",
+      "public_access_tier": "Universal on Residency",
+      "public_eligibility_wait_label": "Immediate on registration",
+      "public_eligibility_wait_months": 0,
+      "public_eligibility_notes": "Constitutional universal healthcare (SUS) is free at point of use for all residents (and visitors in emergencies) upon obtaining a CPF and Cartao Nacional de Saude.",
+      "statutory_buy_in_type": "Universal Tax-Funded (No Fee)",
+      "statutory_buy_in_local": "Free (constitutional universal care)",
+      "statutory_buy_in_usd_monthly": 0,
+      "private_insurance_monthly_usd_age_40": [
+        100,
+        210
+      ],
+      "private_insurance_monthly_usd_age_60": [
+        260,
+        520
+      ],
+      "private_insurance_notes": "Many expats combine free SUS access with a private Brazilian Plano de Saude (Unimed, Bradesco Saude, SulAmerica) regulated by ANS for faster diagnostics.",
+      "visa_private_insurance_mandate": "Yes",
+      "visa_insurance_notes": "VITEM XIV Digital Nomad and Retirement visas require valid health insurance covering Brazil for initial consular approval.",
+      "medicare_abroad_covered": false,
+      "sources": [
+        {
+          "title": "Sistema Unico de Saude (SUS)",
+          "authority": "Ministerio da Saude Brazil",
+          "url": "https://www.gov.br/saude/pt-br/sus",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "title": "Agencia Nacional de Saude Suplementar (ANS)",
+          "authority": "Government of Brazil",
+          "url": "https://www.gov.br/ans/pt-br",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "banking_fatca": {
+      "fatca_iga_model": "Model 1",
+      "fatca_iga_status": "Model 1 - In Force",
+      "fatca_iga_date": "2015-06-26",
+      "fatca_iga_notes": "Model 1 IGA in force June 26, 2015 (banks report via Receita Federal e-Financeira).",
+      "eu_basic_payment_account_right": false,
+      "local_tax_id_required": "Yes",
+      "local_tax_id_name": "CPF (Cadastro de Pessoas Fisicas)",
+      "residency_card_required": "Yes (Resident Only)",
+      "non_resident_account_possible": false,
+      "w9_or_fatca_self_cert_required": "Yes",
+      "fatca_friction_tier": "Moderate",
+      "retail_checking_friction": "Moderate",
+      "investment_brokerage_friction": "High",
+      "typical_days_to_open": "5-14 days",
+      "typical_days_to_open_min": 5,
+      "typical_days_to_open_max": 14,
+      "fbar_and_8938_applicable": true,
+      "us_citizen_friction_notes": "CPF plus CRNM residency card required for standard resident checking (non-resident CDE accounts carry high fees and strict BCB rules). W-9 required; Brazilian mutual funds and Tesouro Direto create US PFIC and tax reporting complexity.",
+      "friction_score": 3,
+      "sources": [
+        {
+          "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
+          "authority": "U.S. Department of the Treasury",
+          "title": "Foreign Account Tax Compliance Act (FATCA) Intergovernmental Agreement (IGA) Archive",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.fincen.gov/report-foreign-bank-and-financial-accounts",
+          "authority": "Financial Crimes Enforcement Network (FinCEN)",
+          "title": "Report of Foreign Bank and Financial Accounts (FBAR, FinCEN Form 114 - $10,000 Aggregate Threshold)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.irs.gov/businesses/corporations/summary-of-fatca-reporting-for-us-taxpayers",
+          "authority": "Internal Revenue Service (IRS)",
+          "title": "Summary of FATCA Reporting for U.S. Taxpayers (Form 8938 Thresholds & Comparison to FBAR)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.bcb.gov.br/",
+          "authority": "Banco Central do Brasil (BCB)",
+          "title": "BCB Deposit Account & Foreign Resident Banking Rules",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "paperwork_apostille": {
+      "hague_apostille_member": "Yes",
+      "hague_apostille_party": "Yes",
+      "hague_apostille_date": "2016-08-14",
+      "hague_status_note": "Apostille Convention in force; US federal and state apostilles replace consular legalization.",
+      "fbi_background_check_required": "Yes",
+      "fbi_check_validity_days": null,
+      "fbi_background_check_validity_days": null,
+      "fbi_check_validity_note": "No fixed validity window published on the consular VITEM XIV checklist",
+      "fbi_federal_apostille_required": "Yes: FBI Identity History Summary is a federal document and needs a U.S. Department of State apostille (not a state apostille)",
+      "fbi_check_notes": "Retirement visa (VITEM XIV) requires a criminal record certificate from the country of origin, apostilled.",
+      "sworn_translation_required": "Yes",
+      "sworn_translator_term": "Tradutor juramentado",
+      "translation_notes": "Foreign documents must be translated by a Brazilian sworn translator (tradutor público juramentado).",
+      "consular_filing_required": "Consular Required",
+      "consular_filing_notes": "Temporary visas are issued by Brazilian consulates; residence authorization can also be requested from the Ministry of Justice while in Brazil.",
+      "post_arrival_registration_days": 90,
+      "post_arrival_registration_note": "Register with the Polícia Federal within 90 days of arrival.",
+      "biometrics_card_wait_weeks": "Varies by Polícia Federal unit",
+      "us_license_exchange": "Partial",
+      "us_license_exchange_notes": "Detran registration of a foreign license requires sworn translation, medical and psychological exams, and an update course or optional theory test; rules vary by state Detran.",
+      "paperwork_friction_tier": "High",
+      "paperwork_friction_score": 4.0,
+      "friction_score_breakdown": {
+        "fbi_background_check": 1.0,
+        "tight_validity_window": 0.0,
+        "sworn_translation": 1.0,
+        "consular_filing": 0.5,
+        "us_license_exchange": 0.5
+      },
+      "sources": [
+        {
+          "url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+          "authority": "HCCH (Hague Conference on Private International Law)",
+          "title": "Status Table: Convention of 5 October 1961 Abolishing the Requirement of Legalisation for Foreign Public Documents (Apostille Convention)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.fbi.gov/services/cjis/identity-history-summary-checks",
+          "authority": "FBI, Criminal Justice Information Services (CJIS)",
+          "title": "Identity History Summary Checks (FBI Background Check)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/office-of-authentications.html",
+          "authority": "U.S. Department of State, Office of Authentications",
+          "title": "Office of Authentications: Federal Apostilles for FBI and Other Federal Documents",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.gov.br/mre/pt-br/consulado-lisboa/servicos-consulares/vistos-destinados-a-estrangeiros-para-entrada-no-brasil/visto-temporario-xiv-2013-aposentadoria",
+          "authority": "Ministério das Relações Exteriores (Brazil)",
+          "title": "Visto Temporário XIV: Aposentadoria",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.to.gov.br/detran/registro-de-cnh-estrangeira-paises-com-acordo/1wrhrfp1hokw",
+          "authority": "Detran-TO (Brazil)",
+          "title": "Registro de CNH Estrangeira",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "family_schools": {
+      "school_hub_city": "Sao Paulo",
+      "intl_school_tuition_low_usd": 27121,
+      "intl_school_tuition_median_usd": 27121,
+      "intl_school_tuition_high_usd": 33654,
+      "intl_school_tuition_bands": {
+        "band_1": 27121,
+        "band_2": 27121,
+        "band_3": 33654
+      },
+      "benchmark_school_examples": [
+        "Graded, The American School of Sao Paulo (2026-27 monthly tuition x 12)"
+      ],
+      "tuition_school_year": "2026-2027",
+      "tuition_currency_original": "BRL",
+      "public_school_access": "Free for Legal Residents",
+      "public_school_language": "Portuguese",
+      "public_school_notes": "Public schools are free for children of legal residents and teach in the local language; English-language international schools are the usual choice for newly arrived US families.",
+      "childcare_monthly_usd": 480,
+      "childcare_monthly_usd_range": [
+        264,
+        882
+      ],
+      "childcare_subsidy_notes": "No national fee cap applied to the figure; reported private full-day preschool fees in the hub city.",
+      "family_4_baseline_source_usd": 2752,
+      "family_4_monthly_cost_no_school_usd": 2752,
+      "family_4_monthly_cost_with_2_intl_schools_usd": 7272,
+      "family_cost_formula": "family_comfortable_usd 2,752 (Past Customs 2027 Affordability Index) + 2 x median tuition 27,121 / 12 = 2,752 + 4,520 = 7,272",
+      "dependent_visa_addon_notes": "Retirement visa (VITEM XIV): covers up to 2 dependents; +$1,000/mo per additional dependent beyond 2. Digital nomad: household funds verified.",
+      "family_affordability_tier": "Premium",
+      "fx_rate_date": "2026-12-20",
+      "verified_date": "2026-12-20",
+      "intl_school_annual_tuition_usd_range": [
+        27121,
+        33654
+      ],
+      "dependent_income_addon_notes": "Retirement visa (VITEM XIV): covers up to 2 dependents; +$1,000/mo per additional dependent beyond 2. Digital nomad: household funds verified.",
+      "sources": [
+        {
+          "url": "https://www.graded.br/admissions/tuition-and-fees",
+          "authority": "Graded, The American School of Sao Paulo",
+          "title": "Tuition and Fees 2026-27 (Lower School PK3-Grade 5 R$12,818/mo; Upper School Grades 6-12 R$15,906/mo)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Sao-Paulo",
+          "authority": "Numbeo Cost of Living (crowdsourced)",
+          "title": "Sao Paulo: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "authority": "Past Customs",
+          "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (family_comfortable_usd)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.irs.gov/businesses/international-businesses/united-states-income-tax-treaties-a-to-z",
+      "authority": "IRS",
+      "title": "United States Income Tax Treaties - A to Z",
+      "verified_date": "2026-12-20",
+      "notes": "Confirmed no US-Brazil income tax treaty"
+    },
+    {
+      "url": "https://www.ssa.gov/international/agreements_overview.html",
+      "authority": "SSA",
+      "title": "U.S. International Social Security Agreements",
+      "verified_date": "2026-12-20",
+      "notes": "Brazil entry into force: October 1, 2018"
+    },
+    {
+      "url": "https://www.gov.br/receitafederal/pt-br",
+      "authority": "Receita Federal (Brazil)",
+      "title": "Secretaria Especial da Receita Federal do Brasil",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.gov.br/mre/pt-br/consulado-boston/servicos/visa/types-of-visa/vitem-xiv",
+      "authority": "Ministerio das Relacoes Exteriores (Brazil)",
+      "title": "VITEM XIV - Retirement Visa and Digital Nomad Visa",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.gov.br/mj/pt-br/assuntos/seus-direitos/migracoes/portal-de-imigracao-laboral/navegacao-guiada-1/possui-autorizacao-de-residencia/o-que-deseja/qual-a-finalidade-desejada-1/investidor-pessoa-fisica/investidor-pessoa-fisica",
+      "authority": "Ministerio da Justica e Seguranca Publica (Brazil)",
+      "title": "Investidor - Pessoa Fisica (RN 13/2017 & RN 36/2018)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/cola/factsheets/2027.html",
+      "authority": "Social Security Administration (SSA)",
+      "title": "2027 Cost-of-Living Adjustment (COLA) Fact Sheet (3.6% COLA; $2,170 Single / $3,355 Couple)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/international/countrylist6.htm",
+      "authority": "Social Security Administration (SSA)",
+      "title": "Country List 6: International Direct Deposit (IDD) Eligible Countries",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/pubs/EN-05-10137.pdf",
+      "authority": "Social Security Administration (SSA)",
+      "title": "Your Payments While You Are Outside the United States (Pub. EN-05-10137)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+      "authority": "Past Customs Research",
+      "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (World Bank PPP + BLS + BEA)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "title": "Naturalizacao Ordinaria (Lei 13.445/2017)",
+      "publisher": "Gov.br Ministry of Justice",
+      "url": "https://www.gov.br/pt-br/servicos/solicitar-naturalizacao-ordinaria",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "title": "Emenda Constitucional 131/2023",
+      "publisher": "Planalto Brazil",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc131.htm",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
+      "authority": "U.S. Department of the Treasury",
+      "title": "Foreign Account Tax Compliance Act (FATCA) Intergovernmental Agreement (IGA) Archive",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.fincen.gov/report-foreign-bank-and-financial-accounts",
+      "authority": "Financial Crimes Enforcement Network (FinCEN)",
+      "title": "Report of Foreign Bank and Financial Accounts (FBAR, FinCEN Form 114 - $10,000 Aggregate Threshold)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.irs.gov/businesses/corporations/summary-of-fatca-reporting-for-us-taxpayers",
+      "authority": "Internal Revenue Service (IRS)",
+      "title": "Summary of FATCA Reporting for U.S. Taxpayers (Form 8938 Thresholds & Comparison to FBAR)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.bcb.gov.br/",
+      "authority": "Banco Central do Brasil (BCB)",
+      "title": "BCB Deposit Account & Foreign Resident Banking Rules",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+      "authority": "HCCH (Hague Conference on Private International Law)",
+      "title": "Status Table: Convention of 5 October 1961 Abolishing the Requirement of Legalisation for Foreign Public Documents (Apostille Convention)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.fbi.gov/services/cjis/identity-history-summary-checks",
+      "authority": "FBI, Criminal Justice Information Services (CJIS)",
+      "title": "Identity History Summary Checks (FBI Background Check)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/office-of-authentications.html",
+      "authority": "U.S. Department of State, Office of Authentications",
+      "title": "Office of Authentications: Federal Apostilles for FBI and Other Federal Documents",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.gov.br/mre/pt-br/consulado-lisboa/servicos-consulares/vistos-destinados-a-estrangeiros-para-entrada-no-brasil/visto-temporario-xiv-2013-aposentadoria",
+      "authority": "Ministério das Relações Exteriores (Brazil)",
+      "title": "Visto Temporário XIV: Aposentadoria",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.to.gov.br/detran/registro-de-cnh-estrangeira-paises-com-acordo/1wrhrfp1hokw",
+      "authority": "Detran-TO (Brazil)",
+      "title": "Registro de CNH Estrangeira",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.graded.br/admissions/tuition-and-fees",
+      "authority": "Graded, The American School of Sao Paulo",
+      "title": "Tuition and Fees 2026-27 (Lower School PK3-Grade 5 R$12,818/mo; Upper School Grades 6-12 R$15,906/mo)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.numbeo.com/cost-of-living/in/Sao-Paulo",
+      "authority": "Numbeo Cost of Living (crowdsourced)",
+      "title": "Sao Paulo: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+      "verified_date": "2026-12-20"
+    }
+  ]
+}

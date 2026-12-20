@@ -1,0 +1,562 @@
+{
+  "slug": "austria",
+  "name": "Austria",
+  "iso2": "AT",
+  "region": "Europe",
+  "hub_url": "https://pastcustoms.com/expat/austria",
+  "last_verified": "2026-12-20",
+  "datasets": {
+    "tax_treaty": {
+      "irs_income_tax_treaty": "Yes",
+      "treaty_in_force_date": "1996 (in force Feb 1, 1998)",
+      "saving_clause_notes": "Standard US saving clause (Art. 1(4)) preserves US taxation of citizens; exceptions include Art. 18(1)(b) US Social Security (taxable only in US) and Art. 22 relief from double taxation.",
+      "ssa_totalization": "Yes",
+      "totalization_in_force_date": "1991-11-01",
+      "tax_system": "Worldwide",
+      "special_expat_regimes": [
+        {
+          "name": "Zuzugsbeguenstigung (Inward Migration Allowance)",
+          "summary": "Tax relief on foreign income or 30% flat-rate allowance for qualifying relocating scientists, researchers, artists, and athletes via Ministry of Finance ruling.",
+          "duration_years": 5,
+          "eligibility": "Scientists, researchers, artists, and athletes relocating in Austria's public interest"
+        }
+      ],
+      "roth_ira_treatment": "No explicit Roth IRA exemption in treaty; Austrian tax residents may face local tax on Roth earnings unless structured under domestic pension rules.",
+      "sources": [
+        {
+          "url": "https://www.irs.gov/businesses/international-businesses/austria-tax-treaty-documents",
+          "authority": "IRS",
+          "title": "Austria Tax Treaty Documents (1996 Convention)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ssa.gov/international/agreements_overview.html",
+          "authority": "SSA",
+          "title": "U.S. International Social Security Agreements",
+          "verified_date": "2026-12-20",
+          "notes": "Austria entry into force: November 1, 1991"
+        },
+        {
+          "url": "https://www.bmf.gv.at/",
+          "authority": "BMF (Austria)",
+          "title": "Federal Ministry of Finance Austria",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "visa_thresholds": {
+      "fx_rate_date": "2026-12-20",
+      "has_digital_nomad_visa": false,
+      "has_passive_retirement_visa": true,
+      "has_active_investor_visa": false,
+      "lowest_monthly_income_usd": 2797,
+      "yoy_change_note": "ASVG Sec. 293 reference rate indexed upward for 2026 to EUR 2,616.78/mo single (2x standard equalization supplement).",
+      "pathways": [
+        {
+          "visa_name": "None",
+          "category": "digital_nomad",
+          "status": "None",
+          "min_monthly_income_local": null,
+          "min_annual_income_local": null,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": null,
+          "min_monthly_income_usd": null,
+          "min_annual_income_usd": null,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": null,
+          "dependent_addon_notes": null,
+          "max_duration_notes": null,
+          "effective_date": null,
+          "yoy_change_pct": null,
+          "notes": "No dedicated Digital Nomad Visa."
+        },
+        {
+          "visa_name": "Settlement Permit - Gainful Employment Excepted (Niederlassungsbewilligung - ausgenommen Erwerbstaetigkeit)",
+          "category": "retirement_passive",
+          "status": "Active",
+          "min_monthly_income_local": 2616.78,
+          "min_annual_income_local": 31401.36,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": "EUR",
+          "min_monthly_income_usd": 2797,
+          "min_annual_income_usd": 33563,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": "2026-12-20",
+          "dependent_addon_notes": "EUR 4,128.24/mo married couple; +EUR 403.78/mo per child (2026 ASVG Sec. 293)",
+          "max_duration_notes": "1 year, renewable (strict annual provincial quota; A1 German required)",
+          "effective_date": "2026-01-01",
+          "yoy_change_pct": null,
+          "notes": "Strictly quota-limited annually (NAG Sec. 44(1)); no local employment permitted."
+        },
+        {
+          "visa_name": "None",
+          "category": "investor",
+          "status": "None",
+          "min_monthly_income_local": null,
+          "min_annual_income_local": null,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": null,
+          "min_monthly_income_usd": null,
+          "min_annual_income_usd": null,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": null,
+          "dependent_addon_notes": null,
+          "max_duration_notes": null,
+          "effective_date": null,
+          "yoy_change_pct": null,
+          "notes": "No passive Golden Visa; Red-White-Red Card requires active self-employed business transfer."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.oesterreich.gv.at/de/themen/menschen_aus_anderen_staaten/aufenthalt/3/2/Seite.120302",
+          "authority": "oesterreich.gv.at (Austria)",
+          "title": "Niederlassungsbewilligung - ausgenommen Erwerbstaetigkeit",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ris.bka.gv.at/geltendeFassung.wxe?abfrage=bundesnormen&gesetzesnummer=20004242",
+          "authority": "Federal Legal Information System (RIS Austria)",
+          "title": "Niederlassungs- und Aufenthaltsgesetz (NAG) Sec. 44",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "social_security": {
+      "ssa_year": 2027,
+      "ssa_cola_pct": 3.6,
+      "ssa_single_avg_usd": 2170,
+      "ssa_couple_avg_usd": 3355,
+      "benchmark_cities": "Vienna",
+      "solo_monthly_cost_usd": 1963,
+      "couple_monthly_cost_usd": 3530,
+      "single_monthly_surplus_usd": 207,
+      "single_pct_of_ssa_required": 90.5,
+      "single_ssa_covers_100pct": true,
+      "couple_monthly_surplus_usd": -175,
+      "couple_pct_of_ssa_required": 105.2,
+      "couple_ssa_covers_100pct": false,
+      "retirement_visa_program": "Settlement Permit - Gainful Employment Excepted (Niederlassungsbewilligung - ausgenommen Erwerbstaetigkeit)",
+      "retirement_visa_floor_usd": 2797,
+      "retirement_visa_gap_usd": -627,
+      "single_ssa_qualifies_retirement_visa": "No",
+      "ssa_payments_abroad_allowed": true,
+      "ssa_idd_available": true,
+      "local_tax_category": "Exempt Locally (Treaty - US Only)",
+      "local_tax_exempt": true,
+      "local_tax_notes": "US-Austria Treaty Art. 18(1)(b) allocates taxing rights on US Social Security exclusively to the US (payer state).",
+      "sources": [
+        {
+          "url": "https://www.ssa.gov/cola/factsheets/2027.html",
+          "authority": "Social Security Administration (SSA)",
+          "title": "2027 Cost-of-Living Adjustment (COLA) Fact Sheet (3.6% COLA; $2,170 Single / $3,355 Couple)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ssa.gov/international/countrylist6.htm",
+          "authority": "Social Security Administration (SSA)",
+          "title": "Country List 6: International Direct Deposit (IDD) Eligible Countries",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ssa.gov/pubs/EN-05-10137.pdf",
+          "authority": "Social Security Administration (SSA)",
+          "title": "Your Payments While You Are Outside the United States (Pub. EN-05-10137)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "authority": "Past Customs Research",
+          "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (World Bank PPP + BLS + BEA)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "citizenship_clock": {
+      "years_to_permanent_residency": 5,
+      "pr_notes": "5 yrs continuous legal residence + B1 German for Daueraufenthalt-EU permanent residence.",
+      "years_to_citizenship": 10,
+      "citizenship_clock_notes": "10 yrs lawful residence (incl. 5 yrs settled); reduced to 6 yrs with B2 German and sustained civic integration.",
+      "physical_presence_days_per_year": 183,
+      "physical_presence_rule": "Max 20% total absence during qualifying period; EU LTR allows max 6 consecutive or 10 total mos abroad in 5 yrs.",
+      "language_level_required": "B1 (OSD / OIF; B2 for 6-yr track)",
+      "language_cefr_tier": "B1+",
+      "dual_citizenship_allowed": "Restricted",
+      "dual_citizenship_notes": "Austrian Nationality Act (StbG) requires renunciation of US citizenship on ordinary naturalization; exceptions only for exceptional merit or Section 58c restitution.",
+      "citizenship_by_descent": "Parent; Section 58c StbG restores citizenship to descendants of Nazi persecution victims with no generational cap and dual citizenship allowed.",
+      "citizenship_test_required": "Yes",
+      "recent_law_change_2024_2026": null,
+      "sources": [
+        {
+          "title": "Acquisition of Austrian Citizenship by Naturalisation",
+          "authority": "oesterreich.gv.at",
+          "url": "https://www.oesterreich.gv.at/en/themen/menschen_aus_anderen_staaten/staatsbuergerschaft/Seite.260421",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "title": "Citizenship for Descendants of Victims of National Socialism (Section 58c)",
+          "authority": "BMEIA Austria",
+          "url": "https://www.bmeia.gv.at/en/travel-stay/living-abroad/citizenship-and-union-citizenship/citizenship-for-persecuted-persons-and-their-direct-descendants",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "healthcare": {
+      "public_healthcare_system": "Oesterreichische Gesundheitskasse (OEGK)",
+      "public_access_tier": "Contributory / Buy-In",
+      "public_eligibility_wait_label": "6 months (voluntary buy-in)",
+      "public_eligibility_wait_months": 6,
+      "public_eligibility_notes": "Salaried employees enter OEGK immediately; non-working legal residents can enroll via voluntary Selbstversicherung with a 6-month statutory waiting period unless transitioning from prior EU coverage.",
+      "statutory_buy_in_type": "Voluntary Buy-In",
+      "statutory_buy_in_local": "EUR 565.25/mo (2026 OEGK Selbstversicherung)",
+      "statutory_buy_in_usd_monthly": 604,
+      "private_insurance_monthly_usd_age_40": [
+        160,
+        310
+      ],
+      "private_insurance_monthly_usd_age_60": [
+        380,
+        680
+      ],
+      "private_insurance_notes": "Comprehensive private all-risks policy required before voluntary OEGK starts; private plans also supplement public hospital rooms and specialist access.",
+      "visa_private_insurance_mandate": "Yes",
+      "visa_insurance_notes": "Settlement Permit Without Gainful Employment and Red-White-Red applications require comprehensive all-risks health insurance valid in Austria.",
+      "medicare_abroad_covered": false,
+      "sources": [
+        {
+          "title": "Selbstversicherung in der Krankenversicherung (2026 Rates)",
+          "authority": "Oesterreichische Gesundheitskasse (OEGK)",
+          "url": "https://www.gesundheitskasse.at/cdscontent/?contentid=10007.867314",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "title": "Residence Permits and Health Insurance Requirements",
+          "authority": "oesterreich.gv.at",
+          "url": "https://www.oesterreich.gv.at/en/themen/menschen_aus_anderen_staaten/aufenthalt.html",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "banking_fatca": {
+      "fatca_iga_model": "Model 2",
+      "fatca_iga_status": "Model 2 - In Force",
+      "fatca_iga_date": "2014-12-09",
+      "fatca_iga_notes": "Model 2 IGA in force Dec 9, 2014 (FFIs report directly to IRS with account-holder consent).",
+      "eu_basic_payment_account_right": true,
+      "local_tax_id_required": "Partial",
+      "local_tax_id_name": "Meldezettel (address registration) / Steuer-ID",
+      "residency_card_required": "Yes (Resident Only)",
+      "non_resident_account_possible": false,
+      "w9_or_fatca_self_cert_required": "Yes",
+      "fatca_friction_tier": "High",
+      "retail_checking_friction": "Moderate",
+      "investment_brokerage_friction": "High",
+      "typical_days_to_open": "5-14 days",
+      "typical_days_to_open_min": 5,
+      "typical_days_to_open_max": 14,
+      "fbar_and_8938_applicable": true,
+      "us_citizen_friction_notes": "EU Directive 2014/92/EU guarantees legal residents a basic payment account (Basiskonto), but Austrian banks routinely decline US citizens for securities and brokerage accounts due to Model 2 FATCA consent rules and EU PRIIPs ETF limits.",
+      "friction_score": 4,
+      "sources": [
+        {
+          "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
+          "authority": "U.S. Department of the Treasury",
+          "title": "Foreign Account Tax Compliance Act (FATCA) Intergovernmental Agreement (IGA) Archive",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://eur-lex.europa.eu/eli/dir/2014/92/oj",
+          "authority": "European Union (EUR-Lex)",
+          "title": "Directive 2014/92/EU on Payment Accounts (Basic Payment Account Right for Legal Residents)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.fincen.gov/report-foreign-bank-and-financial-accounts",
+          "authority": "Financial Crimes Enforcement Network (FinCEN)",
+          "title": "Report of Foreign Bank and Financial Accounts (FBAR, FinCEN Form 114 - $10,000 Aggregate Threshold)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.irs.gov/businesses/corporations/summary-of-fatca-reporting-for-us-taxpayers",
+          "authority": "Internal Revenue Service (IRS)",
+          "title": "Summary of FATCA Reporting for U.S. Taxpayers (Form 8938 Thresholds & Comparison to FBAR)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.fma.gv.at/en/",
+          "authority": "Austrian Financial Market Authority (FMA)",
+          "title": "FMA Consumer Information & Basiskonto Rules",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "paperwork_apostille": {
+      "hague_apostille_member": "Yes",
+      "hague_apostille_party": "Yes",
+      "hague_apostille_date": "1968-01-13",
+      "hague_status_note": "Apostille Convention in force; US federal and state apostilles replace consular legalization.",
+      "fbi_background_check_required": "Yes",
+      "fbi_check_validity_days": null,
+      "fbi_background_check_validity_days": null,
+      "fbi_check_validity_note": "No fixed validity window published",
+      "fbi_federal_apostille_required": "Yes: FBI Identity History Summary is a federal document and needs a U.S. Department of State apostille (not a state apostille)",
+      "fbi_check_notes": "As a rule a criminal record certificate from the country of origin or last residence is required for residence permits (BMI).",
+      "sworn_translation_required": "Yes",
+      "sworn_translator_term": "Beeideter und gerichtlich zertifizierter Dolmetscher",
+      "translation_notes": "Foreign civil documents are generally filed with a certified translation by a court-sworn interpreter.",
+      "consular_filing_required": "Consular Required",
+      "consular_filing_notes": "Residence permits for third-country nationals must as a rule be applied for at the Austrian representation abroad before entry.",
+      "post_arrival_registration_days": 3,
+      "post_arrival_registration_note": "Meldezettel address registration within 3 days of moving in (Meldegesetz).",
+      "biometrics_card_wait_weeks": "Varies by authority",
+      "us_license_exchange": "Full Reciprocity",
+      "us_license_exchange_notes": "oesterreich.gv.at: US licenses are exchanged for class B without a practical driving test; exchange within 6 months of taking residence.",
+      "paperwork_friction_tier": "High",
+      "paperwork_friction_score": 3.5,
+      "friction_score_breakdown": {
+        "fbi_background_check": 1.0,
+        "tight_validity_window": 0.0,
+        "sworn_translation": 1.0,
+        "consular_filing": 0.5,
+        "us_license_exchange": 0.0
+      },
+      "sources": [
+        {
+          "url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+          "authority": "HCCH (Hague Conference on Private International Law)",
+          "title": "Status Table: Convention of 5 October 1961 Abolishing the Requirement of Legalisation for Foreign Public Documents (Apostille Convention)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.fbi.gov/services/cjis/identity-history-summary-checks",
+          "authority": "FBI, Criminal Justice Information Services (CJIS)",
+          "title": "Identity History Summary Checks (FBI Background Check)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/office-of-authentications.html",
+          "authority": "U.S. Department of State, Office of Authentications",
+          "title": "Office of Authentications: Federal Apostilles for FBI and Other Federal Documents",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.bmi.gv.at/312_en/04/start.html",
+          "authority": "Bundesministerium für Inneres (Austria)",
+          "title": "Requirements for the granting of residence permits to third-country nationals",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.oesterreich.gv.at/de/themen/persoenliche_dokumente_und_bestaetigungen/fuehrerschein/3/Seite.040500",
+          "authority": "oesterreich.gv.at",
+          "title": "Ausländischer Führerschein: Umschreibung",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "family_schools": {
+      "school_hub_city": "Vienna",
+      "intl_school_tuition_low_usd": 27520,
+      "intl_school_tuition_median_usd": 30536,
+      "intl_school_tuition_high_usd": 31996,
+      "intl_school_tuition_bands": {
+        "band_1": 27520,
+        "band_2": 30536,
+        "band_3": 31996
+      },
+      "benchmark_school_examples": [
+        "American International School Vienna"
+      ],
+      "tuition_school_year": "2026 (State Dept fact sheet, data current April 2026)",
+      "tuition_currency_original": "USD",
+      "public_school_access": "Free for Legal Residents",
+      "public_school_language": "German",
+      "public_school_notes": "Public schools are free for children of legal residents and teach in the local language; English-language international schools are the usual choice for newly arrived US families.",
+      "childcare_monthly_usd": 361,
+      "childcare_monthly_usd_range": [
+        214,
+        641
+      ],
+      "childcare_subsidy_notes": "No national fee cap applied to the figure; reported private full-day preschool fees in the hub city.",
+      "family_4_baseline_source_usd": 5206,
+      "family_4_monthly_cost_no_school_usd": 5206,
+      "family_4_monthly_cost_with_2_intl_schools_usd": 10295,
+      "family_cost_formula": "family_comfortable_usd 5,206 (Past Customs 2027 Affordability Index) + 2 x median tuition 30,536 / 12 = 5,206 + 5,089 = 10,295",
+      "dependent_visa_addon_notes": "Settlement permit: EUR 4,128.24/mo for a married couple; +EUR 403.78/mo per child (2026 ASVG reference rates).",
+      "family_affordability_tier": "Ultra-Premium",
+      "fx_rate_date": "2026-12-20",
+      "verified_date": "2026-12-20",
+      "intl_school_annual_tuition_usd_range": [
+        27520,
+        31996
+      ],
+      "dependent_income_addon_notes": "Settlement permit: EUR 4,128.24/mo for a married couple; +EUR 403.78/mo per child (2026 ASVG reference rates).",
+      "sources": [
+        {
+          "url": "https://www.state.gov/wp-content/uploads/2026/08/Vienna-2026-Fact-Sheet-Austria.pdf",
+          "authority": "U.S. Department of State, Office of Overseas Schools",
+          "title": "American International School Vienna: 2026 Fact Sheet tuition by division",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Vienna",
+          "authority": "Numbeo Cost of Living (crowdsourced)",
+          "title": "Vienna: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "authority": "Past Customs",
+          "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (family_comfortable_usd)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.irs.gov/businesses/international-businesses/austria-tax-treaty-documents",
+      "authority": "IRS",
+      "title": "Austria Tax Treaty Documents (1996 Convention)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/international/agreements_overview.html",
+      "authority": "SSA",
+      "title": "U.S. International Social Security Agreements",
+      "verified_date": "2026-12-20",
+      "notes": "Austria entry into force: November 1, 1991"
+    },
+    {
+      "url": "https://www.bmf.gv.at/",
+      "authority": "BMF (Austria)",
+      "title": "Federal Ministry of Finance Austria",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.oesterreich.gv.at/de/themen/menschen_aus_anderen_staaten/aufenthalt/3/2/Seite.120302",
+      "authority": "oesterreich.gv.at (Austria)",
+      "title": "Niederlassungsbewilligung - ausgenommen Erwerbstaetigkeit",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ris.bka.gv.at/geltendeFassung.wxe?abfrage=bundesnormen&gesetzesnummer=20004242",
+      "authority": "Federal Legal Information System (RIS Austria)",
+      "title": "Niederlassungs- und Aufenthaltsgesetz (NAG) Sec. 44",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/cola/factsheets/2027.html",
+      "authority": "Social Security Administration (SSA)",
+      "title": "2027 Cost-of-Living Adjustment (COLA) Fact Sheet (3.6% COLA; $2,170 Single / $3,355 Couple)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/international/countrylist6.htm",
+      "authority": "Social Security Administration (SSA)",
+      "title": "Country List 6: International Direct Deposit (IDD) Eligible Countries",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/pubs/EN-05-10137.pdf",
+      "authority": "Social Security Administration (SSA)",
+      "title": "Your Payments While You Are Outside the United States (Pub. EN-05-10137)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+      "authority": "Past Customs Research",
+      "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (World Bank PPP + BLS + BEA)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "title": "Acquisition of Austrian Citizenship by Naturalisation",
+      "publisher": "oesterreich.gv.at",
+      "url": "https://www.oesterreich.gv.at/en/themen/menschen_aus_anderen_staaten/staatsbuergerschaft/Seite.260421",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "title": "Citizenship for Descendants of Victims of National Socialism (Section 58c)",
+      "publisher": "BMEIA Austria",
+      "url": "https://www.bmeia.gv.at/en/travel-stay/living-abroad/citizenship-and-union-citizenship/citizenship-for-persecuted-persons-and-their-direct-descendants",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
+      "authority": "U.S. Department of the Treasury",
+      "title": "Foreign Account Tax Compliance Act (FATCA) Intergovernmental Agreement (IGA) Archive",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://eur-lex.europa.eu/eli/dir/2014/92/oj",
+      "authority": "European Union (EUR-Lex)",
+      "title": "Directive 2014/92/EU on Payment Accounts (Basic Payment Account Right for Legal Residents)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.fincen.gov/report-foreign-bank-and-financial-accounts",
+      "authority": "Financial Crimes Enforcement Network (FinCEN)",
+      "title": "Report of Foreign Bank and Financial Accounts (FBAR, FinCEN Form 114 - $10,000 Aggregate Threshold)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.irs.gov/businesses/corporations/summary-of-fatca-reporting-for-us-taxpayers",
+      "authority": "Internal Revenue Service (IRS)",
+      "title": "Summary of FATCA Reporting for U.S. Taxpayers (Form 8938 Thresholds & Comparison to FBAR)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.fma.gv.at/en/",
+      "authority": "Austrian Financial Market Authority (FMA)",
+      "title": "FMA Consumer Information & Basiskonto Rules",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+      "authority": "HCCH (Hague Conference on Private International Law)",
+      "title": "Status Table: Convention of 5 October 1961 Abolishing the Requirement of Legalisation for Foreign Public Documents (Apostille Convention)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.fbi.gov/services/cjis/identity-history-summary-checks",
+      "authority": "FBI, Criminal Justice Information Services (CJIS)",
+      "title": "Identity History Summary Checks (FBI Background Check)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/office-of-authentications.html",
+      "authority": "U.S. Department of State, Office of Authentications",
+      "title": "Office of Authentications: Federal Apostilles for FBI and Other Federal Documents",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.bmi.gv.at/312_en/04/start.html",
+      "authority": "Bundesministerium für Inneres (Austria)",
+      "title": "Requirements for the granting of residence permits to third-country nationals",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.oesterreich.gv.at/de/themen/persoenliche_dokumente_und_bestaetigungen/fuehrerschein/3/Seite.040500",
+      "authority": "oesterreich.gv.at",
+      "title": "Ausländischer Führerschein: Umschreibung",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.state.gov/wp-content/uploads/2026/08/Vienna-2026-Fact-Sheet-Austria.pdf",
+      "authority": "U.S. Department of State, Office of Overseas Schools",
+      "title": "American International School Vienna: 2026 Fact Sheet tuition by division",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.numbeo.com/cost-of-living/in/Vienna",
+      "authority": "Numbeo Cost of Living (crowdsourced)",
+      "title": "Vienna: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+      "verified_date": "2026-12-20"
+    }
+  ]
+}

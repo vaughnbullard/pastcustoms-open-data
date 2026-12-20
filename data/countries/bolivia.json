@@ -1,0 +1,540 @@
+{
+  "slug": "bolivia",
+  "name": "Bolivia",
+  "iso2": "BO",
+  "region": "South America",
+  "hub_url": "https://pastcustoms.com/expat/bolivia",
+  "last_verified": "2026-12-20",
+  "datasets": {
+    "tax_treaty": {
+      "irs_income_tax_treaty": "No",
+      "treaty_in_force_date": null,
+      "saving_clause_notes": "No US-Bolivia income tax treaty. Bolivia taxes only Bolivian-source income under Law 843.",
+      "ssa_totalization": "No",
+      "totalization_in_force_date": null,
+      "tax_system": "Territorial",
+      "special_expat_regimes": [
+        {
+          "name": "Territorial Taxation (Law 843)",
+          "summary": "0% Bolivian income tax on foreign-source pensions, Social Security, remote work for foreign clients, and offshore investments.",
+          "duration_years": null,
+          "eligibility": "All individual residents"
+        }
+      ],
+      "roth_ira_treatment": "Foreign-source Roth IRA distributions are exempt from Bolivian income tax under territorial source rules.",
+      "sources": [
+        {
+          "url": "https://www.irs.gov/businesses/international-businesses/united-states-income-tax-treaties-a-to-z",
+          "authority": "IRS",
+          "title": "United States Income Tax Treaties - A to Z",
+          "verified_date": "2026-12-20",
+          "notes": "Confirmed no US-Bolivia income tax treaty"
+        },
+        {
+          "url": "https://www.ssa.gov/international/agreements_overview.html",
+          "authority": "SSA",
+          "title": "U.S. International Social Security Agreements",
+          "verified_date": "2026-12-20",
+          "notes": "Confirmed no US-Bolivia totalization agreement"
+        },
+        {
+          "url": "https://www.impuestos.gob.bo/",
+          "authority": "SIN (Bolivia)",
+          "title": "Servicio de Impuestos Nacionales Bolivia",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "visa_thresholds": {
+      "fx_rate_date": "2026-12-20",
+      "has_digital_nomad_visa": false,
+      "has_passive_retirement_visa": true,
+      "has_active_investor_visa": true,
+      "lowest_monthly_income_usd": null,
+      "yoy_change_note": "No statutory minimum threshold hike in 2026; Ley 370 and DS 1923 remain the governing framework.",
+      "pathways": [
+        {
+          "visa_name": "None",
+          "category": "digital_nomad",
+          "status": "None",
+          "min_monthly_income_local": null,
+          "min_annual_income_local": null,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": null,
+          "min_monthly_income_usd": null,
+          "min_annual_income_usd": null,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": null,
+          "dependent_addon_notes": null,
+          "max_duration_notes": null,
+          "effective_date": null,
+          "yoy_change_pct": null,
+          "notes": "No dedicated Digital Nomad Visa."
+        },
+        {
+          "visa_name": "Residencia Temporal por Objeto Determinado (Rentista / Jubilado)",
+          "category": "retirement_passive",
+          "status": "Active",
+          "min_monthly_income_local": null,
+          "min_annual_income_local": null,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": null,
+          "min_monthly_income_usd": null,
+          "min_annual_income_usd": null,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": null,
+          "dependent_addon_notes": "Household proof of verifiable foreign pension or passive income",
+          "max_duration_notes": "1 to 2 years, renewable",
+          "effective_date": null,
+          "yoy_change_pct": null,
+          "notes": "No fixed statutory USD floor in Ley 370 / DS 1923; must document verifiable foreign pension or annuity."
+        },
+        {
+          "visa_name": "Residencia Temporal por Inversion",
+          "category": "investor",
+          "status": "Active",
+          "min_monthly_income_local": null,
+          "min_annual_income_local": null,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": null,
+          "min_monthly_income_usd": null,
+          "min_annual_income_usd": null,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": null,
+          "dependent_addon_notes": null,
+          "max_duration_notes": "1 to 2 years, renewable",
+          "effective_date": null,
+          "yoy_change_pct": null,
+          "notes": "No single statutory USD floor; requires registered company/investment plan with SEPREC and Migracion."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://migracion.gob.bo/",
+          "authority": "Direccion General de Migracion (Bolivia)",
+          "title": "Portal Oficial de Migracion - Residencias Temporales",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://consulados.cancilleria.gob.bo/base/visas/",
+          "authority": "Ministerio de Relaciones Exteriores (Bolivia)",
+          "title": "Visas y Residencias",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "social_security": {
+      "ssa_year": 2027,
+      "ssa_cola_pct": 3.6,
+      "ssa_single_avg_usd": 2170,
+      "ssa_couple_avg_usd": 3355,
+      "benchmark_cities": "La Paz / Santa Cruz",
+      "solo_monthly_cost_usd": 872,
+      "couple_monthly_cost_usd": 1576,
+      "single_monthly_surplus_usd": 1298,
+      "single_pct_of_ssa_required": 40.2,
+      "single_ssa_covers_100pct": true,
+      "couple_monthly_surplus_usd": 1779,
+      "couple_pct_of_ssa_required": 47.0,
+      "couple_ssa_covers_100pct": true,
+      "retirement_visa_program": "Residencia Temporal por Objeto Determinado (Rentista / Jubilado)",
+      "retirement_visa_floor_usd": null,
+      "retirement_visa_gap_usd": null,
+      "single_ssa_qualifies_retirement_visa": "Case-by-Case",
+      "ssa_payments_abroad_allowed": true,
+      "ssa_idd_available": true,
+      "local_tax_category": "Exempt Locally (Territorial)",
+      "local_tax_exempt": true,
+      "local_tax_notes": "Bolivia taxes only Bolivian-source income under Law 843; US Social Security is exempt from Bolivian income tax.",
+      "sources": [
+        {
+          "url": "https://www.ssa.gov/cola/factsheets/2027.html",
+          "authority": "Social Security Administration (SSA)",
+          "title": "2027 Cost-of-Living Adjustment (COLA) Fact Sheet (3.6% COLA; $2,170 Single / $3,355 Couple)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ssa.gov/international/countrylist6.htm",
+          "authority": "Social Security Administration (SSA)",
+          "title": "Country List 6: International Direct Deposit (IDD) Eligible Countries",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ssa.gov/pubs/EN-05-10137.pdf",
+          "authority": "Social Security Administration (SSA)",
+          "title": "Your Payments While You Are Outside the United States (Pub. EN-05-10137)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "authority": "Past Customs Research",
+          "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (World Bank PPP + BLS + BEA)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "citizenship_clock": {
+      "years_to_permanent_residency": 2,
+      "pr_notes": "2 yrs temporary residence (Residencia Temporal) to qualify for Residencia Permanente under Ley 370.",
+      "years_to_citizenship": 3,
+      "citizenship_clock_notes": "3 yrs uninterrupted legal residence (Constitution Art. 142); reduced to 2 yrs with Bolivian spouse or child.",
+      "physical_presence_days_per_year": 275,
+      "physical_presence_rule": "Uninterrupted legal residence; absences exceeding 90 days/yr can break residency continuity.",
+      "language_level_required": "Basic Spanish (Oral / Constitution)",
+      "language_cefr_tier": "Oral / Basic",
+      "dual_citizenship_allowed": "Yes",
+      "dual_citizenship_notes": "Constitution Art. 143 permits dual citizenship without renouncing US nationality.",
+      "citizenship_by_descent": "Parent (born abroad to Bolivian mother or father, Constitution Art. 141).",
+      "citizenship_test_required": "No",
+      "recent_law_change_2024_2026": null,
+      "sources": [
+        {
+          "title": "Constitucion Politica del Estado (Art. 141-143)",
+          "authority": "InfoLeyes Bolivia",
+          "url": "https://bolivia.infoleyes.com/articulo/9343",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "title": "Direccion General de Migracion (Ley 370)",
+          "authority": "DIGEMIG Bolivia",
+          "url": "https://www.migracion.gob.bo/",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "healthcare": {
+      "public_healthcare_system": "Sistema Unico de Salud (SUS)",
+      "public_access_tier": "Universal on Residency",
+      "public_eligibility_wait_label": "Immediate on residency",
+      "public_eligibility_wait_months": 0,
+      "public_eligibility_notes": "Foreign residents holding a Cedula de Extranjero without social security coverage can register in SUS for free public care; employed workers use Caja Nacional de Salud (CNS).",
+      "statutory_buy_in_type": "Universal Tax-Funded (No Fee)",
+      "statutory_buy_in_local": "Free (SUS tax-funded for uninsured residents)",
+      "statutory_buy_in_usd_monthly": 0,
+      "private_insurance_monthly_usd_age_40": [
+        75,
+        155
+      ],
+      "private_insurance_monthly_usd_age_60": [
+        180,
+        360
+      ],
+      "private_insurance_notes": "Private clinics in La Paz, Santa Cruz, and Cochabamba are affordable out of pocket; international insurance is recommended for major hospitalization or evacuation.",
+      "visa_private_insurance_mandate": "No",
+      "visa_insurance_notes": "Rentista and Objeto Determinado residency visas require a medical exam rather than mandatory private health insurance.",
+      "medicare_abroad_covered": false,
+      "sources": [
+        {
+          "title": "Sistema Unico de Salud (SUS)",
+          "authority": "Ministerio de Salud y Deportes Bolivia",
+          "url": "https://sus.minsalud.gob.bo/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "title": "Ministerio de Salud y Deportes",
+          "authority": "Government of Bolivia",
+          "url": "https://www.minsalud.gob.bo/",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "banking_fatca": {
+      "fatca_iga_model": "No IGA",
+      "fatca_iga_status": "No IGA",
+      "fatca_iga_date": "None",
+      "fatca_iga_notes": "No US Treasury FATCA IGA; local banks handle US persons via direct FFI policies or restrict US onboarding.",
+      "eu_basic_payment_account_right": false,
+      "local_tax_id_required": "No",
+      "local_tax_id_name": "NIT (only for taxpayers; Carnet de Extranjero is primary ID)",
+      "residency_card_required": "Yes (Resident Only)",
+      "non_resident_account_possible": false,
+      "w9_or_fatca_self_cert_required": "Yes",
+      "fatca_friction_tier": "High",
+      "retail_checking_friction": "High",
+      "investment_brokerage_friction": "High",
+      "typical_days_to_open": "10-21 days",
+      "typical_days_to_open_min": 10,
+      "typical_days_to_open_max": 21,
+      "fbar_and_8938_applicable": true,
+      "us_citizen_friction_notes": "Residency card (Carnet de Identidad de Extranjero) required; USD withdrawal limits, FX shortages, and no FATCA IGA make US citizen onboarding slow and heavily scrutinized.",
+      "friction_score": 5,
+      "sources": [
+        {
+          "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
+          "authority": "U.S. Department of the Treasury",
+          "title": "Foreign Account Tax Compliance Act (FATCA) Intergovernmental Agreement (IGA) Archive",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.fincen.gov/report-foreign-bank-and-financial-accounts",
+          "authority": "Financial Crimes Enforcement Network (FinCEN)",
+          "title": "Report of Foreign Bank and Financial Accounts (FBAR, FinCEN Form 114 - $10,000 Aggregate Threshold)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.irs.gov/businesses/corporations/summary-of-fatca-reporting-for-us-taxpayers",
+          "authority": "Internal Revenue Service (IRS)",
+          "title": "Summary of FATCA Reporting for U.S. Taxpayers (Form 8938 Thresholds & Comparison to FBAR)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.asfi.gob.bo/",
+          "authority": "Autoridad de Supervision del Sistema Financiero (ASFI)",
+          "title": "ASFI Financial Consumer & Account Opening Regulations",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "paperwork_apostille": {
+      "hague_apostille_member": "Yes",
+      "hague_apostille_party": "Yes",
+      "hague_apostille_date": "2018-05-07",
+      "hague_status_note": "Apostille Convention in force; US federal and state apostilles replace consular legalization.",
+      "fbi_background_check_required": "Yes",
+      "fbi_check_validity_days": null,
+      "fbi_background_check_validity_days": null,
+      "fbi_check_validity_note": "No fixed validity window confirmed",
+      "fbi_federal_apostille_required": "Yes: FBI Identity History Summary is a federal document and needs a U.S. Department of State apostille (not a state apostille)",
+      "fbi_check_notes": "Temporary residence filings with the Dirección General de Migración require a criminal record certificate from the country of origin, apostilled.",
+      "sworn_translation_required": "Yes",
+      "sworn_translator_term": "Traductor (legalized translation)",
+      "translation_notes": "Foreign-language documents are filed with a Spanish translation.",
+      "consular_filing_required": "Both",
+      "consular_filing_notes": "Residence can be requested in Bolivia or initiated through a Bolivian consulate.",
+      "post_arrival_registration_days": null,
+      "post_arrival_registration_note": "Migración issues the residence and the foreigner ID (cédula de extranjero) follows.",
+      "biometrics_card_wait_weeks": "Varies",
+      "us_license_exchange": "Partial",
+      "us_license_exchange_notes": "SEGIP homologates foreign licenses from some countries under agreements; US licenses are not on a published general exchange list.",
+      "paperwork_friction_tier": "High",
+      "paperwork_friction_score": 3.75,
+      "friction_score_breakdown": {
+        "fbi_background_check": 1.0,
+        "tight_validity_window": 0.0,
+        "sworn_translation": 1.0,
+        "consular_filing": 0.25,
+        "us_license_exchange": 0.5
+      },
+      "sources": [
+        {
+          "url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+          "authority": "HCCH (Hague Conference on Private International Law)",
+          "title": "Status Table: Convention of 5 October 1961 Abolishing the Requirement of Legalisation for Foreign Public Documents (Apostille Convention)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.fbi.gov/services/cjis/identity-history-summary-checks",
+          "authority": "FBI, Criminal Justice Information Services (CJIS)",
+          "title": "Identity History Summary Checks (FBI Background Check)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/office-of-authentications.html",
+          "authority": "U.S. Department of State, Office of Authentications",
+          "title": "Office of Authentications: Federal Apostilles for FBI and Other Federal Documents",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.segip.gob.bo/",
+          "authority": "Servicio General de Identificación Personal (SEGIP, Bolivia)",
+          "title": "SEGIP identity and license services",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "family_schools": {
+      "school_hub_city": "La Paz / Santa Cruz",
+      "intl_school_tuition_low_usd": 15040,
+      "intl_school_tuition_median_usd": 16580,
+      "intl_school_tuition_high_usd": 16580,
+      "intl_school_tuition_bands": {
+        "band_1": 15040,
+        "band_2": 16580,
+        "band_3": 16580
+      },
+      "benchmark_school_examples": [
+        "American Cooperative School, La Paz"
+      ],
+      "tuition_school_year": "2026 (State Dept fact sheet, data current April 2026)",
+      "tuition_currency_original": "USD",
+      "public_school_access": "Free for Legal Residents",
+      "public_school_language": "Spanish",
+      "public_school_notes": "Public schools are free for children of legal residents and teach in the local language; English-language international schools are the usual choice for newly arrived US families.",
+      "childcare_monthly_usd": 131,
+      "childcare_monthly_usd_range": [
+        93,
+        169
+      ],
+      "childcare_subsidy_notes": "No national fee cap applied to the figure; reported private full-day preschool fees in the hub city.",
+      "family_4_baseline_source_usd": 2321,
+      "family_4_monthly_cost_no_school_usd": 2321,
+      "family_4_monthly_cost_with_2_intl_schools_usd": 5084,
+      "family_cost_formula": "family_comfortable_usd 2,321 (Past Customs 2027 Affordability Index) + 2 x median tuition 16,580 / 12 = 2,321 + 2,763 = 5,084",
+      "dependent_visa_addon_notes": "Temporary residency: household proof of verifiable foreign pension or passive income.",
+      "family_affordability_tier": "Moderate",
+      "fx_rate_date": "2026-12-20",
+      "verified_date": "2026-12-20",
+      "intl_school_annual_tuition_usd_range": [
+        15040,
+        16580
+      ],
+      "dependent_income_addon_notes": "Temporary residency: household proof of verifiable foreign pension or passive income.",
+      "sources": [
+        {
+          "url": "https://www.state.gov/wp-content/uploads/2026/07/La-Paz-2026-Fact-Sheet-Bolivia-1.pdf",
+          "authority": "U.S. Department of State, Office of Overseas Schools",
+          "title": "American Cooperative School, La Paz: 2026 Fact Sheet tuition by division",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/La-Paz",
+          "authority": "Numbeo Cost of Living (crowdsourced)",
+          "title": "La Paz: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "authority": "Past Customs",
+          "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (family_comfortable_usd)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.irs.gov/businesses/international-businesses/united-states-income-tax-treaties-a-to-z",
+      "authority": "IRS",
+      "title": "United States Income Tax Treaties - A to Z",
+      "verified_date": "2026-12-20",
+      "notes": "Confirmed no US-Bolivia income tax treaty"
+    },
+    {
+      "url": "https://www.ssa.gov/international/agreements_overview.html",
+      "authority": "SSA",
+      "title": "U.S. International Social Security Agreements",
+      "verified_date": "2026-12-20",
+      "notes": "Confirmed no US-Bolivia totalization agreement"
+    },
+    {
+      "url": "https://www.impuestos.gob.bo/",
+      "authority": "SIN (Bolivia)",
+      "title": "Servicio de Impuestos Nacionales Bolivia",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://migracion.gob.bo/",
+      "authority": "Direccion General de Migracion (Bolivia)",
+      "title": "Portal Oficial de Migracion - Residencias Temporales",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://consulados.cancilleria.gob.bo/base/visas/",
+      "authority": "Ministerio de Relaciones Exteriores (Bolivia)",
+      "title": "Visas y Residencias",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/cola/factsheets/2027.html",
+      "authority": "Social Security Administration (SSA)",
+      "title": "2027 Cost-of-Living Adjustment (COLA) Fact Sheet (3.6% COLA; $2,170 Single / $3,355 Couple)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/international/countrylist6.htm",
+      "authority": "Social Security Administration (SSA)",
+      "title": "Country List 6: International Direct Deposit (IDD) Eligible Countries",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/pubs/EN-05-10137.pdf",
+      "authority": "Social Security Administration (SSA)",
+      "title": "Your Payments While You Are Outside the United States (Pub. EN-05-10137)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+      "authority": "Past Customs Research",
+      "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (World Bank PPP + BLS + BEA)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "title": "Constitucion Politica del Estado (Art. 141-143)",
+      "publisher": "InfoLeyes Bolivia",
+      "url": "https://bolivia.infoleyes.com/articulo/9343",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "title": "Direccion General de Migracion (Ley 370)",
+      "publisher": "DIGEMIG Bolivia",
+      "url": "https://www.migracion.gob.bo/",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
+      "authority": "U.S. Department of the Treasury",
+      "title": "Foreign Account Tax Compliance Act (FATCA) Intergovernmental Agreement (IGA) Archive",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.fincen.gov/report-foreign-bank-and-financial-accounts",
+      "authority": "Financial Crimes Enforcement Network (FinCEN)",
+      "title": "Report of Foreign Bank and Financial Accounts (FBAR, FinCEN Form 114 - $10,000 Aggregate Threshold)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.irs.gov/businesses/corporations/summary-of-fatca-reporting-for-us-taxpayers",
+      "authority": "Internal Revenue Service (IRS)",
+      "title": "Summary of FATCA Reporting for U.S. Taxpayers (Form 8938 Thresholds & Comparison to FBAR)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.asfi.gob.bo/",
+      "authority": "Autoridad de Supervision del Sistema Financiero (ASFI)",
+      "title": "ASFI Financial Consumer & Account Opening Regulations",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+      "authority": "HCCH (Hague Conference on Private International Law)",
+      "title": "Status Table: Convention of 5 October 1961 Abolishing the Requirement of Legalisation for Foreign Public Documents (Apostille Convention)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.fbi.gov/services/cjis/identity-history-summary-checks",
+      "authority": "FBI, Criminal Justice Information Services (CJIS)",
+      "title": "Identity History Summary Checks (FBI Background Check)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/office-of-authentications.html",
+      "authority": "U.S. Department of State, Office of Authentications",
+      "title": "Office of Authentications: Federal Apostilles for FBI and Other Federal Documents",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.segip.gob.bo/",
+      "authority": "Servicio General de Identificación Personal (SEGIP, Bolivia)",
+      "title": "SEGIP identity and license services",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.state.gov/wp-content/uploads/2026/07/La-Paz-2026-Fact-Sheet-Bolivia-1.pdf",
+      "authority": "U.S. Department of State, Office of Overseas Schools",
+      "title": "American Cooperative School, La Paz: 2026 Fact Sheet tuition by division",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.numbeo.com/cost-of-living/in/La-Paz",
+      "authority": "Numbeo Cost of Living (crowdsourced)",
+      "title": "La Paz: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+      "verified_date": "2026-12-20"
+    }
+  ]
+}

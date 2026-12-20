@@ -1,0 +1,550 @@
+{
+  "slug": "chile",
+  "name": "Chile",
+  "iso2": "CL",
+  "region": "South America",
+  "hub_url": "https://pastcustoms.com/expat/chile",
+  "last_verified": "2026-12-20",
+  "datasets": {
+    "tax_treaty": {
+      "irs_income_tax_treaty": "Yes",
+      "treaty_in_force_date": "2010 (in force Dec 19, 2023; eff. Jan 1, 2024)",
+      "saving_clause_notes": "Modern US saving clause (Art. 1(4)) preserves US citizen taxation; exceptions cover Art. 18(2) Social Security (taxable only in payer state), government pensions, and Art. 23 double-taxation relief.",
+      "ssa_totalization": "Yes",
+      "totalization_in_force_date": "2001-12-01",
+      "tax_system": "Worldwide",
+      "special_expat_regimes": [
+        {
+          "name": "3-Year Foreign-Source Income Exemption (Art. 3 LIR)",
+          "summary": "Foreign nationals establishing domicile or residence in Chile pay Chilean tax only on Chilean-source income during their first 3 years (with possible extension).",
+          "duration_years": 3,
+          "eligibility": "Foreign nationals establishing Chilean tax residency for the first time"
+        }
+      ],
+      "roth_ira_treatment": "No explicit Roth IRA exemption in the US-Chile treaty; foreign-source distributions are exempt from Chilean tax during the initial 3-year foreign income holiday.",
+      "sources": [
+        {
+          "url": "https://www.irs.gov/businesses/international-businesses/chile-tax-treaty-documents",
+          "authority": "IRS",
+          "title": "Chile Tax Treaty Documents (2010 Convention, 2023 Entry into Force)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ssa.gov/international/agreements_overview.html",
+          "authority": "SSA",
+          "title": "U.S. International Social Security Agreements",
+          "verified_date": "2026-12-20",
+          "notes": "Chile entry into force: December 1, 2001"
+        },
+        {
+          "url": "https://www.sii.cl/normativa_legislacion/leyimpuestoalarenta.pdf",
+          "authority": "SII (Chile)",
+          "title": "Servicio de Impuestos Internos - Ley sobre Impuesto a la Renta",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "visa_thresholds": {
+      "fx_rate_date": "2026-12-20",
+      "has_digital_nomad_visa": false,
+      "has_passive_retirement_visa": true,
+      "has_active_investor_visa": true,
+      "lowest_monthly_income_usd": null,
+      "yoy_change_note": "SERMIG digital processing under Ley 21.325 and Decreto 177 continues in 2026 with no change to the $500,000 InvestChile threshold.",
+      "pathways": [
+        {
+          "visa_name": "None",
+          "category": "digital_nomad",
+          "status": "None",
+          "min_monthly_income_local": null,
+          "min_annual_income_local": null,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": null,
+          "min_monthly_income_usd": null,
+          "min_annual_income_usd": null,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": null,
+          "dependent_addon_notes": null,
+          "max_duration_notes": null,
+          "effective_date": null,
+          "yoy_change_pct": null,
+          "notes": "No dedicated Digital Nomad Visa."
+        },
+        {
+          "visa_name": "Residencia Temporal para Jubilados y Rentistas (Decreto 177/2022)",
+          "category": "retirement_passive",
+          "status": "Active",
+          "min_monthly_income_local": null,
+          "min_annual_income_local": null,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": null,
+          "min_monthly_income_usd": null,
+          "min_annual_income_usd": null,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": null,
+          "dependent_addon_notes": "Must prove pension or passive income covers principal plus all dependents",
+          "max_duration_notes": "Up to 2 years, renewable; leads to Permanent Residency",
+          "effective_date": null,
+          "yoy_change_pct": null,
+          "notes": "No fixed statutory USD figure; SERMIG evaluates regular pension/rental income against Chilean subsistence standards."
+        },
+        {
+          "visa_name": "Residencia Temporal para Inversionistas",
+          "category": "investor",
+          "status": "Active",
+          "min_monthly_income_local": null,
+          "min_annual_income_local": null,
+          "min_savings_local": null,
+          "min_investment_local": 500000,
+          "local_currency": "USD",
+          "min_monthly_income_usd": null,
+          "min_annual_income_usd": null,
+          "min_savings_usd": null,
+          "min_investment_usd": 500000,
+          "fx_rate_date": "2026-12-20",
+          "dependent_addon_notes": null,
+          "max_duration_notes": "Up to 2 years, renewable; leads to Permanent Residency",
+          "effective_date": null,
+          "yoy_change_pct": null,
+          "notes": "$500,000 USD minimum investment in Chile with InvestChile sponsorship letter."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://serviciomigraciones.cl/residencia-temporal/subcategorias/jubilados-y-rentistas/",
+          "authority": "Servicio Nacional de Migraciones (SERMIG Chile)",
+          "title": "Subcategoria Jubilados y Rentistas",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://serviciomigraciones.cl/en/residencia-temporal-permit/subcategories/investors/",
+          "authority": "Servicio Nacional de Migraciones (SERMIG Chile)",
+          "title": "Investors and Related Personnel",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "social_security": {
+      "ssa_year": 2027,
+      "ssa_cola_pct": 3.6,
+      "ssa_single_avg_usd": 2170,
+      "ssa_couple_avg_usd": 3355,
+      "benchmark_cities": "Santiago",
+      "solo_monthly_cost_usd": 1155,
+      "couple_monthly_cost_usd": 2084,
+      "single_monthly_surplus_usd": 1015,
+      "single_pct_of_ssa_required": 53.2,
+      "single_ssa_covers_100pct": true,
+      "couple_monthly_surplus_usd": 1271,
+      "couple_pct_of_ssa_required": 62.1,
+      "couple_ssa_covers_100pct": true,
+      "retirement_visa_program": "Residencia Temporal para Jubilados y Rentistas (Decreto 177/2022)",
+      "retirement_visa_floor_usd": null,
+      "retirement_visa_gap_usd": null,
+      "single_ssa_qualifies_retirement_visa": "Case-by-Case",
+      "ssa_payments_abroad_allowed": true,
+      "ssa_idd_available": true,
+      "local_tax_category": "Exempt Locally (Treaty - US Only)",
+      "local_tax_exempt": true,
+      "local_tax_notes": "US-Chile Treaty (in force Jan 1, 2024) Art. 18(2) allocates Social Security taxing rights exclusively to the payer state (US).",
+      "sources": [
+        {
+          "url": "https://www.ssa.gov/cola/factsheets/2027.html",
+          "authority": "Social Security Administration (SSA)",
+          "title": "2027 Cost-of-Living Adjustment (COLA) Fact Sheet (3.6% COLA; $2,170 Single / $3,355 Couple)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ssa.gov/international/countrylist6.htm",
+          "authority": "Social Security Administration (SSA)",
+          "title": "Country List 6: International Direct Deposit (IDD) Eligible Countries",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ssa.gov/pubs/EN-05-10137.pdf",
+          "authority": "Social Security Administration (SSA)",
+          "title": "Your Payments While You Are Outside the United States (Pub. EN-05-10137)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "authority": "Past Customs Research",
+          "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (World Bank PPP + BLS + BEA)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "citizenship_clock": {
+      "years_to_permanent_residency": 2,
+      "pr_notes": "2 yrs (24 months) temporary residence under Law 21.325 to apply for Residencia Definitiva.",
+      "years_to_citizenship": 5,
+      "citizenship_clock_notes": "5 yrs legal residence counted from first temporary residency permit, holding Residencia Definitiva at filing.",
+      "physical_presence_days_per_year": 185,
+      "physical_presence_rule": "Max 180 days/yr absence during temporary residency; Residencia Definitiva lapses after 2 consecutive yrs abroad.",
+      "language_level_required": "Basic Spanish (Interview)",
+      "language_cefr_tier": "Oral / Basic",
+      "dual_citizenship_allowed": "Yes",
+      "dual_citizenship_notes": "Chile permits full dual citizenship for US citizens.",
+      "citizenship_by_descent": "Parent or grandparent (Constitution Art. 10(2); requires 1 yr residency if claiming through grandparent).",
+      "citizenship_test_required": "No",
+      "recent_law_change_2024_2026": null,
+      "sources": [
+        {
+          "title": "Solicitud de Nacionalizacion (Carta de Nacionalizacion)",
+          "authority": "Servicio Nacional de Migraciones Chile",
+          "url": "https://serviciomigraciones.cl/nacionalidad/carta-de-nacionalizacion/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "title": "Residencia Definitiva (Ley 21.325)",
+          "authority": "Servicio Nacional de Migraciones Chile",
+          "url": "https://serviciomigraciones.cl/residencia-definitiva/",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "healthcare": {
+      "public_healthcare_system": "Fondo Nacional de Salud (FONASA)",
+      "public_access_tier": "Contributory / Buy-In",
+      "public_eligibility_wait_label": "Immediate on RUT & residency",
+      "public_eligibility_wait_months": 0,
+      "public_eligibility_notes": "Legal residents with a Chilean RUT can enroll in public FONASA (contributing 7% of declared income) or private ISAPRE plans.",
+      "statutory_buy_in_type": "Voluntary Buy-In",
+      "statutory_buy_in_local": "7% of declared taxable income (FONASA)",
+      "statutory_buy_in_usd_monthly": null,
+      "private_insurance_monthly_usd_age_40": [
+        130,
+        260
+      ],
+      "private_insurance_monthly_usd_age_60": [
+        310,
+        600
+      ],
+      "private_insurance_notes": "Private ISAPRE plans and international expat policies give access to top private clinics in Santiago (Clinica Alemana, Clinica Las Condes).",
+      "visa_private_insurance_mandate": "No",
+      "visa_insurance_notes": "Residencia Temporal Rentista and Jubilado visas do not mandate a private insurance policy at application; residents enroll after receiving their RUT.",
+      "medicare_abroad_covered": false,
+      "sources": [
+        {
+          "title": "FONASA Public Health Insurance",
+          "authority": "Fondo Nacional de Salud Chile",
+          "url": "https://www.fonasa.cl/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "title": "Superintendencia de Salud",
+          "authority": "Government of Chile",
+          "url": "https://www.supersalud.gob.cl/",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "banking_fatca": {
+      "fatca_iga_model": "Model 2",
+      "fatca_iga_status": "Model 2 - Signed",
+      "fatca_iga_date": "2014-06-30 (in effect)",
+      "fatca_iga_notes": "Model 2 IGA signed and treated by US Treasury as in effect since June 30, 2014.",
+      "eu_basic_payment_account_right": false,
+      "local_tax_id_required": "Yes",
+      "local_tax_id_name": "RUT (Rol Unico Tributario)",
+      "residency_card_required": "Yes (Resident Only)",
+      "non_resident_account_possible": false,
+      "w9_or_fatca_self_cert_required": "Yes",
+      "fatca_friction_tier": "Moderate",
+      "retail_checking_friction": "Moderate",
+      "investment_brokerage_friction": "High",
+      "typical_days_to_open": "7-15 days",
+      "typical_days_to_open_min": 7,
+      "typical_days_to_open_max": 15,
+      "fbar_and_8938_applicable": true,
+      "us_citizen_friction_notes": "RUT and Cedula de Identidad (residency card) are required before opening standard checking or CuentaRUT at BancoEstado. Banks collect W-9 and FATCA consent; local brokerage access for US citizens is limited.",
+      "friction_score": 3,
+      "sources": [
+        {
+          "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
+          "authority": "U.S. Department of the Treasury",
+          "title": "Foreign Account Tax Compliance Act (FATCA) Intergovernmental Agreement (IGA) Archive",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.fincen.gov/report-foreign-bank-and-financial-accounts",
+          "authority": "Financial Crimes Enforcement Network (FinCEN)",
+          "title": "Report of Foreign Bank and Financial Accounts (FBAR, FinCEN Form 114 - $10,000 Aggregate Threshold)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.irs.gov/businesses/corporations/summary-of-fatca-reporting-for-us-taxpayers",
+          "authority": "Internal Revenue Service (IRS)",
+          "title": "Summary of FATCA Reporting for U.S. Taxpayers (Form 8938 Thresholds & Comparison to FBAR)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.cmfchile.cl/",
+          "authority": "Comision para el Mercado Financiero (CMF Chile)",
+          "title": "CMF Banking & Financial Consumer Portal",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "paperwork_apostille": {
+      "hague_apostille_member": "Yes",
+      "hague_apostille_party": "Yes",
+      "hague_apostille_date": "2016-08-30",
+      "hague_status_note": "Apostille Convention in force; US federal and state apostilles replace consular legalization.",
+      "fbi_background_check_required": "Yes",
+      "fbi_check_validity_days": 60,
+      "fbi_background_check_validity_days": 60,
+      "fbi_check_validity_note": "Criminal record certificate must be no more than 60 days old at filing",
+      "fbi_federal_apostille_required": "Yes: FBI Identity History Summary is a federal document and needs a U.S. Department of State apostille (not a state apostille)",
+      "fbi_check_notes": "SERMIG temporary residence requires a criminal record certificate from the country of origin or countries of residence in the last 5 years, apostilled.",
+      "sworn_translation_required": "No",
+      "sworn_translator_term": "Spanish or English accepted",
+      "translation_notes": "SERMIG accepts documents in Spanish or English without translation; other languages need an official translation.",
+      "consular_filing_required": "Both",
+      "consular_filing_notes": "Temporary residence is requested online through the SERMIG digital portal from abroad or from within Chile.",
+      "post_arrival_registration_days": null,
+      "post_arrival_registration_note": "After approval, register the visa and obtain the cédula with the Registro Civil.",
+      "biometrics_card_wait_weeks": "Varies",
+      "us_license_exchange": "No Exchange",
+      "us_license_exchange_notes": "Subsecretaría de Transportes lists license exchange treaties with Spain, South Korea, Peru, Ecuador, Colombia, Argentina, Japan, Paraguay, and Bolivia; the United States is not included.",
+      "paperwork_friction_tier": "High",
+      "paperwork_friction_score": 3.75,
+      "friction_score_breakdown": {
+        "fbi_background_check": 1.0,
+        "tight_validity_window": 0.5,
+        "sworn_translation": 0.0,
+        "consular_filing": 0.25,
+        "us_license_exchange": 1.0
+      },
+      "sources": [
+        {
+          "url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+          "authority": "HCCH (Hague Conference on Private International Law)",
+          "title": "Status Table: Convention of 5 October 1961 Abolishing the Requirement of Legalisation for Foreign Public Documents (Apostille Convention)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.fbi.gov/services/cjis/identity-history-summary-checks",
+          "authority": "FBI, Criminal Justice Information Services (CJIS)",
+          "title": "Identity History Summary Checks (FBI Background Check)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/office-of-authentications.html",
+          "authority": "U.S. Department of State, Office of Authentications",
+          "title": "Office of Authentications: Federal Apostilles for FBI and Other Federal Documents",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://serviciomigraciones.cl/residencia-temporal/",
+          "authority": "Servicio Nacional de Migraciones (Chile)",
+          "title": "Residencia Temporal en Chile",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.subtrans.gob.cl/asuntos-internacionales/canjes-y-reconocimientos-de-licencias-de-conductor-extranjeras/",
+          "authority": "Subsecretaría de Transportes (Chile)",
+          "title": "Canjes y Reconocimientos de Licencias de Conductor Extranjeras",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "family_schools": {
+      "school_hub_city": "Santiago",
+      "intl_school_tuition_low_usd": 21323,
+      "intl_school_tuition_median_usd": 21643,
+      "intl_school_tuition_high_usd": 21857,
+      "intl_school_tuition_bands": {
+        "band_1": 21323,
+        "band_2": 21643,
+        "band_3": 21857
+      },
+      "benchmark_school_examples": [
+        "International School Nido de Aguilas, Santiago"
+      ],
+      "tuition_school_year": "2026 (State Dept fact sheet, data current April 2026)",
+      "tuition_currency_original": "USD",
+      "public_school_access": "Free for Legal Residents",
+      "public_school_language": "Spanish",
+      "public_school_notes": "Public schools are free for children of legal residents and teach in the local language; English-language international schools are the usual choice for newly arrived US families.",
+      "childcare_monthly_usd": 454,
+      "childcare_monthly_usd_range": [
+        345,
+        937
+      ],
+      "childcare_subsidy_notes": "No national fee cap applied to the figure; reported private full-day preschool fees in the hub city.",
+      "family_4_baseline_source_usd": 3070,
+      "family_4_monthly_cost_no_school_usd": 3070,
+      "family_4_monthly_cost_with_2_intl_schools_usd": 6677,
+      "family_cost_formula": "family_comfortable_usd 3,070 (Past Customs 2027 Affordability Index) + 2 x median tuition 21,643 / 12 = 3,070 + 3,607 = 6,677",
+      "dependent_visa_addon_notes": "Jubilados y Rentistas: pension or passive income must cover the principal plus all dependents.",
+      "family_affordability_tier": "Premium",
+      "fx_rate_date": "2026-12-20",
+      "verified_date": "2026-12-20",
+      "intl_school_annual_tuition_usd_range": [
+        21323,
+        21857
+      ],
+      "dependent_income_addon_notes": "Jubilados y Rentistas: pension or passive income must cover the principal plus all dependents.",
+      "sources": [
+        {
+          "url": "https://www.state.gov/wp-content/uploads/2026/08/Santiago-2026-Fact-Sheet-Chile.pdf",
+          "authority": "U.S. Department of State, Office of Overseas Schools",
+          "title": "International School Nido de Aguilas, Santiago: 2026 Fact Sheet tuition by division",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Santiago",
+          "authority": "Numbeo Cost of Living (crowdsourced)",
+          "title": "Santiago: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "authority": "Past Customs",
+          "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (family_comfortable_usd)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.irs.gov/businesses/international-businesses/chile-tax-treaty-documents",
+      "authority": "IRS",
+      "title": "Chile Tax Treaty Documents (2010 Convention, 2023 Entry into Force)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/international/agreements_overview.html",
+      "authority": "SSA",
+      "title": "U.S. International Social Security Agreements",
+      "verified_date": "2026-12-20",
+      "notes": "Chile entry into force: December 1, 2001"
+    },
+    {
+      "url": "https://www.sii.cl/normativa_legislacion/leyimpuestoalarenta.pdf",
+      "authority": "SII (Chile)",
+      "title": "Servicio de Impuestos Internos - Ley sobre Impuesto a la Renta",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://serviciomigraciones.cl/residencia-temporal/subcategorias/jubilados-y-rentistas/",
+      "authority": "Servicio Nacional de Migraciones (SERMIG Chile)",
+      "title": "Subcategoria Jubilados y Rentistas",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://serviciomigraciones.cl/en/residencia-temporal-permit/subcategories/investors/",
+      "authority": "Servicio Nacional de Migraciones (SERMIG Chile)",
+      "title": "Investors and Related Personnel",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/cola/factsheets/2027.html",
+      "authority": "Social Security Administration (SSA)",
+      "title": "2027 Cost-of-Living Adjustment (COLA) Fact Sheet (3.6% COLA; $2,170 Single / $3,355 Couple)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/international/countrylist6.htm",
+      "authority": "Social Security Administration (SSA)",
+      "title": "Country List 6: International Direct Deposit (IDD) Eligible Countries",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/pubs/EN-05-10137.pdf",
+      "authority": "Social Security Administration (SSA)",
+      "title": "Your Payments While You Are Outside the United States (Pub. EN-05-10137)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+      "authority": "Past Customs Research",
+      "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (World Bank PPP + BLS + BEA)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "title": "Solicitud de Nacionalizacion (Carta de Nacionalizacion)",
+      "publisher": "Servicio Nacional de Migraciones Chile",
+      "url": "https://serviciomigraciones.cl/nacionalidad/carta-de-nacionalizacion/",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "title": "Residencia Definitiva (Ley 21.325)",
+      "publisher": "Servicio Nacional de Migraciones Chile",
+      "url": "https://serviciomigraciones.cl/residencia-definitiva/",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
+      "authority": "U.S. Department of the Treasury",
+      "title": "Foreign Account Tax Compliance Act (FATCA) Intergovernmental Agreement (IGA) Archive",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.fincen.gov/report-foreign-bank-and-financial-accounts",
+      "authority": "Financial Crimes Enforcement Network (FinCEN)",
+      "title": "Report of Foreign Bank and Financial Accounts (FBAR, FinCEN Form 114 - $10,000 Aggregate Threshold)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.irs.gov/businesses/corporations/summary-of-fatca-reporting-for-us-taxpayers",
+      "authority": "Internal Revenue Service (IRS)",
+      "title": "Summary of FATCA Reporting for U.S. Taxpayers (Form 8938 Thresholds & Comparison to FBAR)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.cmfchile.cl/",
+      "authority": "Comision para el Mercado Financiero (CMF Chile)",
+      "title": "CMF Banking & Financial Consumer Portal",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+      "authority": "HCCH (Hague Conference on Private International Law)",
+      "title": "Status Table: Convention of 5 October 1961 Abolishing the Requirement of Legalisation for Foreign Public Documents (Apostille Convention)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.fbi.gov/services/cjis/identity-history-summary-checks",
+      "authority": "FBI, Criminal Justice Information Services (CJIS)",
+      "title": "Identity History Summary Checks (FBI Background Check)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/office-of-authentications.html",
+      "authority": "U.S. Department of State, Office of Authentications",
+      "title": "Office of Authentications: Federal Apostilles for FBI and Other Federal Documents",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://serviciomigraciones.cl/residencia-temporal/",
+      "authority": "Servicio Nacional de Migraciones (Chile)",
+      "title": "Residencia Temporal en Chile",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.subtrans.gob.cl/asuntos-internacionales/canjes-y-reconocimientos-de-licencias-de-conductor-extranjeras/",
+      "authority": "Subsecretaría de Transportes (Chile)",
+      "title": "Canjes y Reconocimientos de Licencias de Conductor Extranjeras",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.state.gov/wp-content/uploads/2026/08/Santiago-2026-Fact-Sheet-Chile.pdf",
+      "authority": "U.S. Department of State, Office of Overseas Schools",
+      "title": "International School Nido de Aguilas, Santiago: 2026 Fact Sheet tuition by division",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.numbeo.com/cost-of-living/in/Santiago",
+      "authority": "Numbeo Cost of Living (crowdsourced)",
+      "title": "Santiago: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+      "verified_date": "2026-12-20"
+    }
+  ]
+}

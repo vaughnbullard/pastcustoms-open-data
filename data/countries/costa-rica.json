@@ -1,0 +1,540 @@
+{
+  "slug": "costa-rica",
+  "name": "Costa Rica",
+  "iso2": "CR",
+  "region": "Central America & Caribbean",
+  "hub_url": "https://pastcustoms.com/expat/costa-rica",
+  "last_verified": "2026-12-20",
+  "datasets": {
+    "tax_treaty": {
+      "irs_income_tax_treaty": "No",
+      "treaty_in_force_date": null,
+      "saving_clause_notes": "No US-Costa Rica income tax treaty. Costa Rica's strict territorial tax system (Law 7092) exempts foreign-source income from local income tax.",
+      "ssa_totalization": "No",
+      "totalization_in_force_date": null,
+      "tax_system": "Territorial",
+      "special_expat_regimes": [
+        {
+          "name": "Territorial Taxation (Law 7092)",
+          "summary": "0% Costa Rican income tax on foreign-source income, including US Social Security, 401(k)/IRA distributions, foreign dividends, and remote work for foreign clients.",
+          "duration_years": null,
+          "eligibility": "All residents; Pensionado/Rentista visas also carry vehicle and household import incentives under Law 9996"
+        }
+      ],
+      "roth_ira_treatment": "Foreign-source Roth IRA distributions are exempt from Costa Rican income tax under territorial taxation.",
+      "sources": [
+        {
+          "url": "https://www.irs.gov/businesses/international-businesses/united-states-income-tax-treaties-a-to-z",
+          "authority": "IRS",
+          "title": "United States Income Tax Treaties - A to Z",
+          "verified_date": "2026-12-20",
+          "notes": "Confirmed no US-Costa Rica income tax treaty"
+        },
+        {
+          "url": "https://www.ssa.gov/international/agreements_overview.html",
+          "authority": "SSA",
+          "title": "U.S. International Social Security Agreements",
+          "verified_date": "2026-12-20",
+          "notes": "Confirmed no US-Costa Rica totalization agreement"
+        },
+        {
+          "url": "https://www.hacienda.go.cr/",
+          "authority": "Ministerio de Hacienda (Costa Rica)",
+          "title": "Ministerio de Hacienda - Direccion General de Tributacion",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "visa_thresholds": {
+      "fx_rate_date": "2026-12-20",
+      "has_digital_nomad_visa": true,
+      "has_passive_retirement_visa": true,
+      "has_active_investor_visa": true,
+      "lowest_monthly_income_usd": 1000,
+      "yoy_change_note": "Ley 9996 investor threshold ($150,000) and Ley 10008 Digital Nomad minimums ($3,000/$4,000) remain unchanged in 2026.",
+      "pathways": [
+        {
+          "visa_name": "Estancia para Trabajadores Remotos / Digital Nomad (Ley 10008)",
+          "category": "digital_nomad",
+          "status": "Active",
+          "min_monthly_income_local": 3000,
+          "min_annual_income_local": 36000,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": "USD",
+          "min_monthly_income_usd": 3000,
+          "min_annual_income_usd": 36000,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": "2026-12-20",
+          "dependent_addon_notes": "$4,000/mo USD for family group (spouse and dependents)",
+          "max_duration_notes": "1 year, renewable for 1 additional year (max 2 years)",
+          "effective_date": null,
+          "yoy_change_pct": null,
+          "notes": "Foreign-source income exempt from Costa Rican income tax during stay."
+        },
+        {
+          "visa_name": "Residencia Temporal Pensionado ($1,000) / Rentista ($2,500)",
+          "category": "retirement_passive",
+          "status": "Active",
+          "min_monthly_income_local": 1000,
+          "min_annual_income_local": 12000,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": "USD",
+          "min_monthly_income_usd": 1000,
+          "min_annual_income_usd": 12000,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": "2026-12-20",
+          "dependent_addon_notes": "Spouse and minor dependents covered under principal Pensionado/Rentista application",
+          "max_duration_notes": "2 years, renewable; eligible for PR after 3 years",
+          "effective_date": null,
+          "yoy_change_pct": null,
+          "notes": "Pensionado = $1,000/mo lifetime pension; Rentista = $2,500/mo guaranteed passive income for 2 years (or $60,000 deposit)."
+        },
+        {
+          "visa_name": "Residencia Temporal Inversionista (Ley 9996)",
+          "category": "investor",
+          "status": "Active",
+          "min_monthly_income_local": null,
+          "min_annual_income_local": null,
+          "min_savings_local": null,
+          "min_investment_local": 150000,
+          "local_currency": "USD",
+          "min_monthly_income_usd": null,
+          "min_annual_income_usd": null,
+          "min_savings_usd": null,
+          "min_investment_usd": 150000,
+          "fx_rate_date": "2026-12-20",
+          "dependent_addon_notes": null,
+          "max_duration_notes": "2 years, renewable; eligible for PR after 3 years",
+          "effective_date": null,
+          "yoy_change_pct": null,
+          "notes": "$150,000 USD minimum investment in real estate, registerable assets, shares, or productive projects."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://migracion.go.cr/Paginas/Categor%C3%ADa%20Migratorias%20(Extranjer%C3%ADa)/Digital-Nomads.aspx",
+          "authority": "DGME (Costa Rica)",
+          "title": "Digital Nomads (Ley 10008)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://migracion.go.cr/Paginas/Categor%C3%ADa%20Migratorias%20%28Extranjer%C3%ADa%29/Primera-Vez.aspx",
+          "authority": "DGME (Costa Rica)",
+          "title": "Residencia Temporal - Pensionado, Rentista e Inversionista (Ley 9996)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "social_security": {
+      "ssa_year": 2027,
+      "ssa_cola_pct": 3.6,
+      "ssa_single_avg_usd": 2170,
+      "ssa_couple_avg_usd": 3355,
+      "benchmark_cities": "San Jose / Guanacaste",
+      "solo_monthly_cost_usd": 1397,
+      "couple_monthly_cost_usd": 2524,
+      "single_monthly_surplus_usd": 773,
+      "single_pct_of_ssa_required": 64.4,
+      "single_ssa_covers_100pct": true,
+      "couple_monthly_surplus_usd": 831,
+      "couple_pct_of_ssa_required": 75.2,
+      "couple_ssa_covers_100pct": true,
+      "retirement_visa_program": "Residencia Temporal Pensionado ($1,000) / Rentista ($2,500)",
+      "retirement_visa_floor_usd": 1000,
+      "retirement_visa_gap_usd": 1170,
+      "single_ssa_qualifies_retirement_visa": "Yes",
+      "ssa_payments_abroad_allowed": true,
+      "ssa_idd_available": true,
+      "local_tax_category": "Exempt Locally (Territorial)",
+      "local_tax_exempt": true,
+      "local_tax_notes": "Costa Rica strict territorial tax system (Law 7092) exempts foreign-source income including US Social Security.",
+      "sources": [
+        {
+          "url": "https://www.ssa.gov/cola/factsheets/2027.html",
+          "authority": "Social Security Administration (SSA)",
+          "title": "2027 Cost-of-Living Adjustment (COLA) Fact Sheet (3.6% COLA; $2,170 Single / $3,355 Couple)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ssa.gov/international/countrylist6.htm",
+          "authority": "Social Security Administration (SSA)",
+          "title": "Country List 6: International Direct Deposit (IDD) Eligible Countries",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ssa.gov/pubs/EN-05-10137.pdf",
+          "authority": "Social Security Administration (SSA)",
+          "title": "Your Payments While You Are Outside the United States (Pub. EN-05-10137)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "authority": "Past Customs Research",
+          "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (World Bank PPP + BLS + BEA)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "citizenship_clock": {
+      "years_to_permanent_residency": 3,
+      "pr_notes": "3 yrs temporary residence (Pensionado, Rentista, or Inversionista) to convert to Permanent Residency.",
+      "years_to_citizenship": 7,
+      "citizenship_clock_notes": "7 yrs official legal residence for non-Central American and non-Ibero-American nationals including US citizens (Law 1155 Art. 14).",
+      "physical_presence_days_per_year": 183,
+      "physical_presence_rule": "Physically present in Costa Rica during 7 yrs of official residence; days spent abroad are deducted from the clock.",
+      "language_level_required": "Basic Spanish (MEP Exam)",
+      "language_cefr_tier": "Oral / Basic",
+      "dual_citizenship_allowed": "Yes",
+      "dual_citizenship_notes": "Constitution Art. 16 makes Costa Rican nationality irrevocable and permits dual citizenship for US citizens.",
+      "citizenship_by_descent": "Parent (Constitution Art. 13; must register before age 25).",
+      "citizenship_test_required": "Yes",
+      "recent_law_change_2024_2026": null,
+      "sources": [
+        {
+          "title": "Naturalizacion por Residencia (Ley 1155)",
+          "authority": "Tribunal Supremo de Elecciones Costa Rica",
+          "url": "https://www.tse.go.cr/servicios_naturalizaciones.htm",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "title": "Residencia Permanente",
+          "authority": "DGME Costa Rica",
+          "url": "https://www.migracion.go.cr/",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "healthcare": {
+      "public_healthcare_system": "Caja Costarricense de Seguro Social (CCSS / CAJA)",
+      "public_access_tier": "Contributory / Buy-In",
+      "public_eligibility_wait_label": "Immediate on residency approval",
+      "public_eligibility_wait_months": 0,
+      "public_eligibility_notes": "Enrollment in CAJA is mandatory for all approved Pensionado, Rentista, and Inversionista residents before receiving a DIMEX residency card.",
+      "statutory_buy_in_type": "Mandatory Resident Fee",
+      "statutory_buy_in_local": "~7% to 11% of declared monthly income (mandatory CAJA)",
+      "statutory_buy_in_usd_monthly": null,
+      "private_insurance_monthly_usd_age_40": [
+        115,
+        235
+      ],
+      "private_insurance_monthly_usd_age_60": [
+        280,
+        560
+      ],
+      "private_insurance_notes": "Many expats supplement mandatory CAJA with INS private policies or international medical insurance for private hospitals (CIMA, Clinica Biblica).",
+      "visa_private_insurance_mandate": "Public Accepted",
+      "visa_insurance_notes": "Pensionado and Rentista residents enroll directly into mandatory CAJA upon approval; Digital Nomad Visa holders must carry private medical insurance for their stay.",
+      "medicare_abroad_covered": false,
+      "sources": [
+        {
+          "title": "Caja Costarricense de Seguro Social (CCSS)",
+          "authority": "Government of Costa Rica",
+          "url": "https://www.ccss.sa.cr/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "title": "Direccion General de Migracion y Extranjeria",
+          "authority": "Government of Costa Rica",
+          "url": "https://www.migracion.go.cr/",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "banking_fatca": {
+      "fatca_iga_model": "Model 1",
+      "fatca_iga_status": "Model 1 - In Force",
+      "fatca_iga_date": "2019-07-08",
+      "fatca_iga_notes": "Model 1 IGA in force July 8, 2019 (treated in effect since June 30, 2014; related agreements 2019/2020).",
+      "eu_basic_payment_account_right": false,
+      "local_tax_id_required": "Partial",
+      "local_tax_id_name": "DIMEX (residency ID) / NITE (non-resident tax ID)",
+      "residency_card_required": "Resident Strongly Preferred",
+      "non_resident_account_possible": true,
+      "w9_or_fatca_self_cert_required": "Yes",
+      "fatca_friction_tier": "High",
+      "retail_checking_friction": "High",
+      "investment_brokerage_friction": "High",
+      "typical_days_to_open": "10-21 days",
+      "typical_days_to_open_min": 10,
+      "typical_days_to_open_max": 21,
+      "fbar_and_8938_applicable": true,
+      "us_citizen_friction_notes": "SUGEF AML rules require certified CPA income letters (CPA certification) and strict source-of-funds proof. Non-residents face tight monthly deposit caps (~$1,000/mo on simplified accounts) until obtaining a DIMEX card.",
+      "friction_score": 4,
+      "sources": [
+        {
+          "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
+          "authority": "U.S. Department of the Treasury",
+          "title": "Foreign Account Tax Compliance Act (FATCA) Intergovernmental Agreement (IGA) Archive",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.fincen.gov/report-foreign-bank-and-financial-accounts",
+          "authority": "Financial Crimes Enforcement Network (FinCEN)",
+          "title": "Report of Foreign Bank and Financial Accounts (FBAR, FinCEN Form 114 - $10,000 Aggregate Threshold)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.irs.gov/businesses/corporations/summary-of-fatca-reporting-for-us-taxpayers",
+          "authority": "Internal Revenue Service (IRS)",
+          "title": "Summary of FATCA Reporting for U.S. Taxpayers (Form 8938 Thresholds & Comparison to FBAR)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.sugef.fi.cr/",
+          "authority": "Superintendencia General de Entidades Financieras (SUGEF)",
+          "title": "SUGEF Account Opening & AML Documentation Rules",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "paperwork_apostille": {
+      "hague_apostille_member": "Yes",
+      "hague_apostille_party": "Yes",
+      "hague_apostille_date": "2011-12-14",
+      "hague_status_note": "Apostille Convention in force; US federal and state apostilles replace consular legalization.",
+      "fbi_background_check_required": "Yes",
+      "fbi_check_validity_days": 180,
+      "fbi_background_check_validity_days": 180,
+      "fbi_check_validity_note": "Police certificate issued less than 6 months before filing",
+      "fbi_federal_apostille_required": "Yes: FBI Identity History Summary is a federal document and needs a U.S. Department of State apostille (not a state apostille)",
+      "fbi_check_notes": "Pensionado temporary residence requires a police record certificate from places of residence in the last 3 years, apostilled.",
+      "sworn_translation_required": "Yes",
+      "sworn_translator_term": "Traductor oficial",
+      "translation_notes": "Applications and foreign documents are filed in Spanish; non-Spanish documents need an official translation.",
+      "consular_filing_required": "Both",
+      "consular_filing_notes": "Residence can be filed at a Costa Rican consulate or with DGME in Costa Rica.",
+      "post_arrival_registration_days": null,
+      "post_arrival_registration_note": "After approval, register with DGME and obtain the DIMEX card.",
+      "biometrics_card_wait_weeks": "Varies by DGME backlog",
+      "us_license_exchange": "Full Reciprocity",
+      "us_license_exchange_notes": "COSEVI offers homologación of valid foreign licenses for residents holding legal status.",
+      "paperwork_friction_tier": "High",
+      "paperwork_friction_score": 3.25,
+      "friction_score_breakdown": {
+        "fbi_background_check": 1.0,
+        "tight_validity_window": 0.0,
+        "sworn_translation": 1.0,
+        "consular_filing": 0.25,
+        "us_license_exchange": 0.0
+      },
+      "sources": [
+        {
+          "url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+          "authority": "HCCH (Hague Conference on Private International Law)",
+          "title": "Status Table: Convention of 5 October 1961 Abolishing the Requirement of Legalisation for Foreign Public Documents (Apostille Convention)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.fbi.gov/services/cjis/identity-history-summary-checks",
+          "authority": "FBI, Criminal Justice Information Services (CJIS)",
+          "title": "Identity History Summary Checks (FBI Background Check)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/office-of-authentications.html",
+          "authority": "U.S. Department of State, Office of Authentications",
+          "title": "Office of Authentications: Federal Apostilles for FBI and Other Federal Documents",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.botschaft-costarica.de/index.php?format=pdf&id=114%3Aresidencia-temporal-como-pensionado&lang=es&option=com_content&view=article",
+          "authority": "Embassy of Costa Rica (DGME requirements)",
+          "title": "Residencia temporal como pensionado",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "family_schools": {
+      "school_hub_city": "San Jose",
+      "intl_school_tuition_low_usd": 13994,
+      "intl_school_tuition_median_usd": 15315,
+      "intl_school_tuition_high_usd": 17782,
+      "intl_school_tuition_bands": {
+        "band_1": 13994,
+        "band_2": 15315,
+        "band_3": 17782
+      },
+      "benchmark_school_examples": [
+        "Lincoln School, San Jose"
+      ],
+      "tuition_school_year": "2026 (State Dept fact sheet, data current April 2026)",
+      "tuition_currency_original": "USD",
+      "public_school_access": "Free for Legal Residents",
+      "public_school_language": "Spanish",
+      "public_school_notes": "Public schools are free for children of legal residents and teach in the local language; English-language international schools are the usual choice for newly arrived US families.",
+      "childcare_monthly_usd": 1816,
+      "childcare_monthly_usd_range": [
+        1150,
+        2400
+      ],
+      "childcare_subsidy_notes": "No national fee cap applied to the figure; reported private full-day preschool fees in the hub city.",
+      "family_4_baseline_source_usd": 3718,
+      "family_4_monthly_cost_no_school_usd": 3718,
+      "family_4_monthly_cost_with_2_intl_schools_usd": 6270,
+      "family_cost_formula": "family_comfortable_usd 3,718 (Past Customs 2027 Affordability Index) + 2 x median tuition 15,315 / 12 = 3,718 + 2,552 = 6,270",
+      "dependent_visa_addon_notes": "Digital nomad: $4,000/mo for a family group. Pensionado/Rentista: spouse and minor dependents covered under the principal application.",
+      "family_affordability_tier": "Premium",
+      "fx_rate_date": "2026-12-20",
+      "verified_date": "2026-12-20",
+      "intl_school_annual_tuition_usd_range": [
+        13994,
+        17782
+      ],
+      "dependent_income_addon_notes": "Digital nomad: $4,000/mo for a family group. Pensionado/Rentista: spouse and minor dependents covered under the principal application.",
+      "sources": [
+        {
+          "url": "https://www.state.gov/wp-content/uploads/2026/07/San-Jose-Lincoln-2026-Fact-Sheet-Costa-Rica.pdf",
+          "authority": "U.S. Department of State, Office of Overseas Schools",
+          "title": "Lincoln School, San Jose: 2026 Fact Sheet tuition by division",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/San-Jose",
+          "authority": "Numbeo Cost of Living (crowdsourced)",
+          "title": "San Jose: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "authority": "Past Customs",
+          "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (family_comfortable_usd)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.irs.gov/businesses/international-businesses/united-states-income-tax-treaties-a-to-z",
+      "authority": "IRS",
+      "title": "United States Income Tax Treaties - A to Z",
+      "verified_date": "2026-12-20",
+      "notes": "Confirmed no US-Costa Rica income tax treaty"
+    },
+    {
+      "url": "https://www.ssa.gov/international/agreements_overview.html",
+      "authority": "SSA",
+      "title": "U.S. International Social Security Agreements",
+      "verified_date": "2026-12-20",
+      "notes": "Confirmed no US-Costa Rica totalization agreement"
+    },
+    {
+      "url": "https://www.hacienda.go.cr/",
+      "authority": "Ministerio de Hacienda (Costa Rica)",
+      "title": "Ministerio de Hacienda - Direccion General de Tributacion",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://migracion.go.cr/Paginas/Categor%C3%ADa%20Migratorias%20(Extranjer%C3%ADa)/Digital-Nomads.aspx",
+      "authority": "DGME (Costa Rica)",
+      "title": "Digital Nomads (Ley 10008)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://migracion.go.cr/Paginas/Categor%C3%ADa%20Migratorias%20%28Extranjer%C3%ADa%29/Primera-Vez.aspx",
+      "authority": "DGME (Costa Rica)",
+      "title": "Residencia Temporal - Pensionado, Rentista e Inversionista (Ley 9996)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/cola/factsheets/2027.html",
+      "authority": "Social Security Administration (SSA)",
+      "title": "2027 Cost-of-Living Adjustment (COLA) Fact Sheet (3.6% COLA; $2,170 Single / $3,355 Couple)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/international/countrylist6.htm",
+      "authority": "Social Security Administration (SSA)",
+      "title": "Country List 6: International Direct Deposit (IDD) Eligible Countries",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/pubs/EN-05-10137.pdf",
+      "authority": "Social Security Administration (SSA)",
+      "title": "Your Payments While You Are Outside the United States (Pub. EN-05-10137)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+      "authority": "Past Customs Research",
+      "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (World Bank PPP + BLS + BEA)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "title": "Naturalizacion por Residencia (Ley 1155)",
+      "publisher": "Tribunal Supremo de Elecciones Costa Rica",
+      "url": "https://www.tse.go.cr/servicios_naturalizaciones.htm",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "title": "Residencia Permanente",
+      "publisher": "DGME Costa Rica",
+      "url": "https://www.migracion.go.cr/",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
+      "authority": "U.S. Department of the Treasury",
+      "title": "Foreign Account Tax Compliance Act (FATCA) Intergovernmental Agreement (IGA) Archive",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.fincen.gov/report-foreign-bank-and-financial-accounts",
+      "authority": "Financial Crimes Enforcement Network (FinCEN)",
+      "title": "Report of Foreign Bank and Financial Accounts (FBAR, FinCEN Form 114 - $10,000 Aggregate Threshold)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.irs.gov/businesses/corporations/summary-of-fatca-reporting-for-us-taxpayers",
+      "authority": "Internal Revenue Service (IRS)",
+      "title": "Summary of FATCA Reporting for U.S. Taxpayers (Form 8938 Thresholds & Comparison to FBAR)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.sugef.fi.cr/",
+      "authority": "Superintendencia General de Entidades Financieras (SUGEF)",
+      "title": "SUGEF Account Opening & AML Documentation Rules",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+      "authority": "HCCH (Hague Conference on Private International Law)",
+      "title": "Status Table: Convention of 5 October 1961 Abolishing the Requirement of Legalisation for Foreign Public Documents (Apostille Convention)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.fbi.gov/services/cjis/identity-history-summary-checks",
+      "authority": "FBI, Criminal Justice Information Services (CJIS)",
+      "title": "Identity History Summary Checks (FBI Background Check)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/office-of-authentications.html",
+      "authority": "U.S. Department of State, Office of Authentications",
+      "title": "Office of Authentications: Federal Apostilles for FBI and Other Federal Documents",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.botschaft-costarica.de/index.php?format=pdf&id=114%3Aresidencia-temporal-como-pensionado&lang=es&option=com_content&view=article",
+      "authority": "Embassy of Costa Rica (DGME requirements)",
+      "title": "Residencia temporal como pensionado",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.state.gov/wp-content/uploads/2026/07/San-Jose-Lincoln-2026-Fact-Sheet-Costa-Rica.pdf",
+      "authority": "U.S. Department of State, Office of Overseas Schools",
+      "title": "Lincoln School, San Jose: 2026 Fact Sheet tuition by division",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.numbeo.com/cost-of-living/in/San-Jose",
+      "authority": "Numbeo Cost of Living (crowdsourced)",
+      "title": "San Jose: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+      "verified_date": "2026-12-20"
+    }
+  ]
+}

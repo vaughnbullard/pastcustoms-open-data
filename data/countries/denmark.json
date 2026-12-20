@@ -1,0 +1,550 @@
+{
+  "slug": "denmark",
+  "name": "Denmark",
+  "iso2": "DK",
+  "region": "Europe",
+  "hub_url": "https://pastcustoms.com/expat/denmark",
+  "last_verified": "2026-12-20",
+  "datasets": {
+    "tax_treaty": {
+      "irs_income_tax_treaty": "Yes",
+      "treaty_in_force_date": "1999 (in force Mar 31, 2000; protocol 2006)",
+      "saving_clause_notes": "Standard US saving clause (Art. 1(4)); exceptions include Art. 18(2) Social Security (taxable only in payer state) and Art. 23 foreign tax credit relief.",
+      "ssa_totalization": "Yes",
+      "totalization_in_force_date": "2008-10-01",
+      "tax_system": "Worldwide",
+      "special_expat_regimes": [
+        {
+          "name": "Researcher & High-Earner Tax Scheme (48E-F)",
+          "summary": "Flat 27% income tax plus 8% labor market contribution (32.84% effective rate) on Danish employment income for up to 7 years (84 months).",
+          "duration_years": 7,
+          "eligibility": "Approved researchers or foreign recruits earning above the annual DKK minimum salary threshold who were non-resident for the prior 10 years"
+        }
+      ],
+      "roth_ira_treatment": "No explicit Roth IRA exemption in treaty; Denmark's mark-to-market capital income and pension tax rules can tax Roth IRA growth annually.",
+      "sources": [
+        {
+          "url": "https://www.irs.gov/businesses/international-businesses/denmark-tax-treaty-documents",
+          "authority": "IRS",
+          "title": "Denmark Tax Treaty Documents (1999 Convention & 2006 Protocol)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ssa.gov/international/agreements_overview.html",
+          "authority": "SSA",
+          "title": "U.S. International Social Security Agreements",
+          "verified_date": "2026-12-20",
+          "notes": "Denmark entry into force: October 1, 2008"
+        },
+        {
+          "url": "https://skat.dk/en-us/businesses/employees-and-pay/non-danish-labour/tax-scheme-for-researchers",
+          "authority": "Skattestyrelsen (Denmark)",
+          "title": "Tax Scheme for Researchers and Highly Qualified Employees",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "visa_thresholds": {
+      "fx_rate_date": "2026-12-20",
+      "has_digital_nomad_visa": false,
+      "has_passive_retirement_visa": false,
+      "has_active_investor_visa": false,
+      "lowest_monthly_income_usd": null,
+      "yoy_change_note": "Denmark maintains no digital nomad, retirement, or passive investor residency pathways for US citizens in 2026.",
+      "pathways": [
+        {
+          "visa_name": "None",
+          "category": "digital_nomad",
+          "status": "None",
+          "min_monthly_income_local": null,
+          "min_annual_income_local": null,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": null,
+          "min_monthly_income_usd": null,
+          "min_annual_income_usd": null,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": null,
+          "dependent_addon_notes": null,
+          "max_duration_notes": null,
+          "effective_date": null,
+          "yoy_change_pct": null,
+          "notes": "No dedicated Digital Nomad Visa."
+        },
+        {
+          "visa_name": "None",
+          "category": "retirement_passive",
+          "status": "None",
+          "min_monthly_income_local": null,
+          "min_annual_income_local": null,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": null,
+          "min_monthly_income_usd": null,
+          "min_annual_income_usd": null,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": null,
+          "dependent_addon_notes": null,
+          "max_duration_notes": null,
+          "effective_date": null,
+          "yoy_change_pct": null,
+          "notes": "No retirement or passive-income residence permit for non-EU/US citizens."
+        },
+        {
+          "visa_name": "None",
+          "category": "investor",
+          "status": "None",
+          "min_monthly_income_local": null,
+          "min_annual_income_local": null,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": null,
+          "min_monthly_income_usd": null,
+          "min_annual_income_usd": null,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": null,
+          "dependent_addon_notes": null,
+          "max_duration_notes": null,
+          "effective_date": null,
+          "yoy_change_pct": null,
+          "notes": "No Golden Visa or passive investor residency."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.nyidanmark.dk/en-GB/You-want-to-apply",
+          "authority": "Danish Agency for International Recruitment and Integration (SIRI)",
+          "title": "New to Denmark - Residence Permit Pathways",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "social_security": {
+      "ssa_year": 2027,
+      "ssa_cola_pct": 3.6,
+      "ssa_single_avg_usd": 2170,
+      "ssa_couple_avg_usd": 3355,
+      "benchmark_cities": "Copenhagen",
+      "solo_monthly_cost_usd": 2397,
+      "couple_monthly_cost_usd": 4316,
+      "single_monthly_surplus_usd": -227,
+      "single_pct_of_ssa_required": 110.5,
+      "single_ssa_covers_100pct": false,
+      "couple_monthly_surplus_usd": -961,
+      "couple_pct_of_ssa_required": 128.6,
+      "couple_ssa_covers_100pct": false,
+      "retirement_visa_program": null,
+      "retirement_visa_floor_usd": null,
+      "retirement_visa_gap_usd": null,
+      "single_ssa_qualifies_retirement_visa": "No Visa Track",
+      "ssa_payments_abroad_allowed": true,
+      "ssa_idd_available": true,
+      "local_tax_category": "Exempt Locally (Treaty - US Only)",
+      "local_tax_exempt": true,
+      "local_tax_notes": "US-Denmark Treaty Art. 18(2) allocates Social Security taxing rights exclusively to the payer state (US).",
+      "sources": [
+        {
+          "url": "https://www.ssa.gov/cola/factsheets/2027.html",
+          "authority": "Social Security Administration (SSA)",
+          "title": "2027 Cost-of-Living Adjustment (COLA) Fact Sheet (3.6% COLA; $2,170 Single / $3,355 Couple)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ssa.gov/international/countrylist6.htm",
+          "authority": "Social Security Administration (SSA)",
+          "title": "Country List 6: International Direct Deposit (IDD) Eligible Countries",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ssa.gov/pubs/EN-05-10137.pdf",
+          "authority": "Social Security Administration (SSA)",
+          "title": "Your Payments While You Are Outside the United States (Pub. EN-05-10137)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "authority": "Past Customs Research",
+          "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (World Bank PPP + BLS + BEA)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "citizenship_clock": {
+      "years_to_permanent_residency": 8,
+      "pr_notes": "8 yrs legal residence (4 yrs if meeting all 4 supplementary integration, income, and Danish 3 criteria).",
+      "years_to_citizenship": 9,
+      "citizenship_clock_notes": "9 yrs uninterrupted legal residence, holding Permanent Residency for at least 2 yrs, plus strict full-time employment (3.5 of last 4 yrs).",
+      "physical_presence_days_per_year": 183,
+      "physical_presence_rule": "Uninterrupted residence in Denmark; extended absences reset clock; strict employment and self-sufficiency tests apply.",
+      "language_level_required": "B2 (Prove i Dansk 3)",
+      "language_cefr_tier": "B1+",
+      "dual_citizenship_allowed": "Yes",
+      "dual_citizenship_notes": "Full dual citizenship permitted since Sept 1, 2015.",
+      "citizenship_by_descent": "Parent (born to Danish mother or father; 22-year retention rule applies if born and raised abroad).",
+      "citizenship_test_required": "Yes",
+      "recent_law_change_2024_2026": null,
+      "sources": [
+        {
+          "title": "Danish Citizenship by Naturalisation",
+          "authority": "Ministry of Immigration and Integration Denmark",
+          "url": "https://uim.dk/arbejdsomraader/statsborgerskab/in-english/conditions-for-foreign-citizens-acquisition-of-danish-citizenship/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "title": "Permanent Residence Permit",
+          "authority": "New to Denmark (nyidanmark.dk)",
+          "url": "https://www.nyidanmark.dk/en-GB/You-want-to-apply/Permanent-residence-permit",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "healthcare": {
+      "public_healthcare_system": "Det Danske Sundhedsvaesen (Sundhedskortet)",
+      "public_access_tier": "Universal on Residency",
+      "public_eligibility_wait_label": "Immediate on CPR registration",
+      "public_eligibility_wait_months": 0,
+      "public_eligibility_notes": "Legal residents with a residence permit register in the Civil Registration System (CPR) and receive the yellow health card (Sundhedskortet) for tax-funded public healthcare (6-week wait applies only to specific non-exempt arrivals).",
+      "statutory_buy_in_type": "Universal Tax-Funded (No Fee)",
+      "statutory_buy_in_local": "Free (tax-funded via Danish income tax)",
+      "statutory_buy_in_usd_monthly": 0,
+      "private_insurance_monthly_usd_age_40": [
+        150,
+        290
+      ],
+      "private_insurance_monthly_usd_age_60": [
+        340,
+        620
+      ],
+      "private_insurance_notes": "Private supplemental insurance (such as Sygeforsikringen danmark) is optional and mainly covers dental, prescription copays, and physiotherapy.",
+      "visa_private_insurance_mandate": "No",
+      "visa_insurance_notes": "Residence permit holders receive public healthcare coverage via CPR registration without needing a private visa policy.",
+      "medicare_abroad_covered": false,
+      "sources": [
+        {
+          "title": "Healthcare in Denmark",
+          "authority": "Life in Denmark (borger.dk)",
+          "url": "https://lifeindenmark.borger.dk/healthcare/healthcare-in-denmark",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "title": "Sundhed.dk Public Health Portal",
+          "authority": "Danish Health Data Authority",
+          "url": "https://www.sundhed.dk/",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "banking_fatca": {
+      "fatca_iga_model": "Model 1",
+      "fatca_iga_status": "Model 1 - In Force",
+      "fatca_iga_date": "2015-09-30",
+      "fatca_iga_notes": "Model 1 IGA in force Sept 30, 2015.",
+      "eu_basic_payment_account_right": true,
+      "local_tax_id_required": "Yes",
+      "local_tax_id_name": "CPR-nummer (Civil Registration Number)",
+      "residency_card_required": "Yes (Resident Only)",
+      "non_resident_account_possible": false,
+      "w9_or_fatca_self_cert_required": "Yes",
+      "fatca_friction_tier": "Moderate",
+      "retail_checking_friction": "Moderate",
+      "investment_brokerage_friction": "High",
+      "typical_days_to_open": "10-21 days",
+      "typical_days_to_open_min": 10,
+      "typical_days_to_open_max": 21,
+      "fbar_and_8938_applicable": true,
+      "us_citizen_friction_notes": "CPR number and MitID are effectively required for daily Danish banking and NemKonto. EU Directive 2014/92/EU guarantees basic checking for legal residents, but Danish banks typically refuse US citizens for investment depots.",
+      "friction_score": 3,
+      "sources": [
+        {
+          "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
+          "authority": "U.S. Department of the Treasury",
+          "title": "Foreign Account Tax Compliance Act (FATCA) Intergovernmental Agreement (IGA) Archive",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://eur-lex.europa.eu/eli/dir/2014/92/oj",
+          "authority": "European Union (EUR-Lex)",
+          "title": "Directive 2014/92/EU on Payment Accounts (Basic Payment Account Right for Legal Residents)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.fincen.gov/report-foreign-bank-and-financial-accounts",
+          "authority": "Financial Crimes Enforcement Network (FinCEN)",
+          "title": "Report of Foreign Bank and Financial Accounts (FBAR, FinCEN Form 114 - $10,000 Aggregate Threshold)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.irs.gov/businesses/corporations/summary-of-fatca-reporting-for-us-taxpayers",
+          "authority": "Internal Revenue Service (IRS)",
+          "title": "Summary of FATCA Reporting for U.S. Taxpayers (Form 8938 Thresholds & Comparison to FBAR)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.dfsa.dk/",
+          "authority": "Danish Financial Supervisory Authority (Finanstilsynet)",
+          "title": "Danish Banking & Basic Payment Account Guidance",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "paperwork_apostille": {
+      "hague_apostille_member": "Yes",
+      "hague_apostille_party": "Yes",
+      "hague_apostille_date": "2006-12-29",
+      "hague_status_note": "Apostille Convention in force; US federal and state apostilles replace consular legalization.",
+      "fbi_background_check_required": "Conditional",
+      "fbi_check_validity_days": null,
+      "fbi_background_check_validity_days": null,
+      "fbi_check_validity_note": "Depends on residence scheme",
+      "fbi_federal_apostille_required": "Yes: FBI Identity History Summary is a federal document and needs a U.S. Department of State apostille (not a state apostille)",
+      "fbi_check_notes": "Criminal record documentation may be requested depending on the permit type.",
+      "sworn_translation_required": "Certified",
+      "sworn_translator_term": "Certified translator",
+      "translation_notes": "Authorities generally accept documents in English; other languages need certified translation.",
+      "consular_filing_required": "Consular Required",
+      "consular_filing_notes": "Residence applications are filed with a Danish mission abroad or SIRI.",
+      "post_arrival_registration_days": null,
+      "post_arrival_registration_note": "Register for a CPR number at Borgerservice after arrival.",
+      "biometrics_card_wait_weeks": "Varies",
+      "us_license_exchange": "Full Reciprocity",
+      "us_license_exchange_notes": "Danish Road Traffic Authority: the USA has been in the Group 2 scheme since April 1, 2016, allowing exchange for a Danish category B license with sworn statements and no driving test.",
+      "paperwork_friction_tier": "Moderate",
+      "paperwork_friction_score": 2.5,
+      "friction_score_breakdown": {
+        "fbi_background_check": 0.5,
+        "tight_validity_window": 0.0,
+        "sworn_translation": 0.5,
+        "consular_filing": 0.5,
+        "us_license_exchange": 0.0
+      },
+      "sources": [
+        {
+          "url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+          "authority": "HCCH (Hague Conference on Private International Law)",
+          "title": "Status Table: Convention of 5 October 1961 Abolishing the Requirement of Legalisation for Foreign Public Documents (Apostille Convention)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.fbi.gov/services/cjis/identity-history-summary-checks",
+          "authority": "FBI, Criminal Justice Information Services (CJIS)",
+          "title": "Identity History Summary Checks (FBI Background Check)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/office-of-authentications.html",
+          "authority": "U.S. Department of State, Office of Authentications",
+          "title": "Office of Authentications: Federal Apostilles for FBI and Other Federal Documents",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.danishroadtrafficauthority.dk/driving-license/foreign-driving-licences/foreign-driving-licences-exchanges-and-visitors-driving-licences",
+          "authority": "Færdselsstyrelsen (Danish Road Traffic Authority)",
+          "title": "Foreign driving licences, exchanges and Visitor's Driving Licences",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://dk.usembassy.gov/exchange-of-a-u-s-drivers-license/",
+          "authority": "U.S. Embassy in Denmark",
+          "title": "Exchange of a U.S. Driver's License",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "family_schools": {
+      "school_hub_city": "Copenhagen",
+      "intl_school_tuition_low_usd": 23435,
+      "intl_school_tuition_median_usd": 27000,
+      "intl_school_tuition_high_usd": 32600,
+      "intl_school_tuition_bands": {
+        "band_1": 23435,
+        "band_2": 27000,
+        "band_3": 32600
+      },
+      "benchmark_school_examples": [
+        "Copenhagen International School"
+      ],
+      "tuition_school_year": "2026 (State Dept fact sheet, data current April 2026)",
+      "tuition_currency_original": "USD",
+      "public_school_access": "Free for Legal Residents",
+      "public_school_language": "Danish",
+      "public_school_notes": "Public schools are free for children of legal residents and teach in the local language; English-language international schools are the usual choice for newly arrived US families.",
+      "childcare_monthly_usd": 1009,
+      "childcare_monthly_usd_range": [
+        859,
+        2112
+      ],
+      "childcare_subsidy_notes": "Municipalities subsidize dagtilbud; parent payment is capped at a statutory share of operating costs, with income-based subsidies.",
+      "family_4_baseline_source_usd": 6367,
+      "family_4_monthly_cost_no_school_usd": 6367,
+      "family_4_monthly_cost_with_2_intl_schools_usd": 10867,
+      "family_cost_formula": "family_comfortable_usd 6,367 (Past Customs 2027 Affordability Index) + 2 x median tuition 27,000 / 12 = 6,367 + 4,500 = 10,867",
+      "dependent_visa_addon_notes": "No fixed per-dependent income add-on published for the main long-stay route; authorities assess sufficient means for the whole household.",
+      "family_affordability_tier": "Ultra-Premium",
+      "fx_rate_date": "2026-12-20",
+      "verified_date": "2026-12-20",
+      "intl_school_annual_tuition_usd_range": [
+        23435,
+        32600
+      ],
+      "dependent_income_addon_notes": "No fixed per-dependent income add-on published for the main long-stay route; authorities assess sufficient means for the whole household.",
+      "sources": [
+        {
+          "url": "https://www.state.gov/wp-content/uploads/2026/08/Copenhagen-2026-Fact-Sheet-Denmark.pdf",
+          "authority": "U.S. Department of State, Office of Overseas Schools",
+          "title": "Copenhagen International School: 2026 Fact Sheet tuition by division",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Copenhagen",
+          "authority": "Numbeo Cost of Living (crowdsourced)",
+          "title": "Copenhagen: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "authority": "Past Customs",
+          "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (family_comfortable_usd)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.irs.gov/businesses/international-businesses/denmark-tax-treaty-documents",
+      "authority": "IRS",
+      "title": "Denmark Tax Treaty Documents (1999 Convention & 2006 Protocol)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/international/agreements_overview.html",
+      "authority": "SSA",
+      "title": "U.S. International Social Security Agreements",
+      "verified_date": "2026-12-20",
+      "notes": "Denmark entry into force: October 1, 2008"
+    },
+    {
+      "url": "https://skat.dk/en-us/businesses/employees-and-pay/non-danish-labour/tax-scheme-for-researchers",
+      "authority": "Skattestyrelsen (Denmark)",
+      "title": "Tax Scheme for Researchers and Highly Qualified Employees",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.nyidanmark.dk/en-GB/You-want-to-apply",
+      "authority": "Danish Agency for International Recruitment and Integration (SIRI)",
+      "title": "New to Denmark - Residence Permit Pathways",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/cola/factsheets/2027.html",
+      "authority": "Social Security Administration (SSA)",
+      "title": "2027 Cost-of-Living Adjustment (COLA) Fact Sheet (3.6% COLA; $2,170 Single / $3,355 Couple)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/international/countrylist6.htm",
+      "authority": "Social Security Administration (SSA)",
+      "title": "Country List 6: International Direct Deposit (IDD) Eligible Countries",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/pubs/EN-05-10137.pdf",
+      "authority": "Social Security Administration (SSA)",
+      "title": "Your Payments While You Are Outside the United States (Pub. EN-05-10137)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+      "authority": "Past Customs Research",
+      "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (World Bank PPP + BLS + BEA)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "title": "Danish Citizenship by Naturalisation",
+      "publisher": "Ministry of Immigration and Integration Denmark",
+      "url": "https://uim.dk/arbejdsomraader/statsborgerskab/in-english/conditions-for-foreign-citizens-acquisition-of-danish-citizenship/",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "title": "Permanent Residence Permit",
+      "publisher": "New to Denmark (nyidanmark.dk)",
+      "url": "https://www.nyidanmark.dk/en-GB/You-want-to-apply/Permanent-residence-permit",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
+      "authority": "U.S. Department of the Treasury",
+      "title": "Foreign Account Tax Compliance Act (FATCA) Intergovernmental Agreement (IGA) Archive",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://eur-lex.europa.eu/eli/dir/2014/92/oj",
+      "authority": "European Union (EUR-Lex)",
+      "title": "Directive 2014/92/EU on Payment Accounts (Basic Payment Account Right for Legal Residents)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.fincen.gov/report-foreign-bank-and-financial-accounts",
+      "authority": "Financial Crimes Enforcement Network (FinCEN)",
+      "title": "Report of Foreign Bank and Financial Accounts (FBAR, FinCEN Form 114 - $10,000 Aggregate Threshold)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.irs.gov/businesses/corporations/summary-of-fatca-reporting-for-us-taxpayers",
+      "authority": "Internal Revenue Service (IRS)",
+      "title": "Summary of FATCA Reporting for U.S. Taxpayers (Form 8938 Thresholds & Comparison to FBAR)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.dfsa.dk/",
+      "authority": "Danish Financial Supervisory Authority (Finanstilsynet)",
+      "title": "Danish Banking & Basic Payment Account Guidance",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+      "authority": "HCCH (Hague Conference on Private International Law)",
+      "title": "Status Table: Convention of 5 October 1961 Abolishing the Requirement of Legalisation for Foreign Public Documents (Apostille Convention)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.fbi.gov/services/cjis/identity-history-summary-checks",
+      "authority": "FBI, Criminal Justice Information Services (CJIS)",
+      "title": "Identity History Summary Checks (FBI Background Check)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/office-of-authentications.html",
+      "authority": "U.S. Department of State, Office of Authentications",
+      "title": "Office of Authentications: Federal Apostilles for FBI and Other Federal Documents",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.danishroadtrafficauthority.dk/driving-license/foreign-driving-licences/foreign-driving-licences-exchanges-and-visitors-driving-licences",
+      "authority": "Færdselsstyrelsen (Danish Road Traffic Authority)",
+      "title": "Foreign driving licences, exchanges and Visitor's Driving Licences",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://dk.usembassy.gov/exchange-of-a-u-s-drivers-license/",
+      "authority": "U.S. Embassy in Denmark",
+      "title": "Exchange of a U.S. Driver's License",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.state.gov/wp-content/uploads/2026/08/Copenhagen-2026-Fact-Sheet-Denmark.pdf",
+      "authority": "U.S. Department of State, Office of Overseas Schools",
+      "title": "Copenhagen International School: 2026 Fact Sheet tuition by division",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.numbeo.com/cost-of-living/in/Copenhagen",
+      "authority": "Numbeo Cost of Living (crowdsourced)",
+      "title": "Copenhagen: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+      "verified_date": "2026-12-20"
+    }
+  ]
+}

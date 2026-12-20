@@ -1,0 +1,557 @@
+{
+  "slug": "argentina",
+  "name": "Argentina",
+  "iso2": "AR",
+  "region": "South America",
+  "hub_url": "https://pastcustoms.com/expat/argentina",
+  "last_verified": "2026-12-20",
+  "datasets": {
+    "tax_treaty": {
+      "irs_income_tax_treaty": "No",
+      "treaty_in_force_date": null,
+      "saving_clause_notes": "No US-Argentina income tax treaty in force. US citizens rely on FEIE (Form 2555) and Foreign Tax Credit (Form 1116) to mitigate double taxation.",
+      "ssa_totalization": "No",
+      "totalization_in_force_date": null,
+      "tax_system": "Worldwide",
+      "special_expat_regimes": [],
+      "roth_ira_treatment": "No treaty recognition; Argentine tax residents are subject to worldwide taxation on foreign investment and retirement income.",
+      "sources": [
+        {
+          "url": "https://www.irs.gov/businesses/international-businesses/united-states-income-tax-treaties-a-to-z",
+          "authority": "IRS",
+          "title": "United States Income Tax Treaties - A to Z",
+          "verified_date": "2026-12-20",
+          "notes": "Confirmed no US-Argentina income tax treaty"
+        },
+        {
+          "url": "https://www.ssa.gov/international/agreements_overview.html",
+          "authority": "SSA",
+          "title": "U.S. International Social Security Agreements",
+          "verified_date": "2026-12-20",
+          "notes": "Confirmed no US-Argentina totalization agreement"
+        },
+        {
+          "url": "https://www.afip.gob.ar/",
+          "authority": "ARCA (Argentina)",
+          "title": "Agencia de Recaudacion y Control Aduanero (formerly AFIP)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "visa_thresholds": {
+      "fx_rate_date": "2026-12-20",
+      "has_digital_nomad_visa": true,
+      "has_passive_retirement_visa": true,
+      "has_active_investor_visa": true,
+      "lowest_monthly_income_usd": 1252,
+      "yoy_change_note": "SMVM rose through 2026 to ARS 406,400/mo (effective Dec 1, 2026), pushing the 5x SMVM Rentista floor to ARS 2,032,000/mo.",
+      "pathways": [
+        {
+          "visa_name": "Residencia Transitoria Nomada Digital",
+          "category": "digital_nomad",
+          "status": "Active",
+          "min_monthly_income_local": null,
+          "min_annual_income_local": null,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": null,
+          "min_monthly_income_usd": null,
+          "min_annual_income_usd": null,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": null,
+          "dependent_addon_notes": "Principal applicant only; no dependents on DNV",
+          "max_duration_notes": "180 days, renewable once for 180 days (max 1 year)",
+          "effective_date": null,
+          "yoy_change_pct": null,
+          "notes": "No statutory monthly income floor published; must prove remote contract/freelance work abroad."
+        },
+        {
+          "visa_name": "Residencia Temporaria Rentista / Pensionado",
+          "category": "retirement_passive",
+          "status": "Active",
+          "min_monthly_income_local": 2032000,
+          "min_annual_income_local": 24384000,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": "ARS",
+          "min_monthly_income_usd": 1252,
+          "min_annual_income_usd": 15025,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": "2026-12-20",
+          "dependent_addon_notes": "Must demonstrate 5x SMVM per family group member / sufficient household means",
+          "max_duration_notes": "1 year, renewable up to 3 years, then Permanent Residency",
+          "effective_date": "2026-12-01",
+          "yoy_change_pct": null,
+          "notes": "Disposicion 1732/2023 sets Rentista at 5x SMVM (Dec 2026 SMVM = ARS 406,400). Pensionado requires verifiable foreign pension."
+        },
+        {
+          "visa_name": "Residencia Temporaria Inversionista",
+          "category": "investor",
+          "status": "Active",
+          "min_monthly_income_local": null,
+          "min_annual_income_local": null,
+          "min_savings_local": null,
+          "min_investment_local": 1500000,
+          "local_currency": "ARS",
+          "min_monthly_income_usd": null,
+          "min_annual_income_usd": null,
+          "min_savings_usd": null,
+          "min_investment_usd": 924,
+          "fx_rate_date": "2026-12-20",
+          "dependent_addon_notes": null,
+          "max_duration_notes": "1 year, renewable up to 3 years",
+          "effective_date": null,
+          "yoy_change_pct": null,
+          "notes": "Statutory floor is ARS 1,500,000, subject to Ministry of Economy business viability review (practical capital is higher)."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.argentina.gob.ar/servicio/obtener-una-residencia-transitoria-como-nomada-digital",
+          "authority": "Direccion Nacional de Migraciones (Argentina)",
+          "title": "Residencia Transitoria como Nomada Digital",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.argentina.gob.ar/normativa/nacional/norma-384788/actualizacion",
+          "authority": "Direccion Nacional de Migraciones (Argentina)",
+          "title": "Disposicion 1732/2023 (5x SMVM Rentista Threshold)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.argentina.gob.ar/servicio/obtener-un-permiso-de-ingreso-temporario-como-rentista-o-pensionado",
+          "authority": "Direccion Nacional de Migraciones (Argentina)",
+          "title": "Permiso de Ingreso Temporario como Rentista o Pensionado",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "social_security": {
+      "ssa_year": 2027,
+      "ssa_cola_pct": 3.6,
+      "ssa_single_avg_usd": 2170,
+      "ssa_couple_avg_usd": 3355,
+      "benchmark_cities": "Buenos Aires",
+      "solo_monthly_cost_usd": 1021,
+      "couple_monthly_cost_usd": 1842,
+      "single_monthly_surplus_usd": 1149,
+      "single_pct_of_ssa_required": 47.1,
+      "single_ssa_covers_100pct": true,
+      "couple_monthly_surplus_usd": 1513,
+      "couple_pct_of_ssa_required": 54.9,
+      "couple_ssa_covers_100pct": true,
+      "retirement_visa_program": "Residencia Temporaria Rentista / Pensionado",
+      "retirement_visa_floor_usd": 1252,
+      "retirement_visa_gap_usd": 918,
+      "single_ssa_qualifies_retirement_visa": "Yes",
+      "ssa_payments_abroad_allowed": true,
+      "ssa_idd_available": true,
+      "local_tax_category": "Taxable Locally (Worldwide, No Treaty)",
+      "local_tax_exempt": false,
+      "local_tax_notes": "No US-Argentina income tax treaty. Residents are taxed on worldwide income; rely on US Foreign Tax Credit (Form 1116).",
+      "sources": [
+        {
+          "url": "https://www.ssa.gov/cola/factsheets/2027.html",
+          "authority": "Social Security Administration (SSA)",
+          "title": "2027 Cost-of-Living Adjustment (COLA) Fact Sheet (3.6% COLA; $2,170 Single / $3,355 Couple)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ssa.gov/international/countrylist6.htm",
+          "authority": "Social Security Administration (SSA)",
+          "title": "Country List 6: International Direct Deposit (IDD) Eligible Countries",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ssa.gov/pubs/EN-05-10137.pdf",
+          "authority": "Social Security Administration (SSA)",
+          "title": "Your Payments While You Are Outside the United States (Pub. EN-05-10137)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "authority": "Past Customs Research",
+          "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (World Bank PPP + BLS + BEA)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "citizenship_clock": {
+      "years_to_permanent_residency": 3,
+      "pr_notes": "3 yrs temporary residence for non-Mercosur citizens (Ley 25.871 Art. 22); immediate PR for parent of Argentine child.",
+      "years_to_citizenship": 2,
+      "citizenship_clock_notes": "2 continuous legal years under Ley 346 (as amended by Decree 366/2025); fastest standard statutory naturalization clock in the 37-country index.",
+      "physical_presence_days_per_year": 365,
+      "physical_presence_rule": "2 consecutive years of continuous legal residence in Argentina prior to filing (Decree 366/2025).",
+      "language_level_required": "Basic Spanish (Oral / Reading)",
+      "language_cefr_tier": "Oral / Basic",
+      "dual_citizenship_allowed": "Yes",
+      "dual_citizenship_notes": "Argentine nationality is irrevocable; US citizens retain US citizenship upon naturalization.",
+      "citizenship_by_descent": "Parent (1st generation; Ley 346 Art. 1 option for children born abroad to native-born Argentine parent).",
+      "citizenship_test_required": "No",
+      "recent_law_change_2024_2026": "Decree 366/2025 (May 2025) amended Ley 346 to require 2 years of continuous legal residence and transferred naturalization processing to Migraciones.",
+      "sources": [
+        {
+          "title": "Ley 346 de Ciudadania (Updated Text with Decree 366/2025)",
+          "authority": "Argentina.gob.ar",
+          "url": "https://www.argentina.gob.ar/normativa/nacional/norma-48854/actualizacion",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "title": "Obtener Ciudadania Argentina por Naturalizacion",
+          "authority": "Argentina.gob.ar",
+          "url": "https://www.argentina.gob.ar/servicio/obtener-ciudadania-argentina-por-naturalizacion",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "healthcare": {
+      "public_healthcare_system": "Sistema Publico de Salud (Hospitales Publicos)",
+      "public_access_tier": "Universal on Residency",
+      "public_eligibility_wait_label": "Immediate on residency",
+      "public_eligibility_wait_months": 0,
+      "public_eligibility_notes": "Legal temporary and permanent residents retain free access to public hospitals; DNU 366/2025 tightened free non-emergency public care for non-resident tourists.",
+      "statutory_buy_in_type": "Universal Tax-Funded (No Fee)",
+      "statutory_buy_in_local": "Free (tax-funded public hospitals)",
+      "statutory_buy_in_usd_monthly": 0,
+      "private_insurance_monthly_usd_age_40": [
+        110,
+        220
+      ],
+      "private_insurance_monthly_usd_age_60": [
+        260,
+        480
+      ],
+      "private_insurance_notes": "Most US expats carry a local prepaga (OSDE, Swiss Medical, Galeno) or international medical plan for faster private hospital access.",
+      "visa_private_insurance_mandate": "No",
+      "visa_insurance_notes": "Rentista and Pensionado residency visas do not mandate a private policy at filing, though 2025 migration rules require travel health coverage for non-resident entry.",
+      "medicare_abroad_covered": false,
+      "sources": [
+        {
+          "title": "Ministerio de Salud de la Nacion",
+          "authority": "Government of Argentina",
+          "url": "https://www.argentina.gob.ar/salud",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "title": "Direccion Nacional de Migraciones",
+          "authority": "Government of Argentina",
+          "url": "https://www.argentina.gob.ar/interior/migraciones",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "banking_fatca": {
+      "fatca_iga_model": "Model 1",
+      "fatca_iga_status": "Model 1 - In Force",
+      "fatca_iga_date": "2023-01-01",
+      "fatca_iga_notes": "Reciprocal Model 1 IGA entered into force Jan 1, 2023.",
+      "eu_basic_payment_account_right": false,
+      "local_tax_id_required": "Yes",
+      "local_tax_id_name": "CDI (non-residents) or CUIL/CUIT (residents)",
+      "residency_card_required": "Yes (Resident Only)",
+      "non_resident_account_possible": false,
+      "w9_or_fatca_self_cert_required": "Yes",
+      "fatca_friction_tier": "High",
+      "retail_checking_friction": "High",
+      "investment_brokerage_friction": "High",
+      "typical_days_to_open": "10-21 days",
+      "typical_days_to_open_min": 10,
+      "typical_days_to_open_max": 21,
+      "fbar_and_8938_applicable": true,
+      "us_citizen_friction_notes": "DNI residency card plus CUIL/CUIT required for full peso and USD accounts. Local banks collect W-9 and report under the 2023 Model 1 IGA; FX controls and strict proof-of-income rules add onboarding friction.",
+      "friction_score": 4,
+      "sources": [
+        {
+          "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
+          "authority": "U.S. Department of the Treasury",
+          "title": "Foreign Account Tax Compliance Act (FATCA) Intergovernmental Agreement (IGA) Archive",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.fincen.gov/report-foreign-bank-and-financial-accounts",
+          "authority": "Financial Crimes Enforcement Network (FinCEN)",
+          "title": "Report of Foreign Bank and Financial Accounts (FBAR, FinCEN Form 114 - $10,000 Aggregate Threshold)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.irs.gov/businesses/corporations/summary-of-fatca-reporting-for-us-taxpayers",
+          "authority": "Internal Revenue Service (IRS)",
+          "title": "Summary of FATCA Reporting for U.S. Taxpayers (Form 8938 Thresholds & Comparison to FBAR)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.bcra.gob.ar/",
+          "authority": "Banco Central de la Republica Argentina (BCRA)",
+          "title": "BCRA Banking Account & Foreign Exchange Regulations",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "paperwork_apostille": {
+      "hague_apostille_member": "Yes",
+      "hague_apostille_party": "Yes",
+      "hague_apostille_date": "1988-02-18",
+      "hague_status_note": "Apostille Convention in force; US federal and state apostilles replace consular legalization.",
+      "fbi_background_check_required": "Yes",
+      "fbi_check_validity_days": null,
+      "fbi_background_check_validity_days": null,
+      "fbi_check_validity_note": "No fixed validity window published on the DNM rentista checklist",
+      "fbi_federal_apostille_required": "Yes: FBI Identity History Summary is a federal document and needs a U.S. Department of State apostille (not a state apostille)",
+      "fbi_check_notes": "Rentista temporary residence requires a criminal record certificate from each country of residence over 1 year in the last 3 years, apostilled.",
+      "sworn_translation_required": "Yes",
+      "sworn_translator_term": "Traductor público nacional",
+      "translation_notes": "Foreign-language documents must be translated into Spanish by an Argentine national public translator, with the translation certified by the Colegio de Traductores.",
+      "consular_filing_required": "In-Country Allowed",
+      "consular_filing_notes": "Temporary residence (rentista, pensionado) is filed in Argentina through the DNM RaDEX online system; consular visas are also available.",
+      "post_arrival_registration_days": null,
+      "post_arrival_registration_note": "Residence is initiated with DNM (RaDEX); DNI for foreigners is issued after residence approval.",
+      "biometrics_card_wait_weeks": "Varies by DNM processing",
+      "us_license_exchange": "No Exchange",
+      "us_license_exchange_notes": "Municipal licensing: only countries with direct exchange agreements (for example Spain, Italy, Chile, Colombia, Bolivia) swap without tests; US licenses fall under 'other countries' and require theory and practical exams (La Plata municipal rules).",
+      "paperwork_friction_tier": "High",
+      "paperwork_friction_score": 4.0,
+      "friction_score_breakdown": {
+        "fbi_background_check": 1.0,
+        "tight_validity_window": 0.0,
+        "sworn_translation": 1.0,
+        "consular_filing": 0.0,
+        "us_license_exchange": 1.0
+      },
+      "sources": [
+        {
+          "url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+          "authority": "HCCH (Hague Conference on Private International Law)",
+          "title": "Status Table: Convention of 5 October 1961 Abolishing the Requirement of Legalisation for Foreign Public Documents (Apostille Convention)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.fbi.gov/services/cjis/identity-history-summary-checks",
+          "authority": "FBI, Criminal Justice Information Services (CJIS)",
+          "title": "Identity History Summary Checks (FBI Background Check)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/office-of-authentications.html",
+          "authority": "U.S. Department of State, Office of Authentications",
+          "title": "Office of Authentications: Federal Apostilles for FBI and Other Federal Documents",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.argentina.gob.ar/servicio/obtener-una-residencia-temporaria-como-rentista",
+          "authority": "Dirección Nacional de Migraciones (Argentina)",
+          "title": "Obtener una residencia temporaria como rentista",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://tramites.laplata.gob.ar/licencias/canje-licencias-extranjeras.html",
+          "authority": "Municipalidad de La Plata",
+          "title": "Canje de licencias extranjeras",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "family_schools": {
+      "school_hub_city": "Buenos Aires",
+      "intl_school_tuition_low_usd": 29680,
+      "intl_school_tuition_median_usd": 31000,
+      "intl_school_tuition_high_usd": 34240,
+      "intl_school_tuition_bands": {
+        "band_1": 29680,
+        "band_2": 31000,
+        "band_3": 34240
+      },
+      "benchmark_school_examples": [
+        "Lincoln School (Asociacion Escuelas Lincoln), Buenos Aires"
+      ],
+      "tuition_school_year": "2026 (State Dept fact sheet, data current April 2026)",
+      "tuition_currency_original": "USD",
+      "public_school_access": "Free for Legal Residents",
+      "public_school_language": "Spanish",
+      "public_school_notes": "Public schools are free for children of legal residents and teach in the local language; English-language international schools are the usual choice for newly arrived US families.",
+      "childcare_monthly_usd": 490,
+      "childcare_monthly_usd_range": [
+        400,
+        590
+      ],
+      "childcare_subsidy_notes": "No national fee cap applied to the figure; reported private full-day preschool fees in the hub city.",
+      "family_4_baseline_source_usd": 2713,
+      "family_4_monthly_cost_no_school_usd": 2713,
+      "family_4_monthly_cost_with_2_intl_schools_usd": 7880,
+      "family_cost_formula": "family_comfortable_usd 2,713 (Past Customs 2027 Affordability Index) + 2 x median tuition 31,000 / 12 = 2,713 + 5,167 = 7,880",
+      "dependent_visa_addon_notes": "Rentista/Pensionado: household means assessed per family group; Digital Nomad covers the principal applicant only.",
+      "family_affordability_tier": "Premium",
+      "fx_rate_date": "2026-12-20",
+      "verified_date": "2026-12-20",
+      "intl_school_annual_tuition_usd_range": [
+        29680,
+        34240
+      ],
+      "dependent_income_addon_notes": "Rentista/Pensionado: household means assessed per family group; Digital Nomad covers the principal applicant only.",
+      "sources": [
+        {
+          "url": "https://www.state.gov/wp-content/uploads/2026/08/Buenos-Aires-2026-Fact-Sheet-Argentina.pdf",
+          "authority": "U.S. Department of State, Office of Overseas Schools",
+          "title": "Lincoln School (Asociacion Escuelas Lincoln), Buenos Aires: 2026 Fact Sheet tuition by division",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Buenos-Aires",
+          "authority": "Numbeo Cost of Living (crowdsourced)",
+          "title": "Buenos Aires: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "authority": "Past Customs",
+          "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (family_comfortable_usd)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.irs.gov/businesses/international-businesses/united-states-income-tax-treaties-a-to-z",
+      "authority": "IRS",
+      "title": "United States Income Tax Treaties - A to Z",
+      "verified_date": "2026-12-20",
+      "notes": "Confirmed no US-Argentina income tax treaty"
+    },
+    {
+      "url": "https://www.ssa.gov/international/agreements_overview.html",
+      "authority": "SSA",
+      "title": "U.S. International Social Security Agreements",
+      "verified_date": "2026-12-20",
+      "notes": "Confirmed no US-Argentina totalization agreement"
+    },
+    {
+      "url": "https://www.afip.gob.ar/",
+      "authority": "ARCA (Argentina)",
+      "title": "Agencia de Recaudacion y Control Aduanero (formerly AFIP)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.argentina.gob.ar/servicio/obtener-una-residencia-transitoria-como-nomada-digital",
+      "authority": "Direccion Nacional de Migraciones (Argentina)",
+      "title": "Residencia Transitoria como Nomada Digital",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.argentina.gob.ar/normativa/nacional/norma-384788/actualizacion",
+      "authority": "Direccion Nacional de Migraciones (Argentina)",
+      "title": "Disposicion 1732/2023 (5x SMVM Rentista Threshold)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.argentina.gob.ar/servicio/obtener-un-permiso-de-ingreso-temporario-como-rentista-o-pensionado",
+      "authority": "Direccion Nacional de Migraciones (Argentina)",
+      "title": "Permiso de Ingreso Temporario como Rentista o Pensionado",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/cola/factsheets/2027.html",
+      "authority": "Social Security Administration (SSA)",
+      "title": "2027 Cost-of-Living Adjustment (COLA) Fact Sheet (3.6% COLA; $2,170 Single / $3,355 Couple)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/international/countrylist6.htm",
+      "authority": "Social Security Administration (SSA)",
+      "title": "Country List 6: International Direct Deposit (IDD) Eligible Countries",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/pubs/EN-05-10137.pdf",
+      "authority": "Social Security Administration (SSA)",
+      "title": "Your Payments While You Are Outside the United States (Pub. EN-05-10137)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+      "authority": "Past Customs Research",
+      "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (World Bank PPP + BLS + BEA)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "title": "Ley 346 de Ciudadania (Updated Text with Decree 366/2025)",
+      "publisher": "Argentina.gob.ar",
+      "url": "https://www.argentina.gob.ar/normativa/nacional/norma-48854/actualizacion",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "title": "Obtener Ciudadania Argentina por Naturalizacion",
+      "publisher": "Argentina.gob.ar",
+      "url": "https://www.argentina.gob.ar/servicio/obtener-ciudadania-argentina-por-naturalizacion",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
+      "authority": "U.S. Department of the Treasury",
+      "title": "Foreign Account Tax Compliance Act (FATCA) Intergovernmental Agreement (IGA) Archive",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.fincen.gov/report-foreign-bank-and-financial-accounts",
+      "authority": "Financial Crimes Enforcement Network (FinCEN)",
+      "title": "Report of Foreign Bank and Financial Accounts (FBAR, FinCEN Form 114 - $10,000 Aggregate Threshold)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.irs.gov/businesses/corporations/summary-of-fatca-reporting-for-us-taxpayers",
+      "authority": "Internal Revenue Service (IRS)",
+      "title": "Summary of FATCA Reporting for U.S. Taxpayers (Form 8938 Thresholds & Comparison to FBAR)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.bcra.gob.ar/",
+      "authority": "Banco Central de la Republica Argentina (BCRA)",
+      "title": "BCRA Banking Account & Foreign Exchange Regulations",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+      "authority": "HCCH (Hague Conference on Private International Law)",
+      "title": "Status Table: Convention of 5 October 1961 Abolishing the Requirement of Legalisation for Foreign Public Documents (Apostille Convention)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.fbi.gov/services/cjis/identity-history-summary-checks",
+      "authority": "FBI, Criminal Justice Information Services (CJIS)",
+      "title": "Identity History Summary Checks (FBI Background Check)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/office-of-authentications.html",
+      "authority": "U.S. Department of State, Office of Authentications",
+      "title": "Office of Authentications: Federal Apostilles for FBI and Other Federal Documents",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.argentina.gob.ar/servicio/obtener-una-residencia-temporaria-como-rentista",
+      "authority": "Dirección Nacional de Migraciones (Argentina)",
+      "title": "Obtener una residencia temporaria como rentista",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://tramites.laplata.gob.ar/licencias/canje-licencias-extranjeras.html",
+      "authority": "Municipalidad de La Plata",
+      "title": "Canje de licencias extranjeras",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.state.gov/wp-content/uploads/2026/08/Buenos-Aires-2026-Fact-Sheet-Argentina.pdf",
+      "authority": "U.S. Department of State, Office of Overseas Schools",
+      "title": "Lincoln School (Asociacion Escuelas Lincoln), Buenos Aires: 2026 Fact Sheet tuition by division",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.numbeo.com/cost-of-living/in/Buenos-Aires",
+      "authority": "Numbeo Cost of Living (crowdsourced)",
+      "title": "Buenos Aires: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+      "verified_date": "2026-12-20"
+    }
+  ]
+}
