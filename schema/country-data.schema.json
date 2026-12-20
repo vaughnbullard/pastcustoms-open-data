@@ -1,0 +1,1398 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://pastcustoms.com/research/schema/country-data.schema.json",
+  "title": "Past Customs US Expat Country Data Record",
+  "type": "object",
+  "required": [
+    "slug",
+    "name",
+    "iso2",
+    "region",
+    "hub_url",
+    "datasets",
+    "sources"
+  ],
+  "properties": {
+    "slug": {
+      "type": "string",
+      "pattern": "^[a-z-]+$"
+    },
+    "name": {
+      "type": "string"
+    },
+    "iso2": {
+      "type": "string",
+      "pattern": "^[A-Z]{2}$"
+    },
+    "region": {
+      "type": "string",
+      "enum": [
+        "South America",
+        "Central America & Caribbean",
+        "Europe"
+      ]
+    },
+    "hub_url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "display_name_on_hub": {
+      "type": "string"
+    },
+    "iso_note": {
+      "type": "string"
+    },
+    "last_verified": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date"
+    },
+    "datasets": {
+      "type": "object",
+      "properties": {
+        "tax_treaty": {
+          "$ref": "#/$defs/tax_treaty"
+        },
+        "visa_thresholds": {
+          "$ref": "#/$defs/visa_thresholds"
+        },
+        "social_security": {
+          "$ref": "#/$defs/social_security"
+        },
+        "citizenship_clock": {
+          "$ref": "#/$defs/citizenship_clock"
+        },
+        "healthcare": {
+          "$ref": "#/$defs/healthcare"
+        },
+        "banking_fatca": {
+          "$ref": "#/$defs/banking_fatca"
+        },
+        "paperwork_apostille": {
+          "$ref": "#/$defs/paperwork_apostille"
+        },
+        "family_schools": {
+          "$ref": "#/$defs/family_schools"
+        }
+      },
+      "additionalProperties": false
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/source"
+      }
+    }
+  },
+  "$defs": {
+    "source": {
+      "type": "object",
+      "required": [
+        "url",
+        "authority",
+        "title",
+        "verified_date"
+      ],
+      "properties": {
+        "url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "authority": {
+          "type": "string",
+          "description": "Issuing body, e.g. IRS, SSA, World Bank, national immigration authority"
+        },
+        "title": {
+          "type": "string"
+        },
+        "verified_date": {
+          "type": "string",
+          "format": "date"
+        },
+        "notes": {
+          "type": "string"
+        }
+      }
+    },
+    "tax_treaty": {
+      "type": "object",
+      "description": "US income tax treaty, SSA totalization, tax system, special expat regimes, Roth IRA treatment",
+      "properties": {
+        "irs_income_tax_treaty": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "Yes",
+            "No",
+            "Partial",
+            "Unverified",
+            null
+          ]
+        },
+        "treaty_in_force_date": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "saving_clause_notes": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "ssa_totalization": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "Yes",
+            "No",
+            "Partial",
+            "Unverified",
+            null
+          ]
+        },
+        "totalization_in_force_date": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "tax_system": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "Worldwide",
+            "Territorial",
+            "Remittance",
+            "Mixed",
+            null
+          ]
+        },
+        "special_expat_regimes": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string"
+              },
+              "summary": {
+                "type": "string"
+              },
+              "duration_years": {
+                "type": [
+                  "number",
+                  "null"
+                ]
+              },
+              "eligibility": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            }
+          }
+        },
+        "roth_ira_treatment": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/source"
+          }
+        }
+      }
+    },
+    "visa_thresholds": {
+      "type": "object",
+      "description": "Nomad, retirement/passive income, and investor visa minimums",
+      "properties": {
+        "fx_rate_date": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date"
+        },
+        "has_digital_nomad_visa": {
+          "type": "boolean"
+        },
+        "has_passive_retirement_visa": {
+          "type": "boolean"
+        },
+        "has_active_investor_visa": {
+          "type": "boolean"
+        },
+        "lowest_monthly_income_usd": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "yoy_change_note": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "pathways": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "visa_name": {
+                "type": "string"
+              },
+              "category": {
+                "type": "string",
+                "enum": [
+                  "digital_nomad",
+                  "retirement_passive",
+                  "investor",
+                  "work",
+                  "other"
+                ]
+              },
+              "status": {
+                "type": "string",
+                "enum": [
+                  "Active",
+                  "Enacted - Not Yet Active",
+                  "Ended",
+                  "None"
+                ]
+              },
+              "min_monthly_income_local": {
+                "type": [
+                  "number",
+                  "null"
+                ]
+              },
+              "min_annual_income_local": {
+                "type": [
+                  "number",
+                  "null"
+                ]
+              },
+              "min_savings_local": {
+                "type": [
+                  "number",
+                  "null"
+                ]
+              },
+              "min_investment_local": {
+                "type": [
+                  "number",
+                  "null"
+                ]
+              },
+              "local_currency": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "min_monthly_income_usd": {
+                "type": [
+                  "number",
+                  "null"
+                ]
+              },
+              "min_annual_income_usd": {
+                "type": [
+                  "number",
+                  "null"
+                ]
+              },
+              "min_savings_usd": {
+                "type": [
+                  "number",
+                  "null"
+                ]
+              },
+              "min_investment_usd": {
+                "type": [
+                  "number",
+                  "null"
+                ]
+              },
+              "fx_rate_date": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "format": "date"
+              },
+              "dependent_addon_notes": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "max_duration_notes": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "effective_date": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "yoy_change_pct": {
+                "type": [
+                  "number",
+                  "null"
+                ]
+              },
+              "notes": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            },
+            "required": [
+              "visa_name",
+              "category"
+            ]
+          }
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/source"
+          }
+        }
+      }
+    },
+    "social_security": {
+      "type": "object",
+      "description": "2027 US Social Security Purchasing Power, Payments Abroad, IDD, Retirement Visa Gap, and Local Tax Treatment",
+      "properties": {
+        "ssa_year": {
+          "type": "integer"
+        },
+        "ssa_cola_pct": {
+          "type": "number"
+        },
+        "ssa_single_avg_usd": {
+          "type": "number"
+        },
+        "ssa_couple_avg_usd": {
+          "type": "number"
+        },
+        "benchmark_cities": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "solo_monthly_cost_usd": {
+          "type": "number"
+        },
+        "couple_monthly_cost_usd": {
+          "type": "number"
+        },
+        "single_monthly_surplus_usd": {
+          "type": "number"
+        },
+        "single_pct_of_ssa_required": {
+          "type": "number"
+        },
+        "single_ssa_covers_100pct": {
+          "type": "boolean"
+        },
+        "couple_monthly_surplus_usd": {
+          "type": "number"
+        },
+        "couple_pct_of_ssa_required": {
+          "type": "number"
+        },
+        "couple_ssa_covers_100pct": {
+          "type": "boolean"
+        },
+        "retirement_visa_program": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "retirement_visa_floor_usd": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "retirement_visa_gap_usd": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "single_ssa_qualifies_retirement_visa": {
+          "type": "string",
+          "enum": [
+            "Yes",
+            "No",
+            "Case-by-Case",
+            "No Visa Track"
+          ]
+        },
+        "ssa_payments_abroad_allowed": {
+          "type": "boolean"
+        },
+        "ssa_idd_available": {
+          "type": "boolean"
+        },
+        "local_tax_category": {
+          "type": "string",
+          "enum": [
+            "Exempt Locally (Treaty - US Only)",
+            "Exempt Locally (Territorial)",
+            "Taxable Locally (Treaty / FTC)",
+            "Taxable Locally (Worldwide, No Treaty)"
+          ]
+        },
+        "local_tax_exempt": {
+          "type": "boolean"
+        },
+        "local_tax_notes": {
+          "type": "string"
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/source"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "citizenship_clock": {
+      "type": "object",
+      "description": "Permanent residency and citizenship timelines for US citizens (2027)",
+      "properties": {
+        "years_to_permanent_residency": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "pr_notes": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "years_to_citizenship": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "citizenship_clock_notes": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "physical_presence_days_per_year": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "physical_presence_rule": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "language_level_required": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "language_cefr_tier": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "None / English",
+            "Oral / Basic",
+            "A1-A2",
+            "B1+",
+            null
+          ]
+        },
+        "dual_citizenship_allowed": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "Yes",
+            "No",
+            "Partial",
+            "Restricted",
+            "Conditional",
+            "Unverified",
+            null
+          ]
+        },
+        "dual_citizenship_notes": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "citizenship_by_descent": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "citizenship_test_required": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "Yes",
+            "No",
+            "Partial",
+            "Unverified",
+            null
+          ]
+        },
+        "recent_law_change_2024_2026": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/source"
+          }
+        }
+      }
+    },
+    "healthcare": {
+      "type": "object",
+      "description": "2027 public healthcare eligibility, statutory resident buy-in, visa insurance mandates, and private expat insurance benchmarks",
+      "properties": {
+        "public_healthcare_system": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "public_access_tier": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "Universal on Residency",
+            "Contributory / Buy-In",
+            "Wait Period Required",
+            "Private Required / Limited Public",
+            null
+          ]
+        },
+        "public_eligibility_wait_label": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "public_eligibility_wait_months": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "public_eligibility_notes": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "statutory_buy_in_type": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "Voluntary Buy-In",
+            "Mandatory Resident Fee",
+            "Universal Tax-Funded (No Fee)",
+            "Employment / PR Only",
+            null
+          ]
+        },
+        "statutory_buy_in_local": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "statutory_buy_in_usd_monthly": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "private_insurance_monthly_usd_age_40": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "items": {
+            "type": "number"
+          },
+          "minItems": 2,
+          "maxItems": 2
+        },
+        "private_insurance_monthly_usd_age_60": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "items": {
+            "type": "number"
+          },
+          "minItems": 2,
+          "maxItems": 2
+        },
+        "private_insurance_notes": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "visa_private_insurance_mandate": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "Yes",
+            "No",
+            "Public Accepted",
+            null
+          ]
+        },
+        "visa_insurance_notes": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "medicare_abroad_covered": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "private_insurance_monthly_usd_age_35": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "items": {
+            "type": "number"
+          },
+          "minItems": 2,
+          "maxItems": 2
+        },
+        "private_insurance_monthly_usd_age_50": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "items": {
+            "type": "number"
+          },
+          "minItems": 2,
+          "maxItems": 2
+        },
+        "private_insurance_monthly_usd_age_65": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "items": {
+            "type": "number"
+          },
+          "minItems": 2,
+          "maxItems": 2
+        },
+        "gp_visit_usd_range": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "items": {
+            "type": "number"
+          }
+        },
+        "er_visit_usd_range": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "items": {
+            "type": "number"
+          }
+        },
+        "dental_cleaning_usd_range": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "items": {
+            "type": "number"
+          }
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/source"
+          }
+        }
+      }
+    },
+    "banking_fatca": {
+      "type": "object",
+      "description": "2027 US citizen banking access, FATCA IGA status, and investment friction",
+      "properties": {
+        "fatca_iga_model": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "Model 1",
+            "Model 2",
+            "No IGA",
+            null
+          ]
+        },
+        "fatca_iga_status": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "Model 1 - In Force",
+            "Model 1 - Agreement in Substance",
+            "Model 2 - In Force",
+            "Model 2 - Signed",
+            "Model 2 - Agreement in Substance",
+            "No IGA",
+            null
+          ]
+        },
+        "fatca_iga_date": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "In-force or treated-in-effect date from US Treasury FATCA archive"
+        },
+        "fatca_iga_notes": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "eu_basic_payment_account_right": {
+          "type": [
+            "boolean",
+            "null"
+          ],
+          "description": "EU Payment Accounts Directive 2014/92/EU statutory basic account right for legal EU residents"
+        },
+        "local_tax_id_required": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "Yes",
+            "No",
+            "Partial",
+            "Unverified",
+            null
+          ]
+        },
+        "local_tax_id_name": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "residency_card_required": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "Yes (Resident Only)",
+            "No (Non-Resident Possible)",
+            "Resident Strongly Preferred",
+            "Yes",
+            "No",
+            "Partial",
+            "Unverified",
+            null
+          ]
+        },
+        "non_resident_account_possible": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "w9_or_fatca_self_cert_required": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "Yes",
+            "No",
+            "Partial",
+            "Unverified",
+            null
+          ]
+        },
+        "fatca_friction_tier": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "Low",
+            "Moderate",
+            "High",
+            null
+          ]
+        },
+        "retail_checking_friction": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "Low",
+            "Moderate",
+            "High",
+            null
+          ]
+        },
+        "investment_brokerage_friction": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "Low",
+            "Moderate",
+            "High",
+            null
+          ]
+        },
+        "typical_days_to_open": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "typical_days_to_open_min": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1
+        },
+        "typical_days_to_open_max": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1
+        },
+        "fbar_and_8938_applicable": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "us_citizen_friction_notes": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "friction_score": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 1,
+          "maximum": 5
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/source"
+          }
+        }
+      }
+    },
+    "paperwork_apostille": {
+      "type": "object",
+      "description": "Dataset 7 (Card 08): 2027 Relocation Paperwork & Apostille Friction Index. Hague Apostille status, FBI background check rules, translation rules, consular vs in-country filing, post-arrival registration, US driver's license exchange, and paperwork friction tier/score.",
+      "properties": {
+        "hague_apostille_member": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "Yes",
+            "No",
+            null
+          ],
+          "description": "Party to the HCCH Apostille Convention of 5 Oct 1961 (and in force with the United States)"
+        },
+        "hague_apostille_party": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "Yes",
+            "No",
+            "Partial",
+            "Unverified",
+            null
+          ],
+          "description": "Legacy alias of hague_apostille_member"
+        },
+        "hague_apostille_date": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Entry into force date (ISO) from the HCCH status table"
+        },
+        "hague_status_note": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "fbi_background_check_required": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "Yes",
+            "Conditional",
+            "No",
+            null
+          ]
+        },
+        "fbi_check_validity_days": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "description": "Maximum age of the criminal record certificate at filing, in days; null if no certificate required or no window published"
+        },
+        "fbi_background_check_validity_days": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "description": "Legacy alias of fbi_check_validity_days"
+        },
+        "fbi_check_validity_note": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "fbi_federal_apostille_required": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "fbi_check_notes": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "sworn_translation_required": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "Yes",
+            "Certified",
+            "No",
+            "Partial",
+            "Unverified",
+            null
+          ]
+        },
+        "sworn_translator_term": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "translation_notes": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "consular_filing_required": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "Consular Required",
+            "In-Country Allowed",
+            "Both",
+            null
+          ]
+        },
+        "consular_filing_notes": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "typical_consulate_lead_time_weeks": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "post_arrival_registration_days": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "post_arrival_registration_note": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "biometrics_card_wait_weeks": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "us_license_exchange": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "Full Reciprocity",
+            "Partial",
+            "No Exchange",
+            null
+          ]
+        },
+        "us_license_exchange_notes": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "paperwork_friction_tier": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "Low",
+            "Moderate",
+            "High",
+            null
+          ]
+        },
+        "paperwork_friction_score": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 1.0,
+          "maximum": 5.0
+        },
+        "friction_score_breakdown": {
+          "type": [
+            "object",
+            "null"
+          ]
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/source"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "family_schools": {
+      "type": "object",
+      "description": "Dataset 8 (Card 09): 2027 Expat Family & International School Cost Index. International school tuition bands, public school access, private childcare, family-of-4 monthly costs, dependent visa add-ons, and family affordability tier.",
+      "properties": {
+        "school_hub_city": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Primary expat school hub city used for benchmark schools and childcare"
+        },
+        "intl_school_tuition_low_usd": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "description": "Lowest K-12 annual tuition band of the benchmark English-language international school (USD, Dec 20 2026 FX)"
+        },
+        "intl_school_tuition_median_usd": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "description": "Median of the K-12 annual tuition bands of the benchmark school (USD)"
+        },
+        "intl_school_tuition_high_usd": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "description": "Highest K-12 annual tuition band of the benchmark school (USD)"
+        },
+        "intl_school_tuition_bands": {
+          "type": [
+            "object",
+            "null"
+          ],
+          "description": "Grade-band annual tuition in USD for the benchmark school",
+          "additionalProperties": {
+            "type": [
+              "number",
+              "null"
+            ]
+          }
+        },
+        "benchmark_school_examples": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "tuition_school_year": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "tuition_currency_original": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "public_school_access": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "Free for Legal Residents",
+            "Free (Local Language)",
+            "Tuition for Non-Citizens",
+            "Limited",
+            null
+          ]
+        },
+        "public_school_language": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "public_school_notes": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "childcare_monthly_usd": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "description": "Median reported monthly fee for full-day private preschool/kindergarten per child (USD)"
+        },
+        "childcare_monthly_usd_range": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "items": {
+            "type": "number"
+          },
+          "minItems": 2,
+          "maxItems": 2
+        },
+        "childcare_subsidy_notes": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "family_4_baseline_source_usd": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "description": "Past Customs 2027 Affordability Index family_comfortable_usd for this country"
+        },
+        "family_4_monthly_cost_no_school_usd": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "family_4_monthly_cost_with_2_intl_schools_usd": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "family_cost_formula": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "dependent_visa_addon_notes": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "family_affordability_tier": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "Budget-Friendly",
+            "Moderate",
+            "Premium",
+            "Ultra-Premium",
+            null
+          ]
+        },
+        "fx_rate_date": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "verified_date": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "intl_school_annual_tuition_usd_range": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "items": {
+            "type": "number"
+          }
+        },
+        "curricula": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "dependent_income_addon_notes": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "family_health_insurance_monthly_usd_range": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "items": {
+            "type": "number"
+          }
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/source"
+          }
+        }
+      }
+    }
+  }
+}

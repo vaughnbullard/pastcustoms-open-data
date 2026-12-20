@@ -1,0 +1,556 @@
+{
+  "slug": "ireland",
+  "name": "Ireland",
+  "iso2": "IE",
+  "region": "Europe",
+  "hub_url": "https://pastcustoms.com/expat/ireland",
+  "last_verified": "2026-12-20",
+  "datasets": {
+    "tax_treaty": {
+      "irs_income_tax_treaty": "Yes",
+      "treaty_in_force_date": "1997 (in force Dec 17, 1997; protocol 1999)",
+      "saving_clause_notes": "Standard US saving clause (Art. 1(4)); exceptions include Art. 18(1)(b) Social Security (taxable only in residence state, Ireland, for Irish residents) and Art. 24 double-taxation relief.",
+      "ssa_totalization": "Yes",
+      "totalization_in_force_date": "1993-09-01",
+      "tax_system": "Remittance",
+      "special_expat_regimes": [
+        {
+          "name": "Non-Domiciled Remittance Basis",
+          "summary": "US citizens who are Irish tax resident but non-domiciled pay Irish tax only on Irish-source income and foreign-source income/gains remitted into Ireland.",
+          "duration_years": null,
+          "eligibility": "Irish tax residents who are not domiciled in Ireland"
+        },
+        {
+          "name": "Special Assignee Relief Programme (SARP)",
+          "summary": "30% income tax exemption on employment income between EUR 100,000 and EUR 1,000,000 for up to 5 consecutive tax years.",
+          "duration_years": 5,
+          "eligibility": "Employees assigned to Ireland by a relevant employer earning EUR 100,000+ base salary"
+        }
+      ],
+      "roth_ira_treatment": "No explicit treaty exemption, but non-domiciled US citizens avoid Irish tax on Roth IRA growth and distributions kept outside Ireland under the remittance basis.",
+      "sources": [
+        {
+          "url": "https://www.irs.gov/businesses/international-businesses/ireland-tax-treaty-documents",
+          "authority": "IRS",
+          "title": "Ireland Tax Treaty Documents (1997 Convention & 1999 Protocol)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ssa.gov/international/agreements_overview.html",
+          "authority": "SSA",
+          "title": "U.S. International Social Security Agreements",
+          "verified_date": "2026-12-20",
+          "notes": "Ireland entry into force: September 1, 1993"
+        },
+        {
+          "url": "https://www.revenue.ie/en/tax-professionals/tdm/income-tax-capital-gains-tax-corporation-tax/part-34/34-00-10.pdf",
+          "authority": "Revenue (Ireland)",
+          "title": "Special Assignee Relief Programme (SARP) Tax and Duty Manual",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "visa_thresholds": {
+      "fx_rate_date": "2026-12-20",
+      "has_digital_nomad_visa": false,
+      "has_passive_retirement_visa": true,
+      "has_active_investor_visa": false,
+      "lowest_monthly_income_usd": 4453,
+      "yoy_change_note": "Stamp 0 remains EUR 50,000/yr per person (EUR 100,000/couple); Ireland's Immigrant Investor Programme (IIP) remains permanently closed since Feb 2023.",
+      "pathways": [
+        {
+          "visa_name": "None",
+          "category": "digital_nomad",
+          "status": "None",
+          "min_monthly_income_local": null,
+          "min_annual_income_local": null,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": null,
+          "min_monthly_income_usd": null,
+          "min_annual_income_usd": null,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": null,
+          "dependent_addon_notes": null,
+          "max_duration_notes": null,
+          "effective_date": null,
+          "yoy_change_pct": null,
+          "notes": "No dedicated Digital Nomad Visa."
+        },
+        {
+          "visa_name": "Stamp 0 - Person of Independent Means (ISD)",
+          "category": "retirement_passive",
+          "status": "Active",
+          "min_monthly_income_local": 4166.67,
+          "min_annual_income_local": 50000,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": "EUR",
+          "min_monthly_income_usd": 4453,
+          "min_annual_income_usd": 53441,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": "2026-12-20",
+          "dependent_addon_notes": "EUR 100,000/yr joint income for a couple",
+          "max_duration_notes": "1 year, renewable annually (does not count toward citizenship)",
+          "effective_date": null,
+          "yoy_change_pct": null,
+          "notes": "EUR 50,000/yr individual net income plus access to a lump sum to cover major unforeseen expenses (equivalent to a residential dwelling)."
+        },
+        {
+          "visa_name": "Immigrant Investor Programme (Closed)",
+          "category": "investor",
+          "status": "Ended",
+          "min_monthly_income_local": null,
+          "min_annual_income_local": null,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": null,
+          "min_monthly_income_usd": null,
+          "min_annual_income_usd": null,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": null,
+          "dependent_addon_notes": null,
+          "max_duration_notes": null,
+          "effective_date": null,
+          "yoy_change_pct": null,
+          "notes": "Closed to new applications on Feb 15, 2023."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.irishimmigration.ie/coming-to-live-in-ireland/i-want-to-retire-to-ireland/",
+          "authority": "Immigration Service Delivery (Ireland)",
+          "title": "Retiring to Ireland (Stamp 0 Independent Means)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.irishimmigration.ie/coming-to-live-in-ireland/i-want-to-invest-in-ireland/",
+          "authority": "Immigration Service Delivery (Ireland)",
+          "title": "Immigrant Investor Programme (Closure Notice)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "social_security": {
+      "ssa_year": 2027,
+      "ssa_cola_pct": 3.6,
+      "ssa_single_avg_usd": 2170,
+      "ssa_couple_avg_usd": 3355,
+      "benchmark_cities": "Dublin / Cork",
+      "solo_monthly_cost_usd": 2353,
+      "couple_monthly_cost_usd": 4234,
+      "single_monthly_surplus_usd": -183,
+      "single_pct_of_ssa_required": 108.4,
+      "single_ssa_covers_100pct": false,
+      "couple_monthly_surplus_usd": -879,
+      "couple_pct_of_ssa_required": 126.2,
+      "couple_ssa_covers_100pct": false,
+      "retirement_visa_program": "Stamp 0 - Person of Independent Means (ISD)",
+      "retirement_visa_floor_usd": 4453,
+      "retirement_visa_gap_usd": -2283,
+      "single_ssa_qualifies_retirement_visa": "No",
+      "ssa_payments_abroad_allowed": true,
+      "ssa_idd_available": true,
+      "local_tax_category": "Taxable Locally (Treaty / FTC)",
+      "local_tax_exempt": false,
+      "local_tax_notes": "US-Ireland Treaty Art. 18(1)(b) assigns Social Security taxation to the residence state (Ireland) for Irish residents, with Art. 24 FTC coordination.",
+      "sources": [
+        {
+          "url": "https://www.ssa.gov/cola/factsheets/2027.html",
+          "authority": "Social Security Administration (SSA)",
+          "title": "2027 Cost-of-Living Adjustment (COLA) Fact Sheet (3.6% COLA; $2,170 Single / $3,355 Couple)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ssa.gov/international/countrylist6.htm",
+          "authority": "Social Security Administration (SSA)",
+          "title": "Country List 6: International Direct Deposit (IDD) Eligible Countries",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ssa.gov/pubs/EN-05-10137.pdf",
+          "authority": "Social Security Administration (SSA)",
+          "title": "Your Payments While You Are Outside the United States (Pub. EN-05-10137)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "authority": "Past Customs Research",
+          "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (World Bank PPP + BLS + BEA)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "citizenship_clock": {
+      "years_to_permanent_residency": 5,
+      "pr_notes": "5 yrs reckonable residence (Stamp 1 or Stamp 4) for Long-Term Residency.",
+      "years_to_citizenship": 5,
+      "citizenship_clock_notes": "5 yrs (1,825/1,826 days) reckonable residence within the last 9 yrs, including 1 continuous yr immediately before applying.",
+      "physical_presence_days_per_year": 295,
+      "physical_presence_rule": "Up to 70 days abroad allowed in the final continuous year prior to filing (plus 30 days for exceptional circumstances).",
+      "language_level_required": "None (English-speaking)",
+      "language_cefr_tier": "None / English",
+      "dual_citizenship_allowed": "Yes",
+      "dual_citizenship_notes": "Ireland permits full dual citizenship for US citizens.",
+      "citizenship_by_descent": "Parent or Ireland-born grandparent via the Foreign Births Register (FBR).",
+      "citizenship_test_required": "No",
+      "recent_law_change_2024_2026": null,
+      "sources": [
+        {
+          "title": "Become an Irish Citizen by Naturalisation",
+          "authority": "Irish Immigration Service Delivery",
+          "url": "https://www.irishimmigration.ie/how-to-become-a-citizen/become-an-irish-citizen-by-naturalisation/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "title": "Foreign Births Register (Citizenship by Descent)",
+          "authority": "Department of Foreign Affairs Ireland",
+          "url": "https://www.ireland.ie/en/dfa/citizenship/born-abroad/registering-a-foreign-birth/",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "healthcare": {
+      "public_healthcare_system": "Health Service Executive (HSE)",
+      "public_access_tier": "Wait Period Required",
+      "public_eligibility_wait_label": "12 months (Ordinary Residence; Stamp 0 excluded)",
+      "public_eligibility_wait_months": 12,
+      "public_eligibility_notes": "Residents who establish Ordinary Residence (living in Ireland 1+ year or demonstrating intent to stay 1+ year on eligible permits) access HSE public care; however, Stamp 0 independent-means retirees are explicitly barred from public HSE entitlements.",
+      "statutory_buy_in_type": "Employment / PR Only",
+      "statutory_buy_in_local": "None (Stamp 0 retirees must carry private medical insurance)",
+      "statutory_buy_in_usd_monthly": null,
+      "private_insurance_monthly_usd_age_40": [
+        145,
+        285
+      ],
+      "private_insurance_monthly_usd_age_60": [
+        340,
+        630
+      ],
+      "private_insurance_notes": "Irish private insurers (VHI, Laya, Irish Life Health) are community-rated with Lifetime Community Rating age loadings for joining after age 34.",
+      "visa_private_insurance_mandate": "Yes",
+      "visa_insurance_notes": "Stamp 0 retirees and non-EU long-stay residents without public entitlement must maintain comprehensive private medical insurance.",
+      "medicare_abroad_covered": false,
+      "sources": [
+        {
+          "title": "Moving to Ireland: Public Healthcare Entitlement",
+          "authority": "Health Service Executive (HSE)",
+          "url": "https://www2.hse.ie/services/schemes-allowances/medical-cards/other-countries/moving-to-ireland/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "title": "Retiring to Ireland (Stamp 0 Private Insurance Requirement)",
+          "authority": "Irish Immigration Service",
+          "url": "https://www.irishimmigration.ie/coming-to-live-in-ireland/i-want-to-retire-to-ireland/",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "banking_fatca": {
+      "fatca_iga_model": "Model 1",
+      "fatca_iga_status": "Model 1 - In Force",
+      "fatca_iga_date": "2014-04-02",
+      "fatca_iga_notes": "Model 1 IGA in force April 2, 2014 (reported via Revenue).",
+      "eu_basic_payment_account_right": true,
+      "local_tax_id_required": "No",
+      "local_tax_id_name": "PPSN (Personal Public Service Number - not required to open)",
+      "residency_card_required": "Yes (Resident Only)",
+      "non_resident_account_possible": false,
+      "w9_or_fatca_self_cert_required": "Yes",
+      "fatca_friction_tier": "Moderate",
+      "retail_checking_friction": "Low",
+      "investment_brokerage_friction": "High",
+      "typical_days_to_open": "3-7 days",
+      "typical_days_to_open_min": 3,
+      "typical_days_to_open_max": 7,
+      "fbar_and_8938_applicable": true,
+      "us_citizen_friction_notes": "EU Directive 2014/92/EU basic bank account right applies to legal residents. AIB, Bank of Ireland, and PTSB open checking quickly with passport, Irish proof of address, and W-9; Irish-domiciled ETFs and funds remain US PFIC traps.",
+      "friction_score": 2,
+      "sources": [
+        {
+          "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
+          "authority": "U.S. Department of the Treasury",
+          "title": "Foreign Account Tax Compliance Act (FATCA) Intergovernmental Agreement (IGA) Archive",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://eur-lex.europa.eu/eli/dir/2014/92/oj",
+          "authority": "European Union (EUR-Lex)",
+          "title": "Directive 2014/92/EU on Payment Accounts (Basic Payment Account Right for Legal Residents)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.fincen.gov/report-foreign-bank-and-financial-accounts",
+          "authority": "Financial Crimes Enforcement Network (FinCEN)",
+          "title": "Report of Foreign Bank and Financial Accounts (FBAR, FinCEN Form 114 - $10,000 Aggregate Threshold)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.irs.gov/businesses/corporations/summary-of-fatca-reporting-for-us-taxpayers",
+          "authority": "Internal Revenue Service (IRS)",
+          "title": "Summary of FATCA Reporting for U.S. Taxpayers (Form 8938 Thresholds & Comparison to FBAR)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.centralbank.ie/consumer-hub",
+          "authority": "Central Bank of Ireland",
+          "title": "Consumer Hub & Basic Payment Account Rights",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "paperwork_apostille": {
+      "hague_apostille_member": "Yes",
+      "hague_apostille_party": "Yes",
+      "hague_apostille_date": "1999-03-09",
+      "hague_status_note": "Apostille Convention in force; US federal and state apostilles replace consular legalization.",
+      "fbi_background_check_required": "Conditional",
+      "fbi_check_validity_days": null,
+      "fbi_background_check_validity_days": null,
+      "fbi_check_validity_note": "Depends on permission type",
+      "fbi_federal_apostille_required": "Yes: FBI Identity History Summary is a federal document and needs a U.S. Department of State apostille (not a state apostille)",
+      "fbi_check_notes": "Police clearance may be requested for Stamp 0 permission for persons of independent means.",
+      "sworn_translation_required": "Certified",
+      "sworn_translator_term": "Certified translator",
+      "translation_notes": "Ireland is English-speaking; non-English documents need certified translation.",
+      "consular_filing_required": "Both",
+      "consular_filing_notes": "Preclearance or registration with ISD after arrival depending on route.",
+      "post_arrival_registration_days": 90,
+      "post_arrival_registration_note": "Register with immigration (IRP) after arrival.",
+      "biometrics_card_wait_weeks": "Varies",
+      "us_license_exchange": "No Exchange",
+      "us_license_exchange_notes": "Citizens Information recognised-states list (Australia, Canada, Japan, South Korea, and others) does not include the United States; full Irish licensing process required.",
+      "paperwork_friction_tier": "High",
+      "paperwork_friction_score": 3.25,
+      "friction_score_breakdown": {
+        "fbi_background_check": 0.5,
+        "tight_validity_window": 0.0,
+        "sworn_translation": 0.5,
+        "consular_filing": 0.25,
+        "us_license_exchange": 1.0
+      },
+      "sources": [
+        {
+          "url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+          "authority": "HCCH (Hague Conference on Private International Law)",
+          "title": "Status Table: Convention of 5 October 1961 Abolishing the Requirement of Legalisation for Foreign Public Documents (Apostille Convention)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.fbi.gov/services/cjis/identity-history-summary-checks",
+          "authority": "FBI, Criminal Justice Information Services (CJIS)",
+          "title": "Identity History Summary Checks (FBI Background Check)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/office-of-authentications.html",
+          "authority": "U.S. Department of State, Office of Authentications",
+          "title": "Office of Authentications: Federal Apostilles for FBI and Other Federal Documents",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.citizensinformation.ie/en/travel-and-recreation/motoring/driver-licensing/exchanging-foreign-driving-permit/",
+          "authority": "Citizens Information (Ireland)",
+          "title": "Foreign driving licences in Ireland",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "family_schools": {
+      "school_hub_city": "Dublin / Cork",
+      "intl_school_tuition_low_usd": 10635,
+      "intl_school_tuition_median_usd": 13615,
+      "intl_school_tuition_high_usd": 13615,
+      "intl_school_tuition_bands": {
+        "band_1": 10635,
+        "band_2": 13615,
+        "band_3": 13615
+      },
+      "benchmark_school_examples": [
+        "St. Andrew's College, Dublin"
+      ],
+      "tuition_school_year": "2026 (State Dept fact sheet, data current April 2026)",
+      "tuition_currency_original": "USD",
+      "public_school_access": "Free (Local Language)",
+      "public_school_language": "English (Irish taught)",
+      "public_school_notes": "State-funded primary and post-primary schools are free for resident children; instruction is in English (Irish is also taught).",
+      "childcare_monthly_usd": 1193,
+      "childcare_monthly_usd_range": [
+        909,
+        1496
+      ],
+      "childcare_subsidy_notes": "The National Childcare Scheme subsidizes fees at participating providers; the figure is before subsidy.",
+      "family_4_baseline_source_usd": 6245,
+      "family_4_monthly_cost_no_school_usd": 6245,
+      "family_4_monthly_cost_with_2_intl_schools_usd": 8514,
+      "family_cost_formula": "family_comfortable_usd 6,245 (Past Customs 2027 Affordability Index) + 2 x median tuition 13,615 / 12 = 6,245 + 2,269 = 8,514",
+      "dependent_visa_addon_notes": "Stamp 0 (independent means): EUR 100,000/yr joint income for a couple.",
+      "family_affordability_tier": "Premium",
+      "fx_rate_date": "2026-12-20",
+      "verified_date": "2026-12-20",
+      "intl_school_annual_tuition_usd_range": [
+        10635,
+        13615
+      ],
+      "dependent_income_addon_notes": "Stamp 0 (independent means): EUR 100,000/yr joint income for a couple.",
+      "sources": [
+        {
+          "url": "https://www.state.gov/wp-content/uploads/2026/08/Dublin-2026-Fact-Sheet-Ireland.pdf",
+          "authority": "U.S. Department of State, Office of Overseas Schools",
+          "title": "St. Andrew's College, Dublin: 2026 Fact Sheet tuition by division",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Dublin",
+          "authority": "Numbeo Cost of Living (crowdsourced)",
+          "title": "Dublin: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "authority": "Past Customs",
+          "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (family_comfortable_usd)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.irs.gov/businesses/international-businesses/ireland-tax-treaty-documents",
+      "authority": "IRS",
+      "title": "Ireland Tax Treaty Documents (1997 Convention & 1999 Protocol)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/international/agreements_overview.html",
+      "authority": "SSA",
+      "title": "U.S. International Social Security Agreements",
+      "verified_date": "2026-12-20",
+      "notes": "Ireland entry into force: September 1, 1993"
+    },
+    {
+      "url": "https://www.revenue.ie/en/tax-professionals/tdm/income-tax-capital-gains-tax-corporation-tax/part-34/34-00-10.pdf",
+      "authority": "Revenue (Ireland)",
+      "title": "Special Assignee Relief Programme (SARP) Tax and Duty Manual",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.irishimmigration.ie/coming-to-live-in-ireland/i-want-to-retire-to-ireland/",
+      "authority": "Immigration Service Delivery (Ireland)",
+      "title": "Retiring to Ireland (Stamp 0 Independent Means)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.irishimmigration.ie/coming-to-live-in-ireland/i-want-to-invest-in-ireland/",
+      "authority": "Immigration Service Delivery (Ireland)",
+      "title": "Immigrant Investor Programme (Closure Notice)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/cola/factsheets/2027.html",
+      "authority": "Social Security Administration (SSA)",
+      "title": "2027 Cost-of-Living Adjustment (COLA) Fact Sheet (3.6% COLA; $2,170 Single / $3,355 Couple)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/international/countrylist6.htm",
+      "authority": "Social Security Administration (SSA)",
+      "title": "Country List 6: International Direct Deposit (IDD) Eligible Countries",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/pubs/EN-05-10137.pdf",
+      "authority": "Social Security Administration (SSA)",
+      "title": "Your Payments While You Are Outside the United States (Pub. EN-05-10137)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+      "authority": "Past Customs Research",
+      "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (World Bank PPP + BLS + BEA)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "title": "Become an Irish Citizen by Naturalisation",
+      "publisher": "Irish Immigration Service Delivery",
+      "url": "https://www.irishimmigration.ie/how-to-become-a-citizen/become-an-irish-citizen-by-naturalisation/",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "title": "Foreign Births Register (Citizenship by Descent)",
+      "publisher": "Department of Foreign Affairs Ireland",
+      "url": "https://www.ireland.ie/en/dfa/citizenship/born-abroad/registering-a-foreign-birth/",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
+      "authority": "U.S. Department of the Treasury",
+      "title": "Foreign Account Tax Compliance Act (FATCA) Intergovernmental Agreement (IGA) Archive",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://eur-lex.europa.eu/eli/dir/2014/92/oj",
+      "authority": "European Union (EUR-Lex)",
+      "title": "Directive 2014/92/EU on Payment Accounts (Basic Payment Account Right for Legal Residents)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.fincen.gov/report-foreign-bank-and-financial-accounts",
+      "authority": "Financial Crimes Enforcement Network (FinCEN)",
+      "title": "Report of Foreign Bank and Financial Accounts (FBAR, FinCEN Form 114 - $10,000 Aggregate Threshold)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.irs.gov/businesses/corporations/summary-of-fatca-reporting-for-us-taxpayers",
+      "authority": "Internal Revenue Service (IRS)",
+      "title": "Summary of FATCA Reporting for U.S. Taxpayers (Form 8938 Thresholds & Comparison to FBAR)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.centralbank.ie/consumer-hub",
+      "authority": "Central Bank of Ireland",
+      "title": "Consumer Hub & Basic Payment Account Rights",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+      "authority": "HCCH (Hague Conference on Private International Law)",
+      "title": "Status Table: Convention of 5 October 1961 Abolishing the Requirement of Legalisation for Foreign Public Documents (Apostille Convention)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.fbi.gov/services/cjis/identity-history-summary-checks",
+      "authority": "FBI, Criminal Justice Information Services (CJIS)",
+      "title": "Identity History Summary Checks (FBI Background Check)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/office-of-authentications.html",
+      "authority": "U.S. Department of State, Office of Authentications",
+      "title": "Office of Authentications: Federal Apostilles for FBI and Other Federal Documents",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.citizensinformation.ie/en/travel-and-recreation/motoring/driver-licensing/exchanging-foreign-driving-permit/",
+      "authority": "Citizens Information (Ireland)",
+      "title": "Foreign driving licences in Ireland",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.state.gov/wp-content/uploads/2026/08/Dublin-2026-Fact-Sheet-Ireland.pdf",
+      "authority": "U.S. Department of State, Office of Overseas Schools",
+      "title": "St. Andrew's College, Dublin: 2026 Fact Sheet tuition by division",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.numbeo.com/cost-of-living/in/Dublin",
+      "authority": "Numbeo Cost of Living (crowdsourced)",
+      "title": "Dublin: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+      "verified_date": "2026-12-20"
+    }
+  ]
+}

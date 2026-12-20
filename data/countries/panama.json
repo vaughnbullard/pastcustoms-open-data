@@ -1,0 +1,564 @@
+{
+  "slug": "panama",
+  "name": "Panama",
+  "iso2": "PA",
+  "region": "Central America & Caribbean",
+  "hub_url": "https://pastcustoms.com/expat/panama",
+  "last_verified": "2026-12-20",
+  "datasets": {
+    "tax_treaty": {
+      "irs_income_tax_treaty": "No",
+      "treaty_in_force_date": null,
+      "saving_clause_notes": "No US-Panama income tax treaty. Panama's strict territorial tax system (Fiscal Code Art. 694) exempts all foreign-source income from Panamanian income tax.",
+      "ssa_totalization": "No",
+      "totalization_in_force_date": null,
+      "tax_system": "Territorial",
+      "special_expat_regimes": [
+        {
+          "name": "Territorial Taxation (Fiscal Code Art. 694) & Pensionado",
+          "summary": "0% Panamanian income tax on all foreign-source income (US pensions, Social Security, remote work, offshore investments), plus Pensionado lifetime resident discounts.",
+          "duration_years": null,
+          "eligibility": "All individual residents; Pensionado requires USD 1,000/month lifetime pension"
+        }
+      ],
+      "roth_ira_treatment": "Foreign-source Roth IRA distributions are 100% exempt from Panamanian income tax under territorial taxation.",
+      "sources": [
+        {
+          "url": "https://www.irs.gov/businesses/international-businesses/united-states-income-tax-treaties-a-to-z",
+          "authority": "IRS",
+          "title": "United States Income Tax Treaties - A to Z",
+          "verified_date": "2026-12-20",
+          "notes": "Confirmed no US-Panama income tax treaty"
+        },
+        {
+          "url": "https://www.ssa.gov/international/agreements_overview.html",
+          "authority": "SSA",
+          "title": "U.S. International Social Security Agreements",
+          "verified_date": "2026-12-20",
+          "notes": "Confirmed no US-Panama totalization agreement"
+        },
+        {
+          "url": "https://dgi.mef.gob.pa/",
+          "authority": "DGI (Panama)",
+          "title": "Direccion General de Ingresos de Panama",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "visa_thresholds": {
+      "fx_rate_date": "2026-12-20",
+      "has_digital_nomad_visa": true,
+      "has_passive_retirement_visa": true,
+      "has_active_investor_visa": true,
+      "lowest_monthly_income_usd": 1000,
+      "yoy_change_note": "Executive Decree No. 17 of September 8, 2026 (Gaceta Oficial 30613) replaced the 2020 Qualified Investor decree and locked in the $300,000 first-sale real estate threshold.",
+      "pathways": [
+        {
+          "visa_name": "Short-Stay Visa for Remote Workers (Decreto Ejecutivo 198/2021)",
+          "category": "digital_nomad",
+          "status": "Active",
+          "min_monthly_income_local": 3000.0,
+          "min_annual_income_local": 36000,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": "USD",
+          "min_monthly_income_usd": 3000,
+          "min_annual_income_usd": 36000,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": "2026-12-20",
+          "dependent_addon_notes": "Principal applicant only; dependents require separate visas",
+          "max_duration_notes": "9 months, renewable once for 9 months (max 18 months)",
+          "effective_date": null,
+          "yoy_change_pct": null,
+          "notes": "$36,000/yr ($3,000/mo USD) foreign-source remote income."
+        },
+        {
+          "visa_name": "Visa de Turista Pensionado (Ley 9/1987)",
+          "category": "retirement_passive",
+          "status": "Active",
+          "min_monthly_income_local": 1000,
+          "min_annual_income_local": 12000,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": "USD",
+          "min_monthly_income_usd": 1000,
+          "min_annual_income_usd": 12000,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": "2026-12-20",
+          "dependent_addon_notes": "+$250/mo USD per dependent (drops to $750/mo principal with $100,000 Panama real estate)",
+          "max_duration_notes": "Immediate Permanent Residency",
+          "effective_date": null,
+          "yoy_change_pct": null,
+          "notes": "$1,000/mo USD lifetime pension from government or private corporation."
+        },
+        {
+          "visa_name": "Friendly Nations ($200k) & Qualified Investor ($300k, DE 17/2026)",
+          "category": "investor",
+          "status": "Active",
+          "min_monthly_income_local": null,
+          "min_annual_income_local": null,
+          "min_savings_local": null,
+          "min_investment_local": 200000,
+          "local_currency": "USD",
+          "min_monthly_income_usd": null,
+          "min_annual_income_usd": null,
+          "min_savings_usd": null,
+          "min_investment_usd": 200000,
+          "fx_rate_date": "2026-12-20",
+          "dependent_addon_notes": null,
+          "max_duration_notes": "Friendly Nations: 2-yr provisional then PR; Qualified Investor: Immediate PR",
+          "effective_date": "2026-09-08",
+          "yoy_change_pct": null,
+          "notes": "Friendly Nations = $200,000 real estate or 3-yr CD (or local job); Qualified Investor (DE 17 of Sept 8, 2026) = $300,000 first-sale real estate, $500k securities, or $750k fixed deposit."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.migracion.gob.pa/wp-content/uploads/2026/09/Decreto-Ejecutivo-No.-17-de-8-9-2026.pdf",
+          "authority": "Servicio Nacional de Migracion (Panama)",
+          "title": "Decreto Ejecutivo No. 17 of Sept 8, 2026 (Qualified Investor)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://mici.gob.pa/inversionista-calificado/",
+          "authority": "MICI Panama",
+          "title": "Inversionista Calificado Program",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.gacetaoficial.gob.pa/storage/gacetas/2021/05/29290_A/GacetaNo_29290a_20210520.pdf",
+          "authority": "Gaceta Oficial (Panama)",
+          "title": "Decreto Ejecutivo 198/2021 (Short-Stay Remote Worker Visa)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "social_security": {
+      "ssa_year": 2027,
+      "ssa_cola_pct": 3.6,
+      "ssa_single_avg_usd": 2170,
+      "ssa_couple_avg_usd": 3355,
+      "benchmark_cities": "Panama City / Boquete",
+      "solo_monthly_cost_usd": 1119,
+      "couple_monthly_cost_usd": 2019,
+      "single_monthly_surplus_usd": 1051,
+      "single_pct_of_ssa_required": 51.6,
+      "single_ssa_covers_100pct": true,
+      "couple_monthly_surplus_usd": 1336,
+      "couple_pct_of_ssa_required": 60.2,
+      "couple_ssa_covers_100pct": true,
+      "retirement_visa_program": "Visa de Turista Pensionado (Ley 9/1987)",
+      "retirement_visa_floor_usd": 1000,
+      "retirement_visa_gap_usd": 1170,
+      "single_ssa_qualifies_retirement_visa": "Yes",
+      "ssa_payments_abroad_allowed": true,
+      "ssa_idd_available": true,
+      "local_tax_category": "Exempt Locally (Territorial)",
+      "local_tax_exempt": true,
+      "local_tax_notes": "Panama strict territorial tax system (Fiscal Code Art. 694) exempts all foreign-source income including US Social Security.",
+      "sources": [
+        {
+          "url": "https://www.ssa.gov/cola/factsheets/2027.html",
+          "authority": "Social Security Administration (SSA)",
+          "title": "2027 Cost-of-Living Adjustment (COLA) Fact Sheet (3.6% COLA; $2,170 Single / $3,355 Couple)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ssa.gov/international/countrylist6.htm",
+          "authority": "Social Security Administration (SSA)",
+          "title": "Country List 6: International Direct Deposit (IDD) Eligible Countries",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ssa.gov/pubs/EN-05-10137.pdf",
+          "authority": "Social Security Administration (SSA)",
+          "title": "Your Payments While You Are Outside the United States (Pub. EN-05-10137)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "authority": "Past Customs Research",
+          "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (World Bank PPP + BLS + BEA)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "citizenship_clock": {
+      "years_to_permanent_residency": 0,
+      "pr_notes": "Immediate Permanent Residency via Pensionado or Qualified Investor Visa (2 yrs provisional on Friendly Nations Visa).",
+      "years_to_citizenship": 5,
+      "citizenship_clock_notes": "5 consecutive yrs counted strictly from the date Permanent Residency is granted (Constitution Art. 10; 7 yrs total if 2-yr provisional precedes PR).",
+      "physical_presence_days_per_year": 183,
+      "physical_presence_rule": "5 consecutive years after PR grant; must visit at least once every 2 yrs to keep PR, continuous stay for naturalization.",
+      "language_level_required": "Basic Spanish (Tribunal Electoral Exam)",
+      "language_cefr_tier": "Oral / Basic",
+      "dual_citizenship_allowed": "Conditional",
+      "dual_citizenship_notes": "Constitution Art. 10 requires a formal renunciation oath before Panama, though US law does not recognize foreign renunciations so US citizenship is retained in practice.",
+      "citizenship_by_descent": "Parent (Constitution Art. 9; born abroad to Panamanian parent upon establishing domicile).",
+      "citizenship_test_required": "Yes",
+      "recent_law_change_2024_2026": null,
+      "sources": [
+        {
+          "title": "Requisitos de Naturalizacion (Constitucion Art. 10)",
+          "authority": "Servicio Nacional de Migracion Panama",
+          "url": "https://www.migracion.gob.pa/wp-content/uploads/2025/09/REQUISITOS-DE-NATURALIZACION-ACTUALIZADO.pdf",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "title": "Servicio Nacional de Migracion Panama",
+          "authority": "SNM Panama",
+          "url": "https://www.migracion.gob.pa/",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "healthcare": {
+      "public_healthcare_system": "Ministerio de Salud (MINSA) & Caja de Seguro Social (CSS)",
+      "public_access_tier": "Private Required / Limited Public",
+      "public_eligibility_wait_label": "Employment required for CSS",
+      "public_eligibility_wait_months": null,
+      "public_eligibility_notes": "CSS social security covers formal workers; MINSA public hospitals charge nominal fees but have long wait times, so Pensionado and Friendly Nations expats rely on private hospitals (Punta Pacifica, Hospital Nacional).",
+      "statutory_buy_in_type": "Employment / PR Only",
+      "statutory_buy_in_local": "None for Pensionado/Friendly Nations non-working expats",
+      "statutory_buy_in_usd_monthly": null,
+      "private_insurance_monthly_usd_age_40": [
+        110,
+        230
+      ],
+      "private_insurance_monthly_usd_age_60": [
+        270,
+        540
+      ],
+      "private_insurance_notes": "Local Panamanian insurers (ASSA, Mapfre, Pan-American Life) and international IPMI plans offer strong private hospital networks in Panama City.",
+      "visa_private_insurance_mandate": "No",
+      "visa_insurance_notes": "Pensionado and Friendly Nations visas do not mandate private health insurance; Panama's Short-Stay Digital Nomad Visa requires medical insurance.",
+      "medicare_abroad_covered": false,
+      "sources": [
+        {
+          "title": "Ministerio de Salud de Panama (MINSA)",
+          "authority": "Government of Panama",
+          "url": "https://www.minsa.gob.pa/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "title": "Servicio Nacional de Migracion",
+          "authority": "Government of Panama",
+          "url": "https://www.migracion.gob.pa/",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "banking_fatca": {
+      "fatca_iga_model": "Model 1",
+      "fatca_iga_status": "Model 1 - In Force",
+      "fatca_iga_date": "2016-10-25",
+      "fatca_iga_notes": "Model 1 IGA in force Oct 25, 2016 (reported via DGI).",
+      "eu_basic_payment_account_right": false,
+      "local_tax_id_required": "No",
+      "local_tax_id_name": "RUC / Cedula E (not mandatory for personal retail account)",
+      "residency_card_required": "No (Non-Resident Possible)",
+      "non_resident_account_possible": true,
+      "w9_or_fatca_self_cert_required": "Yes",
+      "fatca_friction_tier": "High",
+      "retail_checking_friction": "High",
+      "investment_brokerage_friction": "High",
+      "typical_days_to_open": "14-30 days",
+      "typical_days_to_open_min": 14,
+      "typical_days_to_open_max": 30,
+      "fbar_and_8938_applicable": true,
+      "us_citizen_friction_notes": "USD-based economy with non-resident accounts possible, but Panamanian banks enforce heavy AML/FATCA due diligence: two bank reference letters, US tax returns, proof of income, apostilled IDs, and often $1,000-$5,000 minimum deposits.",
+      "friction_score": 4,
+      "sources": [
+        {
+          "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
+          "authority": "U.S. Department of the Treasury",
+          "title": "Foreign Account Tax Compliance Act (FATCA) Intergovernmental Agreement (IGA) Archive",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.fincen.gov/report-foreign-bank-and-financial-accounts",
+          "authority": "Financial Crimes Enforcement Network (FinCEN)",
+          "title": "Report of Foreign Bank and Financial Accounts (FBAR, FinCEN Form 114 - $10,000 Aggregate Threshold)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.irs.gov/businesses/corporations/summary-of-fatca-reporting-for-us-taxpayers",
+          "authority": "Internal Revenue Service (IRS)",
+          "title": "Summary of FATCA Reporting for U.S. Taxpayers (Form 8938 Thresholds & Comparison to FBAR)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.superbancos.gob.pa/en",
+          "authority": "Superintendencia de Bancos de Panama (SBP)",
+          "title": "SBP Banking & AML/KYC Compliance Rules",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "paperwork_apostille": {
+      "hague_apostille_member": "Yes",
+      "hague_apostille_party": "Yes",
+      "hague_apostille_date": "1991-08-04",
+      "hague_status_note": "Apostille Convention in force; US federal and state apostilles replace consular legalization.",
+      "fbi_background_check_required": "Yes",
+      "fbi_check_validity_days": null,
+      "fbi_background_check_validity_days": null,
+      "fbi_check_validity_note": "Typically 3 to 6 months in practice; no window on the SNM checklist",
+      "fbi_federal_apostille_required": "Yes: FBI Identity History Summary is a federal document and needs a U.S. Department of State apostille (not a state apostille)",
+      "fbi_check_notes": "Pensionado (jubilado) permit requires a criminal record certificate (FBI Identity History Summary for US citizens), apostilled.",
+      "sworn_translation_required": "Yes",
+      "sworn_translator_term": "Traductor público autorizado",
+      "translation_notes": "Foreign-language documents need a Spanish translation by an authorized Panamanian public translator.",
+      "consular_filing_required": "In-Country Allowed",
+      "consular_filing_notes": "Pensionado and other residency permits are filed in Panama through a lawyer.",
+      "post_arrival_registration_days": null,
+      "post_arrival_registration_note": "SNM issues the residency card after approval.",
+      "biometrics_card_wait_weeks": "Varies",
+      "us_license_exchange": "Full Reciprocity",
+      "us_license_exchange_notes": "ATTT/Sertracen homologation of foreign licenses for residents requires certification of the license (apostilled), blood type, and vision and hearing validation; no driving exam listed.",
+      "paperwork_friction_tier": "Moderate",
+      "paperwork_friction_score": 3.0,
+      "friction_score_breakdown": {
+        "fbi_background_check": 1.0,
+        "tight_validity_window": 0.0,
+        "sworn_translation": 1.0,
+        "consular_filing": 0.0,
+        "us_license_exchange": 0.0
+      },
+      "sources": [
+        {
+          "url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+          "authority": "HCCH (Hague Conference on Private International Law)",
+          "title": "Status Table: Convention of 5 October 1961 Abolishing the Requirement of Legalisation for Foreign Public Documents (Apostille Convention)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.fbi.gov/services/cjis/identity-history-summary-checks",
+          "authority": "FBI, Criminal Justice Information Services (CJIS)",
+          "title": "Identity History Summary Checks (FBI Background Check)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/office-of-authentications.html",
+          "authority": "U.S. Department of State, Office of Authentications",
+          "title": "Office of Authentications: Federal Apostilles for FBI and Other Federal Documents",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.migracion.gob.pa/wp-content/uploads/2025/09/02-JUBILADO-PENSIONADO-1.pdf",
+          "authority": "Servicio Nacional de Migración (Panama)",
+          "title": "Requisitos para Jubilado Pensionado (PRP-JP)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.sertracen.com.pa/homologacion-de-licencia/",
+          "authority": "ATTT / Sertracen (Panama)",
+          "title": "Homologación de licencia",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "family_schools": {
+      "school_hub_city": "Panama City / Boquete",
+      "intl_school_tuition_low_usd": 15276,
+      "intl_school_tuition_median_usd": 16756,
+      "intl_school_tuition_high_usd": 18948,
+      "intl_school_tuition_bands": {
+        "band_1": 15276,
+        "band_2": 16756,
+        "band_3": 18948
+      },
+      "benchmark_school_examples": [
+        "International School of Panama"
+      ],
+      "tuition_school_year": "2026 (State Dept fact sheet, data current April 2026)",
+      "tuition_currency_original": "USD",
+      "public_school_access": "Free for Legal Residents",
+      "public_school_language": "Spanish",
+      "public_school_notes": "Public schools are free for children of legal residents and teach in the local language; English-language international schools are the usual choice for newly arrived US families.",
+      "childcare_monthly_usd": 517,
+      "childcare_monthly_usd_range": [
+        500,
+        740
+      ],
+      "childcare_subsidy_notes": "No national fee cap applied to the figure; reported private full-day preschool fees in the hub city.",
+      "family_4_baseline_source_usd": 2975,
+      "family_4_monthly_cost_no_school_usd": 2975,
+      "family_4_monthly_cost_with_2_intl_schools_usd": 5768,
+      "family_cost_formula": "family_comfortable_usd 2,975 (Past Customs 2027 Affordability Index) + 2 x median tuition 16,756 / 12 = 2,975 + 2,793 = 5,768",
+      "dependent_visa_addon_notes": "Pensionado: +$250/mo per dependent. Remote worker visa: principal applicant only; dependents need separate visas.",
+      "family_affordability_tier": "Moderate",
+      "fx_rate_date": "2026-12-20",
+      "verified_date": "2026-12-20",
+      "intl_school_annual_tuition_usd_range": [
+        15276,
+        18948
+      ],
+      "dependent_income_addon_notes": "Pensionado: +$250/mo per dependent. Remote worker visa: principal applicant only; dependents need separate visas.",
+      "sources": [
+        {
+          "url": "https://www.state.gov/wp-content/uploads/2026/08/Panama-City-2026-Fact-Sheet-Panama.pdf",
+          "authority": "U.S. Department of State, Office of Overseas Schools",
+          "title": "International School of Panama: 2026 Fact Sheet tuition by division",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Panama-City",
+          "authority": "Numbeo Cost of Living (crowdsourced)",
+          "title": "Panama City: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "authority": "Past Customs",
+          "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (family_comfortable_usd)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.irs.gov/businesses/international-businesses/united-states-income-tax-treaties-a-to-z",
+      "authority": "IRS",
+      "title": "United States Income Tax Treaties - A to Z",
+      "verified_date": "2026-12-20",
+      "notes": "Confirmed no US-Panama income tax treaty"
+    },
+    {
+      "url": "https://www.ssa.gov/international/agreements_overview.html",
+      "authority": "SSA",
+      "title": "U.S. International Social Security Agreements",
+      "verified_date": "2026-12-20",
+      "notes": "Confirmed no US-Panama totalization agreement"
+    },
+    {
+      "url": "https://dgi.mef.gob.pa/",
+      "authority": "DGI (Panama)",
+      "title": "Direccion General de Ingresos de Panama",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.migracion.gob.pa/wp-content/uploads/2026/09/Decreto-Ejecutivo-No.-17-de-8-9-2026.pdf",
+      "authority": "Servicio Nacional de Migracion (Panama)",
+      "title": "Decreto Ejecutivo No. 17 of Sept 8, 2026 (Qualified Investor)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://mici.gob.pa/inversionista-calificado/",
+      "authority": "MICI Panama",
+      "title": "Inversionista Calificado Program",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.gacetaoficial.gob.pa/storage/gacetas/2021/05/29290_A/GacetaNo_29290a_20210520.pdf",
+      "authority": "Gaceta Oficial (Panama)",
+      "title": "Decreto Ejecutivo 198/2021 (Short-Stay Remote Worker Visa)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/cola/factsheets/2027.html",
+      "authority": "Social Security Administration (SSA)",
+      "title": "2027 Cost-of-Living Adjustment (COLA) Fact Sheet (3.6% COLA; $2,170 Single / $3,355 Couple)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/international/countrylist6.htm",
+      "authority": "Social Security Administration (SSA)",
+      "title": "Country List 6: International Direct Deposit (IDD) Eligible Countries",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/pubs/EN-05-10137.pdf",
+      "authority": "Social Security Administration (SSA)",
+      "title": "Your Payments While You Are Outside the United States (Pub. EN-05-10137)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+      "authority": "Past Customs Research",
+      "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (World Bank PPP + BLS + BEA)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "title": "Requisitos de Naturalizacion (Constitucion Art. 10)",
+      "publisher": "Servicio Nacional de Migracion Panama",
+      "url": "https://www.migracion.gob.pa/wp-content/uploads/2025/09/REQUISITOS-DE-NATURALIZACION-ACTUALIZADO.pdf",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "title": "Servicio Nacional de Migracion Panama",
+      "publisher": "SNM Panama",
+      "url": "https://www.migracion.gob.pa/",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
+      "authority": "U.S. Department of the Treasury",
+      "title": "Foreign Account Tax Compliance Act (FATCA) Intergovernmental Agreement (IGA) Archive",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.fincen.gov/report-foreign-bank-and-financial-accounts",
+      "authority": "Financial Crimes Enforcement Network (FinCEN)",
+      "title": "Report of Foreign Bank and Financial Accounts (FBAR, FinCEN Form 114 - $10,000 Aggregate Threshold)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.irs.gov/businesses/corporations/summary-of-fatca-reporting-for-us-taxpayers",
+      "authority": "Internal Revenue Service (IRS)",
+      "title": "Summary of FATCA Reporting for U.S. Taxpayers (Form 8938 Thresholds & Comparison to FBAR)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.superbancos.gob.pa/en",
+      "authority": "Superintendencia de Bancos de Panama (SBP)",
+      "title": "SBP Banking & AML/KYC Compliance Rules",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+      "authority": "HCCH (Hague Conference on Private International Law)",
+      "title": "Status Table: Convention of 5 October 1961 Abolishing the Requirement of Legalisation for Foreign Public Documents (Apostille Convention)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.fbi.gov/services/cjis/identity-history-summary-checks",
+      "authority": "FBI, Criminal Justice Information Services (CJIS)",
+      "title": "Identity History Summary Checks (FBI Background Check)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/office-of-authentications.html",
+      "authority": "U.S. Department of State, Office of Authentications",
+      "title": "Office of Authentications: Federal Apostilles for FBI and Other Federal Documents",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.migracion.gob.pa/wp-content/uploads/2025/09/02-JUBILADO-PENSIONADO-1.pdf",
+      "authority": "Servicio Nacional de Migración (Panama)",
+      "title": "Requisitos para Jubilado Pensionado (PRP-JP)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.sertracen.com.pa/homologacion-de-licencia/",
+      "authority": "ATTT / Sertracen (Panama)",
+      "title": "Homologación de licencia",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.state.gov/wp-content/uploads/2026/08/Panama-City-2026-Fact-Sheet-Panama.pdf",
+      "authority": "U.S. Department of State, Office of Overseas Schools",
+      "title": "International School of Panama: 2026 Fact Sheet tuition by division",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.numbeo.com/cost-of-living/in/Panama-City",
+      "authority": "Numbeo Cost of Living (crowdsourced)",
+      "title": "Panama City: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+      "verified_date": "2026-12-20"
+    }
+  ]
+}

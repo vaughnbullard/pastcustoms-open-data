@@ -1,0 +1,562 @@
+{
+  "slug": "malta",
+  "name": "Malta",
+  "iso2": "MT",
+  "region": "Europe",
+  "hub_url": "https://pastcustoms.com/expat/malta",
+  "last_verified": "2026-12-20",
+  "datasets": {
+    "tax_treaty": {
+      "irs_income_tax_treaty": "Yes",
+      "treaty_in_force_date": "2008 (in force Nov 23, 2010)",
+      "saving_clause_notes": "Standard US saving clause (Art. 1(4)); exceptions include Art. 17(1)(b) tax-free pension/Roth distributions and Art. 17(2) US Social Security (taxable only in US). No SSA Totalization Agreement.",
+      "ssa_totalization": "No",
+      "totalization_in_force_date": null,
+      "tax_system": "Remittance",
+      "special_expat_regimes": [
+        {
+          "name": "Non-Domiciled Remittance Basis",
+          "summary": "Ordinary residents not domiciled in Malta pay tax only on Maltese-source income and foreign income remitted to Malta; foreign capital gains are exempt even if remitted (EUR 5,000 minimum annual tax if foreign income exceeds EUR 35,000).",
+          "duration_years": null,
+          "eligibility": "Ordinary tax residents not domiciled in Malta"
+        },
+        {
+          "name": "Global Residence Programme (GRP)",
+          "summary": "Flat 15% tax on foreign-source income remitted to Malta with a EUR 15,000 minimum annual tax; foreign capital gains exempt.",
+          "duration_years": null,
+          "eligibility": "Non-EU nationals purchasing or renting qualifying Maltese residential property"
+        }
+      ],
+      "roth_ira_treatment": "Explicitly protected under Article 17(1)(b) of the US-Malta treaty (distributions tax-exempt in the US are exempt in Malta); note IRS rules restrict Malta personal retirement scheme structures.",
+      "sources": [
+        {
+          "url": "https://www.irs.gov/businesses/international-businesses/malta-tax-treaty-documents",
+          "authority": "IRS",
+          "title": "Malta Tax Treaty Documents (2008 Convention)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ssa.gov/international/agreements_overview.html",
+          "authority": "SSA",
+          "title": "U.S. International Social Security Agreements",
+          "verified_date": "2026-12-20",
+          "notes": "Confirmed no US-Malta totalization agreement"
+        },
+        {
+          "url": "https://mtca.gov.mt/personal-tax/individual/special-schemes",
+          "authority": "MTCA (Malta)",
+          "title": "Malta Tax and Customs Administration - Special Tax Schemes",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "visa_thresholds": {
+      "fx_rate_date": "2026-12-20",
+      "has_digital_nomad_visa": true,
+      "has_passive_retirement_visa": true,
+      "has_active_investor_visa": true,
+      "lowest_monthly_income_usd": 3741,
+      "yoy_change_note": "Nomad Residence Permit remains EUR 42,000/yr gross (raised from EUR 32,400 in April 2024); MPRP updated property minimums to EUR 375,000 purchase / EUR 14,000/yr rent under LN 310/2024 and LN 146/2025.",
+      "pathways": [
+        {
+          "visa_name": "Nomad Residence Permit (Residency Malta)",
+          "category": "digital_nomad",
+          "status": "Active",
+          "min_monthly_income_local": 3500.0,
+          "min_annual_income_local": 42000,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": "EUR",
+          "min_monthly_income_usd": 3741,
+          "min_annual_income_usd": 44891,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": "2026-12-20",
+          "dependent_addon_notes": "Spouse and minor/dependent children may be included on application",
+          "max_duration_notes": "1 year, renewable up to 4 years total",
+          "effective_date": "2024-04-01",
+          "yoy_change_pct": null,
+          "notes": "EUR 42,000/yr gross (EUR 3,500/mo) from non-Maltese employer, company, or freelance clients."
+        },
+        {
+          "visa_name": "Global Residence Programme (GRP - Non-EU)",
+          "category": "retirement_passive",
+          "status": "Active",
+          "min_monthly_income_local": null,
+          "min_annual_income_local": null,
+          "min_savings_local": null,
+          "min_investment_local": 275000,
+          "local_currency": "EUR",
+          "min_monthly_income_usd": null,
+          "min_annual_income_usd": null,
+          "min_savings_usd": null,
+          "min_investment_usd": 293927,
+          "fx_rate_date": "2026-12-20",
+          "dependent_addon_notes": "Spouse and dependents covered under primary GRP status",
+          "max_duration_notes": "Renewable special tax/residence status",
+          "effective_date": null,
+          "yoy_change_pct": null,
+          "notes": "No fixed monthly pension floor for US citizens; requires EUR 275,000 property purchase (EUR 220,000 Gozo/South) OR EUR 9,600/yr rent + EUR 15,000/yr minimum tax."
+        },
+        {
+          "visa_name": "Malta Permanent Residence Programme (MPRP)",
+          "category": "investor",
+          "status": "Active",
+          "min_monthly_income_local": null,
+          "min_annual_income_local": null,
+          "min_savings_local": null,
+          "min_investment_local": 375000,
+          "local_currency": "EUR",
+          "min_monthly_income_usd": null,
+          "min_annual_income_usd": null,
+          "min_savings_usd": null,
+          "min_investment_usd": 400810,
+          "fx_rate_date": "2026-12-20",
+          "dependent_addon_notes": null,
+          "max_duration_notes": "Permanent residency certificate (5-year property holding obligation)",
+          "effective_date": "2025-01-01",
+          "yoy_change_pct": null,
+          "notes": "EUR 375,000 property purchase OR EUR 14,000/yr lease (5 yrs) + government contribution, admin fee, EUR 2,000 NGO donation, and EUR 500,000 assets proof (EUR 150,000 liquid)."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://nomad.residencymalta.gov.mt/new-faqs/",
+          "authority": "Residency Malta Agency",
+          "title": "Nomad Residence Permit Official FAQs (Dec 2026)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://residencymalta.gov.mt/legal-framework-mprp-2/",
+          "authority": "Residency Malta Agency",
+          "title": "Malta Permanent Residence Programme (MPRP) Legal Framework",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://mtca.gov.mt/personal-tax/individual/special-schemes",
+          "authority": "Malta Tax and Customs Administration",
+          "title": "Global Residence Programme (GRP)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "social_security": {
+      "ssa_year": 2027,
+      "ssa_cola_pct": 3.6,
+      "ssa_single_avg_usd": 2170,
+      "ssa_couple_avg_usd": 3355,
+      "benchmark_cities": "Valletta / Sliema",
+      "solo_monthly_cost_usd": 1573,
+      "couple_monthly_cost_usd": 2833,
+      "single_monthly_surplus_usd": 597,
+      "single_pct_of_ssa_required": 72.5,
+      "single_ssa_covers_100pct": true,
+      "couple_monthly_surplus_usd": 522,
+      "couple_pct_of_ssa_required": 84.4,
+      "couple_ssa_covers_100pct": true,
+      "retirement_visa_program": "Global Residence Programme (GRP - Non-EU)",
+      "retirement_visa_floor_usd": null,
+      "retirement_visa_gap_usd": null,
+      "single_ssa_qualifies_retirement_visa": "Case-by-Case",
+      "ssa_payments_abroad_allowed": true,
+      "ssa_idd_available": true,
+      "local_tax_category": "Exempt Locally (Treaty - US Only)",
+      "local_tax_exempt": true,
+      "local_tax_notes": "US-Malta Treaty Art. 17(2) allocates taxing rights on US Social Security exclusively to the US.",
+      "sources": [
+        {
+          "url": "https://www.ssa.gov/cola/factsheets/2027.html",
+          "authority": "Social Security Administration (SSA)",
+          "title": "2027 Cost-of-Living Adjustment (COLA) Fact Sheet (3.6% COLA; $2,170 Single / $3,355 Couple)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ssa.gov/international/countrylist6.htm",
+          "authority": "Social Security Administration (SSA)",
+          "title": "Country List 6: International Direct Deposit (IDD) Eligible Countries",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ssa.gov/pubs/EN-05-10137.pdf",
+          "authority": "Social Security Administration (SSA)",
+          "title": "Your Payments While You Are Outside the United States (Pub. EN-05-10137)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "authority": "Past Customs Research",
+          "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (World Bank PPP + BLS + BEA)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "citizenship_clock": {
+      "years_to_permanent_residency": 5,
+      "pr_notes": "5 yrs continuous residence for EU LTR; Malta Permanent Residence Programme (MPRP) offers direct PR by investment.",
+      "years_to_citizenship": 5,
+      "citizenship_clock_notes": "5 yrs residence within a 7-yr window (12 mos continuous immediately prior + 4 of preceding 6 yrs) under Cap. 188 Art. 10 (discretionary grant).",
+      "physical_presence_days_per_year": 183,
+      "physical_presence_rule": "12 months continuous residence immediately prior to filing plus 4 of the preceding 6 years in Malta.",
+      "language_level_required": "None (English is Official Language)",
+      "language_cefr_tier": "None / English",
+      "dual_citizenship_allowed": "Yes",
+      "dual_citizenship_notes": "Malta permits full dual citizenship for US citizens.",
+      "citizenship_by_descent": "Parent, grandparent, or further direct line born in Malta (provided each generation born abroad registers).",
+      "citizenship_test_required": "No",
+      "recent_law_change_2024_2026": "Act XXI of 2025 amended the Maltese Citizenship Act (Cap. 188) following the April 29, 2025 CJEU ruling striking down Malta's investor citizenship scheme.",
+      "sources": [
+        {
+          "title": "Maltese Citizenship Act (Chapter 188, amended by Act XXI of 2025)",
+          "authority": "Legislation Malta",
+          "url": "https://legislation.mt/eli/cap/188/eng/pdf",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "title": "Community Malta Agency (Naturalisation)",
+          "authority": "Agenzija Komunita Malta",
+          "url": "https://komunita.gov.mt/en/services/acquisition-of-citizenship/",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "healthcare": {
+      "public_healthcare_system": "Malta National Health Service",
+      "public_access_tier": "Private Required / Limited Public",
+      "public_eligibility_wait_label": "Maltese employment (NI contributions) or Long-Term Residence",
+      "public_eligibility_wait_months": null,
+      "public_eligibility_notes": "Non-EU residents on the Nomad Residence Permit, Global Residence Programme (GRP), or Malta Permanent Residence Programme (MPRP) are excluded from free public healthcare and must maintain private coverage.",
+      "statutory_buy_in_type": "Employment / PR Only",
+      "statutory_buy_in_local": "None for Nomad / GRP / MPRP non-working residents (private required)",
+      "statutory_buy_in_usd_monthly": null,
+      "private_insurance_monthly_usd_age_40": [
+        130,
+        260
+      ],
+      "private_insurance_monthly_usd_age_60": [
+        320,
+        590
+      ],
+      "private_insurance_notes": "Local Maltese insurers (Bupa Malta, Atlas, GasanMamo) and European IPMI plans are widely accepted for residency renewals.",
+      "visa_private_insurance_mandate": "Yes",
+      "visa_insurance_notes": "Comprehensive private health insurance covering Malta (and Schengen where applicable) is strictly mandatory for Nomad, GRP, and MPRP permits.",
+      "medicare_abroad_covered": false,
+      "sources": [
+        {
+          "title": "Residency Malta Agency (Nomad & MPRP Insurance Rules)",
+          "authority": "Government of Malta",
+          "url": "https://residencymalta.gov.mt/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "title": "Ministry for Health and Active Ageing",
+          "authority": "Government of Malta",
+          "url": "https://health.gov.mt/",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "banking_fatca": {
+      "fatca_iga_model": "Model 1",
+      "fatca_iga_status": "Model 1 - In Force",
+      "fatca_iga_date": "2014-06-26",
+      "fatca_iga_notes": "Model 1 IGA in force June 26, 2014.",
+      "eu_basic_payment_account_right": true,
+      "local_tax_id_required": "Partial",
+      "local_tax_id_name": "Maltese TIN (Tax Identification Number) + eResidence Card",
+      "residency_card_required": "Yes (Resident Only)",
+      "non_resident_account_possible": false,
+      "w9_or_fatca_self_cert_required": "Yes",
+      "fatca_friction_tier": "High",
+      "retail_checking_friction": "High",
+      "investment_brokerage_friction": "High",
+      "typical_days_to_open": "14-30 days",
+      "typical_days_to_open_min": 14,
+      "typical_days_to_open_max": 30,
+      "fbar_and_8938_applicable": true,
+      "us_citizen_friction_notes": "EU Directive 2014/92/EU basic account right applies to legal residents, but Maltese retail banks (BOV, HSBC Malta, APS) conduct intensive AML/KYC onboarding that often takes 2-4 weeks for US citizens, with strict brokerage limits.",
+      "friction_score": 4,
+      "sources": [
+        {
+          "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
+          "authority": "U.S. Department of the Treasury",
+          "title": "Foreign Account Tax Compliance Act (FATCA) Intergovernmental Agreement (IGA) Archive",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://eur-lex.europa.eu/eli/dir/2014/92/oj",
+          "authority": "European Union (EUR-Lex)",
+          "title": "Directive 2014/92/EU on Payment Accounts (Basic Payment Account Right for Legal Residents)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.fincen.gov/report-foreign-bank-and-financial-accounts",
+          "authority": "Financial Crimes Enforcement Network (FinCEN)",
+          "title": "Report of Foreign Bank and Financial Accounts (FBAR, FinCEN Form 114 - $10,000 Aggregate Threshold)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.irs.gov/businesses/corporations/summary-of-fatca-reporting-for-us-taxpayers",
+          "authority": "Internal Revenue Service (IRS)",
+          "title": "Summary of FATCA Reporting for U.S. Taxpayers (Form 8938 Thresholds & Comparison to FBAR)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.mfsa.mt/",
+          "authority": "Malta Financial Services Authority (MFSA)",
+          "title": "MFSA Banking Consumer & Payment Account Guidance",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "paperwork_apostille": {
+      "hague_apostille_member": "Yes",
+      "hague_apostille_party": "Yes",
+      "hague_apostille_date": "1968-03-03",
+      "hague_status_note": "Apostille Convention in force; US federal and state apostilles replace consular legalization.",
+      "fbi_background_check_required": "Conditional",
+      "fbi_check_validity_days": null,
+      "fbi_background_check_validity_days": null,
+      "fbi_check_validity_note": "Depends on residence route",
+      "fbi_federal_apostille_required": "Yes: FBI Identity History Summary is a federal document and needs a U.S. Department of State apostille (not a state apostille)",
+      "fbi_check_notes": "Police conduct certificates may be requested depending on the permit.",
+      "sworn_translation_required": "No",
+      "sworn_translator_term": "English accepted",
+      "translation_notes": "Malta accepts documents in English.",
+      "consular_filing_required": "Both",
+      "consular_filing_notes": "Nomad Residence Permit and other permits are applied for with Identità.",
+      "post_arrival_registration_days": null,
+      "post_arrival_registration_note": "Identità residence card issued after approval and biometrics.",
+      "biometrics_card_wait_weeks": "Varies",
+      "us_license_exchange": "No Exchange",
+      "us_license_exchange_notes": "Transport Malta exchanges EU/EEA, Swiss, UK, and Australian licenses; the United States is not included, so residents take the Maltese theory and practical tests.",
+      "paperwork_friction_tier": "Moderate",
+      "paperwork_friction_score": 2.75,
+      "friction_score_breakdown": {
+        "fbi_background_check": 0.5,
+        "tight_validity_window": 0.0,
+        "sworn_translation": 0.0,
+        "consular_filing": 0.25,
+        "us_license_exchange": 1.0
+      },
+      "sources": [
+        {
+          "url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+          "authority": "HCCH (Hague Conference on Private International Law)",
+          "title": "Status Table: Convention of 5 October 1961 Abolishing the Requirement of Legalisation for Foreign Public Documents (Apostille Convention)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.fbi.gov/services/cjis/identity-history-summary-checks",
+          "authority": "FBI, Criminal Justice Information Services (CJIS)",
+          "title": "Identity History Summary Checks (FBI Background Check)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/office-of-authentications.html",
+          "authority": "U.S. Department of State, Office of Authentications",
+          "title": "Office of Authentications: Federal Apostilles for FBI and Other Federal Documents",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.transport.gov.mt/land/driving/driving-licence/exchange-your-foreign-driving-licence-4541",
+          "authority": "Transport Malta",
+          "title": "Exchange your foreign Driving Licence",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "family_schools": {
+      "school_hub_city": "Valletta / Sliema",
+      "intl_school_tuition_low_usd": 13708,
+      "intl_school_tuition_median_usd": 15817,
+      "intl_school_tuition_high_usd": 18219,
+      "intl_school_tuition_bands": {
+        "band_1": 13708,
+        "band_2": 15817,
+        "band_3": 18219
+      },
+      "benchmark_school_examples": [
+        "Verdala International School, Malta"
+      ],
+      "tuition_school_year": "2026 (State Dept fact sheet, data current April 2026)",
+      "tuition_currency_original": "USD",
+      "public_school_access": "Free for Legal Residents",
+      "public_school_language": "Maltese and English",
+      "public_school_notes": "State schools are free for resident children; Maltese and English are both languages of instruction.",
+      "childcare_monthly_usd": 265,
+      "childcare_monthly_usd_range": [
+        242,
+        289
+      ],
+      "childcare_subsidy_notes": "The free childcare scheme covers children of working or studying parents in registered childcare centers.",
+      "family_4_baseline_source_usd": 4177,
+      "family_4_monthly_cost_no_school_usd": 4177,
+      "family_4_monthly_cost_with_2_intl_schools_usd": 6813,
+      "family_cost_formula": "family_comfortable_usd 4,177 (Past Customs 2027 Affordability Index) + 2 x median tuition 15,817 / 12 = 4,177 + 2,636 = 6,813",
+      "dependent_visa_addon_notes": "Nomad Residence Permit and Global Residence Programme: spouse and dependent children may be included.",
+      "family_affordability_tier": "Premium",
+      "fx_rate_date": "2026-12-20",
+      "verified_date": "2026-12-20",
+      "intl_school_annual_tuition_usd_range": [
+        13708,
+        18219
+      ],
+      "dependent_income_addon_notes": "Nomad Residence Permit and Global Residence Programme: spouse and dependent children may be included.",
+      "sources": [
+        {
+          "url": "https://www.state.gov/wp-content/uploads/2026/08/Valletta-2026-Fact-Sheet-Malta.pdf",
+          "authority": "U.S. Department of State, Office of Overseas Schools",
+          "title": "Verdala International School, Malta: 2026 Fact Sheet tuition by division",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Valletta",
+          "authority": "Numbeo Cost of Living (crowdsourced)",
+          "title": "Valletta: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "authority": "Past Customs",
+          "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (family_comfortable_usd)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.irs.gov/businesses/international-businesses/malta-tax-treaty-documents",
+      "authority": "IRS",
+      "title": "Malta Tax Treaty Documents (2008 Convention)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/international/agreements_overview.html",
+      "authority": "SSA",
+      "title": "U.S. International Social Security Agreements",
+      "verified_date": "2026-12-20",
+      "notes": "Confirmed no US-Malta totalization agreement"
+    },
+    {
+      "url": "https://mtca.gov.mt/personal-tax/individual/special-schemes",
+      "authority": "MTCA (Malta)",
+      "title": "Malta Tax and Customs Administration - Special Tax Schemes",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://nomad.residencymalta.gov.mt/new-faqs/",
+      "authority": "Residency Malta Agency",
+      "title": "Nomad Residence Permit Official FAQs (Dec 2026)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://residencymalta.gov.mt/legal-framework-mprp-2/",
+      "authority": "Residency Malta Agency",
+      "title": "Malta Permanent Residence Programme (MPRP) Legal Framework",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/cola/factsheets/2027.html",
+      "authority": "Social Security Administration (SSA)",
+      "title": "2027 Cost-of-Living Adjustment (COLA) Fact Sheet (3.6% COLA; $2,170 Single / $3,355 Couple)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/international/countrylist6.htm",
+      "authority": "Social Security Administration (SSA)",
+      "title": "Country List 6: International Direct Deposit (IDD) Eligible Countries",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/pubs/EN-05-10137.pdf",
+      "authority": "Social Security Administration (SSA)",
+      "title": "Your Payments While You Are Outside the United States (Pub. EN-05-10137)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+      "authority": "Past Customs Research",
+      "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (World Bank PPP + BLS + BEA)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "title": "Maltese Citizenship Act (Chapter 188, amended by Act XXI of 2025)",
+      "publisher": "Legislation Malta",
+      "url": "https://legislation.mt/eli/cap/188/eng/pdf",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "title": "Community Malta Agency (Naturalisation)",
+      "publisher": "Agenzija Komunita Malta",
+      "url": "https://komunita.gov.mt/en/services/acquisition-of-citizenship/",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
+      "authority": "U.S. Department of the Treasury",
+      "title": "Foreign Account Tax Compliance Act (FATCA) Intergovernmental Agreement (IGA) Archive",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://eur-lex.europa.eu/eli/dir/2014/92/oj",
+      "authority": "European Union (EUR-Lex)",
+      "title": "Directive 2014/92/EU on Payment Accounts (Basic Payment Account Right for Legal Residents)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.fincen.gov/report-foreign-bank-and-financial-accounts",
+      "authority": "Financial Crimes Enforcement Network (FinCEN)",
+      "title": "Report of Foreign Bank and Financial Accounts (FBAR, FinCEN Form 114 - $10,000 Aggregate Threshold)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.irs.gov/businesses/corporations/summary-of-fatca-reporting-for-us-taxpayers",
+      "authority": "Internal Revenue Service (IRS)",
+      "title": "Summary of FATCA Reporting for U.S. Taxpayers (Form 8938 Thresholds & Comparison to FBAR)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.mfsa.mt/",
+      "authority": "Malta Financial Services Authority (MFSA)",
+      "title": "MFSA Banking Consumer & Payment Account Guidance",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+      "authority": "HCCH (Hague Conference on Private International Law)",
+      "title": "Status Table: Convention of 5 October 1961 Abolishing the Requirement of Legalisation for Foreign Public Documents (Apostille Convention)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.fbi.gov/services/cjis/identity-history-summary-checks",
+      "authority": "FBI, Criminal Justice Information Services (CJIS)",
+      "title": "Identity History Summary Checks (FBI Background Check)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/office-of-authentications.html",
+      "authority": "U.S. Department of State, Office of Authentications",
+      "title": "Office of Authentications: Federal Apostilles for FBI and Other Federal Documents",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.transport.gov.mt/land/driving/driving-licence/exchange-your-foreign-driving-licence-4541",
+      "authority": "Transport Malta",
+      "title": "Exchange your foreign Driving Licence",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.state.gov/wp-content/uploads/2026/08/Valletta-2026-Fact-Sheet-Malta.pdf",
+      "authority": "U.S. Department of State, Office of Overseas Schools",
+      "title": "Verdala International School, Malta: 2026 Fact Sheet tuition by division",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.numbeo.com/cost-of-living/in/Valletta",
+      "authority": "Numbeo Cost of Living (crowdsourced)",
+      "title": "Valletta: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+      "verified_date": "2026-12-20"
+    }
+  ]
+}

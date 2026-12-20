@@ -1,0 +1,586 @@
+{
+  "slug": "italy",
+  "name": "Italy",
+  "iso2": "IT",
+  "region": "Europe",
+  "hub_url": "https://pastcustoms.com/expat/italy",
+  "last_verified": "2026-12-20",
+  "datasets": {
+    "tax_treaty": {
+      "irs_income_tax_treaty": "Yes",
+      "treaty_in_force_date": "1999 (in force Dec 23, 2009)",
+      "saving_clause_notes": "Standard US saving clause (Art. 1(2)); under Art. 18(2) US Social Security is taxable only in the residence state (Italy for Italian residents, though US citizens still file US returns and coordinate via Art. 23 FTC).",
+      "ssa_totalization": "Yes",
+      "totalization_in_force_date": "1978-11-01",
+      "tax_system": "Worldwide",
+      "special_expat_regimes": [
+        {
+          "name": "7% Foreign Pensioner Flat Tax (Art. 24-ter TUIR)",
+          "summary": "7% flat substitute tax on all foreign-source income (pensions, dividends, capital gains) plus exemption from IVIE/IVAFE foreign asset taxes for 10 tax years.",
+          "duration_years": 10,
+          "eligibility": "Foreign pension recipients non-resident in Italy for 5 prior years moving to Southern Italy municipalities under 20,000 inhabitants"
+        },
+        {
+          "name": "Impatriati Regime (2024 Reform)",
+          "summary": "50% income tax exemption (60% with a minor child) on Italian-source employment or self-employment income up to EUR 600,000/year for 5 years.",
+          "duration_years": 5,
+          "eligibility": "Highly qualified workers non-resident in Italy for at least 3 prior tax years (6-7 years if same employer group)"
+        },
+        {
+          "name": "HNWI Lump-Sum Regime (Art. 24-bis TUIR)",
+          "summary": "Flat EUR 200,000/year substitute tax covering all foreign-source income for up to 15 years.",
+          "duration_years": 15,
+          "eligibility": "New Italian tax residents non-resident in Italy for 9 of the previous 10 tax years"
+        }
+      ],
+      "roth_ira_treatment": "No explicit Roth IRA exemption in treaty; taxable under Italian domestic rules unless covered by the 7% pensioner flat tax or EUR 200,000 lump-sum regime.",
+      "sources": [
+        {
+          "url": "https://www.irs.gov/businesses/international-businesses/italy-tax-treaty-documents",
+          "authority": "IRS",
+          "title": "Italy Tax Treaty Documents (1999 Convention)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ssa.gov/international/agreements_overview.html",
+          "authority": "SSA",
+          "title": "U.S. International Social Security Agreements",
+          "verified_date": "2026-12-20",
+          "notes": "Italy entry into force: November 1, 1978"
+        },
+        {
+          "url": "https://www.agenziaentrate.gov.it/portale/schede/agevolazioni/regime-opzionale-per-i-pensionati-esteri-che-cose-cittadini",
+          "authority": "Agenzia delle Entrate (Italy)",
+          "title": "Regime opzionale per i pensionati esteri (7% flat tax)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "visa_thresholds": {
+      "fx_rate_date": "2026-12-20",
+      "has_digital_nomad_visa": true,
+      "has_passive_retirement_visa": true,
+      "has_active_investor_visa": true,
+      "lowest_monthly_income_usd": 2494,
+      "yoy_change_note": "Italy's Digital Nomad Visa (launched April 2024) is active across US consulates in 2026 at ~EUR 28,000/yr; Elective Residence holds its EUR 31,000/yr statutory floor.",
+      "pathways": [
+        {
+          "visa_name": "Digital Nomad / Remote Worker Visa (Art. 27(1-sexies) TUI)",
+          "category": "digital_nomad",
+          "status": "Active",
+          "min_monthly_income_local": 2333.33,
+          "min_annual_income_local": 28000,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": "EUR",
+          "min_monthly_income_usd": 2494,
+          "min_annual_income_usd": 29927,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": "2026-12-20",
+          "dependent_addon_notes": "Family reunification permitted subject to higher income and housing minimums",
+          "max_duration_notes": "1 year, renewable",
+          "effective_date": "2024-04-04",
+          "yoy_change_pct": null,
+          "notes": "3x Italian healthcare exemption threshold (~EUR 28,000/yr); requires highly skilled worker qualifications and 6 months remote experience."
+        },
+        {
+          "visa_name": "Elective Residence Visa (Residenza Elettiva)",
+          "category": "retirement_passive",
+          "status": "Active",
+          "min_monthly_income_local": 2583.33,
+          "min_annual_income_local": 31000,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": "EUR",
+          "min_monthly_income_usd": 2761,
+          "min_annual_income_usd": 33134,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": "2026-12-20",
+          "dependent_addon_notes": "+20% for spouse, +5% per child (US consulates frequently require higher documented passive income)",
+          "max_duration_notes": "1 year, renewable; no employment or remote work allowed",
+          "effective_date": null,
+          "yoy_change_pct": null,
+          "notes": "Statutory floor EUR 31,000/yr from non-work passive sources (pensions, annuities, investments, rentals)."
+        },
+        {
+          "visa_name": "Investor Visa for Italy (Art. 26-bis TUI)",
+          "category": "investor",
+          "status": "Active",
+          "min_monthly_income_local": null,
+          "min_annual_income_local": null,
+          "min_savings_local": null,
+          "min_investment_local": 250000,
+          "local_currency": "EUR",
+          "min_monthly_income_usd": null,
+          "min_annual_income_usd": null,
+          "min_savings_usd": null,
+          "min_investment_usd": 267207,
+          "fx_rate_date": "2026-12-20",
+          "dependent_addon_notes": null,
+          "max_duration_notes": "2 years, renewable for 3-year periods",
+          "effective_date": null,
+          "yoy_change_pct": null,
+          "notes": "EUR 250,000 innovative startup, EUR 500,000 Italian company shares, EUR 1M philanthropic donation, or EUR 2M Italian government bonds."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://consnewyork.esteri.it/en/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/visti/visas-to-enter-italy/digital-nomad-remote-worker-visa/",
+          "authority": "Consulate General of Italy in New York",
+          "title": "Digital Nomad / Remote Worker Visa",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://consnewyork.esteri.it/en/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/visti/visas-to-enter-italy/elective-residency/",
+          "authority": "Consulate General of Italy in New York",
+          "title": "Elective Residency Visa",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://investorvisa.mise.gov.it/index.php/en/",
+          "authority": "Ministry of Enterprises and Made in Italy",
+          "title": "Investor Visa for Italy",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "social_security": {
+      "ssa_year": 2027,
+      "ssa_cola_pct": 3.6,
+      "ssa_single_avg_usd": 2170,
+      "ssa_couple_avg_usd": 3355,
+      "benchmark_cities": "Milan / Rome",
+      "solo_monthly_cost_usd": 1655,
+      "couple_monthly_cost_usd": 2984,
+      "single_monthly_surplus_usd": 515,
+      "single_pct_of_ssa_required": 76.3,
+      "single_ssa_covers_100pct": true,
+      "couple_monthly_surplus_usd": 371,
+      "couple_pct_of_ssa_required": 88.9,
+      "couple_ssa_covers_100pct": true,
+      "retirement_visa_program": "Elective Residence Visa (Residenza Elettiva)",
+      "retirement_visa_floor_usd": 2761,
+      "retirement_visa_gap_usd": -591,
+      "single_ssa_qualifies_retirement_visa": "No",
+      "ssa_payments_abroad_allowed": true,
+      "ssa_idd_available": true,
+      "local_tax_category": "Taxable Locally (Treaty / FTC)",
+      "local_tax_exempt": false,
+      "local_tax_notes": "US-Italy Treaty Art. 18(2) assigns Social Security to the residence state (Italy), with Art. 23 FTC. Qualifying Southern Italy municipalities offer a 7% flat tax for 10 years.",
+      "sources": [
+        {
+          "url": "https://www.ssa.gov/cola/factsheets/2027.html",
+          "authority": "Social Security Administration (SSA)",
+          "title": "2027 Cost-of-Living Adjustment (COLA) Fact Sheet (3.6% COLA; $2,170 Single / $3,355 Couple)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ssa.gov/international/countrylist6.htm",
+          "authority": "Social Security Administration (SSA)",
+          "title": "Country List 6: International Direct Deposit (IDD) Eligible Countries",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ssa.gov/pubs/EN-05-10137.pdf",
+          "authority": "Social Security Administration (SSA)",
+          "title": "Your Payments While You Are Outside the United States (Pub. EN-05-10137)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "authority": "Past Customs Research",
+          "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (World Bank PPP + BLS + BEA)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "citizenship_clock": {
+      "years_to_permanent_residency": 5,
+      "pr_notes": "5 yrs legal residence + A2 Italian for Permesso di Soggiorno UE per Soggiornanti di Lungo Periodo.",
+      "years_to_citizenship": 10,
+      "citizenship_clock_notes": "10 yrs continuous legal anagrafe residence for non-EU citizens including US citizens (Law 91/1992 Art. 9); June 2025 referendum to cut to 5 yrs failed quorum.",
+      "physical_presence_days_per_year": 183,
+      "physical_presence_rule": "Continuous registered anagrafe residence; EU LTR allows max 6 consecutive or 10 total mos abroad in 5 yrs.",
+      "language_level_required": "B1 (CILS / CELI / PLIDA / Cert.IT)",
+      "language_cefr_tier": "B1+",
+      "dual_citizenship_allowed": "Yes",
+      "dual_citizenship_notes": "Italy permits full dual citizenship for US citizens.",
+      "citizenship_by_descent": "Parent or grandparent born in Italy (capped at 2 generations by Law 74/2025, effective May 2025).",
+      "citizenship_test_required": "No",
+      "recent_law_change_2024_2026": "Law 74/2025 (May 2025, converting Decree-Law 36/2025) capped jus sanguinis at 2 generations; June 8-9, 2025 referendum to cut naturalization to 5 yrs failed quorum.",
+      "sources": [
+        {
+          "title": "Legge 23 maggio 2025, n. 74 (Conversione DL 36/2025)",
+          "authority": "Normattiva Italy",
+          "url": "https://www.normattiva.it/eli/id/2025/05/23/25G00082/ORIGINAL",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "title": "Cittadinanza per Residenza",
+          "authority": "Ministero dell'Interno Italy",
+          "url": "https://www.interno.gov.it/it/temi/cittadinanza-e-altri-diritti-civili/cittadinanza",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "healthcare": {
+      "public_healthcare_system": "Servizio Sanitario Nazionale (SSN)",
+      "public_access_tier": "Contributory / Buy-In",
+      "public_eligibility_wait_label": "Immediate on Permesso di Soggiorno",
+      "public_eligibility_wait_months": 0,
+      "public_eligibility_notes": "Non-EU legal residents (including Elective Residency holders) can enroll voluntarily in Italy's public SSN via their local ASL; Italy's 2024 Budget Law raised the annual floor to EUR 2,000/yr.",
+      "statutory_buy_in_type": "Voluntary Buy-In",
+      "statutory_buy_in_local": "EUR 2,000/yr min (7.5% to EUR 20,658 + 4% to EUR 51,646; 2024 Budget Law)",
+      "statutory_buy_in_usd_monthly": 178,
+      "private_insurance_monthly_usd_age_40": [
+        140,
+        275
+      ],
+      "private_insurance_monthly_usd_age_60": [
+        340,
+        620
+      ],
+      "private_insurance_notes": "Consulates require private health insurance for initial visa issuance; many residents transition to voluntary SSN after receiving their Permesso di Soggiorno.",
+      "visa_private_insurance_mandate": "Yes",
+      "visa_insurance_notes": "Elective Residency Visa and Digital Nomad Visa applications require private health insurance (min EUR 30,000) valid in Italy.",
+      "medicare_abroad_covered": false,
+      "sources": [
+        {
+          "title": "Assistenza Sanitaria ai Cittadini Stranieri (SSN)",
+          "authority": "Ministero della Salute Italy",
+          "url": "https://www.salute.gov.it/portale/assistenzaSanitaria/dettaglioContenutiAssistenzaSanitaria.jsp?id=1764",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "title": "Iscrizione Volontaria al SSN (EUR 2,000 Minimum)",
+          "authority": "Azienda USL Toscana Centro",
+          "url": "https://www.uslcentro.toscana.it/italiani-all-estero-e-stranieri/iscrizione-volontaria-al-s-s-r-assistenza-sanitaria-ai-cittadini-non-appartenenti-all-u-e",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "banking_fatca": {
+      "fatca_iga_model": "Model 1",
+      "fatca_iga_status": "Model 1 - In Force",
+      "fatca_iga_date": "2015-08-17",
+      "fatca_iga_notes": "Model 1 IGA in force Aug 17, 2015 (reported via Agenzia delle Entrate).",
+      "eu_basic_payment_account_right": true,
+      "local_tax_id_required": "Yes",
+      "local_tax_id_name": "Codice Fiscale",
+      "residency_card_required": "No (Non-Resident Possible)",
+      "non_resident_account_possible": true,
+      "w9_or_fatca_self_cert_required": "Yes",
+      "fatca_friction_tier": "Moderate",
+      "retail_checking_friction": "Moderate",
+      "investment_brokerage_friction": "High",
+      "typical_days_to_open": "5-14 days",
+      "typical_days_to_open_min": 5,
+      "typical_days_to_open_max": 14,
+      "fbar_and_8938_applicable": true,
+      "us_citizen_friction_notes": "Codice Fiscale is mandatory for every Italian bank account. EU Directive 2014/92/EU guarantees legal residents a Conto di Base; non-resident accounts (Conto Estero) exist at select banks with higher fees. Local brokerage accounts generally exclude US citizens.",
+      "friction_score": 3,
+      "sources": [
+        {
+          "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
+          "authority": "U.S. Department of the Treasury",
+          "title": "Foreign Account Tax Compliance Act (FATCA) Intergovernmental Agreement (IGA) Archive",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://eur-lex.europa.eu/eli/dir/2014/92/oj",
+          "authority": "European Union (EUR-Lex)",
+          "title": "Directive 2014/92/EU on Payment Accounts (Basic Payment Account Right for Legal Residents)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.fincen.gov/report-foreign-bank-and-financial-accounts",
+          "authority": "Financial Crimes Enforcement Network (FinCEN)",
+          "title": "Report of Foreign Bank and Financial Accounts (FBAR, FinCEN Form 114 - $10,000 Aggregate Threshold)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.irs.gov/businesses/corporations/summary-of-fatca-reporting-for-us-taxpayers",
+          "authority": "Internal Revenue Service (IRS)",
+          "title": "Summary of FATCA Reporting for U.S. Taxpayers (Form 8938 Thresholds & Comparison to FBAR)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.bancaditalia.it/servizi-cittadino/cultura-finanziaria/informazioni-base/conto-corrente/index.html",
+          "authority": "Banca d'Italia",
+          "title": "Conto di Base & Italian Current Account Rules",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "paperwork_apostille": {
+      "hague_apostille_member": "Yes",
+      "hague_apostille_party": "Yes",
+      "hague_apostille_date": "1978-02-11",
+      "hague_status_note": "Apostille Convention in force; US federal and state apostilles replace consular legalization.",
+      "fbi_background_check_required": "No",
+      "fbi_check_validity_days": null,
+      "fbi_background_check_validity_days": null,
+      "fbi_check_validity_note": "Not required",
+      "fbi_federal_apostille_required": "Not applicable: no FBI certificate required for the standard long-stay route",
+      "fbi_check_notes": "Elective residence visa checklist does not require a criminal record certificate.",
+      "sworn_translation_required": "Yes",
+      "sworn_translator_term": "Traduzione giurata (asseverata)",
+      "translation_notes": "Foreign civil documents need a sworn translation legalized by the competent authority.",
+      "consular_filing_required": "Consular Required",
+      "consular_filing_notes": "National visas are applied for at the Italian consulate.",
+      "post_arrival_registration_days": 8,
+      "post_arrival_registration_note": "Apply for the permesso di soggiorno within 8 working days of arrival.",
+      "biometrics_card_wait_weeks": "Varies by Questura",
+      "us_license_exchange": "No Exchange",
+      "us_license_exchange_notes": "MIT: US licenses are convertible only for US diplomatic personnel and families; other US license holders must pass Italian theory and practical tests.",
+      "paperwork_friction_tier": "High",
+      "paperwork_friction_score": 3.5,
+      "friction_score_breakdown": {
+        "fbi_background_check": 0.0,
+        "tight_validity_window": 0.0,
+        "sworn_translation": 1.0,
+        "consular_filing": 0.5,
+        "us_license_exchange": 1.0
+      },
+      "sources": [
+        {
+          "url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+          "authority": "HCCH (Hague Conference on Private International Law)",
+          "title": "Status Table: Convention of 5 October 1961 Abolishing the Requirement of Legalisation for Foreign Public Documents (Apostille Convention)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.fbi.gov/services/cjis/identity-history-summary-checks",
+          "authority": "FBI, Criminal Justice Information Services (CJIS)",
+          "title": "Identity History Summary Checks (FBI Background Check)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/office-of-authentications.html",
+          "authority": "U.S. Department of State, Office of Authentications",
+          "title": "Office of Authentications: Federal Apostilles for FBI and Other Federal Documents",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://conslondra.esteri.it/en/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/visti/elective-residence/",
+          "authority": "Ministero degli Affari Esteri (Italy)",
+          "title": "Elective residence visa",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.mit.gov.it/conversione-patente-estera",
+          "authority": "Ministero delle Infrastrutture e dei Trasporti (Italy)",
+          "title": "Conversione patente estera",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "family_schools": {
+      "school_hub_city": "Milan / Rome",
+      "intl_school_tuition_low_usd": 23394,
+      "intl_school_tuition_median_usd": 27697,
+      "intl_school_tuition_high_usd": 31805,
+      "intl_school_tuition_bands": {
+        "band_1": 23394,
+        "band_2": 27697,
+        "band_3": 31805
+      },
+      "benchmark_school_examples": [
+        "American Overseas School of Rome"
+      ],
+      "tuition_school_year": "2026 (State Dept fact sheet, data current April 2026)",
+      "tuition_currency_original": "USD",
+      "public_school_access": "Free for Legal Residents",
+      "public_school_language": "Italian",
+      "public_school_notes": "Public schools are free for children of legal residents and teach in the local language; English-language international schools are the usual choice for newly arrived US families.",
+      "childcare_monthly_usd": 872,
+      "childcare_monthly_usd_range": [
+        534,
+        1247
+      ],
+      "childcare_subsidy_notes": "No national fee cap applied to the figure; reported private full-day preschool fees in the hub city.",
+      "family_4_baseline_source_usd": 4401,
+      "family_4_monthly_cost_no_school_usd": 4401,
+      "family_4_monthly_cost_with_2_intl_schools_usd": 9017,
+      "family_cost_formula": "family_comfortable_usd 4,401 (Past Customs 2027 Affordability Index) + 2 x median tuition 27,697 / 12 = 4,401 + 4,616 = 9,017",
+      "dependent_visa_addon_notes": "Elective Residence Visa: +20% for spouse, +5% per child (US consulates often require higher documented income).",
+      "family_affordability_tier": "Ultra-Premium",
+      "fx_rate_date": "2026-12-20",
+      "verified_date": "2026-12-20",
+      "intl_school_annual_tuition_usd_range": [
+        23394,
+        31805
+      ],
+      "dependent_income_addon_notes": "Elective Residence Visa: +20% for spouse, +5% per child (US consulates often require higher documented income).",
+      "sources": [
+        {
+          "url": "https://www.state.gov/wp-content/uploads/2026/07/Rome-AOSR-2026-Fact-Sheet-Italy.pdf",
+          "authority": "U.S. Department of State, Office of Overseas Schools",
+          "title": "American Overseas School of Rome: 2026 Fact Sheet tuition by division",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Milan",
+          "authority": "Numbeo Cost of Living (crowdsourced)",
+          "title": "Milan: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "authority": "Past Customs",
+          "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (family_comfortable_usd)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.irs.gov/businesses/international-businesses/italy-tax-treaty-documents",
+      "authority": "IRS",
+      "title": "Italy Tax Treaty Documents (1999 Convention)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/international/agreements_overview.html",
+      "authority": "SSA",
+      "title": "U.S. International Social Security Agreements",
+      "verified_date": "2026-12-20",
+      "notes": "Italy entry into force: November 1, 1978"
+    },
+    {
+      "url": "https://www.agenziaentrate.gov.it/portale/schede/agevolazioni/regime-opzionale-per-i-pensionati-esteri-che-cose-cittadini",
+      "authority": "Agenzia delle Entrate (Italy)",
+      "title": "Regime opzionale per i pensionati esteri (7% flat tax)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://consnewyork.esteri.it/en/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/visti/visas-to-enter-italy/digital-nomad-remote-worker-visa/",
+      "authority": "Consulate General of Italy in New York",
+      "title": "Digital Nomad / Remote Worker Visa",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://consnewyork.esteri.it/en/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/visti/visas-to-enter-italy/elective-residency/",
+      "authority": "Consulate General of Italy in New York",
+      "title": "Elective Residency Visa",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://investorvisa.mise.gov.it/index.php/en/",
+      "authority": "Ministry of Enterprises and Made in Italy",
+      "title": "Investor Visa for Italy",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/cola/factsheets/2027.html",
+      "authority": "Social Security Administration (SSA)",
+      "title": "2027 Cost-of-Living Adjustment (COLA) Fact Sheet (3.6% COLA; $2,170 Single / $3,355 Couple)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/international/countrylist6.htm",
+      "authority": "Social Security Administration (SSA)",
+      "title": "Country List 6: International Direct Deposit (IDD) Eligible Countries",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/pubs/EN-05-10137.pdf",
+      "authority": "Social Security Administration (SSA)",
+      "title": "Your Payments While You Are Outside the United States (Pub. EN-05-10137)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+      "authority": "Past Customs Research",
+      "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (World Bank PPP + BLS + BEA)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "title": "Legge 23 maggio 2025, n. 74 (Conversione DL 36/2025)",
+      "publisher": "Normattiva Italy",
+      "url": "https://www.normattiva.it/eli/id/2025/05/23/25G00082/ORIGINAL",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "title": "Cittadinanza per Residenza",
+      "publisher": "Ministero dell'Interno Italy",
+      "url": "https://www.interno.gov.it/it/temi/cittadinanza-e-altri-diritti-civili/cittadinanza",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
+      "authority": "U.S. Department of the Treasury",
+      "title": "Foreign Account Tax Compliance Act (FATCA) Intergovernmental Agreement (IGA) Archive",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://eur-lex.europa.eu/eli/dir/2014/92/oj",
+      "authority": "European Union (EUR-Lex)",
+      "title": "Directive 2014/92/EU on Payment Accounts (Basic Payment Account Right for Legal Residents)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.fincen.gov/report-foreign-bank-and-financial-accounts",
+      "authority": "Financial Crimes Enforcement Network (FinCEN)",
+      "title": "Report of Foreign Bank and Financial Accounts (FBAR, FinCEN Form 114 - $10,000 Aggregate Threshold)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.irs.gov/businesses/corporations/summary-of-fatca-reporting-for-us-taxpayers",
+      "authority": "Internal Revenue Service (IRS)",
+      "title": "Summary of FATCA Reporting for U.S. Taxpayers (Form 8938 Thresholds & Comparison to FBAR)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.bancaditalia.it/servizi-cittadino/cultura-finanziaria/informazioni-base/conto-corrente/index.html",
+      "authority": "Banca d'Italia",
+      "title": "Conto di Base & Italian Current Account Rules",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+      "authority": "HCCH (Hague Conference on Private International Law)",
+      "title": "Status Table: Convention of 5 October 1961 Abolishing the Requirement of Legalisation for Foreign Public Documents (Apostille Convention)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.fbi.gov/services/cjis/identity-history-summary-checks",
+      "authority": "FBI, Criminal Justice Information Services (CJIS)",
+      "title": "Identity History Summary Checks (FBI Background Check)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/office-of-authentications.html",
+      "authority": "U.S. Department of State, Office of Authentications",
+      "title": "Office of Authentications: Federal Apostilles for FBI and Other Federal Documents",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://conslondra.esteri.it/en/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/visti/elective-residence/",
+      "authority": "Ministero degli Affari Esteri (Italy)",
+      "title": "Elective residence visa",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.mit.gov.it/conversione-patente-estera",
+      "authority": "Ministero delle Infrastrutture e dei Trasporti (Italy)",
+      "title": "Conversione patente estera",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.state.gov/wp-content/uploads/2026/07/Rome-AOSR-2026-Fact-Sheet-Italy.pdf",
+      "authority": "U.S. Department of State, Office of Overseas Schools",
+      "title": "American Overseas School of Rome: 2026 Fact Sheet tuition by division",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.numbeo.com/cost-of-living/in/Milan",
+      "authority": "Numbeo Cost of Living (crowdsourced)",
+      "title": "Milan: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+      "verified_date": "2026-12-20"
+    }
+  ]
+}

@@ -1,0 +1,558 @@
+{
+  "slug": "uruguay",
+  "name": "Uruguay",
+  "iso2": "UY",
+  "region": "South America",
+  "hub_url": "https://pastcustoms.com/expat/uruguay",
+  "last_verified": "2026-12-20",
+  "datasets": {
+    "tax_treaty": {
+      "irs_income_tax_treaty": "No",
+      "treaty_in_force_date": null,
+      "saving_clause_notes": "No US-Uruguay income tax treaty. Uruguay operates a modified territorial system with an optional 11-year holiday on foreign passive investment income, and the 2018 SSA Totalization Agreement eliminates dual social security taxes.",
+      "ssa_totalization": "Yes",
+      "totalization_in_force_date": "2018-11-01",
+      "tax_system": "Mixed",
+      "special_expat_regimes": [
+        {
+          "name": "11-Year Foreign Passive Income Tax Holiday (Ley 20.446)",
+          "summary": "New tax residents (from Jan 1, 2026) may elect a 10+1 year IRNR exemption on foreign-source movable capital income (dividends, interest) or a permanent flat 7% rate; foreign pensions and active foreign-source income remain outside Uruguayan tax scope.",
+          "duration_years": 11,
+          "eligibility": "New Uruguayan tax residents opting for the impatriate holiday"
+        }
+      ],
+      "roth_ira_treatment": "Foreign-source retirement distributions fall outside Uruguay's territorial tax net.",
+      "sources": [
+        {
+          "url": "https://www.irs.gov/businesses/international-businesses/united-states-income-tax-treaties-a-to-z",
+          "authority": "IRS",
+          "title": "United States Income Tax Treaties - A to Z",
+          "verified_date": "2026-12-20",
+          "notes": "Confirmed no US-Uruguay income tax treaty"
+        },
+        {
+          "url": "https://www.ssa.gov/international/agreements_overview.html",
+          "authority": "SSA",
+          "title": "U.S. International Social Security Agreements",
+          "verified_date": "2026-12-20",
+          "notes": "Uruguay entry into force: November 1, 2018"
+        },
+        {
+          "url": "https://www.gub.uy/direccion-general-impositiva/",
+          "authority": "DGI (Uruguay)",
+          "title": "Direccion General Impositiva - Regimen de impatriados",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "visa_thresholds": {
+      "fx_rate_date": "2026-12-20",
+      "has_digital_nomad_visa": true,
+      "has_passive_retirement_visa": true,
+      "has_active_investor_visa": true,
+      "lowest_monthly_income_usd": null,
+      "yoy_change_note": "Uruguay's 2026 Budget Law (Ley 20.446) updated the 11-year impatriate tax holiday effective Jan 1, 2026 while keeping legal residency (Rentista/Pensionado and Digital Nomad) free of fixed statutory USD floors.",
+      "pathways": [
+        {
+          "visa_name": "Residencia Provisoria Hoja de Identidad - Digital Nomad Permit",
+          "category": "digital_nomad",
+          "status": "Active",
+          "min_monthly_income_local": null,
+          "min_annual_income_local": null,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": null,
+          "min_monthly_income_usd": null,
+          "min_annual_income_usd": null,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": null,
+          "dependent_addon_notes": "Individual permit; family members apply separately",
+          "max_duration_notes": "6 months, renewable for 6 months (max 1 year)",
+          "effective_date": null,
+          "yoy_change_pct": null,
+          "notes": "No fixed statutory USD floor; applicant signs affidavit of sufficient foreign remote income."
+        },
+        {
+          "visa_name": "Residencia Legal Permanente - Rentista / Pensionado (Decreto 394/009)",
+          "category": "retirement_passive",
+          "status": "Active",
+          "min_monthly_income_local": null,
+          "min_annual_income_local": null,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": null,
+          "min_monthly_income_usd": null,
+          "min_annual_income_usd": null,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": null,
+          "dependent_addon_notes": "Spouse and dependents covered with sufficient household income proof",
+          "max_duration_notes": "Direct Permanent Residency pathway",
+          "effective_date": null,
+          "yoy_change_pct": null,
+          "notes": "No fixed statutory USD figure in law; Migracion requires verifiable pension/passive income covering living costs (practical benchmark ~$1,500/mo single, ~$2,500/mo couple)."
+        },
+        {
+          "visa_name": "Tax Residency Real Estate / Business Option (Decreto 148/007)",
+          "category": "investor",
+          "status": "Active",
+          "min_monthly_income_local": null,
+          "min_annual_income_local": null,
+          "min_savings_local": null,
+          "min_investment_local": 550000,
+          "local_currency": "USD",
+          "min_monthly_income_usd": null,
+          "min_annual_income_usd": null,
+          "min_savings_usd": null,
+          "min_investment_usd": 550000,
+          "fx_rate_date": "2026-12-20",
+          "dependent_addon_notes": null,
+          "max_duration_notes": "Annual tax residency qualification (legal residency itself requires no investment)",
+          "effective_date": "2026-01-01",
+          "yoy_change_pct": null,
+          "notes": "3.5M UI (~$550,000 USD) real estate + 60 days/yr presence (or 15M UI business) qualifies for tax residency; legal residency is available without investment."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.gub.uy/ministerio-interior/comunicacion/publicaciones/types-of-residencies-in-uruguay",
+          "authority": "Ministerio del Interior (Uruguay)",
+          "title": "Types of Residencies in Uruguay",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.gub.uy/tramites/residencia-legal",
+          "authority": "Gobierno de Uruguay (gub.uy)",
+          "title": "Residencia Legal Permanente",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.gub.uy/direccion-general-impositiva/comunicacion/publicaciones/regimen-impatriados-residencia-fiscal-partir-del-01012026-opcion-irnr-10",
+          "authority": "DGI Uruguay",
+          "title": "Impatriate Tax Residency Framework (2026)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "social_security": {
+      "ssa_year": 2027,
+      "ssa_cola_pct": 3.6,
+      "ssa_single_avg_usd": 2170,
+      "ssa_couple_avg_usd": 3355,
+      "benchmark_cities": "Montevideo / Punta del Este",
+      "solo_monthly_cost_usd": 1631,
+      "couple_monthly_cost_usd": 2942,
+      "single_monthly_surplus_usd": 539,
+      "single_pct_of_ssa_required": 75.2,
+      "single_ssa_covers_100pct": true,
+      "couple_monthly_surplus_usd": 413,
+      "couple_pct_of_ssa_required": 87.7,
+      "couple_ssa_covers_100pct": true,
+      "retirement_visa_program": "Residencia Legal Permanente - Rentista / Pensionado (Decreto 394/009)",
+      "retirement_visa_floor_usd": null,
+      "retirement_visa_gap_usd": null,
+      "single_ssa_qualifies_retirement_visa": "Case-by-Case",
+      "ssa_payments_abroad_allowed": true,
+      "ssa_idd_available": true,
+      "local_tax_category": "Exempt Locally (Territorial)",
+      "local_tax_exempt": true,
+      "local_tax_notes": "Uruguay modified territorial system exempts foreign pensions and US Social Security from local income tax (IRPF).",
+      "sources": [
+        {
+          "url": "https://www.ssa.gov/cola/factsheets/2027.html",
+          "authority": "Social Security Administration (SSA)",
+          "title": "2027 Cost-of-Living Adjustment (COLA) Fact Sheet (3.6% COLA; $2,170 Single / $3,355 Couple)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ssa.gov/international/countrylist6.htm",
+          "authority": "Social Security Administration (SSA)",
+          "title": "Country List 6: International Direct Deposit (IDD) Eligible Countries",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ssa.gov/pubs/EN-05-10137.pdf",
+          "authority": "Social Security Administration (SSA)",
+          "title": "Your Payments While You Are Outside the United States (Pub. EN-05-10137)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "authority": "Past Customs Research",
+          "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (World Bank PPP + BLS + BEA)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "citizenship_clock": {
+      "years_to_permanent_residency": 0,
+      "pr_notes": "Direct Permanent Residency application upon arrival (processing typically takes 6-18 months).",
+      "years_to_citizenship": 5,
+      "citizenship_clock_notes": "5 yrs habitual residence for single applicants; 3 yrs for married couples or families with children (Constitution Art. 75).",
+      "physical_presence_days_per_year": 183,
+      "physical_presence_rule": "Habitual physical presence (typically 6+ months/yr) with rooted economic or social ties in Uruguay.",
+      "language_level_required": "Basic Spanish (Oral / Corte Electoral)",
+      "language_cefr_tier": "Oral / Basic",
+      "dual_citizenship_allowed": "Yes",
+      "dual_citizenship_notes": "Uruguay's legal citizenship (ciudadania legal) allows US citizens to retain US nationality.",
+      "citizenship_by_descent": "Parent or Uruguay-born grandparent (Law 19.362).",
+      "citizenship_test_required": "No",
+      "recent_law_change_2024_2026": "Uruguay updated naturalized citizen passports in 2025 to align nationality and birthplace fields with ICAO international travel standards.",
+      "sources": [
+        {
+          "title": "Carta de Ciudadania (Constitucion Art. 75)",
+          "authority": "Corte Electoral Uruguay",
+          "url": "https://www.gub.uy/corte-electoral/tramites-y-servicios/tramites/carta-ciudadania",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "title": "Residencia Legal Permanente",
+          "authority": "Direccion Nacional de Migracion Uruguay",
+          "url": "https://www.gub.uy/tramites/residencia-legal",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "healthcare": {
+      "public_healthcare_system": "Sistema Nacional Integrado de Salud (FONASA / Mutualistas)",
+      "public_access_tier": "Contributory / Buy-In",
+      "public_eligibility_wait_label": "Immediate on Cedula (direct-pay Mutualista)",
+      "public_eligibility_wait_months": 0,
+      "public_eligibility_notes": "Employed residents enter FONASA via payroll (3%-8%); non-working expat residents join a private-public Mutualista hospital network (CASMU, Asociacion Espanola, Medica Uruguaya, COSEM) directly at regulated monthly dues.",
+      "statutory_buy_in_type": "Voluntary Buy-In",
+      "statutory_buy_in_local": "UYU 2,100-3,869/mo direct-pay Mutualista (2026; ~$50-$93/mo)",
+      "statutory_buy_in_usd_monthly": 60,
+      "private_insurance_monthly_usd_age_40": [
+        85,
+        195
+      ],
+      "private_insurance_monthly_usd_age_60": [
+        190,
+        430
+      ],
+      "private_insurance_notes": "Direct-pay Mutualistas offer strong hospital care at low monthly dues; higher-tier plans (Hospital Britanico, MP) or international IPMI add private suites and worldwide cover.",
+      "visa_private_insurance_mandate": "No",
+      "visa_insurance_notes": "Uruguay residency requires a local health card (Carne de Salud) rather than an international private policy at application.",
+      "medicare_abroad_covered": false,
+      "sources": [
+        {
+          "title": "Ministerio de Salud Publica Uruguay",
+          "authority": "Government of Uruguay (gub.uy)",
+          "url": "https://www.gub.uy/ministerio-salud-publica/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "title": "FONASA Sistema Nacional Integrado de Salud",
+          "authority": "Banco de Prevision Social (BPS)",
+          "url": "https://www.bps.gub.uy/",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "banking_fatca": {
+      "fatca_iga_model": "No IGA",
+      "fatca_iga_status": "No IGA",
+      "fatca_iga_date": "None",
+      "fatca_iga_notes": "No US Treasury FATCA IGA; Uruguayan banks comply via direct FFI agreements with the IRS.",
+      "eu_basic_payment_account_right": false,
+      "local_tax_id_required": "No",
+      "local_tax_id_name": "Cedula de Identidad / RUT (passport accepted for non-residents)",
+      "residency_card_required": "No (Non-Resident Possible)",
+      "non_resident_account_possible": true,
+      "w9_or_fatca_self_cert_required": "Yes",
+      "fatca_friction_tier": "Moderate",
+      "retail_checking_friction": "Moderate",
+      "investment_brokerage_friction": "High",
+      "typical_days_to_open": "7-15 days",
+      "typical_days_to_open_min": 7,
+      "typical_days_to_open_max": 15,
+      "fbar_and_8938_applicable": true,
+      "us_citizen_friction_notes": "USD and UYU accounts are available to residents and select non-residents at BROU, Itau, and Santander Uruguay with passport, W-9, US tax returns, and notarized proof of source of funds; no FATCA IGA increases compliance review times.",
+      "friction_score": 3,
+      "sources": [
+        {
+          "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
+          "authority": "U.S. Department of the Treasury",
+          "title": "Foreign Account Tax Compliance Act (FATCA) Intergovernmental Agreement (IGA) Archive",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.fincen.gov/report-foreign-bank-and-financial-accounts",
+          "authority": "Financial Crimes Enforcement Network (FinCEN)",
+          "title": "Report of Foreign Bank and Financial Accounts (FBAR, FinCEN Form 114 - $10,000 Aggregate Threshold)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.irs.gov/businesses/corporations/summary-of-fatca-reporting-for-us-taxpayers",
+          "authority": "Internal Revenue Service (IRS)",
+          "title": "Summary of FATCA Reporting for U.S. Taxpayers (Form 8938 Thresholds & Comparison to FBAR)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.bcu.gub.uy/",
+          "authority": "Banco Central del Uruguay (BCU)",
+          "title": "BCU Financial System Supervision & Account Rules",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "paperwork_apostille": {
+      "hague_apostille_member": "Yes",
+      "hague_apostille_party": "Yes",
+      "hague_apostille_date": "2012-10-14",
+      "hague_status_note": "Apostille Convention in force; US federal and state apostilles replace consular legalization.",
+      "fbi_background_check_required": "Yes",
+      "fbi_check_validity_days": null,
+      "fbi_background_check_validity_days": null,
+      "fbi_check_validity_note": "No fixed validity window published",
+      "fbi_federal_apostille_required": "Yes: FBI Identity History Summary is a federal document and needs a U.S. Department of State apostille (not a state apostille)",
+      "fbi_check_notes": "Permanent residence requires criminal record certificates from the country of origin and countries of residence in the last 5 years, national in scope; US-born applicants may have Interpol Montevideo request the FBI record.",
+      "sworn_translation_required": "Yes",
+      "sworn_translator_term": "Traductor público",
+      "translation_notes": "Foreign documents not in Spanish need translation by a Uruguayan public translator.",
+      "consular_filing_required": "In-Country Allowed",
+      "consular_filing_notes": "Residence is filed with the Dirección Nacional de Migración in Uruguay.",
+      "post_arrival_registration_days": null,
+      "post_arrival_registration_note": "Cédula issued after residence is initiated.",
+      "biometrics_card_wait_weeks": "Varies",
+      "us_license_exchange": "Partial",
+      "us_license_exchange_notes": "Intendencia revalida of a foreign license requires approval of the necessary exams, plus an apostilled driver record certificate.",
+      "paperwork_friction_tier": "High",
+      "paperwork_friction_score": 3.5,
+      "friction_score_breakdown": {
+        "fbi_background_check": 1.0,
+        "tight_validity_window": 0.0,
+        "sworn_translation": 1.0,
+        "consular_filing": 0.0,
+        "us_license_exchange": 0.5
+      },
+      "sources": [
+        {
+          "url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+          "authority": "HCCH (Hague Conference on Private International Law)",
+          "title": "Status Table: Convention of 5 October 1961 Abolishing the Requirement of Legalisation for Foreign Public Documents (Apostille Convention)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.fbi.gov/services/cjis/identity-history-summary-checks",
+          "authority": "FBI, Criminal Justice Information Services (CJIS)",
+          "title": "Identity History Summary Checks (FBI Background Check)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/office-of-authentications.html",
+          "authority": "U.S. Department of State, Office of Authentications",
+          "title": "Office of Authentications: Federal Apostilles for FBI and Other Federal Documents",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.gub.uy/tramites/residencia-legal-permanente",
+          "authority": "Dirección Nacional de Migración (Uruguay)",
+          "title": "Residencia Legal Permanente",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.gub.uy/tramites/revalida-permiso-conducir-extranjero-canelones",
+          "authority": "Intendencia de Canelones (Uruguay)",
+          "title": "Revalida de permiso de conducir extranjero",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "family_schools": {
+      "school_hub_city": "Montevideo / Punta del Este",
+      "intl_school_tuition_low_usd": 20390,
+      "intl_school_tuition_median_usd": 24150,
+      "intl_school_tuition_high_usd": 24150,
+      "intl_school_tuition_bands": {
+        "band_1": 20390,
+        "band_2": 24150,
+        "band_3": 24150
+      },
+      "benchmark_school_examples": [
+        "Uruguayan American School, Montevideo"
+      ],
+      "tuition_school_year": "2026 (State Dept fact sheet, data current April 2026)",
+      "tuition_currency_original": "USD",
+      "public_school_access": "Free for Legal Residents",
+      "public_school_language": "Spanish",
+      "public_school_notes": "Public schools are free for children of legal residents and teach in the local language; English-language international schools are the usual choice for newly arrived US families.",
+      "childcare_monthly_usd": 588,
+      "childcare_monthly_usd_range": [
+        384,
+        874
+      ],
+      "childcare_subsidy_notes": "No national fee cap applied to the figure; reported private full-day preschool fees in the hub city.",
+      "family_4_baseline_source_usd": 4335,
+      "family_4_monthly_cost_no_school_usd": 4335,
+      "family_4_monthly_cost_with_2_intl_schools_usd": 8360,
+      "family_cost_formula": "family_comfortable_usd 4,335 (Past Customs 2027 Affordability Index) + 2 x median tuition 24,150 / 12 = 4,335 + 4,025 = 8,360",
+      "dependent_visa_addon_notes": "Rentista permanent residency: spouse and dependents covered with sufficient household income proof.",
+      "family_affordability_tier": "Premium",
+      "fx_rate_date": "2026-12-20",
+      "verified_date": "2026-12-20",
+      "intl_school_annual_tuition_usd_range": [
+        20390,
+        24150
+      ],
+      "dependent_income_addon_notes": "Rentista permanent residency: spouse and dependents covered with sufficient household income proof.",
+      "sources": [
+        {
+          "url": "https://www.state.gov/wp-content/uploads/2026/08/Montevideo-2026-Fact-Sheet-Uruguay.pdf",
+          "authority": "U.S. Department of State, Office of Overseas Schools",
+          "title": "Uruguayan American School, Montevideo: 2026 Fact Sheet tuition by division",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Montevideo",
+          "authority": "Numbeo Cost of Living (crowdsourced)",
+          "title": "Montevideo: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "authority": "Past Customs",
+          "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (family_comfortable_usd)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.irs.gov/businesses/international-businesses/united-states-income-tax-treaties-a-to-z",
+      "authority": "IRS",
+      "title": "United States Income Tax Treaties - A to Z",
+      "verified_date": "2026-12-20",
+      "notes": "Confirmed no US-Uruguay income tax treaty"
+    },
+    {
+      "url": "https://www.ssa.gov/international/agreements_overview.html",
+      "authority": "SSA",
+      "title": "U.S. International Social Security Agreements",
+      "verified_date": "2026-12-20",
+      "notes": "Uruguay entry into force: November 1, 2018"
+    },
+    {
+      "url": "https://www.gub.uy/direccion-general-impositiva/",
+      "authority": "DGI (Uruguay)",
+      "title": "Direccion General Impositiva - Regimen de impatriados",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.gub.uy/ministerio-interior/comunicacion/publicaciones/types-of-residencies-in-uruguay",
+      "authority": "Ministerio del Interior (Uruguay)",
+      "title": "Types of Residencies in Uruguay",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.gub.uy/tramites/residencia-legal",
+      "authority": "Gobierno de Uruguay (gub.uy)",
+      "title": "Residencia Legal Permanente",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.gub.uy/direccion-general-impositiva/comunicacion/publicaciones/regimen-impatriados-residencia-fiscal-partir-del-01012026-opcion-irnr-10",
+      "authority": "DGI Uruguay",
+      "title": "Impatriate Tax Residency Framework (2026)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/cola/factsheets/2027.html",
+      "authority": "Social Security Administration (SSA)",
+      "title": "2027 Cost-of-Living Adjustment (COLA) Fact Sheet (3.6% COLA; $2,170 Single / $3,355 Couple)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/international/countrylist6.htm",
+      "authority": "Social Security Administration (SSA)",
+      "title": "Country List 6: International Direct Deposit (IDD) Eligible Countries",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/pubs/EN-05-10137.pdf",
+      "authority": "Social Security Administration (SSA)",
+      "title": "Your Payments While You Are Outside the United States (Pub. EN-05-10137)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+      "authority": "Past Customs Research",
+      "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (World Bank PPP + BLS + BEA)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "title": "Carta de Ciudadania (Constitucion Art. 75)",
+      "publisher": "Corte Electoral Uruguay",
+      "url": "https://www.gub.uy/corte-electoral/tramites-y-servicios/tramites/carta-ciudadania",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
+      "authority": "U.S. Department of the Treasury",
+      "title": "Foreign Account Tax Compliance Act (FATCA) Intergovernmental Agreement (IGA) Archive",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.fincen.gov/report-foreign-bank-and-financial-accounts",
+      "authority": "Financial Crimes Enforcement Network (FinCEN)",
+      "title": "Report of Foreign Bank and Financial Accounts (FBAR, FinCEN Form 114 - $10,000 Aggregate Threshold)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.irs.gov/businesses/corporations/summary-of-fatca-reporting-for-us-taxpayers",
+      "authority": "Internal Revenue Service (IRS)",
+      "title": "Summary of FATCA Reporting for U.S. Taxpayers (Form 8938 Thresholds & Comparison to FBAR)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.bcu.gub.uy/",
+      "authority": "Banco Central del Uruguay (BCU)",
+      "title": "BCU Financial System Supervision & Account Rules",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+      "authority": "HCCH (Hague Conference on Private International Law)",
+      "title": "Status Table: Convention of 5 October 1961 Abolishing the Requirement of Legalisation for Foreign Public Documents (Apostille Convention)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.fbi.gov/services/cjis/identity-history-summary-checks",
+      "authority": "FBI, Criminal Justice Information Services (CJIS)",
+      "title": "Identity History Summary Checks (FBI Background Check)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/office-of-authentications.html",
+      "authority": "U.S. Department of State, Office of Authentications",
+      "title": "Office of Authentications: Federal Apostilles for FBI and Other Federal Documents",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.gub.uy/tramites/residencia-legal-permanente",
+      "authority": "Dirección Nacional de Migración (Uruguay)",
+      "title": "Residencia Legal Permanente",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.gub.uy/tramites/revalida-permiso-conducir-extranjero-canelones",
+      "authority": "Intendencia de Canelones (Uruguay)",
+      "title": "Revalida de permiso de conducir extranjero",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.state.gov/wp-content/uploads/2026/08/Montevideo-2026-Fact-Sheet-Uruguay.pdf",
+      "authority": "U.S. Department of State, Office of Overseas Schools",
+      "title": "Uruguayan American School, Montevideo: 2026 Fact Sheet tuition by division",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.numbeo.com/cost-of-living/in/Montevideo",
+      "authority": "Numbeo Cost of Living (crowdsourced)",
+      "title": "Montevideo: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+      "verified_date": "2026-12-20"
+    }
+  ]
+}

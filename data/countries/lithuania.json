@@ -1,0 +1,525 @@
+{
+  "slug": "lithuania",
+  "name": "Lithuania",
+  "iso2": "LT",
+  "region": "Europe",
+  "hub_url": "https://pastcustoms.com/expat/lithuania",
+  "last_verified": "2026-12-20",
+  "datasets": {
+    "tax_treaty": {
+      "irs_income_tax_treaty": "Yes",
+      "treaty_in_force_date": "1998 (in force Dec 30, 1999; eff. Jan 1, 2000)",
+      "saving_clause_notes": "Standard US saving clause (Art. 1(4)); exceptions include Art. 18(1)(b) exempt pension distributions and Art. 18(2) US Social Security (taxable only in US). No SSA Totalization Agreement.",
+      "ssa_totalization": "No",
+      "totalization_in_force_date": null,
+      "tax_system": "Worldwide",
+      "special_expat_regimes": [],
+      "roth_ira_treatment": "Strong treaty support under Article 18(1)(b): pension distributions exempt from tax in the US are exempt from tax in Lithuania.",
+      "sources": [
+        {
+          "url": "https://www.irs.gov/businesses/international-businesses/lithuania-tax-treaty-documents",
+          "authority": "IRS",
+          "title": "Lithuania Tax Treaty Documents (1998 Convention)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ssa.gov/international/agreements_overview.html",
+          "authority": "SSA",
+          "title": "U.S. International Social Security Agreements",
+          "verified_date": "2026-12-20",
+          "notes": "Confirmed no US-Lithuania totalization agreement"
+        },
+        {
+          "url": "https://www.vmi.lt/evmi/en/home",
+          "authority": "VMI (Lithuania)",
+          "title": "State Tax Inspectorate of Lithuania",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "visa_thresholds": {
+      "fx_rate_date": "2026-12-20",
+      "has_digital_nomad_visa": false,
+      "has_passive_retirement_visa": false,
+      "has_active_investor_visa": false,
+      "lowest_monthly_income_usd": null,
+      "yoy_change_note": "Lithuania offers Startup Visa and EU Blue Card / work permits but no digital nomad, retirement, or passive investor visas in 2026.",
+      "pathways": [
+        {
+          "visa_name": "None",
+          "category": "digital_nomad",
+          "status": "None",
+          "min_monthly_income_local": null,
+          "min_annual_income_local": null,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": null,
+          "min_monthly_income_usd": null,
+          "min_annual_income_usd": null,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": null,
+          "dependent_addon_notes": null,
+          "max_duration_notes": null,
+          "effective_date": null,
+          "yoy_change_pct": null,
+          "notes": "No dedicated Digital Nomad Visa."
+        },
+        {
+          "visa_name": "None",
+          "category": "retirement_passive",
+          "status": "None",
+          "min_monthly_income_local": null,
+          "min_annual_income_local": null,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": null,
+          "min_monthly_income_usd": null,
+          "min_annual_income_usd": null,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": null,
+          "dependent_addon_notes": null,
+          "max_duration_notes": null,
+          "effective_date": null,
+          "yoy_change_pct": null,
+          "notes": "No dedicated retirement or passive-income visa."
+        },
+        {
+          "visa_name": "None",
+          "category": "investor",
+          "status": "None",
+          "min_monthly_income_local": null,
+          "min_annual_income_local": null,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": null,
+          "min_monthly_income_usd": null,
+          "min_annual_income_usd": null,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": null,
+          "dependent_addon_notes": null,
+          "max_duration_notes": null,
+          "effective_date": null,
+          "yoy_change_pct": null,
+          "notes": "No passive Golden Visa; business permits require active company ownership (EUR 28,000 equity + local jobs)."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.migracija.lt/en/",
+          "authority": "Migration Department (MIGRIS Lithuania)",
+          "title": "Residence Permit Categories",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "social_security": {
+      "ssa_year": 2027,
+      "ssa_cola_pct": 3.6,
+      "ssa_single_avg_usd": 2170,
+      "ssa_couple_avg_usd": 3355,
+      "benchmark_cities": "Vilnius",
+      "solo_monthly_cost_usd": 1403,
+      "couple_monthly_cost_usd": 2529,
+      "single_monthly_surplus_usd": 767,
+      "single_pct_of_ssa_required": 64.7,
+      "single_ssa_covers_100pct": true,
+      "couple_monthly_surplus_usd": 826,
+      "couple_pct_of_ssa_required": 75.4,
+      "couple_ssa_covers_100pct": true,
+      "retirement_visa_program": null,
+      "retirement_visa_floor_usd": null,
+      "retirement_visa_gap_usd": null,
+      "single_ssa_qualifies_retirement_visa": "No Visa Track",
+      "ssa_payments_abroad_allowed": true,
+      "ssa_idd_available": true,
+      "local_tax_category": "Exempt Locally (Treaty - US Only)",
+      "local_tax_exempt": true,
+      "local_tax_notes": "US-Lithuania Treaty Art. 18(2) allocates taxing rights on US Social Security exclusively to the US.",
+      "sources": [
+        {
+          "url": "https://www.ssa.gov/cola/factsheets/2027.html",
+          "authority": "Social Security Administration (SSA)",
+          "title": "2027 Cost-of-Living Adjustment (COLA) Fact Sheet (3.6% COLA; $2,170 Single / $3,355 Couple)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ssa.gov/international/countrylist6.htm",
+          "authority": "Social Security Administration (SSA)",
+          "title": "Country List 6: International Direct Deposit (IDD) Eligible Countries",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ssa.gov/pubs/EN-05-10137.pdf",
+          "authority": "Social Security Administration (SSA)",
+          "title": "Your Payments While You Are Outside the United States (Pub. EN-05-10137)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "authority": "Past Customs Research",
+          "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (World Bank PPP + BLS + BEA)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "citizenship_clock": {
+      "years_to_permanent_residency": 5,
+      "pr_notes": "5 yrs continuous temporary residence + A2 Lithuanian and Constitution exam for Permanent Residence.",
+      "years_to_citizenship": 10,
+      "citizenship_clock_notes": "10 yrs continuous legal residence under Law on Citizenship Art. 18.",
+      "physical_presence_days_per_year": 183,
+      "physical_presence_rule": "Continuous legal residence in Lithuania; EU LTR allows max 6 consecutive or 10 total mos abroad in 5 yrs.",
+      "language_level_required": "B1 (State Lithuanian & Constitution Exam)",
+      "language_cefr_tier": "B1+",
+      "dual_citizenship_allowed": "Restricted",
+      "dual_citizenship_notes": "Ordinary naturalization requires renouncing US citizenship; dual citizenship is allowed only for pre-1940 exile descendants and narrow statutory exceptions.",
+      "citizenship_by_descent": "Parent, grandparent, or great-grandparent who held Lithuanian citizenship before June 15, 1940 (dual allowed if exiled/fled before March 11, 1990).",
+      "citizenship_test_required": "Yes",
+      "recent_law_change_2024_2026": "May 2024 constitutional referendum to legalize general dual citizenship failed the voter turnout threshold; restriction remains in force.",
+      "sources": [
+        {
+          "title": "Citizenship of Lithuania & Dual Citizenship Rules",
+          "authority": "Embassy of Lithuania to the United States",
+          "url": "https://usa.mfa.lt/en/travel-and-residence/consular-issues/citizenship-of-lithuania/123",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "title": "Migration Department of Lithuania",
+          "authority": "MIGRIS Lithuania",
+          "url": "https://www.migracija.lt/en/",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "healthcare": {
+      "public_healthcare_system": "Privalomasis sveikatos draudimas (PSD / VLK)",
+      "public_access_tier": "Contributory / Buy-In",
+      "public_eligibility_wait_label": "Permanent Residency or Lithuanian employment",
+      "public_eligibility_wait_months": 0,
+      "public_eligibility_notes": "Employed workers, self-employed residents, and permanent residents pay mandatory PSD health insurance (6.98% of the EUR 1,153 minimum wage = EUR 80.48/mo in 2026); non-working temp residents use private policies.",
+      "statutory_buy_in_type": "Mandatory Resident Fee",
+      "statutory_buy_in_local": "EUR 80.48/mo (6.98% of 2026 EUR 1,153 MMA for PR/self-employed)",
+      "statutory_buy_in_usd_monthly": 86,
+      "private_insurance_monthly_usd_age_40": [
+        115,
+        230
+      ],
+      "private_insurance_monthly_usd_age_60": [
+        280,
+        530
+      ],
+      "private_insurance_notes": "Non-EU temporary residents without Lithuanian employment or PSD coverage must carry private health insurance.",
+      "visa_private_insurance_mandate": "Yes",
+      "visa_insurance_notes": "Non-EU temporary residence permit applicants must show proof of PSD coverage or private medical insurance valid in Lithuania.",
+      "medicare_abroad_covered": false,
+      "sources": [
+        {
+          "title": "Compulsory Health Insurance (PSD) 2026 Rates",
+          "authority": "Sodra (State Social Insurance Fund Board)",
+          "url": "https://www.sodra.lt/en/situations/information-for-self-employed-persons/i-want-to-know-about-psd",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "title": "National Health Insurance Fund (VLK)",
+          "authority": "Government of Lithuania",
+          "url": "https://ligoniukasa.lrv.lt/en/",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "banking_fatca": {
+      "fatca_iga_model": "Model 1",
+      "fatca_iga_status": "Model 1 - In Force",
+      "fatca_iga_date": "2014-10-07",
+      "fatca_iga_notes": "Model 1 IGA in force Oct 7, 2014.",
+      "eu_basic_payment_account_right": true,
+      "local_tax_id_required": "Partial",
+      "local_tax_id_name": "Asmens kodas (Personal Code)",
+      "residency_card_required": "Yes (Resident Only)",
+      "non_resident_account_possible": false,
+      "w9_or_fatca_self_cert_required": "Yes",
+      "fatca_friction_tier": "High",
+      "retail_checking_friction": "Moderate",
+      "investment_brokerage_friction": "High",
+      "typical_days_to_open": "7-15 days",
+      "typical_days_to_open_min": 7,
+      "typical_days_to_open_max": 15,
+      "fbar_and_8938_applicable": true,
+      "us_citizen_friction_notes": "EU Directive 2014/92/EU guarantees legal residents a basic payment account. Swedbank, SEB, and Luminor require a Lithuanian residency permit, Asmens kodas, W-9, and local economic ties; investment accounts generally bar US persons.",
+      "friction_score": 4,
+      "sources": [
+        {
+          "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
+          "authority": "U.S. Department of the Treasury",
+          "title": "Foreign Account Tax Compliance Act (FATCA) Intergovernmental Agreement (IGA) Archive",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://eur-lex.europa.eu/eli/dir/2014/92/oj",
+          "authority": "European Union (EUR-Lex)",
+          "title": "Directive 2014/92/EU on Payment Accounts (Basic Payment Account Right for Legal Residents)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.fincen.gov/report-foreign-bank-and-financial-accounts",
+          "authority": "Financial Crimes Enforcement Network (FinCEN)",
+          "title": "Report of Foreign Bank and Financial Accounts (FBAR, FinCEN Form 114 - $10,000 Aggregate Threshold)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.irs.gov/businesses/corporations/summary-of-fatca-reporting-for-us-taxpayers",
+          "authority": "Internal Revenue Service (IRS)",
+          "title": "Summary of FATCA Reporting for U.S. Taxpayers (Form 8938 Thresholds & Comparison to FBAR)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.lb.lt/en/",
+          "authority": "Lietuvos bankas (Bank of Lithuania)",
+          "title": "Bank of Lithuania Payment Account & Supervision Portal",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "paperwork_apostille": {
+      "hague_apostille_member": "Yes",
+      "hague_apostille_party": "Yes",
+      "hague_apostille_date": "1997-07-19",
+      "hague_status_note": "Apostille Convention in force; US federal and state apostilles replace consular legalization.",
+      "fbi_background_check_required": "Conditional",
+      "fbi_check_validity_days": null,
+      "fbi_background_check_validity_days": null,
+      "fbi_check_validity_note": "Depends on residence ground",
+      "fbi_federal_apostille_required": "Yes: FBI Identity History Summary is a federal document and needs a U.S. Department of State apostille (not a state apostille)",
+      "fbi_check_notes": "Criminal record documentation may be requested for residence permits.",
+      "sworn_translation_required": "Certified",
+      "sworn_translator_term": "Certified translator",
+      "translation_notes": "Foreign documents generally need a Lithuanian translation.",
+      "consular_filing_required": "Consular Required",
+      "consular_filing_notes": "Residence permits are applied for through a Lithuanian mission or MIGRIS.",
+      "post_arrival_registration_days": null,
+      "post_arrival_registration_note": "Declare place of residence after arrival.",
+      "biometrics_card_wait_weeks": "Varies",
+      "us_license_exchange": "No Exchange",
+      "us_license_exchange_notes": "Regitra: holders of licenses from outside the EU/EEA must pass theory and practical tests unless a bilateral agreement applies (UK, Switzerland, Korea, and others); the United States is not listed.",
+      "paperwork_friction_tier": "High",
+      "paperwork_friction_score": 3.5,
+      "friction_score_breakdown": {
+        "fbi_background_check": 0.5,
+        "tight_validity_window": 0.0,
+        "sworn_translation": 0.5,
+        "consular_filing": 0.5,
+        "us_license_exchange": 1.0
+      },
+      "sources": [
+        {
+          "url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+          "authority": "HCCH (Hague Conference on Private International Law)",
+          "title": "Status Table: Convention of 5 October 1961 Abolishing the Requirement of Legalisation for Foreign Public Documents (Apostille Convention)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.fbi.gov/services/cjis/identity-history-summary-checks",
+          "authority": "FBI, Criminal Justice Information Services (CJIS)",
+          "title": "Identity History Summary Checks (FBI Background Check)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/office-of-authentications.html",
+          "authority": "U.S. Department of State, Office of Authentications",
+          "title": "Office of Authentications: Federal Apostilles for FBI and Other Federal Documents",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.regitra.lt/en/services/driving-licences/exchange-of-the-driving-licence-after-the-return-from-abroad/exchange-of-the-driving-licence-after-the-return-from-other-countries/",
+          "authority": "Regitra (Lithuania)",
+          "title": "Exchange of the driving licence after the return from other countries",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "family_schools": {
+      "school_hub_city": "Vilnius",
+      "intl_school_tuition_low_usd": 22630,
+      "intl_school_tuition_median_usd": 24590,
+      "intl_school_tuition_high_usd": 27330,
+      "intl_school_tuition_bands": {
+        "band_1": 22630,
+        "band_2": 24590,
+        "band_3": 27330
+      },
+      "benchmark_school_examples": [
+        "American International School of Vilnius"
+      ],
+      "tuition_school_year": "2026 (State Dept fact sheet, data current April 2026)",
+      "tuition_currency_original": "USD",
+      "public_school_access": "Free for Legal Residents",
+      "public_school_language": "Lithuanian",
+      "public_school_notes": "Public schools are free for children of legal residents and teach in the local language; English-language international schools are the usual choice for newly arrived US families.",
+      "childcare_monthly_usd": 629,
+      "childcare_monthly_usd_range": [
+        428,
+        868
+      ],
+      "childcare_subsidy_notes": "No national fee cap applied to the figure; reported private full-day preschool fees in the hub city.",
+      "family_4_baseline_source_usd": 3727,
+      "family_4_monthly_cost_no_school_usd": 3727,
+      "family_4_monthly_cost_with_2_intl_schools_usd": 7825,
+      "family_cost_formula": "family_comfortable_usd 3,727 (Past Customs 2027 Affordability Index) + 2 x median tuition 24,590 / 12 = 3,727 + 4,098 = 7,825",
+      "dependent_visa_addon_notes": "No fixed per-dependent income add-on published for the main long-stay route; authorities assess sufficient means for the whole household.",
+      "family_affordability_tier": "Premium",
+      "fx_rate_date": "2026-12-20",
+      "verified_date": "2026-12-20",
+      "intl_school_annual_tuition_usd_range": [
+        22630,
+        27330
+      ],
+      "dependent_income_addon_notes": "No fixed per-dependent income add-on published for the main long-stay route; authorities assess sufficient means for the whole household.",
+      "sources": [
+        {
+          "url": "https://www.state.gov/wp-content/uploads/2026/08/Vilnius-2026-Fact-Sheet-Lithuania.pdf",
+          "authority": "U.S. Department of State, Office of Overseas Schools",
+          "title": "American International School of Vilnius: 2026 Fact Sheet tuition by division",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Vilnius",
+          "authority": "Numbeo Cost of Living (crowdsourced)",
+          "title": "Vilnius: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "authority": "Past Customs",
+          "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (family_comfortable_usd)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.irs.gov/businesses/international-businesses/lithuania-tax-treaty-documents",
+      "authority": "IRS",
+      "title": "Lithuania Tax Treaty Documents (1998 Convention)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/international/agreements_overview.html",
+      "authority": "SSA",
+      "title": "U.S. International Social Security Agreements",
+      "verified_date": "2026-12-20",
+      "notes": "Confirmed no US-Lithuania totalization agreement"
+    },
+    {
+      "url": "https://www.vmi.lt/evmi/en/home",
+      "authority": "VMI (Lithuania)",
+      "title": "State Tax Inspectorate of Lithuania",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.migracija.lt/en/",
+      "authority": "Migration Department (MIGRIS Lithuania)",
+      "title": "Residence Permit Categories",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/cola/factsheets/2027.html",
+      "authority": "Social Security Administration (SSA)",
+      "title": "2027 Cost-of-Living Adjustment (COLA) Fact Sheet (3.6% COLA; $2,170 Single / $3,355 Couple)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/international/countrylist6.htm",
+      "authority": "Social Security Administration (SSA)",
+      "title": "Country List 6: International Direct Deposit (IDD) Eligible Countries",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/pubs/EN-05-10137.pdf",
+      "authority": "Social Security Administration (SSA)",
+      "title": "Your Payments While You Are Outside the United States (Pub. EN-05-10137)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+      "authority": "Past Customs Research",
+      "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (World Bank PPP + BLS + BEA)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "title": "Citizenship of Lithuania & Dual Citizenship Rules",
+      "publisher": "Embassy of Lithuania to the United States",
+      "url": "https://usa.mfa.lt/en/travel-and-residence/consular-issues/citizenship-of-lithuania/123",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
+      "authority": "U.S. Department of the Treasury",
+      "title": "Foreign Account Tax Compliance Act (FATCA) Intergovernmental Agreement (IGA) Archive",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://eur-lex.europa.eu/eli/dir/2014/92/oj",
+      "authority": "European Union (EUR-Lex)",
+      "title": "Directive 2014/92/EU on Payment Accounts (Basic Payment Account Right for Legal Residents)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.fincen.gov/report-foreign-bank-and-financial-accounts",
+      "authority": "Financial Crimes Enforcement Network (FinCEN)",
+      "title": "Report of Foreign Bank and Financial Accounts (FBAR, FinCEN Form 114 - $10,000 Aggregate Threshold)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.irs.gov/businesses/corporations/summary-of-fatca-reporting-for-us-taxpayers",
+      "authority": "Internal Revenue Service (IRS)",
+      "title": "Summary of FATCA Reporting for U.S. Taxpayers (Form 8938 Thresholds & Comparison to FBAR)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.lb.lt/en/",
+      "authority": "Lietuvos bankas (Bank of Lithuania)",
+      "title": "Bank of Lithuania Payment Account & Supervision Portal",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+      "authority": "HCCH (Hague Conference on Private International Law)",
+      "title": "Status Table: Convention of 5 October 1961 Abolishing the Requirement of Legalisation for Foreign Public Documents (Apostille Convention)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.fbi.gov/services/cjis/identity-history-summary-checks",
+      "authority": "FBI, Criminal Justice Information Services (CJIS)",
+      "title": "Identity History Summary Checks (FBI Background Check)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/office-of-authentications.html",
+      "authority": "U.S. Department of State, Office of Authentications",
+      "title": "Office of Authentications: Federal Apostilles for FBI and Other Federal Documents",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.regitra.lt/en/services/driving-licences/exchange-of-the-driving-licence-after-the-return-from-abroad/exchange-of-the-driving-licence-after-the-return-from-other-countries/",
+      "authority": "Regitra (Lithuania)",
+      "title": "Exchange of the driving licence after the return from other countries",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.state.gov/wp-content/uploads/2026/08/Vilnius-2026-Fact-Sheet-Lithuania.pdf",
+      "authority": "U.S. Department of State, Office of Overseas Schools",
+      "title": "American International School of Vilnius: 2026 Fact Sheet tuition by division",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.numbeo.com/cost-of-living/in/Vilnius",
+      "authority": "Numbeo Cost of Living (crowdsourced)",
+      "title": "Vilnius: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+      "verified_date": "2026-12-20"
+    }
+  ]
+}

@@ -1,0 +1,562 @@
+{
+  "slug": "portugal",
+  "name": "Portugal",
+  "iso2": "PT",
+  "region": "Europe",
+  "hub_url": "https://pastcustoms.com/expat/portugal",
+  "last_verified": "2026-12-20",
+  "datasets": {
+    "tax_treaty": {
+      "irs_income_tax_treaty": "Yes",
+      "treaty_in_force_date": "1994 (in force Dec 18, 1995; eff. Jan 1, 1996)",
+      "saving_clause_notes": "Standard US saving clause (Art. 1(3)); exceptions include Art. 20(1)(b) US Social Security (taxable only in US) and Art. 25 double-taxation relief.",
+      "ssa_totalization": "Yes",
+      "totalization_in_force_date": "1989-08-01",
+      "tax_system": "Worldwide",
+      "special_expat_regimes": [
+        {
+          "name": "IFICI / NHR 2.0 (Scientific Research & Innovation Incentive)",
+          "summary": "Replaces legacy NHR (closed to new applicants): 20% flat tax on qualifying Portuguese employment/self-employment income for 10 years, plus exemption on most foreign passive income (dividends, interest, capital gains), but foreign pensions are excluded and taxed at progressive rates.",
+          "duration_years": 10,
+          "eligibility": "New Portuguese tax residents (non-resident prior 5 years) working in certified R&D, higher education, startups, or qualifying high-value tech/export roles"
+        }
+      ],
+      "roth_ira_treatment": "No explicit Roth IRA exemption in treaty; foreign pensions and IRA distributions are not exempt under IFICI and face progressive Portuguese rates.",
+      "sources": [
+        {
+          "url": "https://www.irs.gov/businesses/international-businesses/portugal-tax-treaty-documents",
+          "authority": "IRS",
+          "title": "Portugal Tax Treaty Documents (1994 Convention)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ssa.gov/international/agreements_overview.html",
+          "authority": "SSA",
+          "title": "U.S. International Social Security Agreements",
+          "verified_date": "2026-12-20",
+          "notes": "Portugal entry into force: August 1, 1989"
+        },
+        {
+          "url": "https://info.portaldasfinancas.gov.pt/pt/apoio_contribuinte/questoes_frequentes/Pages/faqs-00643.aspx",
+          "authority": "Autoridade Tributaria (Portugal)",
+          "title": "Portal das Financas - IFICI (Incentivo Fiscal a Investigacao Cientifica e Inovacao)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "visa_thresholds": {
+      "fx_rate_date": "2026-12-20",
+      "has_digital_nomad_visa": true,
+      "has_passive_retirement_visa": true,
+      "has_active_investor_visa": true,
+      "lowest_monthly_income_usd": 983,
+      "yoy_change_note": "Decreto-Lei 139/2025 raised Portugal's 2026 national minimum wage (SMN) from EUR 870 to EUR 920/mo (+5.75%), increasing D7 to EUR 920/mo and D8 Digital Nomad to EUR 3,680/mo.",
+      "pathways": [
+        {
+          "visa_name": "D8 Digital Nomad Visa (Art. 18-B DR 84/2007)",
+          "category": "digital_nomad",
+          "status": "Active",
+          "min_monthly_income_local": 3680,
+          "min_annual_income_local": 44160,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": "EUR",
+          "min_monthly_income_usd": 3933,
+          "min_annual_income_usd": 47199,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": "2026-12-20",
+          "dependent_addon_notes": "+50% of SMN (EUR 460/mo) for spouse, +30% (EUR 276/mo) per child",
+          "max_duration_notes": "1-year temporary stay OR 2-year residency permit (renewable 3 yrs)",
+          "effective_date": "2026-01-01",
+          "yoy_change_pct": 5.75,
+          "notes": "4x 2026 Portuguese SMN (EUR 920/mo) average over prior 3 months."
+        },
+        {
+          "visa_name": "D7 Passive Income / Retirement Visa",
+          "category": "retirement_passive",
+          "status": "Active",
+          "min_monthly_income_local": 920,
+          "min_annual_income_local": 11040,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": "EUR",
+          "min_monthly_income_usd": 983,
+          "min_annual_income_usd": 11800,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": "2026-12-20",
+          "dependent_addon_notes": "+50% (EUR 460/mo) for spouse, +30% (EUR 276/mo) per dependent child",
+          "max_duration_notes": "2-year residency permit, renewable for 3 years; leads to PR/citizenship",
+          "effective_date": "2026-01-01",
+          "yoy_change_pct": 5.75,
+          "notes": "1x 2026 Portuguese SMN (EUR 920/mo, EUR 11,040/yr) in passive income or pension."
+        },
+        {
+          "visa_name": "ARI / Golden Visa (Non-Real-Estate Tracks, Art. 90-A)",
+          "category": "investor",
+          "status": "Active",
+          "min_monthly_income_local": null,
+          "min_annual_income_local": null,
+          "min_savings_local": null,
+          "min_investment_local": 250000,
+          "local_currency": "EUR",
+          "min_monthly_income_usd": null,
+          "min_annual_income_usd": null,
+          "min_savings_usd": null,
+          "min_investment_usd": 267207,
+          "fx_rate_date": "2026-12-20",
+          "dependent_addon_notes": null,
+          "max_duration_notes": "2-year permit, renewable; 7 days/yr average stay",
+          "effective_date": null,
+          "yoy_change_pct": null,
+          "notes": "Real estate ended Oct 2023. Active tracks: EUR 250,000 cultural heritage donation (EUR 200k low-density) OR EUR 500,000 qualifying investment fund or R&D."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://vistos.mne.gov.pt/pt/vistos-nacionais/documentacao-instrutoria/meios-de-subsistencia",
+          "authority": "Ministerio dos Negocios Estrangeiros (Portugal)",
+          "title": "Meios de Subsistencia (2026 SMN EUR 920 - DL 139/2025)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://aima.gov.pt/pt/viver/autorizacao-de-residencia-para-investimento-art-90-o-a",
+          "authority": "AIMA (Portugal)",
+          "title": "Autorizacao de Residencia para Investimento (ARI / Golden Visa)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "social_security": {
+      "ssa_year": 2027,
+      "ssa_cola_pct": 3.6,
+      "ssa_single_avg_usd": 2170,
+      "ssa_couple_avg_usd": 3355,
+      "benchmark_cities": "Lisbon / Porto",
+      "solo_monthly_cost_usd": 1474,
+      "couple_monthly_cost_usd": 2657,
+      "single_monthly_surplus_usd": 696,
+      "single_pct_of_ssa_required": 67.9,
+      "single_ssa_covers_100pct": true,
+      "couple_monthly_surplus_usd": 698,
+      "couple_pct_of_ssa_required": 79.2,
+      "couple_ssa_covers_100pct": true,
+      "retirement_visa_program": "D7 Passive Income / Retirement Visa",
+      "retirement_visa_floor_usd": 983,
+      "retirement_visa_gap_usd": 1187,
+      "single_ssa_qualifies_retirement_visa": "Yes",
+      "ssa_payments_abroad_allowed": true,
+      "ssa_idd_available": true,
+      "local_tax_category": "Exempt Locally (Treaty - US Only)",
+      "local_tax_exempt": true,
+      "local_tax_notes": "US-Portugal Treaty Art. 20(1)(b) allocates taxing rights on US Social Security exclusively to the US.",
+      "sources": [
+        {
+          "url": "https://www.ssa.gov/cola/factsheets/2027.html",
+          "authority": "Social Security Administration (SSA)",
+          "title": "2027 Cost-of-Living Adjustment (COLA) Fact Sheet (3.6% COLA; $2,170 Single / $3,355 Couple)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ssa.gov/international/countrylist6.htm",
+          "authority": "Social Security Administration (SSA)",
+          "title": "Country List 6: International Direct Deposit (IDD) Eligible Countries",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ssa.gov/pubs/EN-05-10137.pdf",
+          "authority": "Social Security Administration (SSA)",
+          "title": "Your Payments While You Are Outside the United States (Pub. EN-05-10137)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "authority": "Past Customs Research",
+          "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (World Bank PPP + BLS + BEA)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "citizenship_clock": {
+      "years_to_permanent_residency": 5,
+      "pr_notes": "5 yrs legal residence + A2 Portuguese for Permanent Residence (Lei 23/2007).",
+      "years_to_citizenship": 10,
+      "citizenship_clock_notes": "10 yrs legal residence for non-EU and non-CPLP nationals including US citizens under Lei Organica 1/2026 (7 yrs for EU/CPLP nationals).",
+      "physical_presence_days_per_year": 183,
+      "physical_presence_rule": "Continuous legal residence; standard permits require ~183 days/yr (Golden Visa ARI permits require 7 days/yr average).",
+      "language_level_required": "A2 (CIPLE + Culture/Civics Test)",
+      "language_cefr_tier": "A1-A2",
+      "dual_citizenship_allowed": "Yes",
+      "dual_citizenship_notes": "Portugal permits full dual citizenship for US citizens.",
+      "citizenship_by_descent": "Parent or Portugal-born grandparent (requires A2 Portuguese and effective ties to the Portuguese community).",
+      "citizenship_test_required": "Yes",
+      "recent_law_change_2024_2026": "Lei Organica 1/2026 (in force May 19, 2026) doubled non-EU/non-CPLP citizenship residency from 5 to 10 yrs (7 yrs EU/CPLP) and added civics and self-sufficiency requirements.",
+      "sources": [
+        {
+          "title": "Lei Organica n.o 1/2026, de 18 de Maio (Artigo 6.o)",
+          "authority": "Diario da Republica",
+          "url": "https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2026-1123539996",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "title": "Pedir a Nacionalidade Portuguesa",
+          "authority": "Gov.pt",
+          "url": "https://www.gov.pt/servicos/pedir-a-nacionalidade-portuguesa",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "healthcare": {
+      "public_healthcare_system": "Servico Nacional de Saude (SNS)",
+      "public_access_tier": "Universal on Residency",
+      "public_eligibility_wait_label": "Immediate on residency card & Utente number",
+      "public_eligibility_wait_months": 0,
+      "public_eligibility_notes": "Once a legal resident receives their AIMA residence card and registers at their local Centro de Saude for a Numero de Utente, they receive universal access to Portugal's public SNS.",
+      "statutory_buy_in_type": "Universal Tax-Funded (No Fee)",
+      "statutory_buy_in_local": "Free (tax-funded universal care for legal residents)",
+      "statutory_buy_in_usd_monthly": 0,
+      "private_insurance_monthly_usd_age_40": [
+        110,
+        225
+      ],
+      "private_insurance_monthly_usd_age_60": [
+        265,
+        520
+      ],
+      "private_insurance_notes": "Private Portuguese insurers (Medis, Multicare, Allianz PT) are widely used alongside SNS for faster English-speaking appointments at CUF or Hospital da Luz.",
+      "visa_private_insurance_mandate": "Yes",
+      "visa_insurance_notes": "D7 Passive Income and D8 Digital Nomad visas require private travel/health insurance (min EUR 30,000) for consular approval prior to SNS registration.",
+      "medicare_abroad_covered": false,
+      "sources": [
+        {
+          "title": "Numero de Utente de Saude (SNS Registration)",
+          "authority": "SNS 24 Portugal",
+          "url": "https://www.sns24.gov.pt/guia/numero-de-utente-de-saude/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "title": "Agencia para a Integracao, Migracoes e Asilo (AIMA)",
+          "authority": "Government of Portugal",
+          "url": "https://aima.gov.pt/",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "banking_fatca": {
+      "fatca_iga_model": "Model 1",
+      "fatca_iga_status": "Model 1 - In Force",
+      "fatca_iga_date": "2016-08-10",
+      "fatca_iga_notes": "Model 1 IGA in force Aug 10, 2016 (reported via Autoridade Tributaria).",
+      "eu_basic_payment_account_right": true,
+      "local_tax_id_required": "Yes",
+      "local_tax_id_name": "NIF (Numero de Identificacao Fiscal)",
+      "residency_card_required": "No (Non-Resident Possible)",
+      "non_resident_account_possible": true,
+      "w9_or_fatca_self_cert_required": "Yes",
+      "fatca_friction_tier": "Moderate",
+      "retail_checking_friction": "Low",
+      "investment_brokerage_friction": "High",
+      "typical_days_to_open": "3-10 days",
+      "typical_days_to_open_min": 3,
+      "typical_days_to_open_max": 10,
+      "fbar_and_8938_applicable": true,
+      "us_citizen_friction_notes": "NIF is mandatory and can be obtained before moving; non-resident accounts are routinely opened for D7/D8 visa applicants at Millennium bcp, Novo Banco, or ActivoBank with W-9. EU Directive 2014/92/EU guarantees Servicos Minimos Bancarios for legal residents, while local investment accounts remain restricted for US persons.",
+      "friction_score": 2,
+      "sources": [
+        {
+          "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
+          "authority": "U.S. Department of the Treasury",
+          "title": "Foreign Account Tax Compliance Act (FATCA) Intergovernmental Agreement (IGA) Archive",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://eur-lex.europa.eu/eli/dir/2014/92/oj",
+          "authority": "European Union (EUR-Lex)",
+          "title": "Directive 2014/92/EU on Payment Accounts (Basic Payment Account Right for Legal Residents)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.fincen.gov/report-foreign-bank-and-financial-accounts",
+          "authority": "Financial Crimes Enforcement Network (FinCEN)",
+          "title": "Report of Foreign Bank and Financial Accounts (FBAR, FinCEN Form 114 - $10,000 Aggregate Threshold)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.irs.gov/businesses/corporations/summary-of-fatca-reporting-for-us-taxpayers",
+          "authority": "Internal Revenue Service (IRS)",
+          "title": "Summary of FATCA Reporting for U.S. Taxpayers (Form 8938 Thresholds & Comparison to FBAR)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://clientebancario.bportugal.pt/en/servicos-minimos-bancarios",
+          "authority": "Banco de Portugal",
+          "title": "Basic Bank Account (Servicos Minimos Bancarios)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "paperwork_apostille": {
+      "hague_apostille_member": "Yes",
+      "hague_apostille_party": "Yes",
+      "hague_apostille_date": "1969-02-04",
+      "hague_status_note": "Apostille Convention in force; US federal and state apostilles replace consular legalization.",
+      "fbi_background_check_required": "Yes",
+      "fbi_check_validity_days": 90,
+      "fbi_background_check_validity_days": 90,
+      "fbi_check_validity_note": "Criminal record certificate issued within the last 90 days",
+      "fbi_federal_apostille_required": "Yes: FBI Identity History Summary is a federal document and needs a U.S. Department of State apostille (not a state apostille)",
+      "fbi_check_notes": "D7 residence visa requires a criminal record certificate issued within the last 90 days, legalized by Hague apostille.",
+      "sworn_translation_required": "Certified",
+      "sworn_translator_term": "Tradução certificada",
+      "translation_notes": "Portuguese authorities accept certified translations; English documents are often accepted for some steps.",
+      "consular_filing_required": "Consular Required",
+      "consular_filing_notes": "Residence visas (D7, D8) are applied for at the Portuguese consulate or VFS.",
+      "post_arrival_registration_days": null,
+      "post_arrival_registration_note": "AIMA residence appointment after arrival (visa valid for entry and initial stay).",
+      "biometrics_card_wait_weeks": "Varies by AIMA backlog",
+      "us_license_exchange": "Full Reciprocity",
+      "us_license_exchange_notes": "IMT: US licenses (OECD, 1949 Geneva Convention) are recognized and can be exchanged without driving exams, subject to medical fitness, license age under 15 years, and holder under 60.",
+      "paperwork_friction_tier": "High",
+      "paperwork_friction_score": 3.5,
+      "friction_score_breakdown": {
+        "fbi_background_check": 1.0,
+        "tight_validity_window": 0.5,
+        "sworn_translation": 0.5,
+        "consular_filing": 0.5,
+        "us_license_exchange": 0.0
+      },
+      "sources": [
+        {
+          "url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+          "authority": "HCCH (Hague Conference on Private International Law)",
+          "title": "Status Table: Convention of 5 October 1961 Abolishing the Requirement of Legalisation for Foreign Public Documents (Apostille Convention)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.fbi.gov/services/cjis/identity-history-summary-checks",
+          "authority": "FBI, Criminal Justice Information Services (CJIS)",
+          "title": "Identity History Summary Checks (FBI Background Check)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/office-of-authentications.html",
+          "authority": "U.S. Department of State, Office of Authentications",
+          "title": "Office of Authentications: Federal Apostilles for FBI and Other Federal Documents",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.vfsglobal.com/one-pager/portugal/uk/english/pdf/D7-RESIDENCE-VISA-FOR-RETIREMENT-RELIGIOUS-OR-FOR-LIVING-FROM-INDIVIDUAL-REVENUES.pdf",
+          "authority": "Ministério dos Negócios Estrangeiros (Portugal) via VFS Global",
+          "title": "D7 Residence Visa checklist",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.imt-ip.pt/condutores/reconhecimento/troca-de-titulo-de-conducao-estrangeiro/cartas-de-conducao-emitidas-pelos-paises-da-ocde-e-cplp/",
+          "authority": "Instituto da Mobilidade e dos Transportes (Portugal)",
+          "title": "Cartas de condução emitidas pelos países da OCDE e CPLP",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "family_schools": {
+      "school_hub_city": "Lisbon / Porto",
+      "intl_school_tuition_low_usd": 17343,
+      "intl_school_tuition_median_usd": 19699,
+      "intl_school_tuition_high_usd": 26107,
+      "intl_school_tuition_bands": {
+        "band_1": 17343,
+        "band_2": 19699,
+        "band_3": 26107
+      },
+      "benchmark_school_examples": [
+        "Carlucci American International School of Lisbon (CAISL)"
+      ],
+      "tuition_school_year": "2026 (State Dept fact sheet, data current April 2026)",
+      "tuition_currency_original": "USD",
+      "public_school_access": "Free for Legal Residents",
+      "public_school_language": "Portuguese",
+      "public_school_notes": "Public schools are free for children of legal residents and teach in the local language; English-language international schools are the usual choice for newly arrived US families.",
+      "childcare_monthly_usd": 627,
+      "childcare_monthly_usd_range": [
+        534,
+        748
+      ],
+      "childcare_subsidy_notes": "No national fee cap applied to the figure; reported private full-day preschool fees in the hub city.",
+      "family_4_baseline_source_usd": 3914,
+      "family_4_monthly_cost_no_school_usd": 3914,
+      "family_4_monthly_cost_with_2_intl_schools_usd": 7197,
+      "family_cost_formula": "family_comfortable_usd 3,914 (Past Customs 2027 Affordability Index) + 2 x median tuition 19,699 / 12 = 3,914 + 3,283 = 7,197",
+      "dependent_visa_addon_notes": "D7 and D8: +50% of the minimum wage (EUR 460/mo) for a spouse and +30% (EUR 276/mo) per dependent child.",
+      "family_affordability_tier": "Premium",
+      "fx_rate_date": "2026-12-20",
+      "verified_date": "2026-12-20",
+      "intl_school_annual_tuition_usd_range": [
+        17343,
+        26107
+      ],
+      "dependent_income_addon_notes": "D7 and D8: +50% of the minimum wage (EUR 460/mo) for a spouse and +30% (EUR 276/mo) per dependent child.",
+      "sources": [
+        {
+          "url": "https://www.state.gov/wp-content/uploads/2026/08/Lisbon-2026-Fact-Sheet-Portugal.pdf",
+          "authority": "U.S. Department of State, Office of Overseas Schools",
+          "title": "Carlucci American International School of Lisbon (CAISL): 2026 Fact Sheet tuition by division",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Lisbon",
+          "authority": "Numbeo Cost of Living (crowdsourced)",
+          "title": "Lisbon: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "authority": "Past Customs",
+          "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (family_comfortable_usd)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.irs.gov/businesses/international-businesses/portugal-tax-treaty-documents",
+      "authority": "IRS",
+      "title": "Portugal Tax Treaty Documents (1994 Convention)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/international/agreements_overview.html",
+      "authority": "SSA",
+      "title": "U.S. International Social Security Agreements",
+      "verified_date": "2026-12-20",
+      "notes": "Portugal entry into force: August 1, 1989"
+    },
+    {
+      "url": "https://info.portaldasfinancas.gov.pt/pt/apoio_contribuinte/questoes_frequentes/Pages/faqs-00643.aspx",
+      "authority": "Autoridade Tributaria (Portugal)",
+      "title": "Portal das Financas - IFICI (Incentivo Fiscal a Investigacao Cientifica e Inovacao)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://vistos.mne.gov.pt/pt/vistos-nacionais/documentacao-instrutoria/meios-de-subsistencia",
+      "authority": "Ministerio dos Negocios Estrangeiros (Portugal)",
+      "title": "Meios de Subsistencia (2026 SMN EUR 920 - DL 139/2025)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://aima.gov.pt/pt/viver/autorizacao-de-residencia-para-investimento-art-90-o-a",
+      "authority": "AIMA (Portugal)",
+      "title": "Autorizacao de Residencia para Investimento (ARI / Golden Visa)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/cola/factsheets/2027.html",
+      "authority": "Social Security Administration (SSA)",
+      "title": "2027 Cost-of-Living Adjustment (COLA) Fact Sheet (3.6% COLA; $2,170 Single / $3,355 Couple)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/international/countrylist6.htm",
+      "authority": "Social Security Administration (SSA)",
+      "title": "Country List 6: International Direct Deposit (IDD) Eligible Countries",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/pubs/EN-05-10137.pdf",
+      "authority": "Social Security Administration (SSA)",
+      "title": "Your Payments While You Are Outside the United States (Pub. EN-05-10137)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+      "authority": "Past Customs Research",
+      "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (World Bank PPP + BLS + BEA)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "title": "Lei Organica n.o 1/2026, de 18 de Maio (Artigo 6.o)",
+      "publisher": "Diario da Republica",
+      "url": "https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2026-1123539996",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "title": "Pedir a Nacionalidade Portuguesa",
+      "publisher": "Gov.pt",
+      "url": "https://www.gov.pt/servicos/pedir-a-nacionalidade-portuguesa",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
+      "authority": "U.S. Department of the Treasury",
+      "title": "Foreign Account Tax Compliance Act (FATCA) Intergovernmental Agreement (IGA) Archive",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://eur-lex.europa.eu/eli/dir/2014/92/oj",
+      "authority": "European Union (EUR-Lex)",
+      "title": "Directive 2014/92/EU on Payment Accounts (Basic Payment Account Right for Legal Residents)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.fincen.gov/report-foreign-bank-and-financial-accounts",
+      "authority": "Financial Crimes Enforcement Network (FinCEN)",
+      "title": "Report of Foreign Bank and Financial Accounts (FBAR, FinCEN Form 114 - $10,000 Aggregate Threshold)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.irs.gov/businesses/corporations/summary-of-fatca-reporting-for-us-taxpayers",
+      "authority": "Internal Revenue Service (IRS)",
+      "title": "Summary of FATCA Reporting for U.S. Taxpayers (Form 8938 Thresholds & Comparison to FBAR)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://clientebancario.bportugal.pt/en/servicos-minimos-bancarios",
+      "authority": "Banco de Portugal",
+      "title": "Basic Bank Account (Servicos Minimos Bancarios)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+      "authority": "HCCH (Hague Conference on Private International Law)",
+      "title": "Status Table: Convention of 5 October 1961 Abolishing the Requirement of Legalisation for Foreign Public Documents (Apostille Convention)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.fbi.gov/services/cjis/identity-history-summary-checks",
+      "authority": "FBI, Criminal Justice Information Services (CJIS)",
+      "title": "Identity History Summary Checks (FBI Background Check)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/office-of-authentications.html",
+      "authority": "U.S. Department of State, Office of Authentications",
+      "title": "Office of Authentications: Federal Apostilles for FBI and Other Federal Documents",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.vfsglobal.com/one-pager/portugal/uk/english/pdf/D7-RESIDENCE-VISA-FOR-RETIREMENT-RELIGIOUS-OR-FOR-LIVING-FROM-INDIVIDUAL-REVENUES.pdf",
+      "authority": "Ministério dos Negócios Estrangeiros (Portugal) via VFS Global",
+      "title": "D7 Residence Visa checklist",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.imt-ip.pt/condutores/reconhecimento/troca-de-titulo-de-conducao-estrangeiro/cartas-de-conducao-emitidas-pelos-paises-da-ocde-e-cplp/",
+      "authority": "Instituto da Mobilidade e dos Transportes (Portugal)",
+      "title": "Cartas de condução emitidas pelos países da OCDE e CPLP",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.state.gov/wp-content/uploads/2026/08/Lisbon-2026-Fact-Sheet-Portugal.pdf",
+      "authority": "U.S. Department of State, Office of Overseas Schools",
+      "title": "Carlucci American International School of Lisbon (CAISL): 2026 Fact Sheet tuition by division",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.numbeo.com/cost-of-living/in/Lisbon",
+      "authority": "Numbeo Cost of Living (crowdsourced)",
+      "title": "Lisbon: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+      "verified_date": "2026-12-20"
+    }
+  ]
+}

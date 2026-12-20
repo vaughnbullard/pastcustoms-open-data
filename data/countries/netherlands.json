@@ -1,0 +1,550 @@
+{
+  "slug": "netherlands",
+  "name": "Netherlands",
+  "iso2": "NL",
+  "region": "Europe",
+  "hub_url": "https://pastcustoms.com/expat/netherlands",
+  "last_verified": "2026-12-20",
+  "datasets": {
+    "tax_treaty": {
+      "irs_income_tax_treaty": "Yes",
+      "treaty_in_force_date": "1992 (in force Dec 31, 1993; protocol 2004)",
+      "saving_clause_notes": "Standard US saving clause (Art. 24(1)); US Social Security taxable only in US under Art. 19(4) for US citizens, with Art. 25 foreign tax credit coordination.",
+      "ssa_totalization": "Yes",
+      "totalization_in_force_date": "1990-11-01",
+      "tax_system": "Worldwide",
+      "special_expat_regimes": [
+        {
+          "name": "Expat Ruling (30% Ruling moving to 27% in 2027)",
+          "summary": "Tax-free allowance of 27% of gross salary (effective January 1, 2027, down from 30%) up to the statutory WNT salary cap for up to 5 years. Partial non-resident Box 2/3 exemption abolished for new entrants from 2025.",
+          "duration_years": 5,
+          "eligibility": "Foreign employees recruited from abroad meeting minimum Dutch salary and distance requirements"
+        }
+      ],
+      "roth_ira_treatment": "No explicit Roth IRA exemption in treaty; Roth IRA balances may be subject to Dutch Box 3 wealth/imputed-return taxation.",
+      "sources": [
+        {
+          "url": "https://www.irs.gov/businesses/international-businesses/netherlands-tax-treaty-documents",
+          "authority": "IRS",
+          "title": "Netherlands Tax Treaty Documents (1992 Convention & 2004 Protocol)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ssa.gov/international/agreements_overview.html",
+          "authority": "SSA",
+          "title": "U.S. International Social Security Agreements",
+          "verified_date": "2026-12-20",
+          "notes": "Netherlands entry into force: November 1, 1990"
+        },
+        {
+          "url": "https://www.rijksoverheid.nl/themas/werk/inkomstenbelasting/belastingvoordeel-buitenlandse-werknemers",
+          "authority": "Rijksoverheid (Netherlands)",
+          "title": "Expatregeling hoogopgeleide buitenlandse werknemers (27% from 2027)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "visa_thresholds": {
+      "fx_rate_date": "2026-12-20",
+      "has_digital_nomad_visa": false,
+      "has_passive_retirement_visa": false,
+      "has_active_investor_visa": false,
+      "lowest_monthly_income_usd": null,
+      "yoy_change_note": "The EUR 1.25M Foreign Investor Permit remains abolished (ended 2024); the Dutch-American Friendship Treaty (DAFT, EUR 4,500 business capital) remains the primary US self-employed route.",
+      "pathways": [
+        {
+          "visa_name": "None",
+          "category": "digital_nomad",
+          "status": "None",
+          "min_monthly_income_local": null,
+          "min_annual_income_local": null,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": null,
+          "min_monthly_income_usd": null,
+          "min_annual_income_usd": null,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": null,
+          "dependent_addon_notes": null,
+          "max_duration_notes": null,
+          "effective_date": null,
+          "yoy_change_pct": null,
+          "notes": "No Digital Nomad Visa; US citizens use DAFT self-employed permit (EUR 4,500 business capital, no fixed income floor)."
+        },
+        {
+          "visa_name": "None",
+          "category": "retirement_passive",
+          "status": "None",
+          "min_monthly_income_local": null,
+          "min_annual_income_local": null,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": null,
+          "min_monthly_income_usd": null,
+          "min_annual_income_usd": null,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": null,
+          "dependent_addon_notes": null,
+          "max_duration_notes": null,
+          "effective_date": null,
+          "yoy_change_pct": null,
+          "notes": "No retirement or passive-income residence permit."
+        },
+        {
+          "visa_name": "Foreign Investor Residence Permit (Closed)",
+          "category": "investor",
+          "status": "Ended",
+          "min_monthly_income_local": null,
+          "min_annual_income_local": null,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": null,
+          "min_monthly_income_usd": null,
+          "min_annual_income_usd": null,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": null,
+          "dependent_addon_notes": null,
+          "max_duration_notes": null,
+          "effective_date": null,
+          "yoy_change_pct": null,
+          "notes": "EUR 1,250,000 Foreign Investor Permit abolished in 2024. DAFT (EUR 4,500 capital) is an active self-employment permit."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://ind.nl/en/residence-permits/work/residence-permit-self-employed-person",
+          "authority": "Immigration and Naturalisation Service (IND Netherlands)",
+          "title": "Residence Permit Self-Employed Person (Including US DAFT)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "social_security": {
+      "ssa_year": 2027,
+      "ssa_cola_pct": 3.6,
+      "ssa_single_avg_usd": 2170,
+      "ssa_couple_avg_usd": 3355,
+      "benchmark_cities": "Amsterdam / Utrecht",
+      "solo_monthly_cost_usd": 2006,
+      "couple_monthly_cost_usd": 3609,
+      "single_monthly_surplus_usd": 164,
+      "single_pct_of_ssa_required": 92.4,
+      "single_ssa_covers_100pct": true,
+      "couple_monthly_surplus_usd": -254,
+      "couple_pct_of_ssa_required": 107.6,
+      "couple_ssa_covers_100pct": false,
+      "retirement_visa_program": null,
+      "retirement_visa_floor_usd": null,
+      "retirement_visa_gap_usd": null,
+      "single_ssa_qualifies_retirement_visa": "No Visa Track",
+      "ssa_payments_abroad_allowed": true,
+      "ssa_idd_available": true,
+      "local_tax_category": "Exempt Locally (Treaty - US Only)",
+      "local_tax_exempt": true,
+      "local_tax_notes": "US-Netherlands Treaty Art. 19(4) preserves exclusive US taxing rights over US Social Security for US citizens.",
+      "sources": [
+        {
+          "url": "https://www.ssa.gov/cola/factsheets/2027.html",
+          "authority": "Social Security Administration (SSA)",
+          "title": "2027 Cost-of-Living Adjustment (COLA) Fact Sheet (3.6% COLA; $2,170 Single / $3,355 Couple)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ssa.gov/international/countrylist6.htm",
+          "authority": "Social Security Administration (SSA)",
+          "title": "Country List 6: International Direct Deposit (IDD) Eligible Countries",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ssa.gov/pubs/EN-05-10137.pdf",
+          "authority": "Social Security Administration (SSA)",
+          "title": "Your Payments While You Are Outside the United States (Pub. EN-05-10137)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "authority": "Past Customs Research",
+          "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (World Bank PPP + BLS + BEA)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "citizenship_clock": {
+      "years_to_permanent_residency": 5,
+      "pr_notes": "5 yrs continuous legal residence + civic integration exam (Inburgeringsexamen).",
+      "years_to_citizenship": 5,
+      "citizenship_clock_notes": "5 yrs uninterrupted legal residence under the Rijkswet op het Nederlanderschap (RWN); bill to extend to 10 yrs has not been enacted as of Dec 2026.",
+      "physical_presence_days_per_year": 183,
+      "physical_presence_rule": "Uninterrupted principal residence in the Netherlands with no single absence exceeding 6 consecutive months.",
+      "language_level_required": "A2 (Inburgeringsexamen; B1 civic track)",
+      "language_cefr_tier": "A1-A2",
+      "dual_citizenship_allowed": "Restricted",
+      "dual_citizenship_notes": "Ordinary naturalization requires renouncing US citizenship unless married/registered partner to a Dutch citizen or narrow exception applies.",
+      "citizenship_by_descent": "Parent (Dutch citizen mother or father at birth).",
+      "citizenship_test_required": "Yes",
+      "recent_law_change_2024_2026": "Draft bill to extend naturalization from 5 to 10 yrs underwent public consultation and Feb 2026 IND execution review; 5-yr statutory rule remains in force as of Dec 2026.",
+      "sources": [
+        {
+          "title": "Becoming a Dutch National Through Naturalisation",
+          "authority": "IND Netherlands",
+          "url": "https://ind.nl/en/dutch-citizenship/becoming-a-dutch-national-through-naturalisation",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "title": "Legislative Calendar: RWN Naturalisation Term Extension Bill",
+          "authority": "Overheid.nl",
+          "url": "https://wetgevingskalender.overheid.nl/Regeling/WGK027351",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "healthcare": {
+      "public_healthcare_system": "Zorgverzekeringswet (Zvw Mandatory Basic Insurance)",
+      "public_access_tier": "Contributory / Buy-In",
+      "public_eligibility_wait_label": "Immediate (mandatory within 4 months of BSN)",
+      "public_eligibility_wait_months": 0,
+      "public_eligibility_notes": "All residents subject to Dutch social security (including DAFT self-employed entrepreneurs) must purchase community-rated Dutch Zvw basic health insurance within 4 months of BSN registration; insurers cannot reject applicants or charge more for age.",
+      "statutory_buy_in_type": "Mandatory Resident Fee",
+      "statutory_buy_in_local": "EUR 169.83/mo avg (EUR 2,038/yr 2027 Rijksoverheid avg + EUR 385/yr deductible)",
+      "statutory_buy_in_usd_monthly": 182,
+      "private_insurance_monthly_usd_age_40": [
+        185,
+        320
+      ],
+      "private_insurance_monthly_usd_age_60": [
+        250,
+        480
+      ],
+      "private_insurance_notes": "Because Dutch Zvw basic insurance is community-rated regardless of age, age-60 expats pay the exact same basic premium as age-40 expats (plus optional dental/supplemental).",
+      "visa_private_insurance_mandate": "Public Accepted",
+      "visa_insurance_notes": "Mandatory Dutch Zvw basic health insurance satisfies residency requirements once registered in the BRP/BSN system.",
+      "medicare_abroad_covered": false,
+      "sources": [
+        {
+          "title": "Wat Kost een Zorgverzekering (2026-2027 Official Average)",
+          "authority": "Rijksoverheid.nl",
+          "url": "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/zorgverzekering/premie-zorgverzekering",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "title": "Health Insurance in the Netherlands",
+          "authority": "Government of the Netherlands",
+          "url": "https://www.government.nl/topics/health-insurance",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "banking_fatca": {
+      "fatca_iga_model": "Model 1",
+      "fatca_iga_status": "Model 1 - In Force",
+      "fatca_iga_date": "2015-04-09",
+      "fatca_iga_notes": "Model 1 IGA in force April 9, 2015 (reported via Belastingdienst).",
+      "eu_basic_payment_account_right": true,
+      "local_tax_id_required": "Yes",
+      "local_tax_id_name": "BSN (Burgerservicenummer)",
+      "residency_card_required": "Yes (Resident Only)",
+      "non_resident_account_possible": false,
+      "w9_or_fatca_self_cert_required": "Yes",
+      "fatca_friction_tier": "High",
+      "retail_checking_friction": "Moderate",
+      "investment_brokerage_friction": "High",
+      "typical_days_to_open": "3-10 days",
+      "typical_days_to_open_min": 3,
+      "typical_days_to_open_max": 10,
+      "fbar_and_8938_applicable": true,
+      "us_citizen_friction_notes": "BSN is legally required for Dutch resident accounts, and EU Directive 2014/92/EU guarantees basic checking (Basisbetaalrekening) at ABN AMRO, ING, or Rabobank. Dutch banks and brokers strictly enforce FATCA TIN rules and block US citizens from local brokerage/ETF accounts.",
+      "friction_score": 4,
+      "sources": [
+        {
+          "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
+          "authority": "U.S. Department of the Treasury",
+          "title": "Foreign Account Tax Compliance Act (FATCA) Intergovernmental Agreement (IGA) Archive",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://eur-lex.europa.eu/eli/dir/2014/92/oj",
+          "authority": "European Union (EUR-Lex)",
+          "title": "Directive 2014/92/EU on Payment Accounts (Basic Payment Account Right for Legal Residents)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.fincen.gov/report-foreign-bank-and-financial-accounts",
+          "authority": "Financial Crimes Enforcement Network (FinCEN)",
+          "title": "Report of Foreign Bank and Financial Accounts (FBAR, FinCEN Form 114 - $10,000 Aggregate Threshold)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.irs.gov/businesses/corporations/summary-of-fatca-reporting-for-us-taxpayers",
+          "authority": "Internal Revenue Service (IRS)",
+          "title": "Summary of FATCA Reporting for U.S. Taxpayers (Form 8938 Thresholds & Comparison to FBAR)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.basisbankrekening.nl/",
+          "authority": "Dutch Banking Association (NVB)",
+          "title": "Basic Payment Account (Basisbetaalrekening) Rules",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "paperwork_apostille": {
+      "hague_apostille_member": "Yes",
+      "hague_apostille_party": "Yes",
+      "hague_apostille_date": "1965-10-08",
+      "hague_status_note": "Apostille Convention in force; US federal and state apostilles replace consular legalization.",
+      "fbi_background_check_required": "No",
+      "fbi_check_validity_days": null,
+      "fbi_background_check_validity_days": null,
+      "fbi_check_validity_note": "Not required (self-declaration)",
+      "fbi_federal_apostille_required": "Not applicable: no FBI certificate required for the standard long-stay route",
+      "fbi_check_notes": "IND requires an Appendix Antecedents Certificate, a signed self-declaration, not an FBI certificate.",
+      "sworn_translation_required": "Certified",
+      "sworn_translator_term": "Beëdigd vertaler",
+      "translation_notes": "Documents in English are generally accepted; others need translation.",
+      "consular_filing_required": "Both",
+      "consular_filing_notes": "MVV entry visa and residence permit via a Dutch mission or sponsor in the Netherlands.",
+      "post_arrival_registration_days": 5,
+      "post_arrival_registration_note": "Register in the BRP at the municipality within 5 days of arrival.",
+      "biometrics_card_wait_weeks": "Varies",
+      "us_license_exchange": "Partial",
+      "us_license_exchange_notes": "RDW: US licenses cannot be exchanged unless the holder qualifies under the expat scheme (for example highly skilled migrants).",
+      "paperwork_friction_tier": "Moderate",
+      "paperwork_friction_score": 2.25,
+      "friction_score_breakdown": {
+        "fbi_background_check": 0.0,
+        "tight_validity_window": 0.0,
+        "sworn_translation": 0.5,
+        "consular_filing": 0.25,
+        "us_license_exchange": 0.5
+      },
+      "sources": [
+        {
+          "url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+          "authority": "HCCH (Hague Conference on Private International Law)",
+          "title": "Status Table: Convention of 5 October 1961 Abolishing the Requirement of Legalisation for Foreign Public Documents (Apostille Convention)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.fbi.gov/services/cjis/identity-history-summary-checks",
+          "authority": "FBI, Criminal Justice Information Services (CJIS)",
+          "title": "Identity History Summary Checks (FBI Background Check)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/office-of-authentications.html",
+          "authority": "U.S. Department of State, Office of Authentications",
+          "title": "Office of Authentications: Federal Apostilles for FBI and Other Federal Documents",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://ind.nl/en/requirements-that-apply-to-everyone",
+          "authority": "Immigratie- en Naturalisatiedienst (IND, Netherlands)",
+          "title": "Requirements that apply to everyone",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.rdw.nl/en/driving-licence/foreign-driving-licence/exchanging-a-foreign-driving-licence",
+          "authority": "RDW (Netherlands)",
+          "title": "Exchanging a foreign driving licence",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "family_schools": {
+      "school_hub_city": "Amsterdam / Utrecht",
+      "intl_school_tuition_low_usd": 30804,
+      "intl_school_tuition_median_usd": 34838,
+      "intl_school_tuition_high_usd": 36472,
+      "intl_school_tuition_bands": {
+        "band_1": 30804,
+        "band_2": 34838,
+        "band_3": 36472
+      },
+      "benchmark_school_examples": [
+        "International School of Amsterdam"
+      ],
+      "tuition_school_year": "2026 (State Dept fact sheet, data current April 2026)",
+      "tuition_currency_original": "USD",
+      "public_school_access": "Free for Legal Residents",
+      "public_school_language": "Dutch",
+      "public_school_notes": "Publicly funded schools are free of tuition for resident children; Dutch is the main language, with international streams in some cities.",
+      "childcare_monthly_usd": 2582,
+      "childcare_monthly_usd_range": [
+        1870,
+        3474
+      ],
+      "childcare_subsidy_notes": "No national fee cap applied to the figure; reported private full-day preschool fees in the hub city.",
+      "family_4_baseline_source_usd": 5322,
+      "family_4_monthly_cost_no_school_usd": 5322,
+      "family_4_monthly_cost_with_2_intl_schools_usd": 11128,
+      "family_cost_formula": "family_comfortable_usd 5,322 (Past Customs 2027 Affordability Index) + 2 x median tuition 34,838 / 12 = 5,322 + 5,806 = 11,128",
+      "dependent_visa_addon_notes": "No fixed per-dependent income add-on published for the main long-stay route; authorities assess sufficient means for the whole household.",
+      "family_affordability_tier": "Ultra-Premium",
+      "fx_rate_date": "2026-12-20",
+      "verified_date": "2026-12-20",
+      "intl_school_annual_tuition_usd_range": [
+        30804,
+        36472
+      ],
+      "dependent_income_addon_notes": "No fixed per-dependent income add-on published for the main long-stay route; authorities assess sufficient means for the whole household.",
+      "sources": [
+        {
+          "url": "https://www.state.gov/wp-content/uploads/2026/07/Amsterdam-2026-Fact-Sheet-Netherlands.pdf",
+          "authority": "U.S. Department of State, Office of Overseas Schools",
+          "title": "International School of Amsterdam: 2026 Fact Sheet tuition by division",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Amsterdam",
+          "authority": "Numbeo Cost of Living (crowdsourced)",
+          "title": "Amsterdam: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "authority": "Past Customs",
+          "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (family_comfortable_usd)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.irs.gov/businesses/international-businesses/netherlands-tax-treaty-documents",
+      "authority": "IRS",
+      "title": "Netherlands Tax Treaty Documents (1992 Convention & 2004 Protocol)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/international/agreements_overview.html",
+      "authority": "SSA",
+      "title": "U.S. International Social Security Agreements",
+      "verified_date": "2026-12-20",
+      "notes": "Netherlands entry into force: November 1, 1990"
+    },
+    {
+      "url": "https://www.rijksoverheid.nl/themas/werk/inkomstenbelasting/belastingvoordeel-buitenlandse-werknemers",
+      "authority": "Rijksoverheid (Netherlands)",
+      "title": "Expatregeling hoogopgeleide buitenlandse werknemers (27% from 2027)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://ind.nl/en/residence-permits/work/residence-permit-self-employed-person",
+      "authority": "Immigration and Naturalisation Service (IND Netherlands)",
+      "title": "Residence Permit Self-Employed Person (Including US DAFT)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/cola/factsheets/2027.html",
+      "authority": "Social Security Administration (SSA)",
+      "title": "2027 Cost-of-Living Adjustment (COLA) Fact Sheet (3.6% COLA; $2,170 Single / $3,355 Couple)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/international/countrylist6.htm",
+      "authority": "Social Security Administration (SSA)",
+      "title": "Country List 6: International Direct Deposit (IDD) Eligible Countries",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/pubs/EN-05-10137.pdf",
+      "authority": "Social Security Administration (SSA)",
+      "title": "Your Payments While You Are Outside the United States (Pub. EN-05-10137)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+      "authority": "Past Customs Research",
+      "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (World Bank PPP + BLS + BEA)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "title": "Becoming a Dutch National Through Naturalisation",
+      "publisher": "IND Netherlands",
+      "url": "https://ind.nl/en/dutch-citizenship/becoming-a-dutch-national-through-naturalisation",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "title": "Legislative Calendar: RWN Naturalisation Term Extension Bill",
+      "publisher": "Overheid.nl",
+      "url": "https://wetgevingskalender.overheid.nl/Regeling/WGK027351",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
+      "authority": "U.S. Department of the Treasury",
+      "title": "Foreign Account Tax Compliance Act (FATCA) Intergovernmental Agreement (IGA) Archive",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://eur-lex.europa.eu/eli/dir/2014/92/oj",
+      "authority": "European Union (EUR-Lex)",
+      "title": "Directive 2014/92/EU on Payment Accounts (Basic Payment Account Right for Legal Residents)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.fincen.gov/report-foreign-bank-and-financial-accounts",
+      "authority": "Financial Crimes Enforcement Network (FinCEN)",
+      "title": "Report of Foreign Bank and Financial Accounts (FBAR, FinCEN Form 114 - $10,000 Aggregate Threshold)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.irs.gov/businesses/corporations/summary-of-fatca-reporting-for-us-taxpayers",
+      "authority": "Internal Revenue Service (IRS)",
+      "title": "Summary of FATCA Reporting for U.S. Taxpayers (Form 8938 Thresholds & Comparison to FBAR)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.basisbankrekening.nl/",
+      "authority": "Dutch Banking Association (NVB)",
+      "title": "Basic Payment Account (Basisbetaalrekening) Rules",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+      "authority": "HCCH (Hague Conference on Private International Law)",
+      "title": "Status Table: Convention of 5 October 1961 Abolishing the Requirement of Legalisation for Foreign Public Documents (Apostille Convention)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.fbi.gov/services/cjis/identity-history-summary-checks",
+      "authority": "FBI, Criminal Justice Information Services (CJIS)",
+      "title": "Identity History Summary Checks (FBI Background Check)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/office-of-authentications.html",
+      "authority": "U.S. Department of State, Office of Authentications",
+      "title": "Office of Authentications: Federal Apostilles for FBI and Other Federal Documents",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://ind.nl/en/requirements-that-apply-to-everyone",
+      "authority": "Immigratie- en Naturalisatiedienst (IND, Netherlands)",
+      "title": "Requirements that apply to everyone",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.rdw.nl/en/driving-licence/foreign-driving-licence/exchanging-a-foreign-driving-licence",
+      "authority": "RDW (Netherlands)",
+      "title": "Exchanging a foreign driving licence",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.state.gov/wp-content/uploads/2026/07/Amsterdam-2026-Fact-Sheet-Netherlands.pdf",
+      "authority": "U.S. Department of State, Office of Overseas Schools",
+      "title": "International School of Amsterdam: 2026 Fact Sheet tuition by division",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.numbeo.com/cost-of-living/in/Amsterdam",
+      "authority": "Numbeo Cost of Living (crowdsourced)",
+      "title": "Amsterdam: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+      "verified_date": "2026-12-20"
+    }
+  ]
+}
