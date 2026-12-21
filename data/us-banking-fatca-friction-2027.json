@@ -65,6 +65,12 @@
     "verified_date": "2026-12-20"
    },
    {
+    "url": "https://www.centralbankbahamas.com/",
+    "authority": "Central Bank of The Bahamas",
+    "title": "Exchange Control & Banking Guidelines",
+    "verified_date": "2026-12-20"
+   },
+   {
     "url": "https://www.fsma.be/en",
     "authority": "FSMA (Belgium)",
     "title": "Financial Services and Markets Authority: Basic Banking Service & Investor Rules",
@@ -92,6 +98,12 @@
     "url": "https://www.bnb.bg/",
     "authority": "Bulgarian National Bank (BNB)",
     "title": "BNB Payment Account & Banking Supervision",
+    "verified_date": "2026-12-20"
+   },
+   {
+    "url": "https://www.nbc.gov.kh/",
+    "authority": "National Bank of Cambodia",
+    "title": "Commercial Banking Supervision",
     "verified_date": "2026-12-20"
    },
    {
@@ -221,6 +233,12 @@
     "verified_date": "2026-12-20"
    },
    {
+    "url": "https://www.rbi.org.in/",
+    "authority": "Reserve Bank of India (RBI)",
+    "title": "FEMA Non-Resident & Resident Account Rules",
+    "verified_date": "2026-12-20"
+   },
+   {
     "url": "https://www.ojk.go.id/en/",
     "authority": "OJK (Indonesia)",
     "title": "Financial Services Authority (OJK) Banking & FATCA Rules",
@@ -233,6 +251,12 @@
     "verified_date": "2026-12-20"
    },
    {
+    "url": "https://www.boi.org.il/en/",
+    "authority": "Bank of Israel",
+    "title": "Banking Supervision & FATCA Compliance",
+    "verified_date": "2026-12-20"
+   },
+   {
     "url": "https://www.bancaditalia.it/servizi-cittadino/cultura-finanziaria/informazioni-base/conto-corrente/index.html",
     "authority": "Banca d'Italia",
     "title": "Conto di Base & Italian Current Account Rules",
@@ -242,6 +266,18 @@
     "url": "https://www.fsa.go.jp/en/",
     "authority": "Financial Services Agency (Japan)",
     "title": "FSA Banking & Model 2 FATCA Implementation",
+    "verified_date": "2026-12-20"
+   },
+   {
+    "url": "https://www.cbj.gov.jo/",
+    "authority": "Central Bank of Jordan",
+    "title": "Banking Supervision",
+    "verified_date": "2026-12-20"
+   },
+   {
+    "url": "https://www.bol.gov.la/",
+    "authority": "Bank of the Lao PDR",
+    "title": "Foreign Exchange & Banking Regulations",
     "verified_date": "2026-12-20"
    },
    {
@@ -287,9 +323,21 @@
     "verified_date": "2026-12-20"
    },
    {
+    "url": "https://www.mongolbank.mn/en",
+    "authority": "Bank of Mongolia",
+    "title": "Banking Supervision & FX Rules",
+    "verified_date": "2026-12-20"
+   },
+   {
     "url": "https://www.cbcg.me/en",
     "authority": "Central Bank of Montenegro",
     "title": "Banking Regulation & Supervision",
+    "verified_date": "2026-12-20"
+   },
+   {
+    "url": "https://www.nrb.org.np/",
+    "authority": "Nepal Rastra Bank",
+    "title": "Foreign Exchange Management Directives",
     "verified_date": "2026-12-20"
    },
    {
@@ -314,6 +362,12 @@
     "url": "https://www.finanstilsynet.no/en/",
     "authority": "Finanstilsynet (Financial Supervisory Authority of Norway)",
     "title": "Norwegian Banking & Payment Services Regulations",
+    "verified_date": "2026-12-20"
+   },
+   {
+    "url": "https://cbo.gov.om/",
+    "authority": "Central Bank of Oman",
+    "title": "Licensed Commercial Banks & Regulations",
     "verified_date": "2026-12-20"
    },
    {
@@ -353,9 +407,21 @@
     "verified_date": "2026-12-20"
    },
    {
+    "url": "https://www.qcb.gov.qa/",
+    "authority": "Qatar Central Bank",
+    "title": "Commercial Banking & FATCA Circulars",
+    "verified_date": "2026-12-20"
+   },
+   {
     "url": "https://www.bnr.ro/Home.aspx",
     "authority": "National Bank of Romania (BNR)",
     "title": "BNR Payment Accounts & Banking Supervision",
+    "verified_date": "2026-12-20"
+   },
+   {
+    "url": "https://www.sama.gov.sa/",
+    "authority": "Saudi Central Bank (SAMA)",
+    "title": "Banking Rules & FATCA Compliance",
     "verified_date": "2026-12-20"
    },
    {
@@ -386,6 +452,12 @@
     "url": "https://clientebancario.bde.es/pcb/en/menu-horizontal/productosservici/cuentasdepositos/cuentas-de-pago-basicas/",
     "authority": "Banco de Espana",
     "title": "Basic Payment Account (Cuenta de Pago Basica)",
+    "verified_date": "2026-12-20"
+   },
+   {
+    "url": "https://www.cbsl.gov.lk/",
+    "authority": "Central Bank of Sri Lanka",
+    "title": "Foreign Exchange Act & PFCA Guidelines",
     "verified_date": "2026-12-20"
    },
    {
@@ -440,19 +512,19 @@
   "citation_apa": "Bullard, V. (2026). 2027 US Citizen Banking & FATCA Friction Index. Past Customs: The Professional Expat™. https://pastcustoms.com/research/us-banking-fatca-friction-2027",
   "year": 2026,
   "summary": {
-   "total_countries": 72,
-   "fatca_iga_model_1": 56,
+   "total_countries": 84,
+   "fatca_iga_model_1": 62,
    "fatca_iga_model_1_in_force": 53,
    "fatca_iga_model_2": 8,
-   "fatca_no_iga": 8,
-   "eu_basic_payment_account_right_2014_92_eu": 29,
+   "fatca_no_iga": 14,
+   "eu_basic_payment_account_right_2014_92_eu": 41,
    "non_resident_account_possible": 28,
-   "local_tax_id_mandatory": 33,
-   "friction_tier_low": 9,
-   "friction_tier_moderate": 42,
-   "friction_tier_high": 21,
-   "w9_required_countries": 72,
-   "fbar_and_8938_applicable_countries": 72
+   "local_tax_id_mandatory": 45,
+   "friction_tier_low": 14,
+   "friction_tier_moderate": 48,
+   "friction_tier_high": 22,
+   "w9_required_countries": 84,
+   "fbar_and_8938_applicable_countries": 84
   }
  },
  "columns": [
@@ -628,6 +700,34 @@
    "fbar_and_8938_applicable": "Yes ($10,000 FBAR / Form 8938)",
    "us_citizen_friction_notes": "Major Australian banks (CommBank, ANZ, NAB, Westpac) allow pre-arrival online opening for visa holders with standard W-9/FATCA self-certification; retail checking is smooth, while local superannuation/ETF PFIC rules require US tax care.",
    "primary_source_url": "https://www.apra.gov.au/",
+   "verified_date": "2026-12-20"
+  },
+  {
+   "slug": "cambodia",
+   "country": "Cambodia",
+   "iso2": "KH",
+   "region": "Asia",
+   "hub_url": "https://pastcustoms.comhttps://pastcustoms.com/expat/cambodia",
+   "fatca_iga_model": "Model 1",
+   "fatca_iga_status": "Model 1B IGA (Non-Reciprocal)",
+   "fatca_iga_date": "2016-12-22",
+   "fatca_iga_notes": "US-Cambodia Model 1 FATCA IGA signed 2015 / in force Dec 2016; ABA Bank and ACLEDA collect Form W-9 from US customers.",
+   "eu_basic_payment_account_right": "Yes",
+   "local_tax_id_required": "Yes",
+   "local_tax_id_name": "6- or 12-month Extension of Stay (EB/ER) + apartment lease + FPCS confirmation",
+   "residency_card_required": "Yes (Resident Only)",
+   "non_resident_account_possible": "No",
+   "w9_or_fatca_self_cert_required": "Yes",
+   "fatca_friction_tier": "Low",
+   "retail_checking_friction": "Low",
+   "investment_brokerage_friction": "Low",
+   "typical_days_to_open": "1-3 days",
+   "typical_days_to_open_min": 1,
+   "typical_days_to_open_max": 3,
+   "friction_score": 2,
+   "fbar_and_8938_applicable": "Yes ($10,000 FBAR / Form 8938)",
+   "us_citizen_friction_notes": "ABA Bank and ACLEDA Bank open full USD accounts quickly for Americans holding 6- or 12-month EOS visas, with instant KHQR mobile payments and straightforward USD SWIFT wires.",
+   "primary_source_url": "https://www.nbc.gov.kh/",
    "verified_date": "2026-12-20"
   },
   {
@@ -827,6 +927,34 @@
    "verified_date": "2026-12-20"
   },
   {
+   "slug": "oman",
+   "country": "Oman",
+   "iso2": "OM",
+   "region": "Middle East",
+   "hub_url": "https://pastcustoms.comhttps://pastcustoms.com/expat/oman",
+   "fatca_iga_model": "No IGA",
+   "fatca_iga_status": "No FATCA IGA (Direct FFI Reporting)",
+   "fatca_iga_date": null,
+   "fatca_iga_notes": "Oman has no FATCA IGA; Omani banks register directly with the IRS as FFIs and require Form W-9 from US citizens.",
+   "eu_basic_payment_account_right": "Yes",
+   "local_tax_id_required": "Yes",
+   "local_tax_id_name": "Royal Oman Police Resident Card + sponsor letter or Mulkiya property deed + Form W-9",
+   "residency_card_required": "Yes (Resident Only)",
+   "non_resident_account_possible": "No",
+   "w9_or_fatca_self_cert_required": "Yes",
+   "fatca_friction_tier": "Low",
+   "retail_checking_friction": "Low",
+   "investment_brokerage_friction": "Low",
+   "typical_days_to_open": "2-7 days",
+   "typical_days_to_open_min": 2,
+   "typical_days_to_open_max": 7,
+   "friction_score": 2,
+   "fbar_and_8938_applicable": "Yes ($10,000 FBAR / Form 8938)",
+   "us_citizen_friction_notes": "Bank Muscat, National Bank of Oman (NBO), and Bank Dhofar open OMR (pegged 0.3845/USD) and USD accounts cleanly once your ROP Resident Card is issued.",
+   "primary_source_url": "https://cbo.gov.om/",
+   "verified_date": "2026-12-20"
+  },
+  {
    "slug": "poland",
    "country": "Poland",
    "iso2": "PL",
@@ -880,6 +1008,62 @@
    "fbar_and_8938_applicable": "Yes ($10,000 FBAR / Form 8938)",
    "us_citizen_friction_notes": "NIF is mandatory and can be obtained before moving; non-resident accounts are routinely opened for D7/D8 visa applicants at Millennium bcp, Novo Banco, or ActivoBank with W-9. EU Directive 2014/92/EU guarantees Servicos Minimos Bancarios for legal residents, while local investment accounts remain restricted for US persons.",
    "primary_source_url": "https://clientebancario.bportugal.pt/en/servicos-minimos-bancarios",
+   "verified_date": "2026-12-20"
+  },
+  {
+   "slug": "qatar",
+   "country": "Qatar",
+   "iso2": "QA",
+   "region": "Middle East",
+   "hub_url": "https://pastcustoms.comhttps://pastcustoms.com/expat/qatar",
+   "fatca_iga_model": "Model 1",
+   "fatca_iga_status": "Model 1B IGA (Non-Reciprocal)",
+   "fatca_iga_date": "2015-06-23",
+   "fatca_iga_notes": "US-Qatar Model 1 FATCA IGA in force since June 2015; Qatari banks require Form W-9 from US citizens.",
+   "eu_basic_payment_account_right": "Yes",
+   "local_tax_id_required": "Yes",
+   "local_tax_id_name": "Qatar ID (QID) + employer salary certificate (or property title deed) + local address",
+   "residency_card_required": "Yes (Resident Only)",
+   "non_resident_account_possible": "No",
+   "w9_or_fatca_self_cert_required": "Yes",
+   "fatca_friction_tier": "Low",
+   "retail_checking_friction": "Low",
+   "investment_brokerage_friction": "Low",
+   "typical_days_to_open": "2-5 days",
+   "typical_days_to_open_min": 2,
+   "typical_days_to_open_max": 5,
+   "friction_score": 2,
+   "fbar_and_8938_applicable": "Yes ($10,000 FBAR / Form 8938)",
+   "us_citizen_friction_notes": "QNB, Commercial Bank of Qatar, and Doha Bank open QAR (pegged 3.64/USD) and USD accounts smoothly once QID is issued.",
+   "primary_source_url": "https://www.qcb.gov.qa/",
+   "verified_date": "2026-12-20"
+  },
+  {
+   "slug": "saudi-arabia",
+   "country": "Saudi Arabia",
+   "iso2": "SA",
+   "region": "Middle East",
+   "hub_url": "https://pastcustoms.comhttps://pastcustoms.com/expat/saudi-arabia",
+   "fatca_iga_model": "Model 1",
+   "fatca_iga_status": "Model 1B IGA (Non-Reciprocal)",
+   "fatca_iga_date": "2016-11-15",
+   "fatca_iga_notes": "US-Saudi Arabia Model 1 FATCA IGA in force since Nov 2016; Saudi banks require Form W-9 and Nafath digital ID.",
+   "eu_basic_payment_account_right": "Yes",
+   "local_tax_id_required": "Yes",
+   "local_tax_id_name": "Iqama or Premium Residency ID + SPL National Address + Absher/Nafath + Form W-9",
+   "residency_card_required": "Yes (Resident Only)",
+   "non_resident_account_possible": "No",
+   "w9_or_fatca_self_cert_required": "Yes",
+   "fatca_friction_tier": "Low",
+   "retail_checking_friction": "Low",
+   "investment_brokerage_friction": "Low",
+   "typical_days_to_open": "1-3 days",
+   "typical_days_to_open_min": 1,
+   "typical_days_to_open_max": 3,
+   "friction_score": 2,
+   "fbar_and_8938_applicable": "Yes ($10,000 FBAR / Form 8938)",
+   "us_citizen_friction_notes": "Saudi National Bank (SNB), Al Rajhi, and SAB offer fast digital onboarding via Nafath once your Iqama or Premium Residency is active, with SAR pegged at 3.75/USD.",
+   "primary_source_url": "https://www.sama.gov.sa/",
    "verified_date": "2026-12-20"
   },
   {
@@ -1359,6 +1543,34 @@
    "verified_date": "2026-12-20"
   },
   {
+   "slug": "israel",
+   "country": "Israel",
+   "iso2": "IL",
+   "region": "Middle East",
+   "hub_url": "https://pastcustoms.comhttps://pastcustoms.com/expat/israel",
+   "fatca_iga_model": "Model 1",
+   "fatca_iga_status": "Model 1A IGA (Reciprocal)",
+   "fatca_iga_date": "2016-08-29",
+   "fatca_iga_notes": "US-Israel Model 1 FATCA IGA in force since Aug 2016; Israeli banks strictly enforce Form W-9 and US TIN reporting.",
+   "eu_basic_payment_account_right": "Yes",
+   "local_tax_id_required": "Yes",
+   "local_tax_id_name": "Teudat Zehut (ID) or B/1 visa sticker + Israeli lease + IRS Form W-9",
+   "residency_card_required": "Yes (Resident Only)",
+   "non_resident_account_possible": "No",
+   "w9_or_fatca_self_cert_required": "Yes",
+   "fatca_friction_tier": "Moderate",
+   "retail_checking_friction": "Moderate",
+   "investment_brokerage_friction": "Moderate",
+   "typical_days_to_open": "3-10 days",
+   "typical_days_to_open_min": 3,
+   "typical_days_to_open_max": 10,
+   "friction_score": 3,
+   "fbar_and_8938_applicable": "Yes ($10,000 FBAR / Form 8938)",
+   "us_citizen_friction_notes": "Bank Leumi, Bank Hapoalim, and Discount Bank open ILS and USD accounts for Olim and B/1 visa holders once ID/visa and W-9 are verified.",
+   "primary_source_url": "https://www.boi.org.il/en/",
+   "verified_date": "2026-12-20"
+  },
+  {
    "slug": "italy",
    "country": "Italy",
    "iso2": "IT",
@@ -1384,6 +1596,34 @@
    "fbar_and_8938_applicable": "Yes ($10,000 FBAR / Form 8938)",
    "us_citizen_friction_notes": "Codice Fiscale is mandatory for every Italian bank account. EU Directive 2014/92/EU guarantees legal residents a Conto di Base; non-resident accounts (Conto Estero) exist at select banks with higher fees. Local brokerage accounts generally exclude US citizens.",
    "primary_source_url": "https://www.bancaditalia.it/servizi-cittadino/cultura-finanziaria/informazioni-base/conto-corrente/index.html",
+   "verified_date": "2026-12-20"
+  },
+  {
+   "slug": "jordan",
+   "country": "Jordan",
+   "iso2": "JO",
+   "region": "Middle East",
+   "hub_url": "https://pastcustoms.comhttps://pastcustoms.com/expat/jordan",
+   "fatca_iga_model": "No IGA",
+   "fatca_iga_status": "No FATCA IGA (Direct FFI Reporting)",
+   "fatca_iga_date": null,
+   "fatca_iga_notes": "Jordan has no FATCA IGA; Arab Bank, Bank al Etihad, and Housing Bank report US clients directly as FFIs and require Form W-9.",
+   "eu_basic_payment_account_right": "Yes",
+   "local_tax_id_required": "Yes",
+   "local_tax_id_name": "MOI Annual Residency Card + lease agreement + proof of income + Form W-9",
+   "residency_card_required": "Yes (Resident Only)",
+   "non_resident_account_possible": "No",
+   "w9_or_fatca_self_cert_required": "Yes",
+   "fatca_friction_tier": "Low",
+   "retail_checking_friction": "Moderate",
+   "investment_brokerage_friction": "Moderate",
+   "typical_days_to_open": "3-7 days",
+   "typical_days_to_open_min": 3,
+   "typical_days_to_open_max": 7,
+   "friction_score": 3,
+   "fbar_and_8938_applicable": "Yes ($10,000 FBAR / Form 8938)",
+   "us_citizen_friction_notes": "Arab Bank, Bank al Etihad, and Housing Bank open JOD (pegged 0.709/USD) and USD accounts for Annual Residency holders with straightforward SWIFT wires.",
+   "primary_source_url": "https://www.cbj.gov.jo/",
    "verified_date": "2026-12-20"
   },
   {
@@ -1440,6 +1680,34 @@
    "fbar_and_8938_applicable": "Yes ($10,000 FBAR / Form 8938)",
    "us_citizen_friction_notes": "Requires Employment Pass, DE Rantau pass, or MM2H approval letter (HSBC, Maybank, CIMB, Standard Chartered) plus W-9; local checking works smoothly once pass is issued.",
    "primary_source_url": "https://www.bnm.gov.my/",
+   "verified_date": "2026-12-20"
+  },
+  {
+   "slug": "mongolia",
+   "country": "Mongolia",
+   "iso2": "MN",
+   "region": "Asia",
+   "hub_url": "https://pastcustoms.comhttps://pastcustoms.com/expat/mongolia",
+   "fatca_iga_model": "No IGA",
+   "fatca_iga_status": "No FATCA IGA (Direct FFI Reporting)",
+   "fatca_iga_date": null,
+   "fatca_iga_notes": "Mongolia has no FATCA IGA; Golomt Bank, Khan Bank, and TDB operate under direct FFI reporting and require Form W-9.",
+   "eu_basic_payment_account_right": "Yes",
+   "local_tax_id_required": "Yes",
+   "local_tax_id_name": "Mongolian Residence Permit Card + local address registration + employer/GASI letter",
+   "residency_card_required": "Yes (Resident Only)",
+   "non_resident_account_possible": "No",
+   "w9_or_fatca_self_cert_required": "Yes",
+   "fatca_friction_tier": "Moderate",
+   "retail_checking_friction": "Low",
+   "investment_brokerage_friction": "Moderate",
+   "typical_days_to_open": "2-5 days",
+   "typical_days_to_open_min": 2,
+   "typical_days_to_open_max": 5,
+   "friction_score": 3,
+   "fbar_and_8938_applicable": "Yes ($10,000 FBAR / Form 8938)",
+   "us_citizen_friction_notes": "Golomt Bank, Khan Bank, and TDB open MNT and USD accounts with strong mobile apps (SocialPay) for Residence Permit holders; standard source-of-funds rules apply to large outbound USD wires.",
+   "primary_source_url": "https://www.mongolbank.mn/en",
    "verified_date": "2026-12-20"
   },
   {
@@ -1975,6 +2243,34 @@
    "verified_date": "2026-12-20"
   },
   {
+   "slug": "bahamas",
+   "country": "Bahamas",
+   "iso2": "BS",
+   "region": "Central America & Caribbean",
+   "hub_url": "https://pastcustoms.comhttps://pastcustoms.com/expat/bahamas",
+   "fatca_iga_model": "Model 1",
+   "fatca_iga_status": "Model 1B IGA (Non-Reciprocal)",
+   "fatca_iga_date": "2015-09-17",
+   "fatca_iga_notes": "US-Bahamas Model 1 FATCA IGA in force since Sept 2015; Bahamian banks strictly enforce Form W-9 and Exchange Control rules.",
+   "eu_basic_payment_account_right": "Yes",
+   "local_tax_id_required": "Yes",
+   "local_tax_id_name": "BEATS / Annual / Permanent Residency Permit + utility bill + bank reference + Form W-9",
+   "residency_card_required": "Yes (Resident Only)",
+   "non_resident_account_possible": "No",
+   "w9_or_fatca_self_cert_required": "Yes",
+   "fatca_friction_tier": "Moderate",
+   "retail_checking_friction": "Moderate",
+   "investment_brokerage_friction": "High",
+   "typical_days_to_open": "10-21 days",
+   "typical_days_to_open_min": 10,
+   "typical_days_to_open_max": 21,
+   "friction_score": 4,
+   "fbar_and_8938_applicable": "Yes ($10,000 FBAR / Form 8938)",
+   "us_citizen_friction_notes": "RBC, Scotiabank, and CIBC Caribbean open BSD (pegged 1:1 USD) accounts for permitted residents, though KYC takes 2-3 weeks; many BEATS nomads keep primary US bank accounts.",
+   "primary_source_url": "https://www.centralbankbahamas.com/",
+   "verified_date": "2026-12-20"
+  },
+  {
    "slug": "belgium",
    "country": "Belgium",
    "iso2": "BE",
@@ -2199,6 +2495,34 @@
    "verified_date": "2026-12-20"
   },
   {
+   "slug": "india",
+   "country": "India",
+   "iso2": "IN",
+   "region": "Asia",
+   "hub_url": "https://pastcustoms.comhttps://pastcustoms.com/expat/india",
+   "fatca_iga_model": "Model 1",
+   "fatca_iga_status": "Model 1A IGA (Reciprocal)",
+   "fatca_iga_date": "2015-08-31",
+   "fatca_iga_notes": "US-India Model 1 FATCA IGA in force since Aug 2015; Indian banks require Form W-9, US TIN, and PAN.",
+   "eu_basic_payment_account_right": "Yes",
+   "local_tax_id_required": "Yes",
+   "local_tax_id_name": "FRRO Registration Certificate (or OCI card) + Indian PAN + local address proof",
+   "residency_card_required": "Yes (Resident Only)",
+   "non_resident_account_possible": "No",
+   "w9_or_fatca_self_cert_required": "Yes",
+   "fatca_friction_tier": "Moderate",
+   "retail_checking_friction": "Moderate",
+   "investment_brokerage_friction": "High",
+   "typical_days_to_open": "5-14 days",
+   "typical_days_to_open_min": 5,
+   "typical_days_to_open_max": 14,
+   "friction_score": 4,
+   "fbar_and_8938_applicable": "Yes ($10,000 FBAR / Form 8938)",
+   "us_citizen_friction_notes": "HDFC Bank, ICICI Bank, and Axis Bank open resident INR accounts for Employment Visa holders (with FRRO + PAN) and OCI holders; outbound INR-to-USD repatriation is governed by RBI FEMA rules.",
+   "primary_source_url": "https://www.rbi.org.in/",
+   "verified_date": "2026-12-20"
+  },
+  {
    "slug": "japan",
    "country": "Japan",
    "iso2": "JP",
@@ -2224,6 +2548,34 @@
    "fbar_and_8938_applicable": "Yes ($10,000 FBAR / Form 8938)",
    "us_citizen_friction_notes": "Requires Zairyu residence card (6-mo Digital Nomad visa is ineligible) and Japanese address/phone; first 6 months of residence restrict outbound international wires at many banks, and Japanese brokerages largely block US citizens from US-listed stocks/ETFs.",
    "primary_source_url": "https://www.fsa.go.jp/en/",
+   "verified_date": "2026-12-20"
+  },
+  {
+   "slug": "laos",
+   "country": "Laos",
+   "iso2": "LA",
+   "region": "Asia",
+   "hub_url": "https://pastcustoms.comhttps://pastcustoms.com/expat/laos",
+   "fatca_iga_model": "No IGA",
+   "fatca_iga_status": "No FATCA IGA (Direct FFI Reporting)",
+   "fatca_iga_date": null,
+   "fatca_iga_notes": "Laos has no FATCA IGA; BCEL and JDB report US account holders directly as FFIs and require Form W-9.",
+   "eu_basic_payment_account_right": "Yes",
+   "local_tax_id_required": "Yes",
+   "local_tax_id_name": "6- or 12-month Stay Permit + Work Permit Card + employer letter",
+   "residency_card_required": "Yes (Resident Only)",
+   "non_resident_account_possible": "No",
+   "w9_or_fatca_self_cert_required": "Yes",
+   "fatca_friction_tier": "Moderate",
+   "retail_checking_friction": "Moderate",
+   "investment_brokerage_friction": "High",
+   "typical_days_to_open": "3-7 days",
+   "typical_days_to_open_min": 3,
+   "typical_days_to_open_max": 7,
+   "friction_score": 4,
+   "fbar_and_8938_applicable": "Yes ($10,000 FBAR / Form 8938)",
+   "us_citizen_friction_notes": "BCEL and JDB open USD, THB, and LAK accounts for Stay Permit holders; due to kip inflation, expats hold reserves in USD/THB and use BCEL One QR for daily kip spending.",
+   "primary_source_url": "https://www.bol.gov.la/",
    "verified_date": "2026-12-20"
   },
   {
@@ -2423,6 +2775,34 @@
    "verified_date": "2026-12-20"
   },
   {
+   "slug": "sri-lanka",
+   "country": "Sri Lanka",
+   "iso2": "LK",
+   "region": "Asia",
+   "hub_url": "https://pastcustoms.comhttps://pastcustoms.com/expat/sri-lanka",
+   "fatca_iga_model": "No IGA",
+   "fatca_iga_status": "No FATCA IGA (Direct FFI Reporting)",
+   "fatca_iga_date": null,
+   "fatca_iga_notes": "Sri Lanka has no FATCA IGA; major commercial banks register directly with the IRS as FFIs and require Form W-9 from US citizens.",
+   "eu_basic_payment_account_right": "Yes",
+   "local_tax_id_required": "Yes",
+   "local_tax_id_name": "Sri Lankan Residence Visa + local address proof + SWIFT inward remittance source",
+   "residency_card_required": "Yes (Resident Only)",
+   "non_resident_account_possible": "No",
+   "w9_or_fatca_self_cert_required": "Yes",
+   "fatca_friction_tier": "Moderate",
+   "retail_checking_friction": "Moderate",
+   "investment_brokerage_friction": "High",
+   "typical_days_to_open": "5-14 days",
+   "typical_days_to_open_min": 5,
+   "typical_days_to_open_max": 14,
+   "friction_score": 4,
+   "fbar_and_8938_applicable": "Yes ($10,000 FBAR / Form 8938)",
+   "us_citizen_friction_notes": "Commercial Bank, Sampath Bank, HNB, and HSBC Sri Lanka open USD Personal Foreign Currency Accounts (PFCA) and LKR accounts for Residence Visa holders (including My Dream Home fixed deposits).",
+   "primary_source_url": "https://www.cbsl.gov.lk/",
+   "verified_date": "2026-12-20"
+  },
+  {
    "slug": "vietnam",
    "country": "Vietnam",
    "iso2": "VN",
@@ -2532,6 +2912,34 @@
    "fbar_and_8938_applicable": "Yes ($10,000 FBAR / Form 8938)",
    "us_citizen_friction_notes": "Opening a Monaco bank account as a US citizen typically requires EUR 500,000 to EUR 1,000,000+ on deposit, full W-9/FATCA waiver, and selection of a bank licensed for US-person custody.",
    "primary_source_url": "https://monservicepublic.gouv.mc/en/themes/nationality-and-residency/residency/new-entrants/how-to-apply-for-a-residence-permit",
+   "verified_date": "2026-12-20"
+  },
+  {
+   "slug": "nepal",
+   "country": "Nepal",
+   "iso2": "NP",
+   "region": "Asia",
+   "hub_url": "https://pastcustoms.comhttps://pastcustoms.com/expat/nepal",
+   "fatca_iga_model": "No IGA",
+   "fatca_iga_status": "No FATCA IGA (Direct FFI Reporting)",
+   "fatca_iga_date": null,
+   "fatca_iga_notes": "Nepal has no FATCA IGA; Standard Chartered Nepal and Nabil Bank report US citizens under direct FFI rules and collect Form W-9.",
+   "eu_basic_payment_account_right": "Yes",
+   "local_tax_id_required": "Yes",
+   "local_tax_id_name": "Long-term Non-Tourist, Business, Study, or Marriage Visa + local address + PAN (if working)",
+   "residency_card_required": "Yes (Resident Only)",
+   "non_resident_account_possible": "No",
+   "w9_or_fatca_self_cert_required": "Yes",
+   "fatca_friction_tier": "High",
+   "retail_checking_friction": "High",
+   "investment_brokerage_friction": "High",
+   "typical_days_to_open": "5-14 days",
+   "typical_days_to_open_min": 5,
+   "typical_days_to_open_max": 14,
+   "friction_score": 5,
+   "fbar_and_8938_applicable": "Yes ($10,000 FBAR / Form 8938)",
+   "us_citizen_friction_notes": "Standard Chartered Nepal and Nabil Bank open NPR/USD accounts for long-term visa holders, but Nepal Rastra Bank strictly restricts converting NPR back to USD without formal FDI or salary-repatriation clearance.",
+   "primary_source_url": "https://www.nrb.org.np/",
    "verified_date": "2026-12-20"
   },
   {

@@ -1,0 +1,543 @@
+{
+  "slug": "qatar",
+  "name": "Qatar",
+  "iso2": "QA",
+  "region": "Middle East",
+  "hub_url": "https://pastcustoms.com/expat/qatar",
+  "last_verified": "2026-12-20",
+  "datasets": {
+    "tax_treaty": {
+      "irs_income_tax_treaty": "No",
+      "treaty_in_force_date": null,
+      "saving_clause_notes": "No US-Qatar income tax treaty or SSA totalization agreement is in force. Qatar levies 0% personal income tax on individual salaries and wages; US citizens file Form 1040 worldwide and commonly claim FEIE (Form 2555) and Foreign Housing Exclusion.",
+      "ssa_totalization": "No",
+      "totalization_in_force_date": null,
+      "tax_system": "Territorial",
+      "special_expat_regimes": [],
+      "roth_ira_treatment": "0% local personal income tax in Qatar; Roth IRA distributions are untaxed locally (US rules still apply)",
+      "sources": [
+        {
+          "title": "United States Income Tax Treaties A to Z",
+          "authority": "IRS",
+          "url": "https://www.irs.gov/businesses/international-businesses/united-states-income-tax-treaties-a-to-z",
+          "verified_date": "2026-12-21"
+        },
+        {
+          "title": "Status of International Social Security Agreements",
+          "authority": "SSA",
+          "url": "https://www.ssa.gov/international/status.html",
+          "verified_date": "2026-12-21"
+        },
+        {
+          "title": "General Tax Authority Qatar",
+          "authority": "Government of Qatar",
+          "url": "https://www.gta.gov.qa/",
+          "verified_date": "2026-12-21"
+        }
+      ]
+    },
+    "visa_thresholds": {
+      "fx_rate_date": "2026-12-20",
+      "has_digital_nomad_visa": false,
+      "has_passive_retirement_visa": false,
+      "has_active_investor_visa": true,
+      "lowest_monthly_income_usd": null,
+      "yoy_change_note": "US citizens get a free 30-day visa waiver on arrival; long-term stays rely on employer QID work permits or freehold Real Estate Investor Residency ($200k renewable / $1M permanent tier).",
+      "pathways": [
+        {
+          "visa_name": "Work Residence Permit (QID)",
+          "category": "work",
+          "status": "Active",
+          "min_monthly_income_local": 10000,
+          "min_annual_income_local": 120000,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": "QAR",
+          "min_monthly_income_usd": 2747,
+          "min_annual_income_usd": 32967,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": "2026-12-20",
+          "dependent_addon_notes": "QAR 10,000/mo salary (or QAR 6,000 + employer housing) unlocks spouse and child family QIDs",
+          "max_duration_notes": "1 to 3 years (renewable while employed)",
+          "effective_date": "2020-09-01",
+          "yoy_change_pct": null,
+          "notes": "Employer-sponsored QID with Ministry of Labour quota approval, Doha Medical Commission exam, and biometrics."
+        },
+        {
+          "visa_name": "Real Estate Investor Residency",
+          "category": "investor",
+          "status": "Active",
+          "min_monthly_income_local": null,
+          "min_annual_income_local": null,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": "QAR",
+          "min_monthly_income_usd": null,
+          "min_annual_income_usd": null,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": "2026-12-20",
+          "dependent_addon_notes": "Covers property owner, spouse, and children",
+          "max_duration_notes": "Renewable while holding QAR 730k (~$200k) freehold; permanent-tier privileges at QAR 3.65M (~$1M)",
+          "effective_date": "2020-10-01",
+          "yoy_change_pct": null,
+          "notes": "Requires completed freehold unit with Ministry of Justice Title Deed in designated zones (The Pearl, Lusail, West Bay Lagoon)."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://portal.moi.gov.qa/",
+          "authority": "Ministry of Interior Qatar",
+          "title": "Qatar Visa and QID Portal",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.moj.gov.qa/",
+          "authority": "Ministry of Justice Qatar",
+          "title": "Non-Qatari Real Estate Ownership Residency",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "citizenship_clock": {
+      "years_to_permanent_residency": 20,
+      "pr_notes": "Permanent Residency ID card requires 20 yrs continuous legal residence (or QAR 3.65M property permanent-tier privileges; annual quota applies).",
+      "years_to_citizenship": 25,
+      "citizenship_clock_notes": "25 consecutive years of legal residence with clean record, Arabic fluency, and Emiri approval; naturalization is extremely rare for foreign expats.",
+      "physical_presence_days_per_year": 183,
+      "physical_presence_rule": "Continuous legal residence without absences exceeding 60 days/year for standard PR track.",
+      "language_level_required": "Arabic",
+      "language_cefr_tier": "Fluent (naturalization only)",
+      "dual_citizenship_allowed": "No",
+      "dual_citizenship_notes": "Qatar prohibits dual citizenship; naturalizing requires renouncing prior nationality.",
+      "citizenship_by_descent": "Qatari father (limited maternal pathways).",
+      "citizenship_test_required": "No",
+      "recent_law_change_2024_2026": null,
+      "sources": [
+        {
+          "title": "Permanent Residency Law No. 10 of 2018",
+          "authority": "Ministry of Interior Qatar",
+          "url": "https://portal.moi.gov.qa/",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "social_security": {
+      "ssa_year": 2027,
+      "ssa_cola_pct": 3.6,
+      "ssa_single_avg_usd": 2170,
+      "ssa_couple_avg_usd": 3355,
+      "benchmark_cities": "Doha",
+      "solo_monthly_cost_usd": 1726,
+      "couple_monthly_cost_usd": 3112,
+      "single_monthly_surplus_usd": 444,
+      "single_pct_of_ssa_required": 79.5,
+      "single_ssa_covers_100pct": true,
+      "couple_monthly_surplus_usd": 243,
+      "couple_pct_of_ssa_required": 92.8,
+      "couple_ssa_covers_100pct": true,
+      "retirement_visa_program": null,
+      "retirement_visa_floor_usd": null,
+      "retirement_visa_gap_usd": null,
+      "single_ssa_qualifies_retirement_visa": "No Visa Track",
+      "ssa_payments_abroad_allowed": true,
+      "ssa_idd_available": true,
+      "local_tax_category": "Exempt Locally (0% Personal Income Tax)",
+      "local_tax_exempt": false,
+      "local_tax_notes": "Qatar levies 0% personal income tax on individual income including foreign pensions; US Social Security remains reportable only on US Form 1040.",
+      "sources": [
+        {
+          "url": "https://www.ssa.gov/cola/factsheets/2027.html",
+          "authority": "Social Security Administration (SSA)",
+          "title": "2027 Cost-of-Living Adjustment (COLA) Fact Sheet (3.6% COLA; $2,170 Single / $3,355 Couple)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ssa.gov/international/countrylist6.htm",
+          "authority": "Social Security Administration (SSA)",
+          "title": "Country List 6: International Direct Deposit (IDD) Eligible Countries",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ssa.gov/pubs/EN-05-10137.pdf",
+          "authority": "Social Security Administration (SSA)",
+          "title": "Your Payments While You Are Outside the United States (Pub. EN-05-10137)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "authority": "Past Customs Research",
+          "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (World Bank PPP + BLS + BEA)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "healthcare": {
+      "public_healthcare_system": "Hamad Medical Corporation (Public) + Private Doha Hospitals",
+      "public_access_tier": "Private Required / Limited Public",
+      "public_eligibility_wait_label": "Immediate Hamad Health Card access once QID is issued (QAR 100/yr)",
+      "public_eligibility_wait_months": 0,
+      "public_eligibility_notes": "QID holders qualify for heavily subsidized public care through Hamad Medical Corporation; most American expats pair it with private insurance for Sidra Medicine and Al Ahli Hospital.",
+      "statutory_buy_in_type": "Employer Private Plan + QAR 100/yr Hamad Health Card",
+      "statutory_buy_in_local": "Visitor insurance (QAR 50/mo) mandatory for stays >30 days; private/employer plans for residents",
+      "statutory_buy_in_usd_monthly": 160,
+      "private_insurance_monthly_usd_age_40": [
+        120,
+        270
+      ],
+      "private_insurance_monthly_usd_age_60": [
+        260,
+        560
+      ],
+      "private_insurance_notes": "Doha offers modern JCI-accredited public and private hospitals with English-speaking clinicians; international expat coverage runs ~$120-$270/mo at age 40.",
+      "visa_private_insurance_mandate": "Yes",
+      "visa_insurance_notes": "Health insurance is mandatory for extended visitors (>30 days) and standard for QID work/investor residents.",
+      "medicare_abroad_covered": false,
+      "sources": [
+        {
+          "title": "Ministry of Public Health Qatar",
+          "authority": "Government of Qatar",
+          "url": "https://www.moph.gov.qa/",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "banking_fatca": {
+      "fatca_iga_model": "Model 1",
+      "fatca_iga_status": "Model 1B IGA (Non-Reciprocal)",
+      "fatca_iga_date": "2015-06-23",
+      "fatca_iga_notes": "US-Qatar Model 1 FATCA IGA in force since June 2015; Qatari banks require Form W-9 from US citizens.",
+      "eu_basic_payment_account_right": true,
+      "local_tax_id_required": "Yes",
+      "local_tax_id_name": "Qatar ID (QID) + employer salary certificate (or property title deed) + local address",
+      "residency_card_required": "Yes (Resident Only)",
+      "non_resident_account_possible": false,
+      "w9_or_fatca_self_cert_required": "Yes",
+      "fatca_friction_tier": "Low",
+      "retail_checking_friction": "Low",
+      "investment_brokerage_friction": "Low",
+      "typical_days_to_open": "2-5 days",
+      "typical_days_to_open_min": 2,
+      "typical_days_to_open_max": 5,
+      "fbar_and_8938_applicable": true,
+      "us_citizen_friction_notes": "QNB, Commercial Bank of Qatar, and Doha Bank open QAR (pegged 3.64/USD) and USD accounts smoothly once QID is issued.",
+      "friction_score": 2,
+      "sources": [
+        {
+          "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
+          "authority": "U.S. Department of the Treasury",
+          "title": "Foreign Account Tax Compliance Act (FATCA) Intergovernmental Agreement (IGA) Archive",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://eur-lex.europa.eu/eli/dir/2014/92/oj",
+          "authority": "European Union (EUR-Lex)",
+          "title": "Directive 2014/92/EU on Payment Accounts (Basic Payment Account Right for Legal Residents)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.fincen.gov/report-foreign-bank-and-financial-accounts",
+          "authority": "Financial Crimes Enforcement Network (FinCEN)",
+          "title": "Report of Foreign Bank and Financial Accounts (FBAR, FinCEN Form 114 - $10,000 Aggregate Threshold)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.irs.gov/businesses/corporations/summary-of-fatca-reporting-for-us-taxpayers",
+          "authority": "Internal Revenue Service (IRS)",
+          "title": "Summary of FATCA Reporting for U.S. Taxpayers (Form 8938 Thresholds & Comparison to FBAR)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.qcb.gov.qa/",
+          "authority": "Qatar Central Bank",
+          "title": "Commercial Banking & FATCA Circulars",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "paperwork_apostille": {
+      "hague_apostille_member": "No",
+      "hague_apostille_party": "No",
+      "hague_apostille_date": false,
+      "hague_status_note": "Not a Hague Apostille member; US university degrees, marriage, and birth certificates require US State + US Dept of State authentication + Embassy of Qatar legalization in Washington, DC.",
+      "fbi_background_check_required": "Yes",
+      "fbi_check_validity_days": 180,
+      "fbi_background_check_validity_days": 180,
+      "fbi_check_validity_note": "Legalized FBI background check required for Real Estate Investor Residency and select senior QID work roles",
+      "fbi_federal_apostille_required": "Yes: FBI Identity History Summary is a federal document and needs a U.S. Department of State apostille (not a state apostille)",
+      "fbi_check_notes": "Must complete full US + Embassy of Qatar chain legalization.",
+      "sworn_translation_required": "No",
+      "sworn_translator_term": "English widely accepted (Arabic translation for court/MOJ deeds)",
+      "translation_notes": "MOI, MOL, and QFC accept English applications; MOJ title deeds are bilingual.",
+      "consular_filing_required": "Consular Required",
+      "consular_filing_notes": "Employer or MOJ issues electronic Work/Investor Entry Visa before arrival, followed by in-country medical and biometrics.",
+      "post_arrival_registration_days": 30,
+      "post_arrival_registration_note": "Complete Doha Medical Commission blood/X-ray exam and CEID fingerprinting within 30 days to receive physical QID card.",
+      "biometrics_card_wait_weeks": "Qatar ID (QID) + Metrash2",
+      "us_license_exchange": "Full Reciprocity",
+      "us_license_exchange_notes": "US driver's license converts directly to a 5-year Qatari license once QID is active (eye test + QAR 250 fee, no road test).",
+      "paperwork_friction_tier": "Moderate",
+      "paperwork_friction_score": 2.5,
+      "friction_score_breakdown": {
+        "fbi_background_check": 1.0,
+        "tight_validity_window": 0.0,
+        "sworn_translation": 0.0,
+        "consular_filing": 0.5,
+        "us_license_exchange": 0.0
+      },
+      "sources": [
+        {
+          "url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+          "authority": "HCCH (Hague Conference on Private International Law)",
+          "title": "Status Table: Convention of 5 October 1961 Abolishing the Requirement of Legalisation for Foreign Public Documents (Apostille Convention)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.fbi.gov/services/cjis/identity-history-summary-checks",
+          "authority": "FBI, Criminal Justice Information Services (CJIS)",
+          "title": "Identity History Summary Checks (FBI Background Check)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/office-of-authentications.html",
+          "authority": "U.S. Department of State, Office of Authentications",
+          "title": "Office of Authentications: Federal Apostilles for FBI and Other Federal Documents",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://portal.moi.gov.qa/",
+          "authority": "Ministry of Interior Qatar",
+          "title": "QID Medical, Fingerprinting & Metrash2",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "family_schools": {
+      "school_hub_city": "Doha",
+      "intl_school_tuition_low_usd": 18500,
+      "intl_school_tuition_median_usd": 23500,
+      "intl_school_tuition_high_usd": 28500,
+      "intl_school_tuition_bands": {
+        "band_1": 18500,
+        "band_2": 23500,
+        "band_3": 28500
+      },
+      "benchmark_school_examples": [
+        "American School of Doha (ASD)"
+      ],
+      "tuition_school_year": "2026-2027",
+      "tuition_currency_original": "USD",
+      "public_school_access": "Private / International Standard",
+      "public_school_language": "English (American/IB/British)",
+      "public_school_notes": "American families in Doha overwhelmingly enroll at ASD, ACS Doha, or Qatar Academy; corporate packages often include tuition allowances.",
+      "childcare_monthly_usd": 879,
+      "childcare_monthly_usd_range": [
+        659,
+        1236
+      ],
+      "childcare_subsidy_notes": "No national fee cap applied to the figure; reported private full-day preschool fees in the hub city.",
+      "family_4_baseline_source_usd": 4586,
+      "family_4_monthly_cost_no_school_usd": 4586,
+      "family_4_monthly_cost_with_2_intl_schools_usd": 8503,
+      "family_cost_formula": "family_comfortable_usd 4,586 (Past Customs 2027 Affordability Index) + 2 x median tuition 23,500 / 12 = 4,586 + 3,917 = 8,503",
+      "dependent_visa_addon_notes": "QID holders earning QAR 10,000+/mo (or QAR 6,000 + housing) sponsor spouse and children for Family Residence QIDs.",
+      "family_affordability_tier": "Premium",
+      "fx_rate_date": "2026-12-20",
+      "verified_date": "2026-12-20",
+      "intl_school_annual_tuition_usd_range": [
+        18500,
+        28500
+      ],
+      "dependent_income_addon_notes": "QID holders earning QAR 10,000+/mo (or QAR 6,000 + housing) sponsor spouse and children for Family Residence QIDs.",
+      "sources": [
+        {
+          "url": "https://www.asd.edu.qa/",
+          "authority": "American School of Doha",
+          "title": "Published Annual Tuition Schedule",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Doha",
+          "authority": "Numbeo Cost of Living (crowdsourced)",
+          "title": "Doha: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "authority": "Past Customs",
+          "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (family_comfortable_usd)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "pet_import": {
+      "iso_microchip_required": "Yes",
+      "microchip_notes": "ISO 11784/11785 15-digit microchip mandatory prior to rabies vaccination.",
+      "rabies_vaccine_wait_days": 30,
+      "rabies_vaccine_notes": "Valid rabies vaccination administered at least 30 days and less than 12 months before arrival.",
+      "rabies_titer_test_required": "Yes",
+      "rabies_titer_notes": "RNATT/FAVN rabies antibody titer test (>= 0.5 IU/mL) required at least 30 days post-vaccination.",
+      "usda_aphis_endorsement_required": "Yes",
+      "usda_endorsement_notes": "USDA APHIS-endorsed International Health Certificate required.",
+      "usda_certificate_validity_days": 10,
+      "certificate_validity_notes": "Health certificate endorsed within 10 days of arrival in Doha (DOH).",
+      "mandatory_quarantine": "No",
+      "quarantine_notes": "No quarantine with valid Qatar Import Permit, microchip, rabies vaccine, and RNATT titer.",
+      "tapeworm_treatment_dogs": "No",
+      "import_permit_required": "Yes",
+      "extra_requirements": "Advance Import Permit from Ministry of Municipality Qatar is mandatory (requires QID or licensed Doha pet agent).",
+      "banned_or_restricted_breeds": "Restricted/banned dog breeds include Pit Bull types, Rottweiler, Mastiff, Dogo Argentino, Boxer, Great Dane, and Shar Pei.",
+      "breed_import_ban": "Yes",
+      "regulatory_framework": "Department of Animal Resources (Ministry of Municipality Qatar)",
+      "pet_friction_score": 3.75,
+      "pet_friction_tier": "High",
+      "friction_score_breakdown": {
+        "base": 1.0,
+        "microchip": 0.25,
+        "rabies_wait": 0.25,
+        "rabies_titer": 1.0,
+        "usda_endorsement": 0.25,
+        "short_certificate_window": 0.25,
+        "quarantine": 0.0,
+        "tapeworm": 0.0,
+        "breed_ban": 0.5,
+        "permit_or_consular": 0.25
+      },
+      "primary_source_url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-qatar",
+      "primary_source_title": "Pet Travel From the United States to Qatar",
+      "primary_source_authority": "USDA APHIS, Pet Travel",
+      "verified_date": "2026-12-20",
+      "sources": [
+        {
+          "url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-qatar",
+          "authority": "USDA APHIS, Pet Travel",
+          "title": "Pet Travel From the United States to Qatar",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    }
+  },
+  "sources": [
+    {
+      "title": "United States Income Tax Treaties A to Z",
+      "authority": "IRS",
+      "url": "https://www.irs.gov/businesses/international-businesses/united-states-income-tax-treaties-a-to-z",
+      "verified_date": "2026-12-21"
+    },
+    {
+      "title": "Status of International Social Security Agreements",
+      "authority": "SSA",
+      "url": "https://www.ssa.gov/international/status.html",
+      "verified_date": "2026-12-21"
+    },
+    {
+      "title": "General Tax Authority Qatar",
+      "authority": "Government of Qatar",
+      "url": "https://www.gta.gov.qa/",
+      "verified_date": "2026-12-21"
+    },
+    {
+      "url": "https://portal.moi.gov.qa/",
+      "authority": "Ministry of Interior Qatar",
+      "title": "Qatar Visa and QID Portal",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.moj.gov.qa/",
+      "authority": "Ministry of Justice Qatar",
+      "title": "Non-Qatari Real Estate Ownership Residency",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/cola/factsheets/2027.html",
+      "authority": "Social Security Administration (SSA)",
+      "title": "2027 Cost-of-Living Adjustment (COLA) Fact Sheet (3.6% COLA; $2,170 Single / $3,355 Couple)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/international/countrylist6.htm",
+      "authority": "Social Security Administration (SSA)",
+      "title": "Country List 6: International Direct Deposit (IDD) Eligible Countries",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/pubs/EN-05-10137.pdf",
+      "authority": "Social Security Administration (SSA)",
+      "title": "Your Payments While You Are Outside the United States (Pub. EN-05-10137)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+      "authority": "Past Customs Research",
+      "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (World Bank PPP + BLS + BEA)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
+      "authority": "U.S. Department of the Treasury",
+      "title": "Foreign Account Tax Compliance Act (FATCA) Intergovernmental Agreement (IGA) Archive",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://eur-lex.europa.eu/eli/dir/2014/92/oj",
+      "authority": "European Union (EUR-Lex)",
+      "title": "Directive 2014/92/EU on Payment Accounts (Basic Payment Account Right for Legal Residents)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.fincen.gov/report-foreign-bank-and-financial-accounts",
+      "authority": "Financial Crimes Enforcement Network (FinCEN)",
+      "title": "Report of Foreign Bank and Financial Accounts (FBAR, FinCEN Form 114 - $10,000 Aggregate Threshold)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.irs.gov/businesses/corporations/summary-of-fatca-reporting-for-us-taxpayers",
+      "authority": "Internal Revenue Service (IRS)",
+      "title": "Summary of FATCA Reporting for U.S. Taxpayers (Form 8938 Thresholds & Comparison to FBAR)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.qcb.gov.qa/",
+      "authority": "Qatar Central Bank",
+      "title": "Commercial Banking & FATCA Circulars",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+      "authority": "HCCH (Hague Conference on Private International Law)",
+      "title": "Status Table: Convention of 5 October 1961 Abolishing the Requirement of Legalisation for Foreign Public Documents (Apostille Convention)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.fbi.gov/services/cjis/identity-history-summary-checks",
+      "authority": "FBI, Criminal Justice Information Services (CJIS)",
+      "title": "Identity History Summary Checks (FBI Background Check)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/office-of-authentications.html",
+      "authority": "U.S. Department of State, Office of Authentications",
+      "title": "Office of Authentications: Federal Apostilles for FBI and Other Federal Documents",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.asd.edu.qa/",
+      "authority": "American School of Doha",
+      "title": "Published Annual Tuition Schedule",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.numbeo.com/cost-of-living/in/Doha",
+      "authority": "Numbeo Cost of Living (crowdsourced)",
+      "title": "Doha: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-qatar",
+      "authority": "USDA APHIS, Pet Travel",
+      "title": "Pet Travel From the United States to Qatar",
+      "verified_date": "2026-12-20"
+    }
+  ]
+}

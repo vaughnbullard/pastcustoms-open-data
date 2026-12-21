@@ -1,0 +1,563 @@
+{
+  "slug": "bahamas",
+  "name": "Bahamas",
+  "iso2": "BS",
+  "region": "Central America & Caribbean",
+  "hub_url": "https://pastcustoms.com/expat/bahamas",
+  "last_verified": "2026-12-20",
+  "datasets": {
+    "tax_treaty": {
+      "irs_income_tax_treaty": "No",
+      "treaty_in_force_date": null,
+      "saving_clause_notes": "No US-Bahamas income tax treaty or SSA totalization agreement is in force. The Bahamas levies 0% personal income tax, 0% capital gains tax, and 0% inheritance tax; US citizens file Form 1040 worldwide and use FEIE for qualifying earned income.",
+      "ssa_totalization": "No",
+      "totalization_in_force_date": null,
+      "tax_system": "Territorial",
+      "special_expat_regimes": [],
+      "roth_ira_treatment": "0% local personal income tax and capital gains tax in the Bahamas; Roth IRA distributions are untaxed locally",
+      "sources": [
+        {
+          "title": "United States Income Tax Treaties A to Z",
+          "authority": "IRS",
+          "url": "https://www.irs.gov/businesses/international-businesses/united-states-income-tax-treaties-a-to-z",
+          "verified_date": "2026-12-21"
+        },
+        {
+          "title": "Status of International Social Security Agreements",
+          "authority": "SSA",
+          "url": "https://www.ssa.gov/international/status.html",
+          "verified_date": "2026-12-21"
+        },
+        {
+          "title": "Department of Inland Revenue The Bahamas",
+          "authority": "Government of The Bahamas",
+          "url": "https://inlandrevenue.finance.gov.bs/",
+          "verified_date": "2026-12-21"
+        }
+      ]
+    },
+    "visa_thresholds": {
+      "fx_rate_date": "2026-12-20",
+      "has_digital_nomad_visa": true,
+      "has_passive_retirement_visa": true,
+      "has_active_investor_visa": true,
+      "lowest_monthly_income_usd": null,
+      "yoy_change_note": "Effective Jan 1, 2025, Bahamas Economic Permanent Residency minimum rose from $750k to $1,000,000 held for 10 years; BEATS 1-year digital nomad visa remains $1,025 total.",
+      "pathways": [
+        {
+          "visa_name": "BEATS Remote Work & Study Permit",
+          "category": "digital_nomad",
+          "status": "Active",
+          "min_monthly_income_local": null,
+          "min_annual_income_local": null,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": "USD",
+          "min_monthly_income_usd": null,
+          "min_annual_income_usd": null,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": "2026-12-20",
+          "dependent_addon_notes": "BSD 500 ($500) per spouse or dependent child",
+          "max_duration_notes": "1 year (renewable up to 3 years)",
+          "effective_date": "2020-10-21",
+          "yoy_change_pct": null,
+          "notes": "USD 25 application + USD 1,000 annual permit fee; requires proof of non-Bahamian remote employment/self-employment and valid health insurance."
+        },
+        {
+          "visa_name": "Economic Permanent Residency (Real Estate / Bonds)",
+          "category": "investor",
+          "status": "Active",
+          "min_monthly_income_local": null,
+          "min_annual_income_local": null,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": "USD",
+          "min_monthly_income_usd": null,
+          "min_annual_income_usd": null,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": "2026-12-20",
+          "dependent_addon_notes": "Spouse and dependents endorsed on Permanent Residence Certificate",
+          "max_duration_notes": "Permanent (must hold qualifying $1M asset for at least 10 years)",
+          "effective_date": "2025-01-01",
+          "yoy_change_pct": null,
+          "notes": "Minimum BSD 1,000,000 (USD 1,000,000) residential real estate or approved Zero Coupon Bond investment + BSD 20,000 one-time certificate fee."
+        },
+        {
+          "visa_name": "Annual Residence Permit (Homeowner / Retiree)",
+          "category": "retirement_passive",
+          "status": "Active",
+          "min_monthly_income_local": null,
+          "min_annual_income_local": null,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": "USD",
+          "min_monthly_income_usd": null,
+          "min_annual_income_usd": null,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": "2026-12-20",
+          "dependent_addon_notes": "Spouse and minor children included for nominal endorsement fees",
+          "max_duration_notes": "1 year renewable indefinitely",
+          "effective_date": "1967-01-01",
+          "yoy_change_pct": null,
+          "notes": "BSD 1,000/year permit for financially independent retirees or homeowners below the $1M Permanent Residency threshold."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.immigration.gov.bs/",
+          "authority": "Bahamas Department of Immigration",
+          "title": "BEATS, Annual, and Permanent Residence",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.bia.gov.bs/",
+          "authority": "Bahamas Investment Authority",
+          "title": "Economic Permanent Residency Guidelines",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "citizenship_clock": {
+      "years_to_permanent_residency": 0,
+      "pr_notes": "Economic Permanent Residency ($1,000,000 real estate/bond held 10 years) grants immediate Permanent Residence without prior temporary years.",
+      "years_to_citizenship": 10,
+      "citizenship_clock_notes": "Typically 10 years of legal residence (including at least 6 years immediately preceding application) + Cabinet discretion; approvals are selective.",
+      "physical_presence_days_per_year": 183,
+      "physical_presence_rule": "Maintain primary residence and 10-year asset compliance for Economic PR.",
+      "language_level_required": "English",
+      "language_cefr_tier": "Native / Fluent",
+      "dual_citizenship_allowed": "No",
+      "dual_citizenship_notes": "The Bahamas generally prohibits dual citizenship for naturalized adults; most American expats hold Permanent Residency indefinitely instead.",
+      "citizenship_by_descent": "Bahamian parent (born in the Bahamas or registered).",
+      "citizenship_test_required": "No",
+      "recent_law_change_2024_2026": null,
+      "sources": [
+        {
+          "title": "Bahamas Department of Immigration - Permanent Residence",
+          "authority": "Government of The Bahamas",
+          "url": "https://www.immigration.gov.bs/",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "social_security": {
+      "ssa_year": 2027,
+      "ssa_cola_pct": 3.6,
+      "ssa_single_avg_usd": 2170,
+      "ssa_couple_avg_usd": 3355,
+      "benchmark_cities": "Nassau",
+      "solo_monthly_cost_usd": 2511,
+      "couple_monthly_cost_usd": 4522,
+      "single_monthly_surplus_usd": -341,
+      "single_pct_of_ssa_required": 115.7,
+      "single_ssa_covers_100pct": false,
+      "couple_monthly_surplus_usd": -1167,
+      "couple_pct_of_ssa_required": 134.8,
+      "couple_ssa_covers_100pct": false,
+      "retirement_visa_program": "Annual Residence Permit (Homeowner / Retiree)",
+      "retirement_visa_floor_usd": null,
+      "retirement_visa_gap_usd": null,
+      "single_ssa_qualifies_retirement_visa": "Case-by-Case",
+      "ssa_payments_abroad_allowed": true,
+      "ssa_idd_available": true,
+      "local_tax_category": "Exempt Locally (0% Personal Income Tax)",
+      "local_tax_exempt": false,
+      "local_tax_notes": "The Bahamas levies 0% personal income tax on all individual income including US Social Security; benefits remain reportable only on US Form 1040.",
+      "sources": [
+        {
+          "url": "https://www.ssa.gov/cola/factsheets/2027.html",
+          "authority": "Social Security Administration (SSA)",
+          "title": "2027 Cost-of-Living Adjustment (COLA) Fact Sheet (3.6% COLA; $2,170 Single / $3,355 Couple)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ssa.gov/international/countrylist6.htm",
+          "authority": "Social Security Administration (SSA)",
+          "title": "Country List 6: International Direct Deposit (IDD) Eligible Countries",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ssa.gov/pubs/EN-05-10137.pdf",
+          "authority": "Social Security Administration (SSA)",
+          "title": "Your Payments While You Are Outside the United States (Pub. EN-05-10137)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "authority": "Past Customs Research",
+          "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (World Bank PPP + BLS + BEA)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "healthcare": {
+      "public_healthcare_system": "Doctors Hospital Nassau + South Florida Air-Evacuation",
+      "public_access_tier": "Private Required / Limited Public",
+      "public_eligibility_wait_label": "Immediate private access in Nassau; Family Islands rely on clinics",
+      "public_eligibility_wait_months": 0,
+      "public_eligibility_notes": "Doctors Hospital in Nassau handles routine and acute private care, while serious trauma, oncology, or cardiac care relies on rapid air-ambulance evacuation to Miami/Fort Lauderdale (under 1 hour).",
+      "statutory_buy_in_type": "Private International Health + Medevac Insurance",
+      "statutory_buy_in_local": "Active health insurance covering the Bahamas is mandatory for BEATS approval",
+      "statutory_buy_in_usd_monthly": 240,
+      "private_insurance_monthly_usd_age_40": [
+        190,
+        420
+      ],
+      "private_insurance_monthly_usd_age_60": [
+        410,
+        880
+      ],
+      "private_insurance_notes": "Because South Florida is 50 minutes away by air, choose an international plan including US treatment or air-ambulance evacuation (~$190-$420/mo age 40).",
+      "visa_private_insurance_mandate": "Yes",
+      "visa_insurance_notes": "Proof of active medical insurance covering the Bahamas is mandatory for BEATS remote work visa approval.",
+      "medicare_abroad_covered": false,
+      "sources": [
+        {
+          "title": "U.S. Embassy The Bahamas: Medical Assistance",
+          "authority": "U.S. Embassy Nassau",
+          "url": "https://bs.usembassy.gov/u-s-citizen-services/medical-assistance/",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "banking_fatca": {
+      "fatca_iga_model": "Model 1",
+      "fatca_iga_status": "Model 1B IGA (Non-Reciprocal)",
+      "fatca_iga_date": "2015-09-17",
+      "fatca_iga_notes": "US-Bahamas Model 1 FATCA IGA in force since Sept 2015; Bahamian banks strictly enforce Form W-9 and Exchange Control rules.",
+      "eu_basic_payment_account_right": true,
+      "local_tax_id_required": "Yes",
+      "local_tax_id_name": "BEATS / Annual / Permanent Residency Permit + utility bill + bank reference + Form W-9",
+      "residency_card_required": "Yes (Resident Only)",
+      "non_resident_account_possible": false,
+      "w9_or_fatca_self_cert_required": "Yes",
+      "fatca_friction_tier": "Moderate",
+      "retail_checking_friction": "Moderate",
+      "investment_brokerage_friction": "High",
+      "typical_days_to_open": "10-21 days",
+      "typical_days_to_open_min": 10,
+      "typical_days_to_open_max": 21,
+      "fbar_and_8938_applicable": true,
+      "us_citizen_friction_notes": "RBC, Scotiabank, and CIBC Caribbean open BSD (pegged 1:1 USD) accounts for permitted residents, though KYC takes 2-3 weeks; many BEATS nomads keep primary US bank accounts.",
+      "friction_score": 4,
+      "sources": [
+        {
+          "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
+          "authority": "U.S. Department of the Treasury",
+          "title": "Foreign Account Tax Compliance Act (FATCA) Intergovernmental Agreement (IGA) Archive",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://eur-lex.europa.eu/eli/dir/2014/92/oj",
+          "authority": "European Union (EUR-Lex)",
+          "title": "Directive 2014/92/EU on Payment Accounts (Basic Payment Account Right for Legal Residents)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.fincen.gov/report-foreign-bank-and-financial-accounts",
+          "authority": "Financial Crimes Enforcement Network (FinCEN)",
+          "title": "Report of Foreign Bank and Financial Accounts (FBAR, FinCEN Form 114 - $10,000 Aggregate Threshold)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.irs.gov/businesses/corporations/summary-of-fatca-reporting-for-us-taxpayers",
+          "authority": "Internal Revenue Service (IRS)",
+          "title": "Summary of FATCA Reporting for U.S. Taxpayers (Form 8938 Thresholds & Comparison to FBAR)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.centralbankbahamas.com/",
+          "authority": "Central Bank of The Bahamas",
+          "title": "Exchange Control & Banking Guidelines",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "paperwork_apostille": {
+      "hague_apostille_member": "Yes",
+      "hague_apostille_party": "Yes",
+      "hague_apostille_date": true,
+      "hague_status_note": "Hague Apostille Convention member since 1973; US apostilled FBI background checks and vital records are accepted by Bahamas Immigration.",
+      "fbi_background_check_required": "Yes",
+      "fbi_check_validity_days": 180,
+      "fbi_background_check_validity_days": 180,
+      "fbi_check_validity_note": "Apostilled FBI background check required for Annual Residence and Economic Permanent Residency (not required for standard BEATS)",
+      "fbi_federal_apostille_required": "Yes: FBI Identity History Summary is a federal document and needs a U.S. Department of State apostille (not a state apostille)",
+      "fbi_check_notes": "Hague Apostille accepted.",
+      "sworn_translation_required": "No",
+      "sworn_translator_term": "English is the official language",
+      "translation_notes": "All Bahamas Immigration, Investments Board, and Central Bank filings are in English.",
+      "consular_filing_required": "In-Country Allowed",
+      "consular_filing_notes": "BEATS is approved 100% online (5-10 business days); Annual and Economic Permanent Residency filed digitally via immigration.gov.bs.",
+      "post_arrival_registration_days": 14,
+      "post_arrival_registration_note": "Present BEATS QR permit on arrival; property buyers register conveyance with Investments Board and Central Bank.",
+      "biometrics_card_wait_weeks": "BEATS Permit / PR Certificate",
+      "us_license_exchange": "Partial",
+      "us_license_exchange_notes": "US driver's license valid for up to 3 months; residents convert at Road Traffic Department (drive on left side of road).",
+      "paperwork_friction_tier": "Moderate",
+      "paperwork_friction_score": 2.5,
+      "friction_score_breakdown": {
+        "fbi_background_check": 1.0,
+        "tight_validity_window": 0.0,
+        "sworn_translation": 0.0,
+        "consular_filing": 0.0,
+        "us_license_exchange": 0.5
+      },
+      "sources": [
+        {
+          "url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+          "authority": "HCCH (Hague Conference on Private International Law)",
+          "title": "Status Table: Convention of 5 October 1961 Abolishing the Requirement of Legalisation for Foreign Public Documents (Apostille Convention)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.fbi.gov/services/cjis/identity-history-summary-checks",
+          "authority": "FBI, Criminal Justice Information Services (CJIS)",
+          "title": "Identity History Summary Checks (FBI Background Check)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/office-of-authentications.html",
+          "authority": "U.S. Department of State, Office of Authentications",
+          "title": "Office of Authentications: Federal Apostilles for FBI and Other Federal Documents",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.immigration.gov.bs/",
+          "authority": "Bahamas Department of Immigration",
+          "title": "Residency Permit Procedures",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "family_schools": {
+      "school_hub_city": "Nassau",
+      "intl_school_tuition_low_usd": 21000,
+      "intl_school_tuition_median_usd": 26500,
+      "intl_school_tuition_high_usd": 32500,
+      "intl_school_tuition_bands": {
+        "band_1": 21000,
+        "band_2": 26500,
+        "band_3": 32500
+      },
+      "benchmark_school_examples": [
+        "Lyford Cay International School (LCIS - IB World School)"
+      ],
+      "tuition_school_year": "2026-2027",
+      "tuition_currency_original": "USD",
+      "public_school_access": "Private / International Standard",
+      "public_school_language": "English",
+      "public_school_notes": "Expat families in Nassau typically choose Lyford Cay International School (IB), St. Andrew's International School, or Windsor School.",
+      "childcare_monthly_usd": 950,
+      "childcare_monthly_usd_range": [
+        700,
+        1400
+      ],
+      "childcare_subsidy_notes": "No national fee cap applied to the figure; reported private full-day preschool fees in the hub city.",
+      "family_4_baseline_source_usd": 6671,
+      "family_4_monthly_cost_no_school_usd": 6671,
+      "family_4_monthly_cost_with_2_intl_schools_usd": 11088,
+      "family_cost_formula": "family_comfortable_usd 6,671 (Past Customs 2027 Affordability Index) + 2 x median tuition 26,500 / 12 = 6,671 + 4,417 = 11,088",
+      "dependent_visa_addon_notes": "BEATS dependents cost BSD 500/year each; Annual and Economic Permanent Residency endorse spouse and minor children.",
+      "family_affordability_tier": "Ultra-Premium",
+      "fx_rate_date": "2026-12-20",
+      "verified_date": "2026-12-20",
+      "intl_school_annual_tuition_usd_range": [
+        21000,
+        32500
+      ],
+      "dependent_income_addon_notes": "BEATS dependents cost BSD 500/year each; Annual and Economic Permanent Residency endorse spouse and minor children.",
+      "sources": [
+        {
+          "url": "https://www.lcis.bs/",
+          "authority": "Lyford Cay International School",
+          "title": "Published Annual Tuition Schedule",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Nassau",
+          "authority": "Numbeo Cost of Living (crowdsourced)",
+          "title": "Nassau: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "authority": "Past Customs",
+          "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (family_comfortable_usd)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "pet_import": {
+      "iso_microchip_required": "Yes",
+      "microchip_notes": "ISO 15-digit microchip recommended for identification.",
+      "rabies_vaccine_wait_days": 30,
+      "rabies_vaccine_notes": "Valid rabies vaccination administered at least 30 days and less than 12 months (or valid 3-year vaccine) before arrival; pets must be at least 6 months old.",
+      "rabies_titer_test_required": "No",
+      "rabies_titer_notes": "No rabies antibody titer test required from the US.",
+      "usda_aphis_endorsement_required": "Yes",
+      "usda_endorsement_notes": "USDA-accredited veterinarian Health Certificate required (USDA APHIS endorsement strongly recommended).",
+      "usda_certificate_validity_days": 2,
+      "certificate_validity_notes": "Health certificate must be completed within 48 hours (2 days) of arrival in the Bahamas.",
+      "mandatory_quarantine": "No",
+      "quarantine_notes": "No quarantine with valid Bahamas Import Permit, rabies certificate, and 48-hour health certificate.",
+      "tapeworm_treatment_dogs": "No",
+      "import_permit_required": "Yes",
+      "extra_requirements": "Apply online for a Bahamas Pet Import Permit (BSD 10 + BSD 5 processing) before travel; strict 48-hour veterinary exam window before arrival.",
+      "banned_or_restricted_breeds": "No blanket national breed ban, though Pit Bull-type dogs may require special review.",
+      "breed_import_ban": "No",
+      "regulatory_framework": "Bahamas Ministry of Agriculture and Marine Resources",
+      "pet_friction_score": 2.25,
+      "pet_friction_tier": "Moderate",
+      "friction_score_breakdown": {
+        "base": 1.0,
+        "microchip": 0.25,
+        "rabies_wait": 0.25,
+        "rabies_titer": 0.0,
+        "usda_endorsement": 0.25,
+        "short_certificate_window": 0.25,
+        "quarantine": 0.0,
+        "tapeworm": 0.0,
+        "breed_ban": 0.0,
+        "permit_or_consular": 0.25
+      },
+      "primary_source_url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-bahamas",
+      "primary_source_title": "Pet Travel From the United States to Bahamas",
+      "primary_source_authority": "USDA APHIS, Pet Travel",
+      "verified_date": "2026-12-20",
+      "sources": [
+        {
+          "url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-bahamas",
+          "authority": "USDA APHIS, Pet Travel",
+          "title": "Pet Travel From the United States to Bahamas",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    }
+  },
+  "sources": [
+    {
+      "title": "United States Income Tax Treaties A to Z",
+      "authority": "IRS",
+      "url": "https://www.irs.gov/businesses/international-businesses/united-states-income-tax-treaties-a-to-z",
+      "verified_date": "2026-12-21"
+    },
+    {
+      "title": "Status of International Social Security Agreements",
+      "authority": "SSA",
+      "url": "https://www.ssa.gov/international/status.html",
+      "verified_date": "2026-12-21"
+    },
+    {
+      "title": "Department of Inland Revenue The Bahamas",
+      "authority": "Government of The Bahamas",
+      "url": "https://inlandrevenue.finance.gov.bs/",
+      "verified_date": "2026-12-21"
+    },
+    {
+      "url": "https://www.immigration.gov.bs/",
+      "authority": "Bahamas Department of Immigration",
+      "title": "BEATS, Annual, and Permanent Residence",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.bia.gov.bs/",
+      "authority": "Bahamas Investment Authority",
+      "title": "Economic Permanent Residency Guidelines",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/cola/factsheets/2027.html",
+      "authority": "Social Security Administration (SSA)",
+      "title": "2027 Cost-of-Living Adjustment (COLA) Fact Sheet (3.6% COLA; $2,170 Single / $3,355 Couple)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/international/countrylist6.htm",
+      "authority": "Social Security Administration (SSA)",
+      "title": "Country List 6: International Direct Deposit (IDD) Eligible Countries",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/pubs/EN-05-10137.pdf",
+      "authority": "Social Security Administration (SSA)",
+      "title": "Your Payments While You Are Outside the United States (Pub. EN-05-10137)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+      "authority": "Past Customs Research",
+      "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (World Bank PPP + BLS + BEA)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
+      "authority": "U.S. Department of the Treasury",
+      "title": "Foreign Account Tax Compliance Act (FATCA) Intergovernmental Agreement (IGA) Archive",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://eur-lex.europa.eu/eli/dir/2014/92/oj",
+      "authority": "European Union (EUR-Lex)",
+      "title": "Directive 2014/92/EU on Payment Accounts (Basic Payment Account Right for Legal Residents)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.fincen.gov/report-foreign-bank-and-financial-accounts",
+      "authority": "Financial Crimes Enforcement Network (FinCEN)",
+      "title": "Report of Foreign Bank and Financial Accounts (FBAR, FinCEN Form 114 - $10,000 Aggregate Threshold)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.irs.gov/businesses/corporations/summary-of-fatca-reporting-for-us-taxpayers",
+      "authority": "Internal Revenue Service (IRS)",
+      "title": "Summary of FATCA Reporting for U.S. Taxpayers (Form 8938 Thresholds & Comparison to FBAR)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.centralbankbahamas.com/",
+      "authority": "Central Bank of The Bahamas",
+      "title": "Exchange Control & Banking Guidelines",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+      "authority": "HCCH (Hague Conference on Private International Law)",
+      "title": "Status Table: Convention of 5 October 1961 Abolishing the Requirement of Legalisation for Foreign Public Documents (Apostille Convention)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.fbi.gov/services/cjis/identity-history-summary-checks",
+      "authority": "FBI, Criminal Justice Information Services (CJIS)",
+      "title": "Identity History Summary Checks (FBI Background Check)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/office-of-authentications.html",
+      "authority": "U.S. Department of State, Office of Authentications",
+      "title": "Office of Authentications: Federal Apostilles for FBI and Other Federal Documents",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.lcis.bs/",
+      "authority": "Lyford Cay International School",
+      "title": "Published Annual Tuition Schedule",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.numbeo.com/cost-of-living/in/Nassau",
+      "authority": "Numbeo Cost of Living (crowdsourced)",
+      "title": "Nassau: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-bahamas",
+      "authority": "USDA APHIS, Pet Travel",
+      "title": "Pet Travel From the United States to Bahamas",
+      "verified_date": "2026-12-20"
+    }
+  ]
+}

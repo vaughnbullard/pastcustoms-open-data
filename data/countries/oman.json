@@ -1,0 +1,554 @@
+{
+  "slug": "oman",
+  "name": "Oman",
+  "iso2": "OM",
+  "region": "Middle East",
+  "hub_url": "https://pastcustoms.com/expat/oman",
+  "last_verified": "2026-12-20",
+  "datasets": {
+    "tax_treaty": {
+      "irs_income_tax_treaty": "No",
+      "treaty_in_force_date": null,
+      "saving_clause_notes": "No US-Oman income tax treaty or SSA totalization agreement is in force. Oman currently levies 0% personal income tax (a 5% PIT on annual net income above OMR 42,000 is scheduled to take effect Jan 1, 2028); US citizens file Form 1040 worldwide and use FEIE.",
+      "ssa_totalization": "No",
+      "totalization_in_force_date": null,
+      "tax_system": "Territorial",
+      "special_expat_regimes": [
+        {
+          "name": "0% PIT Through 2027 (5% High-Earner PIT Planned 2028)",
+          "summary": "Individual wages are 0% taxed in Oman through 2027; starting Jan 1, 2028, Oman's enacted 5% personal income tax applies only to annual net income exceeding OMR 42,000 (~USD 109,000)."
+        }
+      ],
+      "roth_ira_treatment": "0% local personal income tax currently; monitor 2028 implementing regulations for high-income foreign pension thresholds",
+      "sources": [
+        {
+          "title": "United States Income Tax Treaties A to Z",
+          "authority": "IRS",
+          "url": "https://www.irs.gov/businesses/international-businesses/united-states-income-tax-treaties-a-to-z",
+          "verified_date": "2026-12-21"
+        },
+        {
+          "title": "Status of International Social Security Agreements",
+          "authority": "SSA",
+          "url": "https://www.ssa.gov/international/status.html",
+          "verified_date": "2026-12-21"
+        },
+        {
+          "title": "Oman Tax Authority",
+          "authority": "Government of Oman",
+          "url": "https://www.taxoman.gov.om/",
+          "verified_date": "2026-12-21"
+        }
+      ]
+    },
+    "visa_thresholds": {
+      "fx_rate_date": "2026-12-20",
+      "has_digital_nomad_visa": false,
+      "has_passive_retirement_visa": true,
+      "has_active_investor_visa": true,
+      "lowest_monthly_income_usd": null,
+      "yoy_change_note": "US citizens get 14-day visa-free entry or 30-day eVisas (OMR 20); self-sponsored residency runs via ITC freehold property (2-yr renewable) or 5-yr/10-yr Investor Residency.",
+      "pathways": [
+        {
+          "visa_name": "Oman Investor Residency (5-Year / 10-Year & Retiree)",
+          "category": "investor",
+          "status": "Active",
+          "min_monthly_income_local": 4000,
+          "min_annual_income_local": 48000,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": "OMR",
+          "min_monthly_income_usd": 10403,
+          "min_annual_income_usd": 124837,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": "2026-12-20",
+          "dependent_addon_notes": "Covers spouse and first-degree family members",
+          "max_duration_notes": "5 years (OMR 250k / ~$650k or OMR 4,000/mo retiree) or 10 years (OMR 500k / ~$1.3M), renewable",
+          "effective_date": "2021-09-01",
+          "yoy_change_pct": null,
+          "notes": "Self-sponsored residency via MOCIIP/Invest Oman; issuance fee OMR 300 (5-yr) or OMR 500 (10-yr)."
+        },
+        {
+          "visa_name": "ITC Freehold Property Owner Residence Visa",
+          "category": "retirement_passive",
+          "status": "Active",
+          "min_monthly_income_local": null,
+          "min_annual_income_local": null,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": "OMR",
+          "min_monthly_income_usd": null,
+          "min_annual_income_usd": null,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": "2026-12-20",
+          "dependent_addon_notes": "Covers owner, spouse, and first-degree dependents",
+          "max_duration_notes": "2 years renewable while holding ITC freehold title deed",
+          "effective_date": "2006-03-01",
+          "yoy_change_pct": null,
+          "notes": "Buying freehold property in designated Integrated Tourism Complexes (Al Mouj Muscat, Muscat Hills, Jebel Sifah) grants residency without the OMR 250k Investor floor."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://evisa.rop.gov.om/",
+          "authority": "Royal Oman Police",
+          "title": "Official Oman eVisa Portal",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.business.gov.om/",
+          "authority": "MOCIIP Oman",
+          "title": "Oman Business Platform & Investor Residency",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "citizenship_clock": {
+      "years_to_permanent_residency": null,
+      "pr_notes": "Oman offers 5-year and 10-year renewable Investor Residency rather than unconditional permanent residency.",
+      "years_to_citizenship": 20,
+      "citizenship_clock_notes": "20 consecutive years of legal residence (10 years if married to an Omani citizen) + Arabic fluency + Royal Decree; rare in practice.",
+      "physical_presence_days_per_year": 183,
+      "physical_presence_rule": "Standard Resident Cards lapse after 180 consecutive days abroad without prior clearance.",
+      "language_level_required": "Arabic",
+      "language_cefr_tier": "Fluent (citizenship only)",
+      "dual_citizenship_allowed": "No",
+      "dual_citizenship_notes": "Oman prohibits dual citizenship under the Omani Nationality Law.",
+      "citizenship_by_descent": "Omani father.",
+      "citizenship_test_required": "No",
+      "recent_law_change_2024_2026": null,
+      "sources": [
+        {
+          "title": "Royal Oman Police - Civil Status & Residency",
+          "authority": "Government of Oman",
+          "url": "https://www.rop.gov.om/",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "social_security": {
+      "ssa_year": 2027,
+      "ssa_cola_pct": 3.6,
+      "ssa_single_avg_usd": 2170,
+      "ssa_couple_avg_usd": 3355,
+      "benchmark_cities": "Muscat",
+      "solo_monthly_cost_usd": 1058,
+      "couple_monthly_cost_usd": 1909,
+      "single_monthly_surplus_usd": 1112,
+      "single_pct_of_ssa_required": 48.8,
+      "single_ssa_covers_100pct": true,
+      "couple_monthly_surplus_usd": 1446,
+      "couple_pct_of_ssa_required": 56.9,
+      "couple_ssa_covers_100pct": true,
+      "retirement_visa_program": "ITC Freehold Property Owner Residence Visa",
+      "retirement_visa_floor_usd": null,
+      "retirement_visa_gap_usd": null,
+      "single_ssa_qualifies_retirement_visa": "Case-by-Case",
+      "ssa_payments_abroad_allowed": true,
+      "ssa_idd_available": true,
+      "local_tax_category": "Exempt Locally (0% Current PIT)",
+      "local_tax_exempt": false,
+      "local_tax_notes": "Oman currently levies 0% personal income tax on pensions and salaries (5% high-earner PIT above OMR 42,000 planned for 2028); US Social Security remains reportable on US Form 1040.",
+      "sources": [
+        {
+          "url": "https://www.ssa.gov/cola/factsheets/2027.html",
+          "authority": "Social Security Administration (SSA)",
+          "title": "2027 Cost-of-Living Adjustment (COLA) Fact Sheet (3.6% COLA; $2,170 Single / $3,355 Couple)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ssa.gov/international/countrylist6.htm",
+          "authority": "Social Security Administration (SSA)",
+          "title": "Country List 6: International Direct Deposit (IDD) Eligible Countries",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ssa.gov/pubs/EN-05-10137.pdf",
+          "authority": "Social Security Administration (SSA)",
+          "title": "Your Payments While You Are Outside the United States (Pub. EN-05-10137)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "authority": "Past Customs Research",
+          "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (World Bank PPP + BLS + BEA)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "healthcare": {
+      "public_healthcare_system": "Private Muscat Hospitals (Muscat Private, Aster, NMC)",
+      "public_access_tier": "Private Required / Limited Public",
+      "public_eligibility_wait_label": "Immediate private access; public MOH hospitals are primarily for Omani citizens",
+      "public_eligibility_wait_months": 0,
+      "public_eligibility_notes": "Expats in Muscat and Salalah use clean, English-speaking private hospitals (Muscat Private Hospital, Aster Royal Al Raffah, NMC); specialist visits average OMR 20-35 ($52-$91).",
+      "statutory_buy_in_type": "Private / Employer Medical Insurance",
+      "statutory_buy_in_local": "Comprehensive private medical + regional evacuation insurance recommended",
+      "statutory_buy_in_usd_monthly": 145,
+      "private_insurance_monthly_usd_age_40": [
+        110,
+        245
+      ],
+      "private_insurance_monthly_usd_age_60": [
+        240,
+        520
+      ],
+      "private_insurance_notes": "Pair local/regional private hospital coverage (~$110-$245/mo age 40) with evacuation coverage to Dubai, Europe, or the US for complex tertiary procedures.",
+      "visa_private_insurance_mandate": "Yes",
+      "visa_insurance_notes": "Valid health insurance is required for 14-day visa-free entry and Investor/Employment residency renewals.",
+      "medicare_abroad_covered": false,
+      "sources": [
+        {
+          "title": "Ministry of Health Oman",
+          "authority": "Government of Oman",
+          "url": "https://www.moh.gov.om/",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "banking_fatca": {
+      "fatca_iga_model": "No IGA",
+      "fatca_iga_status": "No FATCA IGA (Direct FFI Reporting)",
+      "fatca_iga_date": null,
+      "fatca_iga_notes": "Oman has no FATCA IGA; Omani banks register directly with the IRS as FFIs and require Form W-9 from US citizens.",
+      "eu_basic_payment_account_right": true,
+      "local_tax_id_required": "Yes",
+      "local_tax_id_name": "Royal Oman Police Resident Card + sponsor letter or Mulkiya property deed + Form W-9",
+      "residency_card_required": "Yes (Resident Only)",
+      "non_resident_account_possible": false,
+      "w9_or_fatca_self_cert_required": "Yes",
+      "fatca_friction_tier": "Low",
+      "retail_checking_friction": "Low",
+      "investment_brokerage_friction": "Low",
+      "typical_days_to_open": "2-7 days",
+      "typical_days_to_open_min": 2,
+      "typical_days_to_open_max": 7,
+      "fbar_and_8938_applicable": true,
+      "us_citizen_friction_notes": "Bank Muscat, National Bank of Oman (NBO), and Bank Dhofar open OMR (pegged 0.3845/USD) and USD accounts cleanly once your ROP Resident Card is issued.",
+      "friction_score": 2,
+      "sources": [
+        {
+          "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
+          "authority": "U.S. Department of the Treasury",
+          "title": "Foreign Account Tax Compliance Act (FATCA) Intergovernmental Agreement (IGA) Archive",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://eur-lex.europa.eu/eli/dir/2014/92/oj",
+          "authority": "European Union (EUR-Lex)",
+          "title": "Directive 2014/92/EU on Payment Accounts (Basic Payment Account Right for Legal Residents)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.fincen.gov/report-foreign-bank-and-financial-accounts",
+          "authority": "Financial Crimes Enforcement Network (FinCEN)",
+          "title": "Report of Foreign Bank and Financial Accounts (FBAR, FinCEN Form 114 - $10,000 Aggregate Threshold)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.irs.gov/businesses/corporations/summary-of-fatca-reporting-for-us-taxpayers",
+          "authority": "Internal Revenue Service (IRS)",
+          "title": "Summary of FATCA Reporting for U.S. Taxpayers (Form 8938 Thresholds & Comparison to FBAR)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://cbo.gov.om/",
+          "authority": "Central Bank of Oman",
+          "title": "Licensed Commercial Banks & Regulations",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "paperwork_apostille": {
+      "hague_apostille_member": "Yes",
+      "hague_apostille_party": "Yes",
+      "hague_apostille_date": true,
+      "hague_status_note": "Hague Apostille Convention member since 2012; US apostilled civil records, degrees, and FBI checks are accepted by MOCIIP and Royal Oman Police.",
+      "fbi_background_check_required": "Yes",
+      "fbi_check_validity_days": 180,
+      "fbi_background_check_validity_days": 180,
+      "fbi_check_validity_note": "Apostilled FBI Identity History Summary required for 5-year/10-year Investor Residency",
+      "fbi_federal_apostille_required": "Yes: FBI Identity History Summary is a federal document and needs a U.S. Department of State apostille (not a state apostille)",
+      "fbi_check_notes": "Standard US Hague Apostille accepted.",
+      "sworn_translation_required": "No",
+      "sworn_translator_term": "English accepted across ROP, Invest Oman, and MOCIIP portals",
+      "translation_notes": "Official Oman eVisa and Investor Residency portals run in English.",
+      "consular_filing_required": "In-Country Allowed",
+      "consular_filing_notes": "Investor Residency and ITC Property Visas can be filed online via Invest Oman/ROP; Employment Visas require MOL clearance first.",
+      "post_arrival_registration_days": 30,
+      "post_arrival_registration_note": "Complete Ministry of Health medical fitness exam in Muscat and ROP biometrics to collect Resident Card.",
+      "biometrics_card_wait_weeks": "ROP Resident Card",
+      "us_license_exchange": "Full Reciprocity",
+      "us_license_exchange_notes": "Valid US driver's license exchanges directly at Royal Oman Police Traffic Directorate (eye test + OMR 20 fee, no road test).",
+      "paperwork_friction_tier": "Low",
+      "paperwork_friction_score": 2.0,
+      "friction_score_breakdown": {
+        "fbi_background_check": 1.0,
+        "tight_validity_window": 0.0,
+        "sworn_translation": 0.0,
+        "consular_filing": 0.0,
+        "us_license_exchange": 0.0
+      },
+      "sources": [
+        {
+          "url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+          "authority": "HCCH (Hague Conference on Private International Law)",
+          "title": "Status Table: Convention of 5 October 1961 Abolishing the Requirement of Legalisation for Foreign Public Documents (Apostille Convention)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.fbi.gov/services/cjis/identity-history-summary-checks",
+          "authority": "FBI, Criminal Justice Information Services (CJIS)",
+          "title": "Identity History Summary Checks (FBI Background Check)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/office-of-authentications.html",
+          "authority": "U.S. Department of State, Office of Authentications",
+          "title": "Office of Authentications: Federal Apostilles for FBI and Other Federal Documents",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://evisa.rop.gov.om/",
+          "authority": "Royal Oman Police",
+          "title": "eVisa & Resident Card Procedures",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "family_schools": {
+      "school_hub_city": "Muscat",
+      "intl_school_tuition_low_usd": 14500,
+      "intl_school_tuition_median_usd": 19500,
+      "intl_school_tuition_high_usd": 25000,
+      "intl_school_tuition_bands": {
+        "band_1": 14500,
+        "band_2": 19500,
+        "band_3": 25000
+      },
+      "benchmark_school_examples": [
+        "The American International School of Muscat (TAISM)"
+      ],
+      "tuition_school_year": "2026-2027",
+      "tuition_currency_original": "USD",
+      "public_school_access": "Private / International Standard",
+      "public_school_language": "English (American/IB/British)",
+      "public_school_notes": "TAISM, ABA Oman International School, and British School Muscat serve expat families across Muscat.",
+      "childcare_monthly_usd": 650,
+      "childcare_monthly_usd_range": [
+        468,
+        910
+      ],
+      "childcare_subsidy_notes": "No national fee cap applied to the figure; reported private full-day preschool fees in the hub city.",
+      "family_4_baseline_source_usd": 2811,
+      "family_4_monthly_cost_no_school_usd": 2811,
+      "family_4_monthly_cost_with_2_intl_schools_usd": 6061,
+      "family_cost_formula": "family_comfortable_usd 2,811 (Past Customs 2027 Affordability Index) + 2 x median tuition 19,500 / 12 = 2,811 + 3,250 = 6,061",
+      "dependent_visa_addon_notes": "Employment, Investor Residency, and ITC property holders can sponsor spouse and children under 21 for renewable family Resident Cards.",
+      "family_affordability_tier": "Premium",
+      "fx_rate_date": "2026-12-20",
+      "verified_date": "2026-12-20",
+      "intl_school_annual_tuition_usd_range": [
+        14500,
+        25000
+      ],
+      "dependent_income_addon_notes": "Employment, Investor Residency, and ITC property holders can sponsor spouse and children under 21 for renewable family Resident Cards.",
+      "sources": [
+        {
+          "url": "https://www.taism.com/",
+          "authority": "TAISM Muscat",
+          "title": "Published Annual Tuition Schedule",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Muscat",
+          "authority": "Numbeo Cost of Living (crowdsourced)",
+          "title": "Muscat: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "authority": "Past Customs",
+          "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (family_comfortable_usd)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "pet_import": {
+      "iso_microchip_required": "Yes",
+      "microchip_notes": "ISO 11784/11785 15-digit microchip mandatory.",
+      "rabies_vaccine_wait_days": 30,
+      "rabies_vaccine_notes": "Valid rabies vaccination at least 30 days and no more than 12 months before travel.",
+      "rabies_titer_test_required": "Yes",
+      "rabies_titer_notes": "Rabies antibody titer test (FAVN >= 0.5 IU/mL) required prior to MAFWR import permit issuance.",
+      "usda_aphis_endorsement_required": "Yes",
+      "usda_endorsement_notes": "USDA APHIS-endorsed International Health Certificate required.",
+      "usda_certificate_validity_days": 10,
+      "certificate_validity_notes": "Health certificate endorsed within 10 days of arrival at Muscat (MCT).",
+      "mandatory_quarantine": "No",
+      "quarantine_notes": "No quarantine with valid MAFWR Import Permit, microchip, rabies vaccine, and titer.",
+      "tapeworm_treatment_dogs": "No",
+      "import_permit_required": "Yes",
+      "extra_requirements": "Advance MAFWR Import Permit (valid 30 days) is mandatory before boarding; pets must arrive as manifest cargo on most carriers.",
+      "banned_or_restricted_breeds": "Restricted/banned breeds include Pit Bull Terrier, Rottweiler, Doberman, Boxer, Mastiff, and Dogo Argentino.",
+      "breed_import_ban": "Yes",
+      "regulatory_framework": "Ministry of Agriculture, Fisheries and Water Resources (MAFWR Oman)",
+      "pet_friction_score": 3.75,
+      "pet_friction_tier": "High",
+      "friction_score_breakdown": {
+        "base": 1.0,
+        "microchip": 0.25,
+        "rabies_wait": 0.25,
+        "rabies_titer": 1.0,
+        "usda_endorsement": 0.25,
+        "short_certificate_window": 0.25,
+        "quarantine": 0.0,
+        "tapeworm": 0.0,
+        "breed_ban": 0.5,
+        "permit_or_consular": 0.25
+      },
+      "primary_source_url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-oman",
+      "primary_source_title": "Pet Travel From the United States to Oman",
+      "primary_source_authority": "USDA APHIS, Pet Travel",
+      "verified_date": "2026-12-20",
+      "sources": [
+        {
+          "url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-oman",
+          "authority": "USDA APHIS, Pet Travel",
+          "title": "Pet Travel From the United States to Oman",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    }
+  },
+  "sources": [
+    {
+      "title": "United States Income Tax Treaties A to Z",
+      "authority": "IRS",
+      "url": "https://www.irs.gov/businesses/international-businesses/united-states-income-tax-treaties-a-to-z",
+      "verified_date": "2026-12-21"
+    },
+    {
+      "title": "Status of International Social Security Agreements",
+      "authority": "SSA",
+      "url": "https://www.ssa.gov/international/status.html",
+      "verified_date": "2026-12-21"
+    },
+    {
+      "title": "Oman Tax Authority",
+      "authority": "Government of Oman",
+      "url": "https://www.taxoman.gov.om/",
+      "verified_date": "2026-12-21"
+    },
+    {
+      "url": "https://evisa.rop.gov.om/",
+      "authority": "Royal Oman Police",
+      "title": "Official Oman eVisa Portal",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.business.gov.om/",
+      "authority": "MOCIIP Oman",
+      "title": "Oman Business Platform & Investor Residency",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "title": "Royal Oman Police - Civil Status & Residency",
+      "authority": "Government of Oman",
+      "url": "https://www.rop.gov.om/",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/cola/factsheets/2027.html",
+      "authority": "Social Security Administration (SSA)",
+      "title": "2027 Cost-of-Living Adjustment (COLA) Fact Sheet (3.6% COLA; $2,170 Single / $3,355 Couple)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/international/countrylist6.htm",
+      "authority": "Social Security Administration (SSA)",
+      "title": "Country List 6: International Direct Deposit (IDD) Eligible Countries",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/pubs/EN-05-10137.pdf",
+      "authority": "Social Security Administration (SSA)",
+      "title": "Your Payments While You Are Outside the United States (Pub. EN-05-10137)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+      "authority": "Past Customs Research",
+      "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (World Bank PPP + BLS + BEA)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
+      "authority": "U.S. Department of the Treasury",
+      "title": "Foreign Account Tax Compliance Act (FATCA) Intergovernmental Agreement (IGA) Archive",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://eur-lex.europa.eu/eli/dir/2014/92/oj",
+      "authority": "European Union (EUR-Lex)",
+      "title": "Directive 2014/92/EU on Payment Accounts (Basic Payment Account Right for Legal Residents)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.fincen.gov/report-foreign-bank-and-financial-accounts",
+      "authority": "Financial Crimes Enforcement Network (FinCEN)",
+      "title": "Report of Foreign Bank and Financial Accounts (FBAR, FinCEN Form 114 - $10,000 Aggregate Threshold)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.irs.gov/businesses/corporations/summary-of-fatca-reporting-for-us-taxpayers",
+      "authority": "Internal Revenue Service (IRS)",
+      "title": "Summary of FATCA Reporting for U.S. Taxpayers (Form 8938 Thresholds & Comparison to FBAR)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://cbo.gov.om/",
+      "authority": "Central Bank of Oman",
+      "title": "Licensed Commercial Banks & Regulations",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+      "authority": "HCCH (Hague Conference on Private International Law)",
+      "title": "Status Table: Convention of 5 October 1961 Abolishing the Requirement of Legalisation for Foreign Public Documents (Apostille Convention)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.fbi.gov/services/cjis/identity-history-summary-checks",
+      "authority": "FBI, Criminal Justice Information Services (CJIS)",
+      "title": "Identity History Summary Checks (FBI Background Check)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/office-of-authentications.html",
+      "authority": "U.S. Department of State, Office of Authentications",
+      "title": "Office of Authentications: Federal Apostilles for FBI and Other Federal Documents",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.taism.com/",
+      "authority": "TAISM Muscat",
+      "title": "Published Annual Tuition Schedule",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.numbeo.com/cost-of-living/in/Muscat",
+      "authority": "Numbeo Cost of Living (crowdsourced)",
+      "title": "Muscat: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-oman",
+      "authority": "USDA APHIS, Pet Travel",
+      "title": "Pet Travel From the United States to Oman",
+      "verified_date": "2026-12-20"
+    }
+  ]
+}
