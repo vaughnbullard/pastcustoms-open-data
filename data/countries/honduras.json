@@ -405,6 +405,52 @@
           "verified_date": "2026-12-20"
         }
       ]
+    },
+    "pet_import": {
+      "iso_microchip_required": "No",
+      "microchip_notes": "Microchip not listed as mandatory.",
+      "rabies_vaccine_wait_days": 21,
+      "rabies_vaccine_notes": "Vaccinations current on arrival, from 4 months of age.",
+      "rabies_titer_test_required": "No",
+      "rabies_titer_notes": "No rabies antibody test required.",
+      "usda_aphis_endorsement_required": "No",
+      "usda_endorsement_notes": "Original international veterinary export certificate from the competent authority of origin; Honduras does not require APHIS endorsement.",
+      "usda_certificate_validity_days": "See certificate",
+      "certificate_validity_notes": "Vaccinations must be current on arrival.",
+      "mandatory_quarantine": "Conditional",
+      "quarantine_notes": "Quarantine inspection at the customs entry point (fee Lps. 525); pets arriving without the export certificate are placed in fiduciary quarantine.",
+      "tapeworm_treatment_dogs": "No",
+      "import_permit_required": "Conditional",
+      "extra_requirements": "No import permit for 1 or 2 pets; parasite treatment 15 days before shipment; vaccination card required.",
+      "banned_or_restricted_breeds": "No national breed-specific import ban identified in the sources reviewed; local or municipal rules may still apply.",
+      "breed_import_ban": "No",
+      "regulatory_framework": "SENASA Honduras requirements for entry of pet dogs and cats",
+      "pet_friction_score": 1.5,
+      "pet_friction_tier": "Low",
+      "friction_score_breakdown": {
+        "base": 1.0,
+        "microchip": 0.0,
+        "rabies_wait": 0.0,
+        "rabies_titer": 0.0,
+        "usda_endorsement": 0.0,
+        "short_certificate_window": 0.0,
+        "quarantine": 0.5,
+        "tapeworm": 0.0,
+        "breed_ban": 0.0,
+        "permit_or_consular": 0.0
+      },
+      "primary_source_url": "https://www.consuladohondurasmadrid.es/requisitos-para-el-ingreso-de-mascotas-perrogatoa-honduras/",
+      "primary_source_title": "Viajar a Honduras con mascotas: requisitos",
+      "primary_source_authority": "Consulado de Honduras (requirements from SENASA Honduras)",
+      "verified_date": "2026-12-20",
+      "sources": [
+        {
+          "url": "https://www.consuladohondurasmadrid.es/requisitos-para-el-ingreso-de-mascotas-perrogatoa-honduras/",
+          "authority": "Consulado de Honduras (requirements from SENASA Honduras)",
+          "title": "Viajar a Honduras con mascotas: requisitos",
+          "verified_date": "2026-12-20"
+        }
+      ]
     }
   },
   "sources": [
@@ -466,15 +512,15 @@
     },
     {
       "title": "Constitucion de la Republica de Honduras (Art. 23-24)",
-      "publisher": "Secretaria de Educacion / Congreso Nacional",
       "url": "https://www.se.gob.hn/media/files/archivoinstitucional/documentos/Constitucion_de_la_Republica_Honduras.pdf",
-      "verified_date": "2026-12-20"
+      "verified_date": "2026-12-20",
+      "authority": "Secretaria de Educacion / Congreso Nacional"
     },
     {
       "title": "Instituto Nacional de Migracion",
-      "publisher": "INM Honduras",
       "url": "https://inm.gob.hn/",
-      "verified_date": "2026-12-20"
+      "verified_date": "2026-12-20",
+      "authority": "INM Honduras"
     },
     {
       "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
@@ -534,6 +580,12 @@
       "url": "https://www.numbeo.com/cost-of-living/in/Tegucigalpa",
       "authority": "Numbeo Cost of Living (crowdsourced)",
       "title": "Tegucigalpa: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.consuladohondurasmadrid.es/requisitos-para-el-ingreso-de-mascotas-perrogatoa-honduras/",
+      "authority": "Consulado de Honduras (requirements from SENASA Honduras)",
+      "title": "Viajar a Honduras con mascotas: requisitos",
       "verified_date": "2026-12-20"
     }
   ]

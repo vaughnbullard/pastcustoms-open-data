@@ -411,6 +411,52 @@
           "verified_date": "2026-12-20"
         }
       ]
+    },
+    "pet_import": {
+      "iso_microchip_required": "No",
+      "microchip_notes": "Microchip not listed as mandatory for entry.",
+      "rabies_vaccine_wait_days": 30,
+      "rabies_vaccine_notes": "Rabies vaccination applied no less than 1 month before travel, except animals under 3 months.",
+      "rabies_titer_test_required": "No",
+      "rabies_titer_notes": "No rabies antibody test required.",
+      "usda_aphis_endorsement_required": "Yes",
+      "usda_endorsement_notes": "Health certificate signed and stamped by the veterinarian; international health certificate listed by APHIS.",
+      "usda_certificate_validity_days": "See certificate",
+      "certificate_validity_notes": "Vaccinations must be current.",
+      "mandatory_quarantine": "No",
+      "quarantine_notes": "No quarantine when requirements are met.",
+      "tapeworm_treatment_dogs": "No",
+      "import_permit_required": "No",
+      "extra_requirements": "Vaccination card required; import permits apply to other animals, not personal pet dogs and cats.",
+      "banned_or_restricted_breeds": "No national breed-specific import ban identified in the sources reviewed; local or municipal rules may still apply.",
+      "breed_import_ban": "No",
+      "regulatory_framework": "MAGA requirements for entry of pet dogs and cats",
+      "pet_friction_score": 1.5,
+      "pet_friction_tier": "Low",
+      "friction_score_breakdown": {
+        "base": 1.0,
+        "microchip": 0.0,
+        "rabies_wait": 0.25,
+        "rabies_titer": 0.0,
+        "usda_endorsement": 0.25,
+        "short_certificate_window": 0.0,
+        "quarantine": 0.0,
+        "tapeworm": 0.0,
+        "breed_ban": 0.0,
+        "permit_or_consular": 0.0
+      },
+      "primary_source_url": "https://www.maga.gob.gt/sitios/visar/wp-content/uploads/2025/02/requisitos-Mascotas1302.pdf",
+      "primary_source_title": "Requisitos para el ingreso y egreso de mascotas (perros y gatos) a la Republica de Guatemala",
+      "primary_source_authority": "MAGA (Guatemala)",
+      "verified_date": "2026-12-20",
+      "sources": [
+        {
+          "url": "https://www.maga.gob.gt/sitios/visar/wp-content/uploads/2025/02/requisitos-Mascotas1302.pdf",
+          "authority": "MAGA (Guatemala)",
+          "title": "Requisitos para el ingreso y egreso de mascotas (perros y gatos) a la Republica de Guatemala",
+          "verified_date": "2026-12-20"
+        }
+      ]
     }
   },
   "sources": [
@@ -472,15 +518,15 @@
     },
     {
       "title": "Ley de Nacionalidad (Decreto 1613 Art. 33)",
-      "publisher": "Jurista Guatemala",
       "url": "https://www.jurista.com.gt/laws/ley-nacionalidad/articulo-33",
-      "verified_date": "2026-12-20"
+      "verified_date": "2026-12-20",
+      "authority": "Jurista Guatemala"
     },
     {
       "title": "Instituto Guatemalteco de Migracion",
-      "publisher": "IGM Guatemala",
       "url": "https://igm.gob.gt/",
-      "verified_date": "2026-12-20"
+      "verified_date": "2026-12-20",
+      "authority": "IGM Guatemala"
     },
     {
       "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
@@ -546,6 +592,12 @@
       "url": "https://www.numbeo.com/cost-of-living/in/Guatemala-City",
       "authority": "Numbeo Cost of Living (crowdsourced)",
       "title": "Guatemala City: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.maga.gob.gt/sitios/visar/wp-content/uploads/2025/02/requisitos-Mascotas1302.pdf",
+      "authority": "MAGA (Guatemala)",
+      "title": "Requisitos para el ingreso y egreso de mascotas (perros y gatos) a la Republica de Guatemala",
       "verified_date": "2026-12-20"
     }
   ]

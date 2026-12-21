@@ -405,6 +405,52 @@
           "verified_date": "2026-12-20"
         }
       ]
+    },
+    "pet_import": {
+      "iso_microchip_required": "No",
+      "microchip_notes": "Microchip not listed as mandatory.",
+      "rabies_vaccine_wait_days": 21,
+      "rabies_vaccine_notes": "Rabies vaccination required for pets older than 3 months; dogs also need distemper, hepatitis, parvovirus, and leptospirosis; cats need rhinotracheitis, calicivirus, and panleukopenia.",
+      "rabies_titer_test_required": "No",
+      "rabies_titer_notes": "No rabies antibody test required for entry.",
+      "usda_aphis_endorsement_required": "Yes",
+      "usda_endorsement_notes": "Official health certificate from the competent authority of origin; APHIS endorsement required.",
+      "usda_certificate_validity_days": "See certificate",
+      "certificate_validity_notes": "Vaccines must be current on arrival.",
+      "mandatory_quarantine": "No",
+      "quarantine_notes": "No quarantine when requirements are met.",
+      "tapeworm_treatment_dogs": "No",
+      "import_permit_required": "Conditional",
+      "extra_requirements": "Clinical exam within two weeks before travel; parasite treatment within 15 days before arrival. Pets declared as cargo need a prior import permit.",
+      "banned_or_restricted_breeds": "No national breed-specific import ban identified in the sources reviewed; local or municipal rules may still apply.",
+      "breed_import_ban": "No",
+      "regulatory_framework": "SENASA requirements for the import of dogs and cats",
+      "pet_friction_score": 1.25,
+      "pet_friction_tier": "Low",
+      "friction_score_breakdown": {
+        "base": 1.0,
+        "microchip": 0.0,
+        "rabies_wait": 0.0,
+        "rabies_titer": 0.0,
+        "usda_endorsement": 0.25,
+        "short_certificate_window": 0.0,
+        "quarantine": 0.0,
+        "tapeworm": 0.0,
+        "breed_ban": 0.0,
+        "permit_or_consular": 0.0
+      },
+      "primary_source_url": "https://www.senasa.go.cr/informacion/noticias/617-conozca-los-requisitos-sanitarios-establecidos-por-senasa-para-la-importacion-de-perros-y-gatos",
+      "primary_source_title": "Conozca los requisitos sanitarios establecidos por SENASA para la importacion de perros y gatos",
+      "primary_source_authority": "SENASA (Costa Rica)",
+      "verified_date": "2026-12-20",
+      "sources": [
+        {
+          "url": "https://www.senasa.go.cr/informacion/noticias/617-conozca-los-requisitos-sanitarios-establecidos-por-senasa-para-la-importacion-de-perros-y-gatos",
+          "authority": "SENASA (Costa Rica)",
+          "title": "Conozca los requisitos sanitarios establecidos por SENASA para la importacion de perros y gatos",
+          "verified_date": "2026-12-20"
+        }
+      ]
     }
   },
   "sources": [
@@ -466,15 +512,15 @@
     },
     {
       "title": "Naturalizacion por Residencia (Ley 1155)",
-      "publisher": "Tribunal Supremo de Elecciones Costa Rica",
-      "url": "https://www.tse.go.cr/servicios_naturalizaciones.htm",
-      "verified_date": "2026-12-20"
+      "url": "https://www.tse.go.cr/",
+      "verified_date": "2026-12-20",
+      "authority": "Tribunal Supremo de Elecciones Costa Rica"
     },
     {
       "title": "Residencia Permanente",
-      "publisher": "DGME Costa Rica",
       "url": "https://www.migracion.go.cr/",
-      "verified_date": "2026-12-20"
+      "verified_date": "2026-12-20",
+      "authority": "DGME Costa Rica"
     },
     {
       "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
@@ -534,6 +580,18 @@
       "url": "https://www.numbeo.com/cost-of-living/in/San-Jose",
       "authority": "Numbeo Cost of Living (crowdsourced)",
       "title": "San Jose: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.senasa.go.cr/informacion/noticias/617-conozca-los-requisitos-sanitarios-establecidos-por-senasa-para-la-importacion-de-perros-y-gatos",
+      "authority": "SENASA (Costa Rica)",
+      "title": "Conozca los requisitos sanitarios establecidos por SENASA para la importacion de perros y gatos",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "title": "Naturalizacion por Residencia (Ley 1155)",
+      "authority": "Tribunal Supremo de Elecciones Costa Rica",
+      "url": "https://www.tse.go.cr/servicios_naturalizaciones.htm",
       "verified_date": "2026-12-20"
     }
   ]

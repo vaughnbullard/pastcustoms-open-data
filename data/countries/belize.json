@@ -411,6 +411,52 @@
           "verified_date": "2026-12-20"
         }
       ]
+    },
+    "pet_import": {
+      "iso_microchip_required": "No",
+      "microchip_notes": "Microchip not listed as mandatory.",
+      "rabies_vaccine_wait_days": 28,
+      "rabies_vaccine_notes": "First rabies vaccination at least 4 weeks (28 days) before travel; pets under 4 months are exempt but held in home quarantine.",
+      "rabies_titer_test_required": "No",
+      "rabies_titer_notes": "No rabies antibody test required.",
+      "usda_aphis_endorsement_required": "No",
+      "usda_endorsement_notes": "Health certificate issued by a USDA-accredited veterinarian; USDA endorsement not required.",
+      "usda_certificate_validity_days": "See certificate",
+      "certificate_validity_notes": "No fixed validity window published in the sources reviewed.",
+      "mandatory_quarantine": "Conditional",
+      "quarantine_notes": "Pets under 4 months are held in home quarantine until 30 days after rabies vaccination.",
+      "tapeworm_treatment_dogs": "No",
+      "import_permit_required": "Yes",
+      "extra_requirements": "BAHA import permit required; notify BAHA two working days before arrival; parasite treatment within 30 days of export.",
+      "banned_or_restricted_breeds": "No national breed-specific import ban identified in the sources reviewed; local or municipal rules may still apply.",
+      "breed_import_ban": "No",
+      "regulatory_framework": "BAHA import conditions for dogs and cats",
+      "pet_friction_score": 2.0,
+      "pet_friction_tier": "Moderate",
+      "friction_score_breakdown": {
+        "base": 1.0,
+        "microchip": 0.0,
+        "rabies_wait": 0.25,
+        "rabies_titer": 0.0,
+        "usda_endorsement": 0.0,
+        "short_certificate_window": 0.0,
+        "quarantine": 0.5,
+        "tapeworm": 0.0,
+        "breed_ban": 0.0,
+        "permit_or_consular": 0.25
+      },
+      "primary_source_url": "https://baha.org.bz/wp-content/uploads/2025/07/Import-conditions-DOGS-AND-CATS-SEPTEMBER-2023.pdf",
+      "primary_source_title": "Import conditions: Dogs and Cats",
+      "primary_source_authority": "Belize Agricultural Health Authority (BAHA)",
+      "verified_date": "2026-12-20",
+      "sources": [
+        {
+          "url": "https://baha.org.bz/wp-content/uploads/2025/07/Import-conditions-DOGS-AND-CATS-SEPTEMBER-2023.pdf",
+          "authority": "Belize Agricultural Health Authority (BAHA)",
+          "title": "Import conditions: Dogs and Cats",
+          "verified_date": "2026-12-20"
+        }
+      ]
     }
   },
   "sources": [
@@ -478,15 +524,15 @@
     },
     {
       "title": "Belize Citizenship by Registration Qualifications",
-      "publisher": "Belize Immigration Department",
       "url": "https://immigration.gov.bz/citizenship/citizenship-do-i-qualify/",
-      "verified_date": "2026-12-20"
+      "verified_date": "2026-12-20",
+      "authority": "Belize Immigration Department"
     },
     {
       "title": "Belizean Nationality Act (Chapter 161)",
-      "publisher": "Attorney General's Ministry of Belize",
       "url": "https://agm.gov.bz/uploads/laws/63976edf24469_CAP_161_Belizean_Nationality_Act.pdf",
-      "verified_date": "2026-12-20"
+      "verified_date": "2026-12-20",
+      "authority": "Attorney General's Ministry of Belize"
     },
     {
       "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
@@ -540,6 +586,12 @@
       "url": "https://www.numbeo.com/cost-of-living/in/Belize-City",
       "authority": "Numbeo Cost of Living (crowdsourced)",
       "title": "Belize City: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://baha.org.bz/wp-content/uploads/2025/07/Import-conditions-DOGS-AND-CATS-SEPTEMBER-2023.pdf",
+      "authority": "Belize Agricultural Health Authority (BAHA)",
+      "title": "Import conditions: Dogs and Cats",
       "verified_date": "2026-12-20"
     }
   ]

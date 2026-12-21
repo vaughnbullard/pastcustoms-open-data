@@ -1,0 +1,560 @@
+{
+  "slug": "japan",
+  "name": "Japan",
+  "iso2": "JP",
+  "region": "Asia",
+  "hub_url": "https://pastcustoms.com/expat/japan",
+  "last_verified": "2026-12-20",
+  "datasets": {
+    "tax_treaty": {
+      "irs_income_tax_treaty": "Yes",
+      "treaty_in_force_date": "2003 (in force Mar 30, 2004; 2013 Protocol)",
+      "saving_clause_notes": "Standard US saving clause (Art. 1(4)); Art. 17 allocates private pensions and Social Security to the residence state (subject to US citizen saving clause and Foreign Tax Credit).",
+      "ssa_totalization": "Yes",
+      "totalization_in_force_date": "2005-10-01",
+      "tax_system": "Remittance",
+      "special_expat_regimes": [
+        {
+          "name": "Non-Permanent Resident (NPR) 5-Year Remittance Rule",
+          "summary": "Foreign nationals residing in Japan for 5 years or less out of the last 10 years are taxed only on Japan-source income plus foreign-source income paid in or remitted to Japan.",
+          "duration_years": 5,
+          "eligibility": "Non-Japanese nationals with 5 years or less of Japanese residence in the preceding 10 years"
+        }
+      ],
+      "roth_ira_treatment": "No explicit Roth IRA exemption in the 2003 treaty; Permanent Residents (over 5 yrs) are taxed on worldwide income, while NPRs are taxed on foreign pension/investment income only if remitted.",
+      "sources": [
+        {
+          "url": "https://www.irs.gov/businesses/international-businesses/japan-tax-treaty-documents",
+          "authority": "IRS",
+          "title": "Japan Tax Treaty Documents (2003 Convention & 2013 Protocol)",
+          "verified_date": "2026-12-21"
+        },
+        {
+          "url": "https://www.ssa.gov/international/agreements_overview.html",
+          "authority": "SSA",
+          "title": "U.S. International Social Security Agreements",
+          "verified_date": "2026-12-21",
+          "notes": "Japan entry into force: October 1, 2005"
+        },
+        {
+          "url": "https://www.nta.go.jp/english/taxes/individual/index.htm",
+          "authority": "National Tax Agency (Japan)",
+          "title": "NTA Individual Income Tax & Non-Permanent Resident Scope",
+          "verified_date": "2026-12-21"
+        }
+      ]
+    },
+    "visa_thresholds": {
+      "fx_rate_date": "2026-12-20",
+      "has_digital_nomad_visa": true,
+      "has_passive_retirement_visa": false,
+      "has_active_investor_visa": false,
+      "lowest_monthly_income_usd": 5155,
+      "yoy_change_note": "Japan maintains its 6-month Digital Nomad Visa (JPY 10M/yr income, non-renewable) and raised Business Manager Visa capital requirements; no retiree visa exists.",
+      "pathways": [
+        {
+          "visa_name": "Digital Nomad Visa (Designated Activities)",
+          "category": "digital_nomad",
+          "status": "Active",
+          "min_monthly_income_local": 833333,
+          "min_annual_income_local": 9999996,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": "JPY",
+          "min_monthly_income_usd": 5155,
+          "min_annual_income_usd": 61862,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": "2026-12-20",
+          "dependent_addon_notes": "Spouse and children permitted on same stay",
+          "max_duration_notes": "6 months (non-renewable; 6-month wait before reapplying)",
+          "effective_date": "2024-03-31",
+          "yoy_change_pct": null,
+          "notes": "Requires JPY 10,000,000/yr (JPY 833,333/mo) annual income plus private medical insurance covering JPY 10M+. Does not grant a Zairyu residence card."
+        },
+        {
+          "visa_name": "None (Designated Activities Wealthy Tourist only)",
+          "category": "retirement_passive",
+          "status": "None",
+          "min_monthly_income_local": null,
+          "min_annual_income_local": null,
+          "min_savings_local": 30000000,
+          "min_investment_local": null,
+          "local_currency": "JPY",
+          "min_monthly_income_usd": null,
+          "min_annual_income_usd": null,
+          "min_savings_usd": 185587,
+          "min_investment_usd": null,
+          "fx_rate_date": "2026-12-20",
+          "dependent_addon_notes": null,
+          "max_duration_notes": null,
+          "effective_date": null,
+          "yoy_change_pct": null,
+          "notes": "No multi-year retirement residence visa; the Long Stay for Sightseeing visa allows up to 1 year with JPY 30M+ savings (non-renewable residence)."
+        },
+        {
+          "visa_name": "Engineer / Specialist in Humanities / Business Manager",
+          "category": "work",
+          "status": "Active",
+          "min_monthly_income_local": null,
+          "min_annual_income_local": null,
+          "min_savings_local": null,
+          "min_investment_local": 5000000,
+          "local_currency": "JPY",
+          "min_monthly_income_usd": null,
+          "min_annual_income_usd": null,
+          "min_savings_usd": null,
+          "min_investment_usd": 30931,
+          "fx_rate_date": "2026-12-20",
+          "dependent_addon_notes": null,
+          "max_duration_notes": "1, 3, or 5 years, renewable toward PR (1-3 yrs for HSP, 10 yrs standard)",
+          "effective_date": null,
+          "yoy_change_pct": null,
+          "notes": "Employer-sponsored work status has no fixed statutory floor (must match Japanese peer salary); Business Manager requires JPY 5,000,000+ capital and physical office."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.mofa.go.jp/ca/fna/pagewe_000001_00046.html",
+          "authority": "Ministry of Foreign Affairs (Japan)",
+          "title": "Specified Visa: Designated Activities (Digital Nomad)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "social_security": {
+      "ssa_year": 2027,
+      "ssa_cola_pct": 3.6,
+      "ssa_single_avg_usd": 2170,
+      "ssa_couple_avg_usd": 3355,
+      "benchmark_cities": "Tokyo / Osaka",
+      "solo_monthly_cost_usd": 1569,
+      "couple_monthly_cost_usd": 2828,
+      "single_monthly_surplus_usd": 601,
+      "single_pct_of_ssa_required": 72.3,
+      "single_ssa_covers_100pct": true,
+      "couple_monthly_surplus_usd": 527,
+      "couple_pct_of_ssa_required": 84.3,
+      "couple_ssa_covers_100pct": true,
+      "retirement_visa_program": null,
+      "retirement_visa_floor_usd": null,
+      "retirement_visa_gap_usd": null,
+      "single_ssa_qualifies_retirement_visa": "No Visa Track",
+      "ssa_payments_abroad_allowed": true,
+      "ssa_idd_available": true,
+      "local_tax_category": "Taxable Locally (Treaty / FTC)",
+      "local_tax_exempt": false,
+      "local_tax_notes": "US-Japan Treaty Art. 17 allocates Social Security to the residence state (Japan) for Permanent Residents; Non-Permanent Residents (first 5 yrs) are taxed only on amounts remitted to Japan.",
+      "sources": [
+        {
+          "url": "https://www.ssa.gov/cola/factsheets/2027.html",
+          "authority": "Social Security Administration (SSA)",
+          "title": "2027 Cost-of-Living Adjustment (COLA) Fact Sheet (3.6% COLA; $2,170 Single / $3,355 Couple)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ssa.gov/international/countrylist6.htm",
+          "authority": "Social Security Administration (SSA)",
+          "title": "Country List 6: International Direct Deposit (IDD) Eligible Countries",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ssa.gov/pubs/EN-05-10137.pdf",
+          "authority": "Social Security Administration (SSA)",
+          "title": "Your Payments While You Are Outside the United States (Pub. EN-05-10137)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "authority": "Past Customs Research",
+          "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (World Bank PPP + BLS + BEA)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "citizenship_clock": {
+      "years_to_permanent_residency": 10,
+      "pr_notes": "10 yrs continuous residence (including 5 yrs work/family status); fast-tracked to 1 yr (80+ HSP points) or 3 yrs (70+ HSP points).",
+      "years_to_citizenship": 5,
+      "citizenship_clock_notes": "5 consecutive yrs of domiciled residence in Japan (including 3+ yrs on work status) + elementary Japanese (JLPT N4-N3 level); note citizenship (5 yrs) is faster than standard PR (10 yrs).",
+      "physical_presence_days_per_year": 183,
+      "physical_presence_rule": "5 consecutive years of lawful domicile in Japan; prolonged absences (>90 days single trip or >150 days/yr) reset the clock.",
+      "language_level_required": "Elementary Japanese (approx. JLPT N4-N3)",
+      "language_cefr_tier": "A1-A2",
+      "dual_citizenship_allowed": "No",
+      "dual_citizenship_notes": "Japanese Nationality Act Art. 5(5) requires renunciation of US citizenship upon naturalization.",
+      "citizenship_by_descent": "Parent (1st generation; birth abroad must be registered within 3 months to reserve nationality).",
+      "citizenship_test_required": "No",
+      "recent_law_change_2024_2026": null,
+      "sources": [
+        {
+          "title": "The Nationality Law (Naturalization Requirements)",
+          "authority": "Ministry of Justice (Japan)",
+          "url": "https://www.moj.go.jp/ENGLISH/information/tnl-01.html",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "healthcare": {
+      "public_healthcare_system": "National Health Insurance (NHI / Kokumin Kenko Hoken) & Shakai Hoken",
+      "public_access_tier": "Universal on Residency",
+      "public_eligibility_wait_label": "Immediate on Zairyu residence card (>3 mos)",
+      "public_eligibility_wait_months": 0,
+      "public_eligibility_notes": "All foreign residents staying over 3 months with a Zairyu card MUST enroll in National Health Insurance (NHI) or employer Shakai Hoken; pays 70% of all medical/dental costs with a monthly high-cost cap. (6-mo Digital Nomad visa is excluded.)",
+      "statutory_buy_in_type": "Mandatory Resident Fee",
+      "statutory_buy_in_local": "Income-based (~JPY 15,000-45,000/mo typical; ~JPY 2,000/mo yr 1)",
+      "statutory_buy_in_usd_monthly": 155,
+      "private_insurance_monthly_usd_age_40": [
+        110,
+        230
+      ],
+      "private_insurance_monthly_usd_age_60": [
+        250,
+        520
+      ],
+      "private_insurance_notes": "NHI Year 1 premiums are very low because prior-year Japan income is zero; Digital Nomad visa holders must carry JPY 10M+ private insurance.",
+      "visa_private_insurance_mandate": "Public Accepted",
+      "visa_insurance_notes": "Standard resident visas enroll in mandatory NHI upon municipal registration; only the 6-month Digital Nomad Visa mandates JPY 10M+ private coverage.",
+      "medicare_abroad_covered": false,
+      "sources": [
+        {
+          "title": "National Health Insurance System Overview",
+          "authority": "Ministry of Health, Labour and Welfare (Japan)",
+          "url": "https://www.mhlw.go.jp/english/",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "banking_fatca": {
+      "fatca_iga_model": "Model 2",
+      "fatca_iga_status": "Model 2 - In Force",
+      "fatca_iga_date": "2013-06-11",
+      "fatca_iga_notes": "Model 2 IGA in effect June 11, 2013 (Japanese FFIs report directly to IRS with customer consent).",
+      "eu_basic_payment_account_right": false,
+      "local_tax_id_required": "Yes",
+      "local_tax_id_name": "My Number (Individual Number) + Zairyu Residence Card",
+      "residency_card_required": "Yes (Resident Only)",
+      "non_resident_account_possible": false,
+      "w9_or_fatca_self_cert_required": "Yes",
+      "fatca_friction_tier": "High",
+      "retail_checking_friction": "High",
+      "investment_brokerage_friction": "High",
+      "typical_days_to_open": "5-14 days",
+      "typical_days_to_open_min": 5,
+      "typical_days_to_open_max": 14,
+      "fbar_and_8938_applicable": true,
+      "us_citizen_friction_notes": "Requires Zairyu residence card (6-mo Digital Nomad visa is ineligible) and Japanese address/phone; first 6 months of residence restrict outbound international wires at many banks, and Japanese brokerages largely block US citizens from US-listed stocks/ETFs.",
+      "friction_score": 4,
+      "sources": [
+        {
+          "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
+          "authority": "U.S. Department of the Treasury",
+          "title": "Foreign Account Tax Compliance Act (FATCA) Intergovernmental Agreement (IGA) Archive",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.fincen.gov/report-foreign-bank-and-financial-accounts",
+          "authority": "Financial Crimes Enforcement Network (FinCEN)",
+          "title": "Report of Foreign Bank and Financial Accounts (FBAR, FinCEN Form 114 - $10,000 Aggregate Threshold)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.irs.gov/businesses/corporations/summary-of-fatca-reporting-for-us-taxpayers",
+          "authority": "Internal Revenue Service (IRS)",
+          "title": "Summary of FATCA Reporting for U.S. Taxpayers (Form 8938 Thresholds & Comparison to FBAR)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.fsa.go.jp/en/",
+          "authority": "Financial Services Agency (Japan)",
+          "title": "FSA Banking & Model 2 FATCA Implementation",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "paperwork_apostille": {
+      "hague_apostille_member": "Yes",
+      "hague_apostille_party": "Yes",
+      "hague_apostille_date": "1970-07-27",
+      "hague_status_note": "Apostille Convention in force; US federal and state apostilles replace consular legalization.",
+      "fbi_background_check_required": "No",
+      "fbi_check_validity_days": null,
+      "fbi_background_check_validity_days": null,
+      "fbi_check_validity_note": "Not required for Certificate of Eligibility (COE) work or Digital Nomad visas",
+      "fbi_federal_apostille_required": "Not applicable: no FBI certificate required for the standard long-stay route",
+      "fbi_check_notes": "Japan does not require an FBI background check for standard work/spouse COE or Digital Nomad visas (declared on application form).",
+      "sworn_translation_required": "Certified",
+      "sworn_translator_term": "Japanese translation (self/agency translation accepted for most immigration docs)",
+      "translation_notes": "Supporting non-Japanese civil documents require a Japanese translation attached (translator name/signature; no court-sworn seal required).",
+      "consular_filing_required": "Consular Required",
+      "consular_filing_notes": "Employer/sponsor obtains Certificate of Eligibility (COE) in Japan, then applicant obtains visa at a Japanese Consulate in the US.",
+      "post_arrival_registration_days": 14,
+      "post_arrival_registration_note": "Zairyu residence card issued at major airports; must register residential address at local Ward/City Hall (Kuyakusho) within 14 days.",
+      "biometrics_card_wait_weeks": "Immediate at airport",
+      "us_license_exchange": "Partial",
+      "us_license_exchange_notes": "Direct license exchange (Gaimen Kirikae without road test) applies ONLY to 7 US states (Hawaii, Maryland, Ohio, Oregon, Virginia, Washington, Indiana); all other US states require written + practical driving test.",
+      "paperwork_friction_tier": "Moderate",
+      "paperwork_friction_score": 2.5,
+      "friction_score_breakdown": {
+        "fbi_background_check": 0.0,
+        "tight_validity_window": 0.0,
+        "sworn_translation": 0.5,
+        "consular_filing": 0.5,
+        "us_license_exchange": 0.5
+      },
+      "sources": [
+        {
+          "url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+          "authority": "HCCH (Hague Conference on Private International Law)",
+          "title": "Status Table: Convention of 5 October 1961 Abolishing the Requirement of Legalisation for Foreign Public Documents (Apostille Convention)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.fbi.gov/services/cjis/identity-history-summary-checks",
+          "authority": "FBI, Criminal Justice Information Services (CJIS)",
+          "title": "Identity History Summary Checks (FBI Background Check)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/office-of-authentications.html",
+          "authority": "U.S. Department of State, Office of Authentications",
+          "title": "Office of Authentications: Federal Apostilles for FBI and Other Federal Documents",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.moj.go.jp/isa/index.html",
+          "authority": "Immigration Services Agency (Japan)",
+          "title": "COE, Zairyu Card & Municipal Registration Rules",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "family_schools": {
+      "school_hub_city": "Tokyo / Osaka",
+      "intl_school_tuition_low_usd": 19796,
+      "intl_school_tuition_median_usd": 21343,
+      "intl_school_tuition_high_usd": 21961,
+      "intl_school_tuition_bands": {
+        "band_1": 19796,
+        "band_2": 21343,
+        "band_3": 21961
+      },
+      "benchmark_school_examples": [
+        "American School in Japan (ASIJ, Tokyo)"
+      ],
+      "tuition_school_year": "2026-2027",
+      "tuition_currency_original": "JPY",
+      "public_school_access": "Free (Local Language)",
+      "public_school_language": "Japanese",
+      "public_school_notes": "Municipal public elementary/junior high schools are free for all Zairyu card residents and welcome foreign children with Japanese language support; preschool ages 3-5 are nationally subsidized.",
+      "childcare_monthly_usd": 402,
+      "childcare_monthly_usd_range": [
+        217,
+        804
+      ],
+      "childcare_subsidy_notes": "No national fee cap applied to the figure; reported private full-day preschool fees in the hub city.",
+      "family_4_baseline_source_usd": 4168,
+      "family_4_monthly_cost_no_school_usd": 4168,
+      "family_4_monthly_cost_with_2_intl_schools_usd": 7725,
+      "family_cost_formula": "family_comfortable_usd 4,168 (Past Customs 2027 Affordability Index) + 2 x median tuition 21,343 / 12 = 4,168 + 3,557 = 7,725",
+      "dependent_visa_addon_notes": "Dependent Visa covers spouse and children of work-visa holders; Digital Nomad Visa includes accompanying spouse and children.",
+      "family_affordability_tier": "Premium",
+      "fx_rate_date": "2026-12-20",
+      "verified_date": "2026-12-20",
+      "intl_school_annual_tuition_usd_range": [
+        19796,
+        21961
+      ],
+      "dependent_income_addon_notes": "Dependent Visa covers spouse and children of work-visa holders; Digital Nomad Visa includes accompanying spouse and children.",
+      "sources": [
+        {
+          "url": "https://www.asij.ac.jp/admissions/tuition-and-fees",
+          "authority": "American School in Japan",
+          "title": "ASIJ Published Tuition Schedule",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Tokyo",
+          "authority": "Numbeo Cost of Living (crowdsourced)",
+          "title": "Tokyo: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "authority": "Past Customs",
+          "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (family_comfortable_usd)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "pet_import": {
+      "iso_microchip_required": "Yes",
+      "microchip_notes": "ISO 11784/11785 15-digit microchip must be implanted BEFORE the two required rabies vaccinations.",
+      "rabies_vaccine_wait_days": 180,
+      "rabies_vaccine_notes": "Two inactivated/recombinant rabies vaccinations (>=30 days apart) after microchip, then FAVN titer test >=0.5 IU/mL, followed by a strict 180-day waiting period after blood draw.",
+      "rabies_titer_test_required": "Yes",
+      "rabies_titer_notes": "FAVN rabies antibody test (>=0.5 IU/mL) at a MAFF-approved lab (e.g., KSU/Auburn/DOD) mandatory at least 180 days before arrival in Japan.",
+      "usda_aphis_endorsement_required": "Yes",
+      "usda_endorsement_notes": "USDA APHIS endorsement on Japan Form AC required within 10 days of departure; advance notification to Animal Quarantine Service >=40 days before arrival.",
+      "usda_certificate_validity_days": 10,
+      "certificate_validity_notes": "Pre-export clinical exam and USDA APHIS Form AC endorsement within 10 days of departure.",
+      "mandatory_quarantine": "Conditional",
+      "quarantine_notes": "0 days (under 12 hours inspection) if the full 180-day FAVN protocol is completed; non-compliant pets face up to 180 days quarantine at owner expense.",
+      "tapeworm_treatment_dogs": "No",
+      "import_permit_required": "Yes",
+      "extra_requirements": "Advance arrival notification (Form) must be submitted to the port's Animal Quarantine Service at least 40 days before arrival.",
+      "banned_or_restricted_breeds": "No national breed import ban (local prefectures regulate specific guard breeds).",
+      "breed_import_ban": "No",
+      "regulatory_framework": "Japan Animal Quarantine Service (MAFF) Non-Designated Region (US) Protocol",
+      "pet_friction_score": 3.75,
+      "pet_friction_tier": "High",
+      "friction_score_breakdown": {
+        "base": 1.0,
+        "microchip": 0.25,
+        "rabies_wait": 0.25,
+        "rabies_titer": 1.0,
+        "usda_endorsement": 0.25,
+        "short_certificate_window": 0.25,
+        "quarantine": 0.5,
+        "tapeworm": 0.0,
+        "breed_ban": 0.0,
+        "permit_or_consular": 0.25
+      },
+      "primary_source_url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-japan",
+      "primary_source_title": "Pet Travel From the United States to Japan",
+      "primary_source_authority": "USDA APHIS, Pet Travel",
+      "verified_date": "2026-12-20",
+      "sources": [
+        {
+          "url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-japan",
+          "authority": "USDA APHIS, Pet Travel",
+          "title": "Pet Travel From the United States to Japan",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.irs.gov/businesses/international-businesses/japan-tax-treaty-documents",
+      "authority": "IRS",
+      "title": "Japan Tax Treaty Documents (2003 Convention & 2013 Protocol)",
+      "verified_date": "2026-12-21"
+    },
+    {
+      "url": "https://www.ssa.gov/international/agreements_overview.html",
+      "authority": "SSA",
+      "title": "U.S. International Social Security Agreements",
+      "verified_date": "2026-12-21",
+      "notes": "Japan entry into force: October 1, 2005"
+    },
+    {
+      "url": "https://www.nta.go.jp/english/taxes/individual/index.htm",
+      "authority": "National Tax Agency (Japan)",
+      "title": "NTA Individual Income Tax & Non-Permanent Resident Scope",
+      "verified_date": "2026-12-21"
+    },
+    {
+      "url": "https://www.mofa.go.jp/ca/fna/pagewe_000001_00046.html",
+      "authority": "Ministry of Foreign Affairs (Japan)",
+      "title": "Specified Visa: Designated Activities (Digital Nomad)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/cola/factsheets/2027.html",
+      "authority": "Social Security Administration (SSA)",
+      "title": "2027 Cost-of-Living Adjustment (COLA) Fact Sheet (3.6% COLA; $2,170 Single / $3,355 Couple)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/international/countrylist6.htm",
+      "authority": "Social Security Administration (SSA)",
+      "title": "Country List 6: International Direct Deposit (IDD) Eligible Countries",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/pubs/EN-05-10137.pdf",
+      "authority": "Social Security Administration (SSA)",
+      "title": "Your Payments While You Are Outside the United States (Pub. EN-05-10137)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+      "authority": "Past Customs Research",
+      "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (World Bank PPP + BLS + BEA)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "title": "The Nationality Law (Naturalization Requirements)",
+      "authority": "Ministry of Justice (Japan)",
+      "url": "https://www.moj.go.jp/ENGLISH/information/tnl-01.html",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
+      "authority": "U.S. Department of the Treasury",
+      "title": "Foreign Account Tax Compliance Act (FATCA) Intergovernmental Agreement (IGA) Archive",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.fincen.gov/report-foreign-bank-and-financial-accounts",
+      "authority": "Financial Crimes Enforcement Network (FinCEN)",
+      "title": "Report of Foreign Bank and Financial Accounts (FBAR, FinCEN Form 114 - $10,000 Aggregate Threshold)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.irs.gov/businesses/corporations/summary-of-fatca-reporting-for-us-taxpayers",
+      "authority": "Internal Revenue Service (IRS)",
+      "title": "Summary of FATCA Reporting for U.S. Taxpayers (Form 8938 Thresholds & Comparison to FBAR)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.fsa.go.jp/en/",
+      "authority": "Financial Services Agency (Japan)",
+      "title": "FSA Banking & Model 2 FATCA Implementation",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+      "authority": "HCCH (Hague Conference on Private International Law)",
+      "title": "Status Table: Convention of 5 October 1961 Abolishing the Requirement of Legalisation for Foreign Public Documents (Apostille Convention)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.fbi.gov/services/cjis/identity-history-summary-checks",
+      "authority": "FBI, Criminal Justice Information Services (CJIS)",
+      "title": "Identity History Summary Checks (FBI Background Check)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/office-of-authentications.html",
+      "authority": "U.S. Department of State, Office of Authentications",
+      "title": "Office of Authentications: Federal Apostilles for FBI and Other Federal Documents",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.moj.go.jp/isa/index.html",
+      "authority": "Immigration Services Agency (Japan)",
+      "title": "COE, Zairyu Card & Municipal Registration Rules",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.asij.ac.jp/admissions/tuition-and-fees",
+      "authority": "American School in Japan",
+      "title": "ASIJ Published Tuition Schedule",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.numbeo.com/cost-of-living/in/Tokyo",
+      "authority": "Numbeo Cost of Living (crowdsourced)",
+      "title": "Tokyo: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-japan",
+      "authority": "USDA APHIS, Pet Travel",
+      "title": "Pet Travel From the United States to Japan",
+      "verified_date": "2026-12-20"
+    }
+  ]
+}

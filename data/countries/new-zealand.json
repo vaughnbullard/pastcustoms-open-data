@@ -1,0 +1,560 @@
+{
+  "slug": "new-zealand",
+  "name": "New Zealand",
+  "iso2": "NZ",
+  "region": "Oceania",
+  "hub_url": "https://pastcustoms.com/expat/new-zealand",
+  "last_verified": "2026-12-20",
+  "datasets": {
+    "tax_treaty": {
+      "irs_income_tax_treaty": "Yes",
+      "treaty_in_force_date": "1982 (in force Nov 2, 1983; 2008 Protocol)",
+      "saving_clause_notes": "Standard US saving clause (Art. 1(3)); Art. 18(1)(b) allocates Social Security to the payer state (US) unless the recipient is a resident and citizen of New Zealand.",
+      "ssa_totalization": "No",
+      "totalization_in_force_date": null,
+      "tax_system": "Worldwide",
+      "special_expat_regimes": [
+        {
+          "name": "Transitional Tax Resident 4-Year Foreign Income Exemption",
+          "summary": "New migrants and returning Kiwis (absent 10+ years) receive a 48-month exemption from New Zealand tax on most foreign passive income (dividends, interest, rentals, overseas pensions), excluding foreign employment/services.",
+          "duration_years": 4,
+          "eligibility": "New tax residents arriving in New Zealand for the first time (or after 10+ years abroad)"
+        }
+      ],
+      "roth_ira_treatment": "Exempt during the 4-year Transitional Tax Resident window; after 4 years, no explicit treaty exemption exists and IRD Foreign Investment Fund (FIF) / foreign superannuation rules may apply.",
+      "sources": [
+        {
+          "url": "https://www.irs.gov/businesses/international-businesses/new-zealand-tax-treaty-documents",
+          "authority": "IRS",
+          "title": "New Zealand Tax Treaty Documents (1982 Convention & 2008 Protocol)",
+          "verified_date": "2026-12-21"
+        },
+        {
+          "url": "https://www.ssa.gov/international/agreements_overview.html",
+          "authority": "SSA",
+          "title": "U.S. International Social Security Agreements",
+          "verified_date": "2026-12-21",
+          "notes": "Confirmed no US-New Zealand totalization agreement"
+        },
+        {
+          "url": "https://www.ird.govt.nz/roles/nz-tax-residents/exemption",
+          "authority": "Inland Revenue (New Zealand)",
+          "title": "Temporary Tax Exemption for New Migrants (Transitional Residents)",
+          "verified_date": "2026-12-21"
+        }
+      ]
+    },
+    "visa_thresholds": {
+      "fx_rate_date": "2026-12-20",
+      "has_digital_nomad_visa": true,
+      "has_passive_retirement_visa": true,
+      "has_active_investor_visa": true,
+      "lowest_monthly_income_usd": 2678,
+      "yoy_change_note": "New Zealand updated Visitor Visa rules (Jan 2025) to explicitly allow remote work for foreign employers for up to 9 months, and simplified the Active Investor Plus Visa in 2025 (NZD 5M Growth / NZD 10M Balanced).",
+      "pathways": [
+        {
+          "visa_name": "Visitor Visa with Remote Work Permission",
+          "category": "digital_nomad",
+          "status": "Active",
+          "min_monthly_income_local": null,
+          "min_annual_income_local": null,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": null,
+          "min_monthly_income_usd": null,
+          "min_annual_income_usd": null,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": null,
+          "dependent_addon_notes": "Family enters on standard visitor visas",
+          "max_duration_notes": "Up to 9 months (no dedicated multi-year DNV)",
+          "effective_date": "2025-01-27",
+          "yoy_change_pct": null,
+          "notes": "Immigration NZ allows visitors to work remotely for an overseas employer with no fixed income floor; stays over 92 days may trigger NZ tax residency review."
+        },
+        {
+          "visa_name": "Temporary Retirement Visitor Visa",
+          "category": "retirement_passive",
+          "status": "Active",
+          "min_monthly_income_local": 5000,
+          "min_annual_income_local": 60000,
+          "min_savings_local": 500000,
+          "min_investment_local": 750000,
+          "local_currency": "NZD",
+          "min_monthly_income_usd": 2678,
+          "min_annual_income_usd": 32138,
+          "min_savings_usd": 267815,
+          "min_investment_usd": 401723,
+          "fx_rate_date": "2026-12-20",
+          "dependent_addon_notes": "Includes partner",
+          "max_duration_notes": "2 years (renewable if criteria met; no PR pathway)",
+          "effective_date": null,
+          "yoy_change_pct": null,
+          "notes": "Age 66+; requires NZD 750,000 invested in NZ for 2 yrs, NZD 500,000 maintenance funds, and NZD 60,000/yr (NZD 5,000/mo) annual income."
+        },
+        {
+          "visa_name": "Active Investor Plus Visa (Growth Category)",
+          "category": "investor",
+          "status": "Active",
+          "min_monthly_income_local": null,
+          "min_annual_income_local": null,
+          "min_savings_local": null,
+          "min_investment_local": 5000000,
+          "local_currency": "NZD",
+          "min_monthly_income_usd": null,
+          "min_annual_income_usd": null,
+          "min_savings_usd": null,
+          "min_investment_usd": 2678152,
+          "fx_rate_date": "2026-12-20",
+          "dependent_addon_notes": null,
+          "max_duration_notes": "Residence visa (4 yrs to Permanent Residence)",
+          "effective_date": "2025-04-01",
+          "yoy_change_pct": null,
+          "notes": "2025 reform lowered minimum to NZD 5M (Growth, 3 yrs, 21 days in NZ) or NZD 10M (Balanced, 5 yrs, 105 days in NZ)."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.immigration.govt.nz/new-zealand-visas",
+          "authority": "Immigration New Zealand",
+          "title": "Visitor Remote Work, Temporary Retirement & Active Investor Plus Visas",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "social_security": {
+      "ssa_year": 2027,
+      "ssa_cola_pct": 3.6,
+      "ssa_single_avg_usd": 2170,
+      "ssa_couple_avg_usd": 3355,
+      "benchmark_cities": "Auckland / Wellington",
+      "solo_monthly_cost_usd": 2039,
+      "couple_monthly_cost_usd": 3672,
+      "single_monthly_surplus_usd": 131,
+      "single_pct_of_ssa_required": 94.0,
+      "single_ssa_covers_100pct": true,
+      "couple_monthly_surplus_usd": -317,
+      "couple_pct_of_ssa_required": 109.4,
+      "couple_ssa_covers_100pct": false,
+      "retirement_visa_program": "Temporary Retirement Visitor Visa",
+      "retirement_visa_floor_usd": 2678,
+      "retirement_visa_gap_usd": -508,
+      "single_ssa_qualifies_retirement_visa": "No",
+      "ssa_payments_abroad_allowed": true,
+      "ssa_idd_available": true,
+      "local_tax_category": "Exempt Locally (Treaty - US Only)",
+      "local_tax_exempt": true,
+      "local_tax_notes": "US-New Zealand Treaty Art. 18(1)(b) allocates US Social Security exclusively to the US (unless the recipient is also a New Zealand citizen); 4-year transitional exemption also applies.",
+      "sources": [
+        {
+          "url": "https://www.ssa.gov/cola/factsheets/2027.html",
+          "authority": "Social Security Administration (SSA)",
+          "title": "2027 Cost-of-Living Adjustment (COLA) Fact Sheet (3.6% COLA; $2,170 Single / $3,355 Couple)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ssa.gov/international/countrylist6.htm",
+          "authority": "Social Security Administration (SSA)",
+          "title": "Country List 6: International Direct Deposit (IDD) Eligible Countries",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ssa.gov/pubs/EN-05-10137.pdf",
+          "authority": "Social Security Administration (SSA)",
+          "title": "Your Payments While You Are Outside the United States (Pub. EN-05-10137)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "authority": "Past Customs Research",
+          "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (World Bank PPP + BLS + BEA)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "citizenship_clock": {
+      "years_to_permanent_residency": 2,
+      "pr_notes": "2 yrs holding a Resident Visa (meeting travel/commitment conditions) to obtain a Permanent Resident Visa (indefinite re-entry).",
+      "years_to_citizenship": 5,
+      "citizenship_clock_notes": "5 yrs holding a New Zealand Residence Class Visa with physical presence requirements + English proficiency.",
+      "physical_presence_days_per_year": 240,
+      "physical_presence_rule": "At least 1,350 days physically in NZ over the 5 years AND at least 240 days in each of the 5 years.",
+      "language_level_required": "Conversational English",
+      "language_cefr_tier": "None / English",
+      "dual_citizenship_allowed": "Yes",
+      "dual_citizenship_notes": "New Zealand permits full dual citizenship; US citizens retain US nationality.",
+      "citizenship_by_descent": "Parent (1st generation born abroad to an NZ citizen otherwise than by descent).",
+      "citizenship_test_required": "No",
+      "recent_law_change_2024_2026": null,
+      "sources": [
+        {
+          "title": "Check If You Can Get New Zealand Citizenship by Grant",
+          "authority": "Department of Internal Affairs (New Zealand)",
+          "url": "https://www.govt.nz/browse/passports-citizenship-and-identity/nz-citizenship/requirements-for-nz-citizenship/presence-requirements/",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "healthcare": {
+      "public_healthcare_system": "Health New Zealand (Te Whatu Ora) & ACC",
+      "public_access_tier": "Wait Period Required",
+      "public_eligibility_wait_label": "On 2+ yr work visa or Residence Visa",
+      "public_eligibility_wait_months": 0,
+      "public_eligibility_notes": "Holders of a 2+ year work visa or Residence Visa receive full publicly funded healthcare immediately; everyone in NZ (including tourists) is covered for accidental injuries by ACC.",
+      "statutory_buy_in_type": "Universal Tax-Funded (No Fee)",
+      "statutory_buy_in_local": "Free (tax-funded for 2+ yr work / resident visas)",
+      "statutory_buy_in_usd_monthly": 0,
+      "private_insurance_monthly_usd_age_40": [
+        105,
+        220
+      ],
+      "private_insurance_monthly_usd_age_60": [
+        250,
+        530
+      ],
+      "private_insurance_notes": "Private NZ insurance (Southern Cross, NIB) is optional for residents to skip elective surgery queues; mandatory for Temporary Retirement Visitor Visa.",
+      "visa_private_insurance_mandate": "Public Accepted",
+      "visa_insurance_notes": "Work visas >=2 yrs qualify for public healthcare; Temporary Retirement Visitor Visa requires comprehensive private insurance.",
+      "medicare_abroad_covered": false,
+      "sources": [
+        {
+          "title": "Eligibility for Publicly Funded Health Services",
+          "authority": "Health New Zealand (Te Whatu Ora)",
+          "url": "https://www.tewhatuora.govt.nz/corporate-information/our-health-system/eligibility-for-publicly-funded-health-services/",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "banking_fatca": {
+      "fatca_iga_model": "Model 1",
+      "fatca_iga_status": "Model 1 - In Force",
+      "fatca_iga_date": "2014-07-03",
+      "fatca_iga_notes": "Reciprocal Model 1 IGA entered into force July 3, 2014.",
+      "eu_basic_payment_account_right": false,
+      "local_tax_id_required": "Yes",
+      "local_tax_id_name": "IRD Number (needed to avoid 45% non-declaration withholding)",
+      "residency_card_required": "No (Non-Resident Possible)",
+      "non_resident_account_possible": true,
+      "w9_or_fatca_self_cert_required": "Yes",
+      "fatca_friction_tier": "Low",
+      "retail_checking_friction": "Low",
+      "investment_brokerage_friction": "Moderate",
+      "typical_days_to_open": "2-7 days",
+      "typical_days_to_open_min": 2,
+      "typical_days_to_open_max": 7,
+      "fbar_and_8938_applicable": true,
+      "us_citizen_friction_notes": "Major NZ banks (ANZ, ASB, BNZ, Westpac) allow migrant pre-arrival opening with standard W-9/FATCA forms; KiwiSaver and local PIE funds carry US PFIC/foreign-trust complexity.",
+      "friction_score": 2,
+      "sources": [
+        {
+          "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
+          "authority": "U.S. Department of the Treasury",
+          "title": "Foreign Account Tax Compliance Act (FATCA) Intergovernmental Agreement (IGA) Archive",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.fincen.gov/report-foreign-bank-and-financial-accounts",
+          "authority": "Financial Crimes Enforcement Network (FinCEN)",
+          "title": "Report of Foreign Bank and Financial Accounts (FBAR, FinCEN Form 114 - $10,000 Aggregate Threshold)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.irs.gov/businesses/corporations/summary-of-fatca-reporting-for-us-taxpayers",
+          "authority": "Internal Revenue Service (IRS)",
+          "title": "Summary of FATCA Reporting for U.S. Taxpayers (Form 8938 Thresholds & Comparison to FBAR)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ird.govt.nz/international-tax/exchange-of-information/fatca",
+          "authority": "Inland Revenue (New Zealand)",
+          "title": "IRD FATCA Reporting & Guidance",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "paperwork_apostille": {
+      "hague_apostille_member": "Yes",
+      "hague_apostille_party": "Yes",
+      "hague_apostille_date": "2001-11-22",
+      "hague_status_note": "Apostille Convention in force; US federal and state apostilles replace consular legalization.",
+      "fbi_background_check_required": "Yes",
+      "fbi_check_validity_days": 180,
+      "fbi_background_check_validity_days": 180,
+      "fbi_check_validity_note": "FBI Identity History Summary must be issued within 6 months of visa filing",
+      "fbi_federal_apostille_required": "Yes: FBI Identity History Summary is a federal document and needs a U.S. Department of State apostille (not a state apostille)",
+      "fbi_check_notes": "Required for stays over 24 months (or residence visas) for applicants age 17+ who lived 5+ yrs in the US; uploaded digitally (no apostille required for INZ).",
+      "sworn_translation_required": "No",
+      "sworn_translator_term": "Certified translator (non-English docs only)",
+      "translation_notes": "English-language US documents require no translation.",
+      "consular_filing_required": "Both",
+      "consular_filing_notes": "Fully online application via Immigration New Zealand RealMe portal from inside or outside NZ.",
+      "post_arrival_registration_days": null,
+      "post_arrival_registration_note": "No municipal address registration; visa is fully digital (eVisa).",
+      "biometrics_card_wait_weeks": "Digital (no physical card)",
+      "us_license_exchange": "Full Reciprocity",
+      "us_license_exchange_notes": "US full driver licenses held for 2+ years are directly exchangeable at AA/VTNZ without theory or practical driving tests.",
+      "paperwork_friction_tier": "Moderate",
+      "paperwork_friction_score": 2.25,
+      "friction_score_breakdown": {
+        "fbi_background_check": 1.0,
+        "tight_validity_window": 0.0,
+        "sworn_translation": 0.0,
+        "consular_filing": 0.25,
+        "us_license_exchange": 0.0
+      },
+      "sources": [
+        {
+          "url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+          "authority": "HCCH (Hague Conference on Private International Law)",
+          "title": "Status Table: Convention of 5 October 1961 Abolishing the Requirement of Legalisation for Foreign Public Documents (Apostille Convention)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.fbi.gov/services/cjis/identity-history-summary-checks",
+          "authority": "FBI, Criminal Justice Information Services (CJIS)",
+          "title": "Identity History Summary Checks (FBI Background Check)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/office-of-authentications.html",
+          "authority": "U.S. Department of State, Office of Authentications",
+          "title": "Office of Authentications: Federal Apostilles for FBI and Other Federal Documents",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.immigration.govt.nz/new-zealand-visas/preparing-a-visa-application/character-and-identity/police-certificates",
+          "authority": "Immigration New Zealand",
+          "title": "Police Certificates & Character Requirements",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "family_schools": {
+      "school_hub_city": "Auckland / Wellington",
+      "intl_school_tuition_low_usd": 13391,
+      "intl_school_tuition_median_usd": 14730,
+      "intl_school_tuition_high_usd": 15801,
+      "intl_school_tuition_bands": {
+        "band_1": 13391,
+        "band_2": 14730,
+        "band_3": 15801
+      },
+      "benchmark_school_examples": [
+        "ACG Parnell College (private Cambridge benchmark; public K-12 is FREE in English for work/resident visa holders)"
+      ],
+      "tuition_school_year": "2026",
+      "tuition_currency_original": "NZD",
+      "public_school_access": "Free for Legal Residents",
+      "public_school_language": "English",
+      "public_school_notes": "State K-12 schools are completely FREE in English for children of Residence Visa and most Work Visa holders (20 Hours ECE government subsidy also lowers preschool costs for ages 3-5).",
+      "childcare_monthly_usd": 777,
+      "childcare_monthly_usd_range": [
+        536,
+        1071
+      ],
+      "childcare_subsidy_notes": "No national fee cap applied to the figure; reported private full-day preschool fees in the hub city.",
+      "family_4_baseline_source_usd": 5413,
+      "family_4_monthly_cost_no_school_usd": 5413,
+      "family_4_monthly_cost_with_2_intl_schools_usd": 7868,
+      "family_cost_formula": "family_comfortable_usd 5,413 (Past Customs 2027 Affordability Index) + 2 x median tuition 14,730 / 12 = 5,413 + 2,455 = 7,868",
+      "dependent_visa_addon_notes": "Accredited Employer Work Visa (above median wage) and Residence Visas include dependent child student visas (domestic fee status).",
+      "family_affordability_tier": "Premium",
+      "fx_rate_date": "2026-12-20",
+      "verified_date": "2026-12-20",
+      "intl_school_annual_tuition_usd_range": [
+        13391,
+        15801
+      ],
+      "dependent_income_addon_notes": "Accredited Employer Work Visa (above median wage) and Residence Visas include dependent child student visas (domestic fee status).",
+      "sources": [
+        {
+          "url": "https://parnellcollege.acgedu.com/admissions/fees",
+          "authority": "ACG Parnell College",
+          "title": "Published Domestic/Private Tuition Schedule",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Auckland",
+          "authority": "Numbeo Cost of Living (crowdsourced)",
+          "title": "Auckland: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "authority": "Past Customs",
+          "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (family_comfortable_usd)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "pet_import": {
+      "iso_microchip_required": "Yes",
+      "microchip_notes": "ISO 11784/11785 15-digit microchip mandatory prior to rabies vaccination and blood tests.",
+      "rabies_vaccine_wait_days": 180,
+      "rabies_vaccine_notes": "Rabies vaccination + RNATT (FAVN) titer test >=0.5 IU/mL drawn 3-24 months (min 90-180 days depending on prior vaccination history) before arrival.",
+      "rabies_titer_test_required": "Yes",
+      "rabies_titer_notes": "FAVN rabies antibody titer test (>=0.5 IU/mL) mandatory from an approved lab.",
+      "usda_aphis_endorsement_required": "Yes",
+      "usda_endorsement_notes": "USDA APHIS official endorsement required + MPI Import Permit + pre-booked MPI-approved quarantine facility.",
+      "usda_certificate_validity_days": 5,
+      "certificate_validity_notes": "Final clinical exam and USDA APHIS endorsement within 2-5 days of departure.",
+      "mandatory_quarantine": "Yes",
+      "quarantine_notes": "Mandatory minimum 10-day post-entry quarantine at an MPI-approved private quarantine facility in Auckland or Christchurch.",
+      "tapeworm_treatment_dogs": "No",
+      "import_permit_required": "Yes",
+      "extra_requirements": "Strict internal/external parasite treatments and dog blood tests (Babesia, Brucella, Heartworm, Ehrlichia, Leishmania); total prep takes 6+ months.",
+      "banned_or_restricted_breeds": "Brazilian Fila, Dogo Argentino, Japanese Tosa, Perro de Presa Canario, and American Pit Bull Terrier banned.",
+      "breed_import_ban": "Yes",
+      "regulatory_framework": "MPI Category 3 (United States) Import Health Standard (IHS)",
+      "pet_friction_score": 4.75,
+      "pet_friction_tier": "High",
+      "friction_score_breakdown": {
+        "base": 1.0,
+        "microchip": 0.25,
+        "rabies_wait": 0.25,
+        "rabies_titer": 1.0,
+        "usda_endorsement": 0.25,
+        "short_certificate_window": 0.25,
+        "quarantine": 1.0,
+        "tapeworm": 0.0,
+        "breed_ban": 0.5,
+        "permit_or_consular": 0.25
+      },
+      "primary_source_url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-new-zealand",
+      "primary_source_title": "Pet Travel From the United States to New Zealand",
+      "primary_source_authority": "USDA APHIS, Pet Travel",
+      "verified_date": "2026-12-20",
+      "sources": [
+        {
+          "url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-new-zealand",
+          "authority": "USDA APHIS, Pet Travel",
+          "title": "Pet Travel From the United States to New Zealand",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.irs.gov/businesses/international-businesses/new-zealand-tax-treaty-documents",
+      "authority": "IRS",
+      "title": "New Zealand Tax Treaty Documents (1982 Convention & 2008 Protocol)",
+      "verified_date": "2026-12-21"
+    },
+    {
+      "url": "https://www.ssa.gov/international/agreements_overview.html",
+      "authority": "SSA",
+      "title": "U.S. International Social Security Agreements",
+      "verified_date": "2026-12-21",
+      "notes": "Confirmed no US-New Zealand totalization agreement"
+    },
+    {
+      "url": "https://www.ird.govt.nz/roles/nz-tax-residents/exemption",
+      "authority": "Inland Revenue (New Zealand)",
+      "title": "Temporary Tax Exemption for New Migrants (Transitional Residents)",
+      "verified_date": "2026-12-21"
+    },
+    {
+      "url": "https://www.immigration.govt.nz/new-zealand-visas",
+      "authority": "Immigration New Zealand",
+      "title": "Visitor Remote Work, Temporary Retirement & Active Investor Plus Visas",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/cola/factsheets/2027.html",
+      "authority": "Social Security Administration (SSA)",
+      "title": "2027 Cost-of-Living Adjustment (COLA) Fact Sheet (3.6% COLA; $2,170 Single / $3,355 Couple)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/international/countrylist6.htm",
+      "authority": "Social Security Administration (SSA)",
+      "title": "Country List 6: International Direct Deposit (IDD) Eligible Countries",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/pubs/EN-05-10137.pdf",
+      "authority": "Social Security Administration (SSA)",
+      "title": "Your Payments While You Are Outside the United States (Pub. EN-05-10137)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+      "authority": "Past Customs Research",
+      "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (World Bank PPP + BLS + BEA)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "title": "Check If You Can Get New Zealand Citizenship by Grant",
+      "authority": "Department of Internal Affairs (New Zealand)",
+      "url": "https://www.govt.nz/browse/passports-citizenship-and-identity/nz-citizenship/requirements-for-nz-citizenship/presence-requirements/",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
+      "authority": "U.S. Department of the Treasury",
+      "title": "Foreign Account Tax Compliance Act (FATCA) Intergovernmental Agreement (IGA) Archive",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.fincen.gov/report-foreign-bank-and-financial-accounts",
+      "authority": "Financial Crimes Enforcement Network (FinCEN)",
+      "title": "Report of Foreign Bank and Financial Accounts (FBAR, FinCEN Form 114 - $10,000 Aggregate Threshold)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.irs.gov/businesses/corporations/summary-of-fatca-reporting-for-us-taxpayers",
+      "authority": "Internal Revenue Service (IRS)",
+      "title": "Summary of FATCA Reporting for U.S. Taxpayers (Form 8938 Thresholds & Comparison to FBAR)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ird.govt.nz/international-tax/exchange-of-information/fatca",
+      "authority": "Inland Revenue (New Zealand)",
+      "title": "IRD FATCA Reporting & Guidance",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+      "authority": "HCCH (Hague Conference on Private International Law)",
+      "title": "Status Table: Convention of 5 October 1961 Abolishing the Requirement of Legalisation for Foreign Public Documents (Apostille Convention)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.fbi.gov/services/cjis/identity-history-summary-checks",
+      "authority": "FBI, Criminal Justice Information Services (CJIS)",
+      "title": "Identity History Summary Checks (FBI Background Check)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/office-of-authentications.html",
+      "authority": "U.S. Department of State, Office of Authentications",
+      "title": "Office of Authentications: Federal Apostilles for FBI and Other Federal Documents",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.immigration.govt.nz/new-zealand-visas/preparing-a-visa-application/character-and-identity/police-certificates",
+      "authority": "Immigration New Zealand",
+      "title": "Police Certificates & Character Requirements",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://parnellcollege.acgedu.com/admissions/fees",
+      "authority": "ACG Parnell College",
+      "title": "Published Domestic/Private Tuition Schedule",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.numbeo.com/cost-of-living/in/Auckland",
+      "authority": "Numbeo Cost of Living (crowdsourced)",
+      "title": "Auckland: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-new-zealand",
+      "authority": "USDA APHIS, Pet Travel",
+      "title": "Pet Travel From the United States to New Zealand",
+      "verified_date": "2026-12-20"
+    }
+  ]
+}

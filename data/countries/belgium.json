@@ -1,0 +1,590 @@
+{
+  "slug": "belgium",
+  "name": "Belgium",
+  "iso2": "BE",
+  "region": "Europe",
+  "hub_url": "https://pastcustoms.com/expat/belgium",
+  "last_verified": "2026-12-20",
+  "datasets": {
+    "tax_treaty": {
+      "irs_income_tax_treaty": "Yes",
+      "treaty_in_force_date": "2006 (in force Dec 28, 2007)",
+      "saving_clause_notes": "Standard US saving clause (Art. 1(4)); key exceptions include Art. 17(1)(b) mutual recognition of tax-exempt pension distributions (including Roth IRAs) and Art. 17(2) Social Security.",
+      "ssa_totalization": "Yes",
+      "totalization_in_force_date": "1984-07-01",
+      "tax_system": "Worldwide",
+      "special_expat_regimes": [
+        {
+          "name": "Belgian Special Tax Regime for Inbound Taxpayers (BBIB / BBIO)",
+          "summary": "Employers can reimburse up to 30% of gross remuneration (capped at EUR 90,000/yr) tax-free as costs proper to the employer, plus school fees, for qualifying inbound executives and researchers.",
+          "duration_years": 5,
+          "eligibility": "Recruited from abroad with minimum EUR 75,000/yr gross salary (or qualifying researcher); renewable for 3 additional years (8 yrs max)"
+        }
+      ],
+      "roth_ira_treatment": "Explicitly recognized under Art. 17(1)(b) of the 2006 US-Belgium Treaty: pension distributions exempt in the US (Roth IRAs) are exempt from Belgian income tax.",
+      "sources": [
+        {
+          "url": "https://www.irs.gov/businesses/international-businesses/belgium-tax-treaty-documents",
+          "authority": "IRS",
+          "title": "Belgium Tax Treaty Documents (2006 Convention)",
+          "verified_date": "2026-12-21"
+        },
+        {
+          "url": "https://www.ssa.gov/international/agreements_overview.html",
+          "authority": "SSA",
+          "title": "U.S. International Social Security Agreements",
+          "verified_date": "2026-12-21",
+          "notes": "Belgium entry into force: July 1, 1984"
+        },
+        {
+          "url": "https://finance.belgium.be/en/enterprises/personnel_and_remuneration/special-tax-regime-inbound-taxpayers-and-inbound-researchers",
+          "authority": "FPS Finance (Belgium)",
+          "title": "Special Tax Regime for Inbound Taxpayers and Researchers",
+          "verified_date": "2026-12-21"
+        }
+      ]
+    },
+    "visa_thresholds": {
+      "fx_rate_date": "2026-12-20",
+      "has_digital_nomad_visa": false,
+      "has_passive_retirement_visa": true,
+      "has_active_investor_visa": false,
+      "lowest_monthly_income_usd": null,
+      "yoy_change_note": "Belgium has no Digital Nomad Visa; regional Professional Card (self-employed) and Single Permit salary thresholds are indexed annually by Brussels, Flanders, and Wallonia.",
+      "pathways": [
+        {
+          "visa_name": "None",
+          "category": "digital_nomad",
+          "status": "None",
+          "min_monthly_income_local": null,
+          "min_annual_income_local": null,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": null,
+          "min_monthly_income_usd": null,
+          "min_annual_income_usd": null,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": null,
+          "dependent_addon_notes": null,
+          "max_duration_notes": null,
+          "effective_date": null,
+          "yoy_change_pct": null,
+          "notes": "No dedicated Digital Nomad Visa; independent remote professionals must apply for a regional Professional Card."
+        },
+        {
+          "visa_name": "Sufficient Means / Economically Inactive Stay (Long-Stay D)",
+          "category": "retirement_passive",
+          "status": "Active",
+          "min_monthly_income_local": null,
+          "min_annual_income_local": null,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": null,
+          "min_monthly_income_usd": null,
+          "min_annual_income_usd": null,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": null,
+          "dependent_addon_notes": "Must prove stable, regular, sufficient resources and comprehensive health insurance",
+          "max_duration_notes": "1 year, renewable",
+          "effective_date": null,
+          "yoy_change_pct": null,
+          "notes": "Belgium does not publish a single statutory retiree floor; Immigration Office evaluates proof of sufficient means case by case (typically benchmarked above social integration income)."
+        },
+        {
+          "visa_name": "Professional Card (Self-Employed) / Single Permit",
+          "category": "work",
+          "status": "Active",
+          "min_monthly_income_local": 4079,
+          "min_annual_income_local": 48948,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": "EUR",
+          "min_monthly_income_usd": 4360,
+          "min_annual_income_usd": 52317,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": "2026-12-20",
+          "dependent_addon_notes": "Family reunification requires stable income at 120% of social integration rate",
+          "max_duration_notes": "1-3 years, renewable toward 5-year PR",
+          "effective_date": null,
+          "yoy_change_pct": null,
+          "notes": "Flanders/Brussels highly skilled Single Permit threshold is approx. EUR 48,948/yr (EUR 4,079/mo) in 2026."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://dofi.ibz.be/en",
+          "authority": "Immigration Office (Belgium)",
+          "title": "Long-Stay D Visa & Single Permit / Professional Card Rules",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "social_security": {
+      "ssa_year": 2027,
+      "ssa_cola_pct": 3.6,
+      "ssa_single_avg_usd": 2170,
+      "ssa_couple_avg_usd": 3355,
+      "benchmark_cities": "Brussels / Antwerp",
+      "solo_monthly_cost_usd": 1999,
+      "couple_monthly_cost_usd": 3598,
+      "single_monthly_surplus_usd": 171,
+      "single_pct_of_ssa_required": 92.1,
+      "single_ssa_covers_100pct": true,
+      "couple_monthly_surplus_usd": -243,
+      "couple_pct_of_ssa_required": 107.2,
+      "couple_ssa_covers_100pct": false,
+      "retirement_visa_program": "Sufficient Means / Economically Inactive Stay (Long-Stay D)",
+      "retirement_visa_floor_usd": null,
+      "retirement_visa_gap_usd": null,
+      "single_ssa_qualifies_retirement_visa": "Case-by-Case",
+      "ssa_payments_abroad_allowed": true,
+      "ssa_idd_available": true,
+      "local_tax_category": "Exempt Locally (Treaty - US Only)",
+      "local_tax_exempt": true,
+      "local_tax_notes": "US-Belgium Treaty Art. 17(2) allocates taxing rights on US Social Security exclusively to the payer state (US).",
+      "sources": [
+        {
+          "url": "https://www.ssa.gov/cola/factsheets/2027.html",
+          "authority": "Social Security Administration (SSA)",
+          "title": "2027 Cost-of-Living Adjustment (COLA) Fact Sheet (3.6% COLA; $2,170 Single / $3,355 Couple)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ssa.gov/international/countrylist6.htm",
+          "authority": "Social Security Administration (SSA)",
+          "title": "Country List 6: International Direct Deposit (IDD) Eligible Countries",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ssa.gov/pubs/EN-05-10137.pdf",
+          "authority": "Social Security Administration (SSA)",
+          "title": "Your Payments While You Are Outside the United States (Pub. EN-05-10137)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "authority": "Past Customs Research",
+          "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (World Bank PPP + BLS + BEA)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "citizenship_clock": {
+      "years_to_permanent_residency": 5,
+      "pr_notes": "5 yrs uninterrupted legal residence for EU Long-Term Resident / permanent B/K/L card.",
+      "years_to_citizenship": 5,
+      "citizenship_clock_notes": "5 yrs continuous legal residence + economic participation (468 working days) + social integration + A2 national language (French, Dutch, or German); 10 yrs without work track.",
+      "physical_presence_days_per_year": 183,
+      "physical_presence_rule": "Uninterrupted legal residence; absences must not exceed 6 consecutive months or 1 year total over 5 years.",
+      "language_level_required": "A2 (French, Dutch, or German)",
+      "language_cefr_tier": "A1-A2",
+      "dual_citizenship_allowed": "Yes",
+      "dual_citizenship_notes": "Belgium permits full dual citizenship since 2008; US citizens retain US nationality.",
+      "citizenship_by_descent": "Parent (1st generation; registration before age 5 for children born abroad to Belgian parent born abroad).",
+      "citizenship_test_required": "No",
+      "recent_law_change_2024_2026": null,
+      "sources": [
+        {
+          "title": "Belgian Nationality Declaration (5-Year Track)",
+          "authority": "FPS Justice / FPS Foreign Affairs (Belgium)",
+          "url": "https://diplomatie.belgium.be/en/belgians-abroad/nationality",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "healthcare": {
+      "public_healthcare_system": "RIZIV / INAMI (Mutuelle / Ziekenfonds)",
+      "public_access_tier": "Contributory / Buy-In",
+      "public_eligibility_wait_label": "Immediate on registration",
+      "public_eligibility_wait_months": 0,
+      "public_eligibility_notes": "Legal residents registered in the municipal population register enroll in a Belgian mutuelle (health fund) and pay statutory social contributions (or quarterly resident contribution if non-working).",
+      "statutory_buy_in_type": "Mandatory Resident Fee",
+      "statutory_buy_in_local": "EUR 10-15/mo mutuelle + income-based social contribution",
+      "statutory_buy_in_usd_monthly": 128,
+      "private_insurance_monthly_usd_age_40": [
+        130,
+        260
+      ],
+      "private_insurance_monthly_usd_age_60": [
+        300,
+        560
+      ],
+      "private_insurance_notes": "Mutuelle reimburses ~75% of statutory fees; most expats add hospitalisatieverzekering (hospitalization top-up) for private rooms and balance billing.",
+      "visa_private_insurance_mandate": "Yes",
+      "visa_insurance_notes": "Long-Stay D Visa applications require proof of health insurance valid in Belgium until mutuelle enrollment is active.",
+      "medicare_abroad_covered": false,
+      "sources": [
+        {
+          "title": "Compulsory Health Insurance in Belgium",
+          "authority": "RIZIV / INAMI (Belgium)",
+          "url": "https://www.riziv.fgov.be/en/",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "banking_fatca": {
+      "fatca_iga_model": "Model 1",
+      "fatca_iga_status": "Model 1 - In Force",
+      "fatca_iga_date": "2016-12-23",
+      "fatca_iga_notes": "Reciprocal Model 1 IGA entered into force Dec 23, 2016.",
+      "eu_basic_payment_account_right": true,
+      "local_tax_id_required": "Yes",
+      "local_tax_id_name": "National Register Number (Rijksregisternummer / Numero National)",
+      "residency_card_required": "Yes (Resident Only)",
+      "non_resident_account_possible": false,
+      "w9_or_fatca_self_cert_required": "Yes",
+      "fatca_friction_tier": "High",
+      "retail_checking_friction": "Moderate",
+      "investment_brokerage_friction": "High",
+      "typical_days_to_open": "7-14 days",
+      "typical_days_to_open_min": 7,
+      "typical_days_to_open_max": 14,
+      "fbar_and_8938_applicable": true,
+      "us_citizen_friction_notes": "EU Directive 2014/92/EU guarantees legal residents a basic payment account, but Belgian retail banks apply strict FATCA/PRIIPs screening and routinely refuse brokerage/investment accounts to US citizens.",
+      "friction_score": 4,
+      "sources": [
+        {
+          "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
+          "authority": "U.S. Department of the Treasury",
+          "title": "Foreign Account Tax Compliance Act (FATCA) Intergovernmental Agreement (IGA) Archive",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://eur-lex.europa.eu/eli/dir/2014/92/oj",
+          "authority": "European Union (EUR-Lex)",
+          "title": "Directive 2014/92/EU on Payment Accounts (Basic Payment Account Right for Legal Residents)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.fincen.gov/report-foreign-bank-and-financial-accounts",
+          "authority": "Financial Crimes Enforcement Network (FinCEN)",
+          "title": "Report of Foreign Bank and Financial Accounts (FBAR, FinCEN Form 114 - $10,000 Aggregate Threshold)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.irs.gov/businesses/corporations/summary-of-fatca-reporting-for-us-taxpayers",
+          "authority": "Internal Revenue Service (IRS)",
+          "title": "Summary of FATCA Reporting for U.S. Taxpayers (Form 8938 Thresholds & Comparison to FBAR)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.fsma.be/en",
+          "authority": "FSMA (Belgium)",
+          "title": "Financial Services and Markets Authority: Basic Banking Service & Investor Rules",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "paperwork_apostille": {
+      "hague_apostille_member": "Yes",
+      "hague_apostille_party": "Yes",
+      "hague_apostille_date": "1976-02-09",
+      "hague_status_note": "Apostille Convention in force; US federal and state apostilles replace consular legalization.",
+      "fbi_background_check_required": "Yes",
+      "fbi_check_validity_days": 180,
+      "fbi_background_check_validity_days": 180,
+      "fbi_check_validity_note": "FBI certificate must be issued within 6 months of Long-Stay D visa filing",
+      "fbi_federal_apostille_required": "Yes: FBI Identity History Summary is a federal document and needs a U.S. Department of State apostille (not a state apostille)",
+      "fbi_check_notes": "Requires U.S. Department of State federal apostille for Long-Stay D / Single Permit / Professional Card applications.",
+      "sworn_translation_required": "Yes",
+      "sworn_translator_term": "Beedigd vertaler / Traducteur jure (Belgian sworn translator)",
+      "translation_notes": "US civil documents must be translated into Dutch, French, or German by a sworn translator registered in Belgium (or legalized translation).",
+      "consular_filing_required": "Consular Required",
+      "consular_filing_notes": "Long-Stay D visa is filed through the Belgian Embassy or Consulate in the US.",
+      "post_arrival_registration_days": 8,
+      "post_arrival_registration_note": "Must register at the local commune (gemeente/commune) within 8 working days of arrival; local police conduct an address verification visit.",
+      "biometrics_card_wait_weeks": "4-8 weeks",
+      "us_license_exchange": "Partial",
+      "us_license_exchange_notes": "US driver licenses are NOT directly exchangeable in Belgium (except specific diplomatic/military exceptions); must pass Belgian theory and practical exams.",
+      "paperwork_friction_tier": "High",
+      "paperwork_friction_score": 4.0,
+      "friction_score_breakdown": {
+        "fbi_background_check": 1.0,
+        "tight_validity_window": 0.0,
+        "sworn_translation": 1.0,
+        "consular_filing": 0.5,
+        "us_license_exchange": 0.5
+      },
+      "sources": [
+        {
+          "url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+          "authority": "HCCH (Hague Conference on Private International Law)",
+          "title": "Status Table: Convention of 5 October 1961 Abolishing the Requirement of Legalisation for Foreign Public Documents (Apostille Convention)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.fbi.gov/services/cjis/identity-history-summary-checks",
+          "authority": "FBI, Criminal Justice Information Services (CJIS)",
+          "title": "Identity History Summary Checks (FBI Background Check)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/office-of-authentications.html",
+          "authority": "U.S. Department of State, Office of Authentications",
+          "title": "Office of Authentications: Federal Apostilles for FBI and Other Federal Documents",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://dofi.ibz.be/en",
+          "authority": "Immigration Office (Belgium)",
+          "title": "Long-Stay D Visa & Municipal Registration Rules",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "family_schools": {
+      "school_hub_city": "Brussels / Antwerp",
+      "intl_school_tuition_low_usd": 40990,
+      "intl_school_tuition_median_usd": 45318,
+      "intl_school_tuition_high_usd": 48792,
+      "intl_school_tuition_bands": {
+        "band_1": 40990,
+        "band_2": 45318,
+        "band_3": 48792
+      },
+      "benchmark_school_examples": [
+        "International School of Brussels (ISB)"
+      ],
+      "tuition_school_year": "2026-2027",
+      "tuition_currency_original": "EUR",
+      "public_school_access": "Free (Local Language)",
+      "public_school_language": "French or Dutch (German in East Belgium)",
+      "public_school_notes": "Free public and subsidized network schools for all legal residents; European Schools also serve EU-affiliated families.",
+      "childcare_monthly_usd": 834,
+      "childcare_monthly_usd_range": [
+        481,
+        1283
+      ],
+      "childcare_subsidy_notes": "No national fee cap applied to the figure; reported private full-day preschool fees in the hub city.",
+      "family_4_baseline_source_usd": 5306,
+      "family_4_monthly_cost_no_school_usd": 5306,
+      "family_4_monthly_cost_with_2_intl_schools_usd": 12859,
+      "family_cost_formula": "family_comfortable_usd 5,306 (Past Customs 2027 Affordability Index) + 2 x median tuition 45,318 / 12 = 5,306 + 7,553 = 12,859",
+      "dependent_visa_addon_notes": "Family reunification requires stable income of at least 120% of the Belgian social integration rate (~EUR 2,131/mo net).",
+      "family_affordability_tier": "Ultra-Premium",
+      "fx_rate_date": "2026-12-20",
+      "verified_date": "2026-12-20",
+      "intl_school_annual_tuition_usd_range": [
+        40990,
+        48792
+      ],
+      "dependent_income_addon_notes": "Family reunification requires stable income of at least 120% of the Belgian social integration rate (~EUR 2,131/mo net).",
+      "sources": [
+        {
+          "url": "https://www.isb.be/admissions/tuition-and-fees",
+          "authority": "International School of Brussels",
+          "title": "ISB Tuition & Fees 2025-2026 / 2026-2027",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Brussels",
+          "authority": "Numbeo Cost of Living (crowdsourced)",
+          "title": "Brussels: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "authority": "Past Customs",
+          "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (family_comfortable_usd)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "pet_import": {
+      "iso_microchip_required": "Yes",
+      "microchip_notes": "ISO 11784/11785 microchip implanted before the rabies vaccination.",
+      "rabies_vaccine_wait_days": 21,
+      "rabies_vaccine_notes": "Primary rabies vaccination at 12 weeks or older, at least 21 days before travel.",
+      "rabies_titer_test_required": "No",
+      "rabies_titer_notes": "No rabies antibody test: the United States is listed in Annex II to Implementing Regulation (EU) 2026/636.",
+      "usda_aphis_endorsement_required": "Yes",
+      "usda_endorsement_notes": "EU animal health certificate issued by a USDA-accredited veterinarian and endorsed by USDA APHIS; APHIS requires original ink endorsement.",
+      "usda_certificate_validity_days": 10,
+      "certificate_validity_notes": "Certificate valid 10 days from issue until the entry check; USDA must endorse it within 10 days of arrival. Valid for onward EU travel up to 6 months.",
+      "mandatory_quarantine": "No",
+      "quarantine_notes": "No quarantine when requirements are met; non-compliant pets may be refused, returned, or quarantined at the owner's expense.",
+      "tapeworm_treatment_dogs": "No",
+      "import_permit_required": "No",
+      "extra_requirements": "Owner declaration of non-commercial movement; entry through a designated travellers' point of entry. Nobivac NXT rabies vaccine does not meet EU requirements.",
+      "banned_or_restricted_breeds": "No national breed-specific import ban identified in the sources reviewed; local or municipal rules may still apply.",
+      "breed_import_ban": "No",
+      "regulatory_framework": "EU non-commercial pet movement rules (Commission Delegated Regulation (EU) 2026/131), applied by Belgium",
+      "pet_friction_score": 1.75,
+      "pet_friction_tier": "Low",
+      "friction_score_breakdown": {
+        "base": 1.0,
+        "microchip": 0.25,
+        "rabies_wait": 0.0,
+        "rabies_titer": 0.0,
+        "usda_endorsement": 0.25,
+        "short_certificate_window": 0.25,
+        "quarantine": 0.0,
+        "tapeworm": 0.0,
+        "breed_ban": 0.0,
+        "permit_or_consular": 0.0
+      },
+      "primary_source_url": "https://food.ec.europa.eu/animals/live-animal-movements/dogs-cats-and-ferrets/bringing-pet-eu-non-eu-country_en",
+      "primary_source_title": "Bringing a pet into the EU from a non-EU country (Commission Delegated Regulation (EU) 2026/131)",
+      "primary_source_authority": "European Commission, DG SANTE",
+      "verified_date": "2026-12-20",
+      "sources": [
+        {
+          "url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-belgium",
+          "authority": "USDA APHIS, Pet Travel",
+          "title": "Pet Travel From the United States to Belgium",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://food.ec.europa.eu/animals/live-animal-movements/dogs-cats-and-ferrets/bringing-pet-eu-non-eu-country_en",
+          "authority": "European Commission, DG SANTE",
+          "title": "Bringing a pet into the EU from a non-EU country (Commission Delegated Regulation (EU) 2026/131)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://food.ec.europa.eu/animals/live-animal-movements/dogs-cats-and-ferrets/listing-territories-and-non-eu-countries_en",
+          "authority": "European Commission, DG SANTE",
+          "title": "Listing of territories and non-EU countries (Implementing Regulation (EU) 2026/636, Annex II includes the United States)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.irs.gov/businesses/international-businesses/belgium-tax-treaty-documents",
+      "authority": "IRS",
+      "title": "Belgium Tax Treaty Documents (2006 Convention)",
+      "verified_date": "2026-12-21"
+    },
+    {
+      "url": "https://www.ssa.gov/international/agreements_overview.html",
+      "authority": "SSA",
+      "title": "U.S. International Social Security Agreements",
+      "verified_date": "2026-12-21",
+      "notes": "Belgium entry into force: July 1, 1984"
+    },
+    {
+      "url": "https://finance.belgium.be/en/enterprises/personnel_and_remuneration/special-tax-regime-inbound-taxpayers-and-inbound-researchers",
+      "authority": "FPS Finance (Belgium)",
+      "title": "Special Tax Regime for Inbound Taxpayers and Researchers",
+      "verified_date": "2026-12-21"
+    },
+    {
+      "url": "https://dofi.ibz.be/en",
+      "authority": "Immigration Office (Belgium)",
+      "title": "Long-Stay D Visa & Single Permit / Professional Card Rules",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/cola/factsheets/2027.html",
+      "authority": "Social Security Administration (SSA)",
+      "title": "2027 Cost-of-Living Adjustment (COLA) Fact Sheet (3.6% COLA; $2,170 Single / $3,355 Couple)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/international/countrylist6.htm",
+      "authority": "Social Security Administration (SSA)",
+      "title": "Country List 6: International Direct Deposit (IDD) Eligible Countries",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/pubs/EN-05-10137.pdf",
+      "authority": "Social Security Administration (SSA)",
+      "title": "Your Payments While You Are Outside the United States (Pub. EN-05-10137)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+      "authority": "Past Customs Research",
+      "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (World Bank PPP + BLS + BEA)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "title": "Belgian Nationality Declaration (5-Year Track)",
+      "authority": "FPS Justice / FPS Foreign Affairs (Belgium)",
+      "url": "https://diplomatie.belgium.be/en/belgians-abroad/nationality",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
+      "authority": "U.S. Department of the Treasury",
+      "title": "Foreign Account Tax Compliance Act (FATCA) Intergovernmental Agreement (IGA) Archive",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://eur-lex.europa.eu/eli/dir/2014/92/oj",
+      "authority": "European Union (EUR-Lex)",
+      "title": "Directive 2014/92/EU on Payment Accounts (Basic Payment Account Right for Legal Residents)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.fincen.gov/report-foreign-bank-and-financial-accounts",
+      "authority": "Financial Crimes Enforcement Network (FinCEN)",
+      "title": "Report of Foreign Bank and Financial Accounts (FBAR, FinCEN Form 114 - $10,000 Aggregate Threshold)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.irs.gov/businesses/corporations/summary-of-fatca-reporting-for-us-taxpayers",
+      "authority": "Internal Revenue Service (IRS)",
+      "title": "Summary of FATCA Reporting for U.S. Taxpayers (Form 8938 Thresholds & Comparison to FBAR)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.fsma.be/en",
+      "authority": "FSMA (Belgium)",
+      "title": "Financial Services and Markets Authority: Basic Banking Service & Investor Rules",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+      "authority": "HCCH (Hague Conference on Private International Law)",
+      "title": "Status Table: Convention of 5 October 1961 Abolishing the Requirement of Legalisation for Foreign Public Documents (Apostille Convention)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.fbi.gov/services/cjis/identity-history-summary-checks",
+      "authority": "FBI, Criminal Justice Information Services (CJIS)",
+      "title": "Identity History Summary Checks (FBI Background Check)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/office-of-authentications.html",
+      "authority": "U.S. Department of State, Office of Authentications",
+      "title": "Office of Authentications: Federal Apostilles for FBI and Other Federal Documents",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.isb.be/admissions/tuition-and-fees",
+      "authority": "International School of Brussels",
+      "title": "ISB Tuition & Fees 2025-2026 / 2026-2027",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.numbeo.com/cost-of-living/in/Brussels",
+      "authority": "Numbeo Cost of Living (crowdsourced)",
+      "title": "Brussels: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-belgium",
+      "authority": "USDA APHIS, Pet Travel",
+      "title": "Pet Travel From the United States to Belgium",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://food.ec.europa.eu/animals/live-animal-movements/dogs-cats-and-ferrets/bringing-pet-eu-non-eu-country_en",
+      "authority": "European Commission, DG SANTE",
+      "title": "Bringing a pet into the EU from a non-EU country (Commission Delegated Regulation (EU) 2026/131)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://food.ec.europa.eu/animals/live-animal-movements/dogs-cats-and-ferrets/listing-territories-and-non-eu-countries_en",
+      "authority": "European Commission, DG SANTE",
+      "title": "Listing of territories and non-EU countries (Implementing Regulation (EU) 2026/636, Annex II includes the United States)",
+      "verified_date": "2026-12-20"
+    }
+  ]
+}

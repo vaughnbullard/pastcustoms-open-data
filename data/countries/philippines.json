@@ -1,0 +1,554 @@
+{
+  "slug": "philippines",
+  "name": "Philippines",
+  "iso2": "PH",
+  "region": "Asia",
+  "hub_url": "https://pastcustoms.com/expat/philippines",
+  "last_verified": "2026-12-20",
+  "datasets": {
+    "tax_treaty": {
+      "irs_income_tax_treaty": "Yes",
+      "treaty_in_force_date": "1976 (in force Oct 16, 1982)",
+      "saving_clause_notes": "Standard US saving clause (Art. 6(3)); Art. 18(2) allocates Social Security benefits exclusively to the payer state (US). Resident aliens are also taxed only on Philippine-source income under domestic law.",
+      "ssa_totalization": "No",
+      "totalization_in_force_date": null,
+      "tax_system": "Territorial",
+      "special_expat_regimes": [
+        {
+          "name": "Resident Alien Territorial Rule (NIRC Sec. 23)",
+          "summary": "Under Section 23 of the Philippine National Internal Revenue Code, resident aliens (including US citizens on SRRV or work visas) are taxed ONLY on income derived from sources within the Philippines.",
+          "duration_years": null,
+          "eligibility": "All non-Filipino resident aliens living in the Philippines"
+        }
+      ],
+      "roth_ira_treatment": "Exempt from Philippine income tax under NIRC Section 23 because resident aliens are taxed strictly on Philippine-source income.",
+      "sources": [
+        {
+          "url": "https://www.irs.gov/businesses/international-businesses/philippines-tax-treaty-documents",
+          "authority": "IRS",
+          "title": "Philippines Tax Treaty Documents (1976 Convention)",
+          "verified_date": "2026-12-21"
+        },
+        {
+          "url": "https://www.ssa.gov/international/agreements_overview.html",
+          "authority": "SSA",
+          "title": "U.S. International Social Security Agreements",
+          "verified_date": "2026-12-21",
+          "notes": "Confirmed no US-Philippines totalization agreement"
+        },
+        {
+          "url": "https://www.bir.gov.ph/",
+          "authority": "BIR (Philippines)",
+          "title": "Bureau of Internal Revenue: NIRC Section 23 Resident Alien Tax Scope",
+          "verified_date": "2026-12-21"
+        }
+      ]
+    },
+    "visa_thresholds": {
+      "fx_rate_date": "2026-12-20",
+      "has_digital_nomad_visa": false,
+      "has_passive_retirement_visa": true,
+      "has_active_investor_visa": true,
+      "lowest_monthly_income_usd": 800,
+      "yoy_change_note": "Philippines signed Executive Order 86 (April 2025) establishing a Digital Nomad Visa framework while PRA's SRRV Classic/Smile retirement visa remains active (USD 10,000-20,000 bank deposit).",
+      "pathways": [
+        {
+          "visa_name": "Philippines Digital Nomad Visa (EO 86)",
+          "category": "digital_nomad",
+          "status": "Enacted - Not Yet Active",
+          "min_monthly_income_local": null,
+          "min_annual_income_local": null,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": null,
+          "min_monthly_income_usd": null,
+          "min_annual_income_usd": null,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": null,
+          "dependent_addon_notes": "Implementing rules under DFA/BI finalization",
+          "max_duration_notes": "1 year, renewable for 1 additional year",
+          "effective_date": "2025-04-24",
+          "yoy_change_pct": null,
+          "notes": "EO 86 authorized a 1-year DNV for non-Philippine remote workers; US citizens also routinely use tourist visa extensions up to 36 months."
+        },
+        {
+          "visa_name": "Special Resident Retiree's Visa (SRRV Classic / Smile)",
+          "category": "retirement_passive",
+          "status": "Active",
+          "min_monthly_income_local": 800,
+          "min_annual_income_local": 9600,
+          "min_savings_local": 10000,
+          "min_investment_local": null,
+          "local_currency": "USD",
+          "min_monthly_income_usd": 800,
+          "min_annual_income_usd": 9600,
+          "min_savings_usd": 10000,
+          "min_investment_usd": null,
+          "fx_rate_date": "2026-12-20",
+          "dependent_addon_notes": "Couple with pension: USD 1,000/mo pension + USD 10,000 deposit (USD 20,000 without pension)",
+          "max_duration_notes": "Indefinite multiple-entry permanent residence",
+          "effective_date": null,
+          "yoy_change_pct": null,
+          "notes": "Age 50+: USD 10,000 bank deposit + USD 800/mo single pension (USD 1,000/mo couple) under SRRV Classic; or USD 20,000 deposit with no pension requirement (USD 1,500 deposit for US military veterans under SRRV Expanded Courtesy)."
+        },
+        {
+          "visa_name": "Special Investor's Resident Visa (SIRV)",
+          "category": "investor",
+          "status": "Active",
+          "min_monthly_income_local": null,
+          "min_annual_income_local": null,
+          "min_savings_local": null,
+          "min_investment_local": 75000,
+          "local_currency": "USD",
+          "min_monthly_income_usd": null,
+          "min_annual_income_usd": null,
+          "min_savings_usd": null,
+          "min_investment_usd": 75000,
+          "fx_rate_date": "2026-12-20",
+          "dependent_addon_notes": null,
+          "max_duration_notes": "Indefinite while investment is maintained",
+          "effective_date": null,
+          "yoy_change_pct": null,
+          "notes": "USD 75,000 invested in eligible Philippine publicly listed or manufacturing/service corporations."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://pra.gov.ph/srrv/",
+          "authority": "Philippine Retirement Authority (PRA)",
+          "title": "SRRV Classic, Smile & Expanded Courtesy Deposit/Pension Requirements",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "social_security": {
+      "ssa_year": 2027,
+      "ssa_cola_pct": 3.6,
+      "ssa_single_avg_usd": 2170,
+      "ssa_couple_avg_usd": 3355,
+      "benchmark_cities": "Manila / Cebu",
+      "solo_monthly_cost_usd": 782,
+      "couple_monthly_cost_usd": 1418,
+      "single_monthly_surplus_usd": 1388,
+      "single_pct_of_ssa_required": 36.0,
+      "single_ssa_covers_100pct": true,
+      "couple_monthly_surplus_usd": 1937,
+      "couple_pct_of_ssa_required": 42.3,
+      "couple_ssa_covers_100pct": true,
+      "retirement_visa_program": "Special Resident Retiree's Visa (SRRV Classic / Smile)",
+      "retirement_visa_floor_usd": 800,
+      "retirement_visa_gap_usd": 1370,
+      "single_ssa_qualifies_retirement_visa": "Yes",
+      "ssa_payments_abroad_allowed": true,
+      "ssa_idd_available": true,
+      "local_tax_category": "Exempt Locally (Territorial)",
+      "local_tax_exempt": true,
+      "local_tax_notes": "US-Philippines Treaty Art. 18(2) allocates Social Security to the US, and NIRC Sec. 23 exempts all foreign-source income for resident aliens.",
+      "sources": [
+        {
+          "url": "https://www.ssa.gov/cola/factsheets/2027.html",
+          "authority": "Social Security Administration (SSA)",
+          "title": "2027 Cost-of-Living Adjustment (COLA) Fact Sheet (3.6% COLA; $2,170 Single / $3,355 Couple)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ssa.gov/international/countrylist6.htm",
+          "authority": "Social Security Administration (SSA)",
+          "title": "Country List 6: International Direct Deposit (IDD) Eligible Countries",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ssa.gov/pubs/EN-05-10137.pdf",
+          "authority": "Social Security Administration (SSA)",
+          "title": "Your Payments While You Are Outside the United States (Pub. EN-05-10137)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "authority": "Past Customs Research",
+          "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (World Bank PPP + BLS + BEA)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "citizenship_clock": {
+      "years_to_permanent_residency": 0,
+      "pr_notes": "Immediate Permanent Residence available via SRRV (retirement) or 13(a) marriage visa.",
+      "years_to_citizenship": 10,
+      "citizenship_clock_notes": "10 continuous yrs of lawful residence for judicial naturalization (reduced to 5 yrs if married to a Filipino citizen or establishing a new industry/teaching).",
+      "physical_presence_days_per_year": 183,
+      "physical_presence_rule": "10 continuous years of residence in the Philippines prior to judicial petition.",
+      "language_level_required": "English or Spanish + one principal Philippine language",
+      "language_cefr_tier": "Oral / Basic",
+      "dual_citizenship_allowed": "Restricted",
+      "dual_citizenship_notes": "Judicial naturalization (CA 473) requires renouncing prior allegiance; RA 9225 dual citizenship applies to natural-born Filipinos re-acquiring citizenship, not naturalized foreigners.",
+      "citizenship_by_descent": "Parent (jus sanguinis for children born anywhere to a Filipino citizen parent).",
+      "citizenship_test_required": "No",
+      "recent_law_change_2024_2026": null,
+      "sources": [
+        {
+          "title": "Commonwealth Act No. 473 (Revised Naturalization Law)",
+          "authority": "Bureau of Immigration (Philippines)",
+          "url": "https://immigration.gov.ph/",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "healthcare": {
+      "public_healthcare_system": "PhilHealth (National Health Insurance Program)",
+      "public_access_tier": "Contributory / Buy-In",
+      "public_eligibility_wait_label": "Immediate on ACR I-Card / SRRV",
+      "public_eligibility_wait_months": 0,
+      "public_eligibility_notes": "Foreign nationals legally residing in the Philippines (SRRV, work visa, 13a) can enroll in PhilHealth as voluntary foreign members (PHP 15,000-17,000/yr, ~$22/mo), covering fixed inpatient case rates.",
+      "statutory_buy_in_type": "Voluntary Buy-In",
+      "statutory_buy_in_local": "PHP 17,000/yr (~PHP 1,417/mo foreign voluntary tier)",
+      "statutory_buy_in_usd_monthly": 22,
+      "private_insurance_monthly_usd_age_40": [
+        80,
+        175
+      ],
+      "private_insurance_monthly_usd_age_60": [
+        200,
+        460
+      ],
+      "private_insurance_notes": "Because PhilHealth caps case-rate payouts, most US expats pair it with a local HMO (Maxicare, Pacific Cross) or international inpatient policy for St. Luke's / Makati Medical.",
+      "visa_private_insurance_mandate": "No",
+      "visa_insurance_notes": "SRRV does not legally mandate private insurance (though strongly advised); PhilHealth voluntary enrollment is optional.",
+      "medicare_abroad_covered": false,
+      "sources": [
+        {
+          "title": "PhilHealth Foreign National Membership",
+          "authority": "Philippine Health Insurance Corporation",
+          "url": "https://www.philhealth.gov.ph/",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "banking_fatca": {
+      "fatca_iga_model": "Model 1",
+      "fatca_iga_status": "Model 1 - Signed",
+      "fatca_iga_date": "2014-11-30",
+      "fatca_iga_notes": "Model 1 IGA signed and treated as in effect by US Treasury since Nov 30, 2014.",
+      "eu_basic_payment_account_right": false,
+      "local_tax_id_required": "No",
+      "local_tax_id_name": "TIN (not mandatory for personal retail; ACR I-Card is primary ID)",
+      "residency_card_required": "Yes (Resident Only)",
+      "non_resident_account_possible": false,
+      "w9_or_fatca_self_cert_required": "Yes",
+      "fatca_friction_tier": "Moderate",
+      "retail_checking_friction": "Moderate",
+      "investment_brokerage_friction": "High",
+      "typical_days_to_open": "3-10 days",
+      "typical_days_to_open_min": 3,
+      "typical_days_to_open_max": 10,
+      "fbar_and_8938_applicable": true,
+      "us_citizen_friction_notes": "Major banks (BPI, BDO, Metrobank, UnionBank) require an ACR I-Card (issued after 59 days or via SRRV/work visa), local address proof, and W-9; SRRV deposit accounts are opened through PRA-accredited banks.",
+      "friction_score": 3,
+      "sources": [
+        {
+          "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
+          "authority": "U.S. Department of the Treasury",
+          "title": "Foreign Account Tax Compliance Act (FATCA) Intergovernmental Agreement (IGA) Archive",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.fincen.gov/report-foreign-bank-and-financial-accounts",
+          "authority": "Financial Crimes Enforcement Network (FinCEN)",
+          "title": "Report of Foreign Bank and Financial Accounts (FBAR, FinCEN Form 114 - $10,000 Aggregate Threshold)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.irs.gov/businesses/corporations/summary-of-fatca-reporting-for-us-taxpayers",
+          "authority": "Internal Revenue Service (IRS)",
+          "title": "Summary of FATCA Reporting for U.S. Taxpayers (Form 8938 Thresholds & Comparison to FBAR)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.bsp.gov.ph/",
+          "authority": "Bangko Sentral ng Pilipinas (BSP)",
+          "title": "BSP Customer Due Diligence & FATCA Guidelines",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "paperwork_apostille": {
+      "hague_apostille_member": "Yes",
+      "hague_apostille_party": "Yes",
+      "hague_apostille_date": "2019-05-14",
+      "hague_status_note": "Apostille Convention in force; US federal and state apostilles replace consular legalization.",
+      "fbi_background_check_required": "Yes",
+      "fbi_check_validity_days": 180,
+      "fbi_background_check_validity_days": 180,
+      "fbi_check_validity_note": "FBI background check must be issued within 6 months for SRRV",
+      "fbi_federal_apostille_required": "Yes: FBI Identity History Summary is a federal document and needs a U.S. Department of State apostille (not a state apostille)",
+      "fbi_check_notes": "Requires U.S. Department of State federal apostille for PRA SRRV retirement visa (or NBI clearance if already in the Philippines 6+ months).",
+      "sworn_translation_required": "No",
+      "sworn_translator_term": "Not required for English documents",
+      "translation_notes": "English is an official language of the Philippines; US documents require no translation.",
+      "consular_filing_required": "In-Country Allowed",
+      "consular_filing_notes": "US citizens enter visa-free for 30 days (extendable) and file SRRV directly with the Philippine Retirement Authority in Manila/Cebu.",
+      "post_arrival_registration_days": 59,
+      "post_arrival_registration_note": "Tourists staying >59 days obtain an ACR I-Card at Bureau of Immigration; SRRV holders receive PRA ID card and indefinite multiple-entry stamp.",
+      "biometrics_card_wait_weeks": "4-6 weeks",
+      "us_license_exchange": "Full Reciprocity",
+      "us_license_exchange_notes": "Valid US driver licenses can be directly converted to a Philippine LTO non-professional driver license after 90 days of stay without road exams (medical + drug/vision check).",
+      "paperwork_friction_tier": "Low",
+      "paperwork_friction_score": 2.0,
+      "friction_score_breakdown": {
+        "fbi_background_check": 1.0,
+        "tight_validity_window": 0.0,
+        "sworn_translation": 0.0,
+        "consular_filing": 0.0,
+        "us_license_exchange": 0.0
+      },
+      "sources": [
+        {
+          "url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+          "authority": "HCCH (Hague Conference on Private International Law)",
+          "title": "Status Table: Convention of 5 October 1961 Abolishing the Requirement of Legalisation for Foreign Public Documents (Apostille Convention)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.fbi.gov/services/cjis/identity-history-summary-checks",
+          "authority": "FBI, Criminal Justice Information Services (CJIS)",
+          "title": "Identity History Summary Checks (FBI Background Check)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/office-of-authentications.html",
+          "authority": "U.S. Department of State, Office of Authentications",
+          "title": "Office of Authentications: Federal Apostilles for FBI and Other Federal Documents",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://pra.gov.ph/srrv/",
+          "authority": "Philippine Retirement Authority (PRA)",
+          "title": "SRRV Documentary & Apostille Checklist",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "family_schools": {
+      "school_hub_city": "Manila / Cebu",
+      "intl_school_tuition_low_usd": 23500,
+      "intl_school_tuition_median_usd": 26500,
+      "intl_school_tuition_high_usd": 29500,
+      "intl_school_tuition_bands": {
+        "band_1": 23500,
+        "band_2": 26500,
+        "band_3": 29500
+      },
+      "benchmark_school_examples": [
+        "International School Manila (ISM)"
+      ],
+      "tuition_school_year": "2026-2027",
+      "tuition_currency_original": "USD",
+      "public_school_access": "Limited",
+      "public_school_language": "English & Filipino",
+      "public_school_notes": "Expat families use private English-medium schools (local private schools run $2,000-$6,000/yr; flagship ISM/Brent run $23,000-$30,000/yr).",
+      "childcare_monthly_usd": 281,
+      "childcare_monthly_usd_range": [
+        156,
+        546
+      ],
+      "childcare_subsidy_notes": "No national fee cap applied to the figure; reported private full-day preschool fees in the hub city.",
+      "family_4_baseline_source_usd": 2085,
+      "family_4_monthly_cost_no_school_usd": 2085,
+      "family_4_monthly_cost_with_2_intl_schools_usd": 6502,
+      "family_cost_formula": "family_comfortable_usd 2,085 (Past Customs 2027 Affordability Index) + 2 x median tuition 26,500 / 12 = 2,085 + 4,417 = 6,502",
+      "dependent_visa_addon_notes": "SRRV covers principal + 2 dependents (spouse + 1 child, or 2 children) with no extra deposit; +USD 15,000 deposit per additional dependent beyond 2.",
+      "family_affordability_tier": "Premium",
+      "fx_rate_date": "2026-12-20",
+      "verified_date": "2026-12-20",
+      "intl_school_annual_tuition_usd_range": [
+        23500,
+        29500
+      ],
+      "dependent_income_addon_notes": "SRRV covers principal + 2 dependents (spouse + 1 child, or 2 children) with no extra deposit; +USD 15,000 deposit per additional dependent beyond 2.",
+      "sources": [
+        {
+          "url": "https://www.ismanila.org/admissions/tuition-and-fees",
+          "authority": "International School Manila",
+          "title": "ISM Published Tuition Schedule",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Manila",
+          "authority": "Numbeo Cost of Living (crowdsourced)",
+          "title": "Manila: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "authority": "Past Customs",
+          "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (family_comfortable_usd)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "pet_import": {
+      "iso_microchip_required": "Yes",
+      "microchip_notes": "ISO 11784/11785 microchip or RFID mandatory.",
+      "rabies_vaccine_wait_days": 14,
+      "rabies_vaccine_notes": "Rabies vaccination at least 14 days and not more than 12 months before export (plus DHLP/FVRCP vaccines).",
+      "rabies_titer_test_required": "No",
+      "rabies_titer_notes": "No rabies antibody titer test required from the US.",
+      "usda_aphis_endorsement_required": "Yes",
+      "usda_endorsement_notes": "USDA APHIS-endorsed health certificate + online BAI Sanitary and Phytosanitary Import Clearance (SPSIC) required prior to travel.",
+      "usda_certificate_validity_days": 10,
+      "certificate_validity_notes": "Health certificate issued and endorsed within 10 days of departure (SPSIC valid 60 days).",
+      "mandatory_quarantine": "No",
+      "quarantine_notes": "No quarantine when SPSIC and endorsed USDA certificate are complete (pets are inspected at airport quarantine desk).",
+      "tapeworm_treatment_dogs": "No",
+      "import_permit_required": "Yes",
+      "extra_requirements": "Apply for SPSIC online via BAI InterCommerce portal at least 2 weeks before departure.",
+      "banned_or_restricted_breeds": "No national breed import ban published.",
+      "breed_import_ban": "No",
+      "regulatory_framework": "Bureau of Animal Industry (BAI) SPS Import Clearance",
+      "pet_friction_score": 2.0,
+      "pet_friction_tier": "Moderate",
+      "friction_score_breakdown": {
+        "base": 1.0,
+        "microchip": 0.25,
+        "rabies_wait": 0.0,
+        "rabies_titer": 0.0,
+        "usda_endorsement": 0.25,
+        "short_certificate_window": 0.25,
+        "quarantine": 0.0,
+        "tapeworm": 0.0,
+        "breed_ban": 0.0,
+        "permit_or_consular": 0.25
+      },
+      "primary_source_url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-philippines",
+      "primary_source_title": "Pet Travel From the United States to Philippines",
+      "primary_source_authority": "USDA APHIS, Pet Travel",
+      "verified_date": "2026-12-20",
+      "sources": [
+        {
+          "url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-philippines",
+          "authority": "USDA APHIS, Pet Travel",
+          "title": "Pet Travel From the United States to Philippines",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.irs.gov/businesses/international-businesses/philippines-tax-treaty-documents",
+      "authority": "IRS",
+      "title": "Philippines Tax Treaty Documents (1976 Convention)",
+      "verified_date": "2026-12-21"
+    },
+    {
+      "url": "https://www.ssa.gov/international/agreements_overview.html",
+      "authority": "SSA",
+      "title": "U.S. International Social Security Agreements",
+      "verified_date": "2026-12-21",
+      "notes": "Confirmed no US-Philippines totalization agreement"
+    },
+    {
+      "url": "https://www.bir.gov.ph/",
+      "authority": "BIR (Philippines)",
+      "title": "Bureau of Internal Revenue: NIRC Section 23 Resident Alien Tax Scope",
+      "verified_date": "2026-12-21"
+    },
+    {
+      "url": "https://pra.gov.ph/srrv/",
+      "authority": "Philippine Retirement Authority (PRA)",
+      "title": "SRRV Classic, Smile & Expanded Courtesy Deposit/Pension Requirements",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/cola/factsheets/2027.html",
+      "authority": "Social Security Administration (SSA)",
+      "title": "2027 Cost-of-Living Adjustment (COLA) Fact Sheet (3.6% COLA; $2,170 Single / $3,355 Couple)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/international/countrylist6.htm",
+      "authority": "Social Security Administration (SSA)",
+      "title": "Country List 6: International Direct Deposit (IDD) Eligible Countries",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/pubs/EN-05-10137.pdf",
+      "authority": "Social Security Administration (SSA)",
+      "title": "Your Payments While You Are Outside the United States (Pub. EN-05-10137)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+      "authority": "Past Customs Research",
+      "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (World Bank PPP + BLS + BEA)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "title": "Commonwealth Act No. 473 (Revised Naturalization Law)",
+      "authority": "Bureau of Immigration (Philippines)",
+      "url": "https://immigration.gov.ph/",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
+      "authority": "U.S. Department of the Treasury",
+      "title": "Foreign Account Tax Compliance Act (FATCA) Intergovernmental Agreement (IGA) Archive",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.fincen.gov/report-foreign-bank-and-financial-accounts",
+      "authority": "Financial Crimes Enforcement Network (FinCEN)",
+      "title": "Report of Foreign Bank and Financial Accounts (FBAR, FinCEN Form 114 - $10,000 Aggregate Threshold)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.irs.gov/businesses/corporations/summary-of-fatca-reporting-for-us-taxpayers",
+      "authority": "Internal Revenue Service (IRS)",
+      "title": "Summary of FATCA Reporting for U.S. Taxpayers (Form 8938 Thresholds & Comparison to FBAR)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.bsp.gov.ph/",
+      "authority": "Bangko Sentral ng Pilipinas (BSP)",
+      "title": "BSP Customer Due Diligence & FATCA Guidelines",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+      "authority": "HCCH (Hague Conference on Private International Law)",
+      "title": "Status Table: Convention of 5 October 1961 Abolishing the Requirement of Legalisation for Foreign Public Documents (Apostille Convention)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.fbi.gov/services/cjis/identity-history-summary-checks",
+      "authority": "FBI, Criminal Justice Information Services (CJIS)",
+      "title": "Identity History Summary Checks (FBI Background Check)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/office-of-authentications.html",
+      "authority": "U.S. Department of State, Office of Authentications",
+      "title": "Office of Authentications: Federal Apostilles for FBI and Other Federal Documents",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ismanila.org/admissions/tuition-and-fees",
+      "authority": "International School Manila",
+      "title": "ISM Published Tuition Schedule",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.numbeo.com/cost-of-living/in/Manila",
+      "authority": "Numbeo Cost of Living (crowdsourced)",
+      "title": "Manila: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-philippines",
+      "authority": "USDA APHIS, Pet Travel",
+      "title": "Pet Travel From the United States to Philippines",
+      "verified_date": "2026-12-20"
+    }
+  ]
+}

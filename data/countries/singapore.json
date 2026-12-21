@@ -1,0 +1,562 @@
+{
+  "slug": "singapore",
+  "name": "Singapore",
+  "iso2": "SG",
+  "region": "Asia",
+  "hub_url": "https://pastcustoms.com/expat/singapore",
+  "last_verified": "2026-12-20",
+  "datasets": {
+    "tax_treaty": {
+      "irs_income_tax_treaty": "No",
+      "treaty_in_force_date": null,
+      "saving_clause_notes": "No US-Singapore income tax treaty in force. US citizens use FEIE and Foreign Tax Credit; Singapore's territorial system and 0% capital gains tax minimize local overlap.",
+      "ssa_totalization": "No",
+      "totalization_in_force_date": null,
+      "tax_system": "Territorial",
+      "special_expat_regimes": [
+        {
+          "name": "Territorial Tax System & 0% Capital Gains / Foreign Income Exemption",
+          "summary": "Singapore taxes only Singapore-source income; all foreign-source income received in Singapore by resident individuals (except via a Singapore partnership) is exempt from tax, with 0% capital gains tax.",
+          "duration_years": null,
+          "eligibility": "All resident individuals in Singapore"
+        }
+      ],
+      "roth_ira_treatment": "Exempt from Singapore income tax because foreign-source retirement and investment income received by individuals is tax-exempt under IRAS territorial rules.",
+      "sources": [
+        {
+          "url": "https://www.irs.gov/businesses/international-businesses/united-states-income-tax-treaties-a-to-z",
+          "authority": "IRS",
+          "title": "United States Income Tax Treaties - A to Z",
+          "verified_date": "2026-12-21",
+          "notes": "Confirmed no US-Singapore income tax treaty"
+        },
+        {
+          "url": "https://www.ssa.gov/international/agreements_overview.html",
+          "authority": "SSA",
+          "title": "U.S. International Social Security Agreements",
+          "verified_date": "2026-12-21",
+          "notes": "Confirmed no US-Singapore totalization agreement"
+        },
+        {
+          "url": "https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/what-is-taxable-what-is-not/income-received-from-overseas",
+          "authority": "IRAS (Singapore)",
+          "title": "Overseas Income Received in Singapore (Exemption for Individuals)",
+          "verified_date": "2026-12-21"
+        }
+      ]
+    },
+    "visa_thresholds": {
+      "fx_rate_date": "2026-12-20",
+      "has_digital_nomad_visa": false,
+      "has_passive_retirement_visa": false,
+      "has_active_investor_visa": false,
+      "lowest_monthly_income_usd": null,
+      "yoy_change_note": "MOM raised the Employment Pass (EP) qualifying salary to SGD 5,600/mo (SGD 6,200/mo for financial services) from Jan 1, 2025 alongside COMPASS scoring; no DNV or retiree visa exists.",
+      "pathways": [
+        {
+          "visa_name": "None",
+          "category": "digital_nomad",
+          "status": "None",
+          "min_monthly_income_local": null,
+          "min_annual_income_local": null,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": null,
+          "min_monthly_income_usd": null,
+          "min_annual_income_usd": null,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": null,
+          "dependent_addon_notes": null,
+          "max_duration_notes": null,
+          "effective_date": null,
+          "yoy_change_pct": null,
+          "notes": "Singapore has no Digital Nomad Visa."
+        },
+        {
+          "visa_name": "None",
+          "category": "retirement_passive",
+          "status": "None",
+          "min_monthly_income_local": null,
+          "min_annual_income_local": null,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": null,
+          "min_monthly_income_usd": null,
+          "min_annual_income_usd": null,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": null,
+          "dependent_addon_notes": null,
+          "max_duration_notes": null,
+          "effective_date": null,
+          "yoy_change_pct": null,
+          "notes": "Singapore has no retirement or passive-income visa."
+        },
+        {
+          "visa_name": "Employment Pass (EP) / Global Investor Programme (GIP)",
+          "category": "work",
+          "status": "Active",
+          "min_monthly_income_local": 5600,
+          "min_annual_income_local": 67200,
+          "min_savings_local": null,
+          "min_investment_local": 10000000,
+          "local_currency": "SGD",
+          "min_monthly_income_usd": 4301,
+          "min_annual_income_usd": 51606,
+          "min_savings_usd": null,
+          "min_investment_usd": 7679501,
+          "fx_rate_date": "2026-12-20",
+          "dependent_addon_notes": "Minimum SGD 6,000/mo salary to sponsor spouse/children on Dependant's Pass",
+          "max_duration_notes": "2 years (renewable up to 3 years); PR application eligible",
+          "effective_date": "2025-01-01",
+          "yoy_change_pct": null,
+          "notes": "EP requires SGD 5,600/mo base salary (scales up with age to ~SGD 10,700 at age 45+) plus 40 COMPASS points; GIP investor PR requires SGD 10M business or SGD 25M fund."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.mom.gov.sg/passes-and-permits/employment-pass/eligibility",
+          "authority": "Ministry of Manpower (Singapore)",
+          "title": "Employment Pass Qualifying Salary & COMPASS Framework",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "social_security": {
+      "ssa_year": 2027,
+      "ssa_cola_pct": 3.6,
+      "ssa_single_avg_usd": 2170,
+      "ssa_couple_avg_usd": 3355,
+      "benchmark_cities": "Singapore",
+      "solo_monthly_cost_usd": 1789,
+      "couple_monthly_cost_usd": 3221,
+      "single_monthly_surplus_usd": 381,
+      "single_pct_of_ssa_required": 82.4,
+      "single_ssa_covers_100pct": true,
+      "couple_monthly_surplus_usd": 134,
+      "couple_pct_of_ssa_required": 96.0,
+      "couple_ssa_covers_100pct": true,
+      "retirement_visa_program": null,
+      "retirement_visa_floor_usd": null,
+      "retirement_visa_gap_usd": null,
+      "single_ssa_qualifies_retirement_visa": "No Visa Track",
+      "ssa_payments_abroad_allowed": true,
+      "ssa_idd_available": true,
+      "local_tax_category": "Exempt Locally (Territorial)",
+      "local_tax_exempt": true,
+      "local_tax_notes": "Singapore's territorial system exempts all foreign-source income received by resident individuals, including US Social Security.",
+      "sources": [
+        {
+          "url": "https://www.ssa.gov/cola/factsheets/2027.html",
+          "authority": "Social Security Administration (SSA)",
+          "title": "2027 Cost-of-Living Adjustment (COLA) Fact Sheet (3.6% COLA; $2,170 Single / $3,355 Couple)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ssa.gov/international/countrylist6.htm",
+          "authority": "Social Security Administration (SSA)",
+          "title": "Country List 6: International Direct Deposit (IDD) Eligible Countries",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ssa.gov/pubs/EN-05-10137.pdf",
+          "authority": "Social Security Administration (SSA)",
+          "title": "Your Payments While You Are Outside the United States (Pub. EN-05-10137)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "authority": "Past Customs Research",
+          "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (World Bank PPP + BLS + BEA)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "citizenship_clock": {
+      "years_to_permanent_residency": 2,
+      "pr_notes": "Eligible to apply for PR after ~6-24 months on Employment Pass (discretionary ICA approval, typically 2+ yrs in practice).",
+      "years_to_citizenship": 4,
+      "citizenship_clock_notes": "2 yrs holding Singapore Permanent Residence (typically 4-5+ yrs total from initial EP arrival); approval is discretionary by ICA.",
+      "physical_presence_days_per_year": 183,
+      "physical_presence_rule": "2 years as a Permanent Resident with demonstrated roots and economic/family ties in Singapore.",
+      "language_level_required": "None (English is working language)",
+      "language_cefr_tier": "None / English",
+      "dual_citizenship_allowed": "No",
+      "dual_citizenship_notes": "Singapore strictly prohibits adult dual citizenship (Constitution Art. 134); US citizens must formally renounce US citizenship upon approval.",
+      "citizenship_by_descent": "Parent (1st generation born abroad to a Singapore citizen parent; males subject to National Service).",
+      "citizenship_test_required": "No",
+      "recent_law_change_2024_2026": null,
+      "sources": [
+        {
+          "title": "Becoming a Singapore Citizen",
+          "authority": "Immigration & Checkpoints Authority / ICA (Singapore)",
+          "url": "https://www.ica.gov.sg/reside/citizenship/apply",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "healthcare": {
+      "public_healthcare_system": "MediShield Life (Citizens & PRs only; private for EP)",
+      "public_access_tier": "Private Required / Limited Public",
+      "public_eligibility_wait_label": "On Permanent Residency (private required on EP)",
+      "public_eligibility_wait_months": 24,
+      "public_eligibility_notes": "MediShield Life and subsidized polyclinic rates apply ONLY to Singapore citizens and Permanent Residents; Employment Pass holders rely on employer or private Integrated Shield / international medical insurance.",
+      "statutory_buy_in_type": "Employment / PR Only",
+      "statutory_buy_in_local": "MediShield Life on PR; private required on EP",
+      "statutory_buy_in_usd_monthly": null,
+      "private_insurance_monthly_usd_age_40": [
+        150,
+        320
+      ],
+      "private_insurance_monthly_usd_age_60": [
+        380,
+        820
+      ],
+      "private_insurance_notes": "Singapore has world-class medical care but high private hospital costs; international inpatient cover is essential on an EP.",
+      "visa_private_insurance_mandate": "No",
+      "visa_insurance_notes": "Employment Pass does not carry a statutory insurance floor (unlike Work Permit / S Pass), though employers typically provide group cover.",
+      "medicare_abroad_covered": false,
+      "sources": [
+        {
+          "title": "MediShield Life Eligibility",
+          "authority": "Ministry of Health (Singapore)",
+          "url": "https://www.moh.gov.sg/managing-expenses/schemes-and-subsidies/medishield-life",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "banking_fatca": {
+      "fatca_iga_model": "Model 1",
+      "fatca_iga_status": "Model 1 - In Force",
+      "fatca_iga_date": "2021-01-01",
+      "fatca_iga_notes": "Superseding Reciprocal Model 1 IGA entered into force Jan 1, 2021 (original Model 1 in force Mar 28, 2015).",
+      "eu_basic_payment_account_right": false,
+      "local_tax_id_required": "Yes",
+      "local_tax_id_name": "FIN (Foreign Identification Number on EP/PR card)",
+      "residency_card_required": "Yes (Resident Only)",
+      "non_resident_account_possible": false,
+      "w9_or_fatca_self_cert_required": "Yes",
+      "fatca_friction_tier": "Low",
+      "retail_checking_friction": "Low",
+      "investment_brokerage_friction": "Moderate",
+      "typical_days_to_open": "1-5 days",
+      "typical_days_to_open_min": 1,
+      "typical_days_to_open_max": 5,
+      "fbar_and_8938_applicable": true,
+      "us_citizen_friction_notes": "DBS, OCBC, UOB, and Citi Singapore open multi-currency accounts digitally in 1-5 days once Employment Pass/FIN and Singpass are active; W-9 is routine, though local retail unit trusts are PFICs for US taxpayers.",
+      "friction_score": 2,
+      "sources": [
+        {
+          "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
+          "authority": "U.S. Department of the Treasury",
+          "title": "Foreign Account Tax Compliance Act (FATCA) Intergovernmental Agreement (IGA) Archive",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.fincen.gov/report-foreign-bank-and-financial-accounts",
+          "authority": "Financial Crimes Enforcement Network (FinCEN)",
+          "title": "Report of Foreign Bank and Financial Accounts (FBAR, FinCEN Form 114 - $10,000 Aggregate Threshold)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.irs.gov/businesses/corporations/summary-of-fatca-reporting-for-us-taxpayers",
+          "authority": "Internal Revenue Service (IRS)",
+          "title": "Summary of FATCA Reporting for U.S. Taxpayers (Form 8938 Thresholds & Comparison to FBAR)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.iras.gov.sg/taxes/international-tax/foreign-account-tax-compliance-act-(fatca)",
+          "authority": "IRAS (Singapore)",
+          "title": "IRAS FATCA Regulations & Reciprocal Model 1 IGA",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "paperwork_apostille": {
+      "hague_apostille_member": "Yes",
+      "hague_apostille_party": "Yes",
+      "hague_apostille_date": "2021-09-16",
+      "hague_status_note": "Apostille Convention in force; US federal and state apostilles replace consular legalization.",
+      "fbi_background_check_required": "No",
+      "fbi_check_validity_days": null,
+      "fbi_background_check_validity_days": null,
+      "fbi_check_validity_note": "Not required for Employment Pass (EP) or Dependant's Pass",
+      "fbi_federal_apostille_required": "Not applicable: no FBI certificate required for the standard long-stay route",
+      "fbi_check_notes": "MOM does not require an FBI background check for EP; degree verification via accredited screening agencies is mandatory under COMPASS.",
+      "sworn_translation_required": "No",
+      "sworn_translator_term": "Certified translation (non-English docs only)",
+      "translation_notes": "English is Singapore's official administrative language; US documents require no translation.",
+      "consular_filing_required": "Both",
+      "consular_filing_notes": "Employer submits EP application online via MOM EP Online; In-Principle Approval (IPA) letter serves as single-entry visa.",
+      "post_arrival_registration_days": 14,
+      "post_arrival_registration_note": "Complete biometrics at Employment Pass Services Centre (EPSC) after arrival; EP card delivered in 4 working days.",
+      "biometrics_card_wait_weeks": "1-2 weeks",
+      "us_license_exchange": "Partial",
+      "us_license_exchange_notes": "US driver license holders must pass Singapore's Basic Theory Test (BTT) at a driving center to convert to a Singapore license (no practical road test required).",
+      "paperwork_friction_tier": "Low",
+      "paperwork_friction_score": 1.75,
+      "friction_score_breakdown": {
+        "fbi_background_check": 0.0,
+        "tight_validity_window": 0.0,
+        "sworn_translation": 0.0,
+        "consular_filing": 0.25,
+        "us_license_exchange": 0.5
+      },
+      "sources": [
+        {
+          "url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+          "authority": "HCCH (Hague Conference on Private International Law)",
+          "title": "Status Table: Convention of 5 October 1961 Abolishing the Requirement of Legalisation for Foreign Public Documents (Apostille Convention)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.fbi.gov/services/cjis/identity-history-summary-checks",
+          "authority": "FBI, Criminal Justice Information Services (CJIS)",
+          "title": "Identity History Summary Checks (FBI Background Check)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/office-of-authentications.html",
+          "authority": "U.S. Department of State, Office of Authentications",
+          "title": "Office of Authentications: Federal Apostilles for FBI and Other Federal Documents",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.mom.gov.sg/passes-and-permits/employment-pass/apply-for-a-pass",
+          "authority": "Ministry of Manpower (Singapore)",
+          "title": "EP Application, Verification & Card Issuance",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "family_schools": {
+      "school_hub_city": "Singapore",
+      "intl_school_tuition_low_usd": 29566,
+      "intl_school_tuition_median_usd": 32254,
+      "intl_school_tuition_high_usd": 34174,
+      "intl_school_tuition_bands": {
+        "band_1": 29566,
+        "band_2": 32254,
+        "band_3": 34174
+      },
+      "benchmark_school_examples": [
+        "Singapore American School (SAS)"
+      ],
+      "tuition_school_year": "2026-2027",
+      "tuition_currency_original": "SGD",
+      "public_school_access": "Tuition for Non-Citizens",
+      "public_school_language": "English",
+      "public_school_notes": "Public schools are high-performing and English-medium, but foreign EP children face limited ballot availability and international student fees (~SGD 900-1,800/mo); most US expats use international schools.",
+      "childcare_monthly_usd": 1229,
+      "childcare_monthly_usd_range": [
+        768,
+        1920
+      ],
+      "childcare_subsidy_notes": "No national fee cap applied to the figure; reported private full-day preschool fees in the hub city.",
+      "family_4_baseline_source_usd": 4751,
+      "family_4_monthly_cost_no_school_usd": 4751,
+      "family_4_monthly_cost_with_2_intl_schools_usd": 10127,
+      "family_cost_formula": "family_comfortable_usd 4,751 (Past Customs 2027 Affordability Index) + 2 x median tuition 32,254 / 12 = 4,751 + 5,376 = 10,127",
+      "dependent_visa_addon_notes": "Employment Pass requires minimum SGD 6,000/mo salary to sponsor spouse and children on Dependant's Passes.",
+      "family_affordability_tier": "Ultra-Premium",
+      "fx_rate_date": "2026-12-20",
+      "verified_date": "2026-12-20",
+      "intl_school_annual_tuition_usd_range": [
+        29566,
+        34174
+      ],
+      "dependent_income_addon_notes": "Employment Pass requires minimum SGD 6,000/mo salary to sponsor spouse and children on Dependant's Passes.",
+      "sources": [
+        {
+          "url": "https://www.sas.edu.sg/admissions/tuition-and-fees",
+          "authority": "Singapore American School",
+          "title": "SAS Published Tuition & Facility Fees",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Singapore",
+          "authority": "Numbeo Cost of Living (crowdsourced)",
+          "title": "Singapore: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "authority": "Past Customs",
+          "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (family_comfortable_usd)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "pet_import": {
+      "iso_microchip_required": "Yes",
+      "microchip_notes": "ISO 11784/11785 microchip mandatory before rabies vaccination and serology.",
+      "rabies_vaccine_wait_days": 180,
+      "rabies_vaccine_notes": "Two rabies vaccinations + FAVN titer test >=0.5 IU/mL; Category C1 (180-day wait after blood draw) qualifies for 10-day quarantine; Category C2 (shorter wait) requires 30-day quarantine.",
+      "rabies_titer_test_required": "Yes",
+      "rabies_titer_notes": "FAVN rabies antibody titer test (>=0.5 IU/mL) required at an approved laboratory.",
+      "usda_aphis_endorsement_required": "Yes",
+      "usda_endorsement_notes": "USDA APHIS-endorsed Veterinary Certificate + AVS Import License + pre-booked Animal Quarantine Centre (AQC) space.",
+      "usda_certificate_validity_days": 7,
+      "certificate_validity_notes": "Veterinary exam and USDA APHIS endorsement within 7 days of export.",
+      "mandatory_quarantine": "Conditional",
+      "quarantine_notes": "Mandatory 10-day quarantine (if full 180-day post-titer wait completed) or 30-day quarantine at Singapore Animal Quarantine Centre (AQC).",
+      "tapeworm_treatment_dogs": "No",
+      "import_permit_required": "Yes",
+      "extra_requirements": "HDB public housing restricts dog breeds/sizes; private condos follow MCST by-laws; dog license required via PALS.",
+      "banned_or_restricted_breeds": "Pit Bull (incl. American Pit Bull, Staffordshire), Akita, Neapolitan Mastiff, Tosa, Dogo Argentino, Fila Brasileiro, Boerboel, Perro de Presa Canario banned.",
+      "breed_import_ban": "Yes",
+      "regulatory_framework": "NParks / AVS Category C (United States) Pet Import Protocol",
+      "pet_friction_score": 4.25,
+      "pet_friction_tier": "High",
+      "friction_score_breakdown": {
+        "base": 1.0,
+        "microchip": 0.25,
+        "rabies_wait": 0.25,
+        "rabies_titer": 1.0,
+        "usda_endorsement": 0.25,
+        "short_certificate_window": 0.25,
+        "quarantine": 0.5,
+        "tapeworm": 0.0,
+        "breed_ban": 0.5,
+        "permit_or_consular": 0.25
+      },
+      "primary_source_url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-singapore",
+      "primary_source_title": "Pet Travel From the United States to Singapore",
+      "primary_source_authority": "USDA APHIS, Pet Travel",
+      "verified_date": "2026-12-20",
+      "sources": [
+        {
+          "url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-singapore",
+          "authority": "USDA APHIS, Pet Travel",
+          "title": "Pet Travel From the United States to Singapore",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.irs.gov/businesses/international-businesses/united-states-income-tax-treaties-a-to-z",
+      "authority": "IRS",
+      "title": "United States Income Tax Treaties - A to Z",
+      "verified_date": "2026-12-21",
+      "notes": "Confirmed no US-Singapore income tax treaty"
+    },
+    {
+      "url": "https://www.ssa.gov/international/agreements_overview.html",
+      "authority": "SSA",
+      "title": "U.S. International Social Security Agreements",
+      "verified_date": "2026-12-21",
+      "notes": "Confirmed no US-Singapore totalization agreement"
+    },
+    {
+      "url": "https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/what-is-taxable-what-is-not/income-received-from-overseas",
+      "authority": "IRAS (Singapore)",
+      "title": "Overseas Income Received in Singapore (Exemption for Individuals)",
+      "verified_date": "2026-12-21"
+    },
+    {
+      "url": "https://www.mom.gov.sg/passes-and-permits/employment-pass/eligibility",
+      "authority": "Ministry of Manpower (Singapore)",
+      "title": "Employment Pass Qualifying Salary & COMPASS Framework",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/cola/factsheets/2027.html",
+      "authority": "Social Security Administration (SSA)",
+      "title": "2027 Cost-of-Living Adjustment (COLA) Fact Sheet (3.6% COLA; $2,170 Single / $3,355 Couple)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/international/countrylist6.htm",
+      "authority": "Social Security Administration (SSA)",
+      "title": "Country List 6: International Direct Deposit (IDD) Eligible Countries",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/pubs/EN-05-10137.pdf",
+      "authority": "Social Security Administration (SSA)",
+      "title": "Your Payments While You Are Outside the United States (Pub. EN-05-10137)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+      "authority": "Past Customs Research",
+      "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (World Bank PPP + BLS + BEA)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "title": "Becoming a Singapore Citizen",
+      "authority": "Immigration & Checkpoints Authority / ICA (Singapore)",
+      "url": "https://www.ica.gov.sg/reside/citizenship/apply",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
+      "authority": "U.S. Department of the Treasury",
+      "title": "Foreign Account Tax Compliance Act (FATCA) Intergovernmental Agreement (IGA) Archive",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.fincen.gov/report-foreign-bank-and-financial-accounts",
+      "authority": "Financial Crimes Enforcement Network (FinCEN)",
+      "title": "Report of Foreign Bank and Financial Accounts (FBAR, FinCEN Form 114 - $10,000 Aggregate Threshold)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.irs.gov/businesses/corporations/summary-of-fatca-reporting-for-us-taxpayers",
+      "authority": "Internal Revenue Service (IRS)",
+      "title": "Summary of FATCA Reporting for U.S. Taxpayers (Form 8938 Thresholds & Comparison to FBAR)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.iras.gov.sg/taxes/international-tax/foreign-account-tax-compliance-act-(fatca)",
+      "authority": "IRAS (Singapore)",
+      "title": "IRAS FATCA Regulations & Reciprocal Model 1 IGA",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+      "authority": "HCCH (Hague Conference on Private International Law)",
+      "title": "Status Table: Convention of 5 October 1961 Abolishing the Requirement of Legalisation for Foreign Public Documents (Apostille Convention)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.fbi.gov/services/cjis/identity-history-summary-checks",
+      "authority": "FBI, Criminal Justice Information Services (CJIS)",
+      "title": "Identity History Summary Checks (FBI Background Check)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/office-of-authentications.html",
+      "authority": "U.S. Department of State, Office of Authentications",
+      "title": "Office of Authentications: Federal Apostilles for FBI and Other Federal Documents",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.mom.gov.sg/passes-and-permits/employment-pass/apply-for-a-pass",
+      "authority": "Ministry of Manpower (Singapore)",
+      "title": "EP Application, Verification & Card Issuance",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.sas.edu.sg/admissions/tuition-and-fees",
+      "authority": "Singapore American School",
+      "title": "SAS Published Tuition & Facility Fees",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.numbeo.com/cost-of-living/in/Singapore",
+      "authority": "Numbeo Cost of Living (crowdsourced)",
+      "title": "Singapore: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-singapore",
+      "authority": "USDA APHIS, Pet Travel",
+      "title": "Pet Travel From the United States to Singapore",
+      "verified_date": "2026-12-20"
+    }
+  ]
+}

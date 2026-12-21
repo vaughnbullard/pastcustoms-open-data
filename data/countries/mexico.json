@@ -397,6 +397,52 @@
           "verified_date": "2026-12-20"
         }
       ]
+    },
+    "pet_import": {
+      "iso_microchip_required": "No",
+      "microchip_notes": "No microchip requirement published for entry from the US.",
+      "rabies_vaccine_wait_days": 0,
+      "rabies_vaccine_notes": "No rabies vaccination certificate is required for dogs or cats entering from the US.",
+      "rabies_titer_test_required": "No",
+      "rabies_titer_notes": "No rabies antibody test required.",
+      "usda_aphis_endorsement_required": "No",
+      "usda_endorsement_notes": "Dogs: New World screwworm (NWS) Inspection Certificate signed by a USDA-accredited veterinarian, no APHIS endorsement. Cats: no health certificate since December 16, 2019.",
+      "usda_certificate_validity_days": 5,
+      "certificate_validity_notes": "Dog NWS inspection certificate must be issued no more than 5 days before entry (requirement since August 3, 2026).",
+      "mandatory_quarantine": "Conditional",
+      "quarantine_notes": "Pets are inspected by SENASICA at the entry inspection office (OISA); pets with parasites, wounds, or missing NWS documents may be held.",
+      "tapeworm_treatment_dogs": "No",
+      "import_permit_required": "No",
+      "extra_requirements": "Dogs, birds, and ferrets need NWS inspection documents; cats are inspected on arrival.",
+      "banned_or_restricted_breeds": "No national breed-specific import ban identified in the sources reviewed; local or municipal rules may still apply.",
+      "breed_import_ban": "No",
+      "regulatory_framework": "SENASICA zoosanitary requirements (HRZ) for pets from the United States",
+      "pet_friction_score": 1.75,
+      "pet_friction_tier": "Low",
+      "friction_score_breakdown": {
+        "base": 1.0,
+        "microchip": 0.0,
+        "rabies_wait": 0.0,
+        "rabies_titer": 0.0,
+        "usda_endorsement": 0.0,
+        "short_certificate_window": 0.25,
+        "quarantine": 0.5,
+        "tapeworm": 0.0,
+        "breed_ban": 0.0,
+        "permit_or_consular": 0.0
+      },
+      "primary_source_url": "https://www.gob.mx/senasica/documentos/requirements-and-procedures-for-traveling-to-mexico-with-your-pet",
+      "primary_source_title": "Requirements and Procedures for Traveling to Mexico with Your Pet",
+      "primary_source_authority": "SENASICA (Mexico)",
+      "verified_date": "2026-12-20",
+      "sources": [
+        {
+          "url": "https://www.gob.mx/senasica/documentos/requirements-and-procedures-for-traveling-to-mexico-with-your-pet",
+          "authority": "SENASICA (Mexico)",
+          "title": "Requirements and Procedures for Traveling to Mexico with Your Pet",
+          "verified_date": "2026-12-20"
+        }
+      ]
     }
   },
   "sources": [
@@ -457,15 +503,15 @@
     },
     {
       "title": "Carta de Naturalizacion por Residencia (Ley de Nacionalidad Art. 20)",
-      "publisher": "Secretaria de Relaciones Exteriores (SRE)",
       "url": "https://sre.gob.mx/carta-de-naturalizacion-por-residencia",
-      "verified_date": "2026-12-20"
+      "verified_date": "2026-12-20",
+      "authority": "Secretaria de Relaciones Exteriores (SRE)"
     },
     {
       "title": "Instituto Nacional de Migracion",
-      "publisher": "INM Mexico",
       "url": "https://www.gob.mx/inm",
-      "verified_date": "2026-12-20"
+      "verified_date": "2026-12-20",
+      "authority": "INM Mexico"
     },
     {
       "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
@@ -525,6 +571,12 @@
       "url": "https://www.numbeo.com/cost-of-living/in/Mexico-City",
       "authority": "Numbeo Cost of Living (crowdsourced)",
       "title": "Mexico City: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.gob.mx/senasica/documentos/requirements-and-procedures-for-traveling-to-mexico-with-your-pet",
+      "authority": "SENASICA (Mexico)",
+      "title": "Requirements and Procedures for Traveling to Mexico with Your Pet",
       "verified_date": "2026-12-20"
     }
   ]

@@ -404,6 +404,52 @@
           "verified_date": "2026-12-20"
         }
       ]
+    },
+    "pet_import": {
+      "iso_microchip_required": "No",
+      "microchip_notes": "Microchip only if the country of origin requires it for return; not listed for entry.",
+      "rabies_vaccine_wait_days": 21,
+      "rabies_vaccine_notes": "Rabies vaccination recorded on the export zoosanitary certificate.",
+      "rabies_titer_test_required": "No",
+      "rabies_titer_notes": "Rabies antibody test only if the country of return requires it.",
+      "usda_aphis_endorsement_required": "Yes",
+      "usda_endorsement_notes": "Export zoosanitary certificate issued by the official veterinary service of the country of origin, in Spanish or English.",
+      "usda_certificate_validity_days": "See certificate",
+      "certificate_validity_notes": "No fixed validity window published for arrivals.",
+      "mandatory_quarantine": "No",
+      "quarantine_notes": "No quarantine when requirements are met.",
+      "tapeworm_treatment_dogs": "No",
+      "import_permit_required": "Conditional",
+      "extra_requirements": "Pets arriving as cargo need a zoosanitary import permit; pets in the cabin or collected with baggage need only the certificate.",
+      "banned_or_restricted_breeds": "No national breed-specific import ban identified in the sources reviewed; local or municipal rules may still apply.",
+      "breed_import_ban": "No",
+      "regulatory_framework": "Agrocalidad requirements for companion animals",
+      "pet_friction_score": 1.5,
+      "pet_friction_tier": "Low",
+      "friction_score_breakdown": {
+        "base": 1.0,
+        "microchip": 0.0,
+        "rabies_wait": 0.0,
+        "rabies_titer": 0.0,
+        "usda_endorsement": 0.25,
+        "short_certificate_window": 0.0,
+        "quarantine": 0.0,
+        "tapeworm": 0.0,
+        "breed_ban": 0.0,
+        "permit_or_consular": 0.25
+      },
+      "primary_source_url": "https://www.agrocalidad.gob.ec/ingreso-al-ecuador-de-animales-de-compania-perros-y-gatos/",
+      "primary_source_title": "Ingreso al Ecuador de animales de compania (perros y gatos)",
+      "primary_source_authority": "Agrocalidad (Ecuador)",
+      "verified_date": "2026-12-20",
+      "sources": [
+        {
+          "url": "https://www.agrocalidad.gob.ec/ingreso-al-ecuador-de-animales-de-compania-perros-y-gatos/",
+          "authority": "Agrocalidad (Ecuador)",
+          "title": "Ingreso al Ecuador de animales de compania (perros y gatos)",
+          "verified_date": "2026-12-20"
+        }
+      ]
     }
   },
   "sources": [
@@ -465,15 +511,15 @@
     },
     {
       "title": "Carta de Naturalizacion (LOMH Art. 71)",
-      "publisher": "Cancilleria del Ecuador",
       "url": "https://www.cancilleria.gob.ec/2020/06/29/carta-de-naturalizacion/",
-      "verified_date": "2026-12-20"
+      "verified_date": "2026-12-20",
+      "authority": "Cancilleria del Ecuador"
     },
     {
       "title": "Visa de Residencia Permanente",
-      "publisher": "Cancilleria del Ecuador",
       "url": "https://www.cancilleria.gob.ec/",
-      "verified_date": "2026-12-20"
+      "verified_date": "2026-12-20",
+      "authority": "Cancilleria del Ecuador"
     },
     {
       "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
@@ -533,6 +579,12 @@
       "url": "https://www.numbeo.com/cost-of-living/in/Quito",
       "authority": "Numbeo Cost of Living (crowdsourced)",
       "title": "Quito: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.agrocalidad.gob.ec/ingreso-al-ecuador-de-animales-de-compania-perros-y-gatos/",
+      "authority": "Agrocalidad (Ecuador)",
+      "title": "Ingreso al Ecuador de animales de compania (perros y gatos)",
       "verified_date": "2026-12-20"
     }
   ]

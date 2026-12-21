@@ -411,6 +411,64 @@
           "verified_date": "2026-12-20"
         }
       ]
+    },
+    "pet_import": {
+      "iso_microchip_required": "Yes",
+      "microchip_notes": "Microchip must be implanted before the rabies vaccination.",
+      "rabies_vaccine_wait_days": 21,
+      "rabies_vaccine_notes": "Primary rabies vaccination at 12 weeks or older, at least 21 days before travel.",
+      "rabies_titer_test_required": "No",
+      "rabies_titer_notes": "No rabies antibody test for pets arriving from the United States (listed country).",
+      "usda_aphis_endorsement_required": "Yes",
+      "usda_endorsement_notes": "GB health certificate issued by a USDA-accredited veterinarian and endorsed by USDA APHIS (original ink endorsement).",
+      "usda_certificate_validity_days": 10,
+      "certificate_validity_notes": "Non-commercial certificate valid 30 days after the vet signs it; APHIS must endorse it within 10 days of arrival in the UK.",
+      "mandatory_quarantine": "No",
+      "quarantine_notes": "No quarantine when requirements are met; dogs without tapeworm treatment can be refused entry or quarantined.",
+      "tapeworm_treatment_dogs": "Yes",
+      "import_permit_required": "No",
+      "extra_requirements": "Dogs need tapeworm treatment 24 to 120 hours before arrival. Nobivac NXT rabies vaccine does not meet UK requirements.",
+      "banned_or_restricted_breeds": "Banned types under the Dangerous Dogs Act 1991: Pit Bull Terrier, Japanese Tosa, Dogo Argentino, Fila Brasileiro, and XL Bully (banned unless exempted).",
+      "breed_import_ban": "Yes",
+      "regulatory_framework": "Great Britain pet travel rules (DEFRA/APHA), aligned with EU requirements",
+      "pet_friction_score": 2.75,
+      "pet_friction_tier": "Moderate",
+      "friction_score_breakdown": {
+        "base": 1.0,
+        "microchip": 0.25,
+        "rabies_wait": 0.0,
+        "rabies_titer": 0.0,
+        "usda_endorsement": 0.25,
+        "short_certificate_window": 0.25,
+        "quarantine": 0.0,
+        "tapeworm": 0.5,
+        "breed_ban": 0.5,
+        "permit_or_consular": 0.0
+      },
+      "primary_source_url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-united-kingdom-great-britain-england-scotland",
+      "primary_source_title": "Pet Travel From the United States to the United Kingdom/Great Britain",
+      "primary_source_authority": "USDA APHIS, Pet Travel",
+      "verified_date": "2026-12-20",
+      "sources": [
+        {
+          "url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-united-kingdom-great-britain-england-scotland",
+          "authority": "USDA APHIS, Pet Travel",
+          "title": "Pet Travel From the United States to the United Kingdom/Great Britain",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.gov.uk/bring-pet-to-great-britain/tapeworm-treatment-dogs",
+          "authority": "GOV.UK (DEFRA / APHA)",
+          "title": "Bringing your pet dog, cat or ferret to Great Britain: Tapeworm treatment for dogs",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.gov.uk/control-dog-public/banned-dogs",
+          "authority": "GOV.UK",
+          "title": "Controlling your dog in public: Banned dogs",
+          "verified_date": "2026-12-20"
+        }
+      ]
     }
   },
   "sources": [
@@ -471,15 +529,15 @@
     },
     {
       "title": "Apply for Citizenship with Indefinite Leave to Remain",
-      "publisher": "GOV.UK",
       "url": "https://www.gov.uk/apply-citizenship-indefinite-leave-to-remain",
-      "verified_date": "2026-12-20"
+      "verified_date": "2026-12-20",
+      "authority": "GOV.UK"
     },
     {
       "title": "Earned Settlement Consultation",
-      "publisher": "GOV.UK Home Office",
       "url": "https://www.gov.uk/government/consultations/earned-settlement",
-      "verified_date": "2026-12-20"
+      "verified_date": "2026-12-20",
+      "authority": "GOV.UK Home Office"
     },
     {
       "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
@@ -500,7 +558,7 @@
       "verified_date": "2026-12-20"
     },
     {
-      "url": "https://www.fca.org.uk/consumers/basic-bank-accounts",
+      "url": "https://www.fca.org.uk/news/press-releases/banks-told-improve-access-basic-accounts",
       "authority": "Financial Conduct Authority (FCA UK)",
       "title": "Basic Bank Accounts (Payment Accounts Regulations 2015)",
       "verified_date": "2026-12-20"
@@ -545,6 +603,30 @@
       "url": "https://www.numbeo.com/cost-of-living/in/London",
       "authority": "Numbeo Cost of Living (crowdsourced)",
       "title": "London: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-united-kingdom-great-britain-england-scotland",
+      "authority": "USDA APHIS, Pet Travel",
+      "title": "Pet Travel From the United States to the United Kingdom/Great Britain",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.gov.uk/bring-pet-to-great-britain/tapeworm-treatment-dogs",
+      "authority": "GOV.UK (DEFRA / APHA)",
+      "title": "Bringing your pet dog, cat or ferret to Great Britain: Tapeworm treatment for dogs",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.gov.uk/control-dog-public/banned-dogs",
+      "authority": "GOV.UK",
+      "title": "Controlling your dog in public: Banned dogs",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.fca.org.uk/consumers/basic-bank-accounts",
+      "authority": "Financial Conduct Authority (FCA UK)",
+      "title": "Basic Bank Accounts (Payment Accounts Regulations 2015)",
       "verified_date": "2026-12-20"
     }
   ]

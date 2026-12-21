@@ -410,6 +410,70 @@
           "verified_date": "2026-12-20"
         }
       ]
+    },
+    "pet_import": {
+      "iso_microchip_required": "Yes",
+      "microchip_notes": "ISO 11784/11785 microchip implanted before the rabies vaccination.",
+      "rabies_vaccine_wait_days": 21,
+      "rabies_vaccine_notes": "Primary rabies vaccination at 12 weeks or older, at least 21 days before travel.",
+      "rabies_titer_test_required": "No",
+      "rabies_titer_notes": "No rabies antibody test: the United States is listed in Annex II to Implementing Regulation (EU) 2026/636.",
+      "usda_aphis_endorsement_required": "Yes",
+      "usda_endorsement_notes": "EU animal health certificate issued by a USDA-accredited veterinarian and endorsed by USDA APHIS; APHIS requires original ink endorsement.",
+      "usda_certificate_validity_days": 10,
+      "certificate_validity_notes": "Certificate valid 10 days from issue until the entry check; USDA must endorse it within 10 days of arrival. Valid for onward EU travel up to 6 months.",
+      "mandatory_quarantine": "No",
+      "quarantine_notes": "No quarantine when requirements are met; non-compliant pets may be refused, returned, or quarantined at the owner's expense.",
+      "tapeworm_treatment_dogs": "No",
+      "import_permit_required": "No",
+      "extra_requirements": "Owner declaration of non-commercial movement; entry through a designated travellers' point of entry. Nobivac NXT rabies vaccine does not meet EU requirements.",
+      "banned_or_restricted_breeds": "13 breeds and their mixes are prohibited, including Pitbull Terrier, Tosa Inu, American Staffordshire Terrier, Fila Brasileiro, Dogo Argentino, American Bulldog, and Boerboel; bringing them in is prohibited.",
+      "breed_import_ban": "Yes",
+      "regulatory_framework": "EU non-commercial pet movement rules (Commission Delegated Regulation (EU) 2026/131), applied by Denmark",
+      "pet_friction_score": 2.25,
+      "pet_friction_tier": "Moderate",
+      "friction_score_breakdown": {
+        "base": 1.0,
+        "microchip": 0.25,
+        "rabies_wait": 0.0,
+        "rabies_titer": 0.0,
+        "usda_endorsement": 0.25,
+        "short_certificate_window": 0.25,
+        "quarantine": 0.0,
+        "tapeworm": 0.0,
+        "breed_ban": 0.5,
+        "permit_or_consular": 0.0
+      },
+      "primary_source_url": "https://food.ec.europa.eu/animals/live-animal-movements/dogs-cats-and-ferrets/bringing-pet-eu-non-eu-country_en",
+      "primary_source_title": "Bringing a pet into the EU from a non-EU country (Commission Delegated Regulation (EU) 2026/131)",
+      "primary_source_authority": "European Commission, DG SANTE",
+      "verified_date": "2026-12-20",
+      "sources": [
+        {
+          "url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-denmark",
+          "authority": "USDA APHIS, Pet Travel",
+          "title": "Pet Travel From the United States to Denmark",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://food.ec.europa.eu/animals/live-animal-movements/dogs-cats-and-ferrets/bringing-pet-eu-non-eu-country_en",
+          "authority": "European Commission, DG SANTE",
+          "title": "Bringing a pet into the EU from a non-EU country (Commission Delegated Regulation (EU) 2026/131)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://food.ec.europa.eu/animals/live-animal-movements/dogs-cats-and-ferrets/listing-territories-and-non-eu-countries_en",
+          "authority": "European Commission, DG SANTE",
+          "title": "Listing of territories and non-EU countries (Implementing Regulation (EU) 2026/636, Annex II includes the United States)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.en.foedevarestyrelsen.dk/animals/animal-welfare/danish-legislation-on-dogs",
+          "authority": "Danish Veterinary and Food Authority",
+          "title": "Danish Legislation on Dogs (13 prohibited breeds)",
+          "verified_date": "2026-12-20"
+        }
+      ]
     }
   },
   "sources": [
@@ -464,15 +528,15 @@
     },
     {
       "title": "Danish Citizenship by Naturalisation",
-      "publisher": "Ministry of Immigration and Integration Denmark",
-      "url": "https://uim.dk/arbejdsomraader/statsborgerskab/in-english/conditions-for-foreign-citizens-acquisition-of-danish-citizenship/",
-      "verified_date": "2026-12-20"
+      "url": "https://uim.dk/statsborgerskab/udenlandske-statsborgere/betingelser/",
+      "verified_date": "2026-12-20",
+      "authority": "Ministry of Immigration and Integration Denmark"
     },
     {
       "title": "Permanent Residence Permit",
-      "publisher": "New to Denmark (nyidanmark.dk)",
       "url": "https://www.nyidanmark.dk/en-GB/You-want-to-apply/Permanent-residence-permit",
-      "verified_date": "2026-12-20"
+      "verified_date": "2026-12-20",
+      "authority": "New to Denmark (nyidanmark.dk)"
     },
     {
       "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
@@ -544,6 +608,36 @@
       "url": "https://www.numbeo.com/cost-of-living/in/Copenhagen",
       "authority": "Numbeo Cost of Living (crowdsourced)",
       "title": "Copenhagen: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-denmark",
+      "authority": "USDA APHIS, Pet Travel",
+      "title": "Pet Travel From the United States to Denmark",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://food.ec.europa.eu/animals/live-animal-movements/dogs-cats-and-ferrets/bringing-pet-eu-non-eu-country_en",
+      "authority": "European Commission, DG SANTE",
+      "title": "Bringing a pet into the EU from a non-EU country (Commission Delegated Regulation (EU) 2026/131)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://food.ec.europa.eu/animals/live-animal-movements/dogs-cats-and-ferrets/listing-territories-and-non-eu-countries_en",
+      "authority": "European Commission, DG SANTE",
+      "title": "Listing of territories and non-EU countries (Implementing Regulation (EU) 2026/636, Annex II includes the United States)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.en.foedevarestyrelsen.dk/animals/animal-welfare/danish-legislation-on-dogs",
+      "authority": "Danish Veterinary and Food Authority",
+      "title": "Danish Legislation on Dogs (13 prohibited breeds)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "title": "Danish Citizenship by Naturalisation",
+      "authority": "Ministry of Immigration and Integration Denmark",
+      "url": "https://uim.dk/arbejdsomraader/statsborgerskab/in-english/conditions-for-foreign-citizens-acquisition-of-danish-citizenship/",
       "verified_date": "2026-12-20"
     }
   ]

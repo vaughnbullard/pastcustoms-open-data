@@ -410,6 +410,52 @@
           "verified_date": "2026-12-20"
         }
       ]
+    },
+    "pet_import": {
+      "iso_microchip_required": "Yes",
+      "microchip_notes": "Microchip mandatory for dogs and cats of all ages entering Colombia (ICA Resolucion 23102 de 2026).",
+      "rabies_vaccine_wait_days": 21,
+      "rabies_vaccine_notes": "Valid rabies vaccination certificate must accompany the pet.",
+      "rabies_titer_test_required": "No",
+      "rabies_titer_notes": "No rabies antibody test required.",
+      "usda_aphis_endorsement_required": "Yes",
+      "usda_endorsement_notes": "Health certificate issued by a USDA-accredited veterinarian and endorsed by USDA APHIS; no notary or consular stamp needed.",
+      "usda_certificate_validity_days": 10,
+      "certificate_validity_notes": "Endorsed within 10 days of travel.",
+      "mandatory_quarantine": "No",
+      "quarantine_notes": "No quarantine for pet dogs and cats.",
+      "tapeworm_treatment_dogs": "No",
+      "import_permit_required": "No",
+      "extra_requirements": "Personal pets need no import permit; carry at least one photocopy of the original health certificate.",
+      "banned_or_restricted_breeds": "No national breed-specific import ban identified in the sources reviewed; local or municipal rules may still apply.",
+      "breed_import_ban": "No",
+      "regulatory_framework": "ICA requirements (Resolucion 23102 of November 25, 2026)",
+      "pet_friction_score": 1.75,
+      "pet_friction_tier": "Low",
+      "friction_score_breakdown": {
+        "base": 1.0,
+        "microchip": 0.25,
+        "rabies_wait": 0.0,
+        "rabies_titer": 0.0,
+        "usda_endorsement": 0.25,
+        "short_certificate_window": 0.25,
+        "quarantine": 0.0,
+        "tapeworm": 0.0,
+        "breed_ban": 0.0,
+        "permit_or_consular": 0.0
+      },
+      "primary_source_url": "https://www.ica.gov.co/noticias/ica-requisitos-viaje-mascotas-perros-gatos",
+      "primary_source_title": "Viajar con su mascota: microchip obligatorio para perros y gatos de todas las edades (Resolucion 23102 de 2026)",
+      "primary_source_authority": "ICA (Colombia)",
+      "verified_date": "2026-12-20",
+      "sources": [
+        {
+          "url": "https://www.ica.gov.co/noticias/ica-requisitos-viaje-mascotas-perros-gatos",
+          "authority": "ICA (Colombia)",
+          "title": "Viajar con su mascota: microchip obligatorio para perros y gatos de todas las edades (Resolucion 23102 de 2026)",
+          "verified_date": "2026-12-20"
+        }
+      ]
     }
   },
   "sources": [
@@ -477,15 +523,15 @@
     },
     {
       "title": "Nacionalidad Colombiana por Adopcion (Ley 43 de 1993)",
-      "publisher": "Cancilleria de Colombia",
       "url": "https://www.cancilleria.gov.co/tramites_servicios/nacionalidad/adquisicion",
-      "verified_date": "2026-12-20"
+      "verified_date": "2026-12-20",
+      "authority": "Cancilleria de Colombia"
     },
     {
       "title": "Resolucion 5477 de 2022 (Visas de Residente)",
-      "publisher": "Cancilleria de Colombia",
       "url": "https://www.cancilleria.gov.co/tramites_servicios/visa",
-      "verified_date": "2026-12-20"
+      "verified_date": "2026-12-20",
+      "authority": "Cancilleria de Colombia"
     },
     {
       "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
@@ -551,6 +597,12 @@
       "url": "https://www.numbeo.com/cost-of-living/in/Bogota",
       "authority": "Numbeo Cost of Living (crowdsourced)",
       "title": "Bogota: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ica.gov.co/noticias/ica-requisitos-viaje-mascotas-perros-gatos",
+      "authority": "ICA (Colombia)",
+      "title": "Viajar con su mascota: microchip obligatorio para perros y gatos de todas las edades (Resolucion 23102 de 2026)",
       "verified_date": "2026-12-20"
     }
   ]

@@ -405,6 +405,52 @@
           "verified_date": "2026-12-20"
         }
       ]
+    },
+    "pet_import": {
+      "iso_microchip_required": "No",
+      "microchip_notes": "Microchip not listed as mandatory.",
+      "rabies_vaccine_wait_days": 21,
+      "rabies_vaccine_notes": "Rabies vaccination date and product must be recorded on the certificate.",
+      "rabies_titer_test_required": "No",
+      "rabies_titer_notes": "No rabies antibody test required.",
+      "usda_aphis_endorsement_required": "Yes",
+      "usda_endorsement_notes": "Health certificate (APHIS Form 7001) issued by a USDA-accredited veterinarian, endorsed by APHIS, and legalized at a Bolivian consulate for a fee.",
+      "usda_certificate_validity_days": 90,
+      "certificate_validity_notes": "Certificate must be issued within 3 months before arrival.",
+      "mandatory_quarantine": "No",
+      "quarantine_notes": "No quarantine when requirements are met.",
+      "tapeworm_treatment_dogs": "No",
+      "import_permit_required": "No",
+      "extra_requirements": "Consular legalization at a Bolivian consulate is required before travel.",
+      "banned_or_restricted_breeds": "No national breed-specific import ban identified in the sources reviewed; local or municipal rules may still apply.",
+      "breed_import_ban": "No",
+      "regulatory_framework": "SENASAG requirements as published by USDA APHIS",
+      "pet_friction_score": 1.5,
+      "pet_friction_tier": "Low",
+      "friction_score_breakdown": {
+        "base": 1.0,
+        "microchip": 0.0,
+        "rabies_wait": 0.0,
+        "rabies_titer": 0.0,
+        "usda_endorsement": 0.25,
+        "short_certificate_window": 0.0,
+        "quarantine": 0.0,
+        "tapeworm": 0.0,
+        "breed_ban": 0.0,
+        "permit_or_consular": 0.25
+      },
+      "primary_source_url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-bolivia",
+      "primary_source_title": "Pet Travel From the United States to Bolivia",
+      "primary_source_authority": "USDA APHIS, Pet Travel",
+      "verified_date": "2026-12-20",
+      "sources": [
+        {
+          "url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-bolivia",
+          "authority": "USDA APHIS, Pet Travel",
+          "title": "Pet Travel From the United States to Bolivia",
+          "verified_date": "2026-12-20"
+        }
+      ]
     }
   },
   "sources": [
@@ -466,15 +512,15 @@
     },
     {
       "title": "Constitucion Politica del Estado (Art. 141-143)",
-      "publisher": "InfoLeyes Bolivia",
       "url": "https://bolivia.infoleyes.com/articulo/9343",
-      "verified_date": "2026-12-20"
+      "verified_date": "2026-12-20",
+      "authority": "InfoLeyes Bolivia"
     },
     {
       "title": "Direccion General de Migracion (Ley 370)",
-      "publisher": "DIGEMIG Bolivia",
       "url": "https://www.migracion.gob.bo/",
-      "verified_date": "2026-12-20"
+      "verified_date": "2026-12-20",
+      "authority": "DIGEMIG Bolivia"
     },
     {
       "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
@@ -534,6 +580,12 @@
       "url": "https://www.numbeo.com/cost-of-living/in/La-Paz",
       "authority": "Numbeo Cost of Living (crowdsourced)",
       "title": "La Paz: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-bolivia",
+      "authority": "USDA APHIS, Pet Travel",
+      "title": "Pet Travel From the United States to Bolivia",
       "verified_date": "2026-12-20"
     }
   ]

@@ -410,6 +410,52 @@
           "verified_date": "2026-12-20"
         }
       ]
+    },
+    "pet_import": {
+      "iso_microchip_required": "No",
+      "microchip_notes": "Microchip only when the destination country requires it for return; not listed for entry.",
+      "rabies_vaccine_wait_days": 21,
+      "rabies_vaccine_notes": "Rabies vaccination mandatory from 3 months of age.",
+      "rabies_titer_test_required": "No",
+      "rabies_titer_notes": "Rabies antibody test only when the country of return requires it.",
+      "usda_aphis_endorsement_required": "Yes",
+      "usda_endorsement_notes": "Original export health certificate issued by the official authority of the country of origin.",
+      "usda_certificate_validity_days": "See certificate",
+      "certificate_validity_notes": "No fixed validity window published in the sources reviewed.",
+      "mandatory_quarantine": "No",
+      "quarantine_notes": "No quarantine when requirements are met.",
+      "tapeworm_treatment_dogs": "No",
+      "import_permit_required": "No",
+      "extra_requirements": "Dogs: parvovirus, distemper, hepatitis, leptospirosis, and rabies vaccines. Cats: panleukopenia and rabies. Parasite treatment within 15 days before travel.",
+      "banned_or_restricted_breeds": "No national breed-specific import ban identified in the sources reviewed; local or municipal rules may still apply.",
+      "breed_import_ban": "No",
+      "regulatory_framework": "SENASA requirements for entry of pet dogs and cats",
+      "pet_friction_score": 1.25,
+      "pet_friction_tier": "Low",
+      "friction_score_breakdown": {
+        "base": 1.0,
+        "microchip": 0.0,
+        "rabies_wait": 0.0,
+        "rabies_titer": 0.0,
+        "usda_endorsement": 0.25,
+        "short_certificate_window": 0.0,
+        "quarantine": 0.0,
+        "tapeworm": 0.0,
+        "breed_ban": 0.0,
+        "permit_or_consular": 0.0
+      },
+      "primary_source_url": "https://cdn.www.gob.pe/uploads/document/file/7406171/5651-viaja_con_tu_mascota.pdf",
+      "primary_source_title": "Viaja con tu mascota: requisitos para el ingreso de mascotas al Peru",
+      "primary_source_authority": "SENASA (Peru)",
+      "verified_date": "2026-12-20",
+      "sources": [
+        {
+          "url": "https://cdn.www.gob.pe/uploads/document/file/7406171/5651-viaja_con_tu_mascota.pdf",
+          "authority": "SENASA (Peru)",
+          "title": "Viaja con tu mascota: requisitos para el ingreso de mascotas al Peru",
+          "verified_date": "2026-12-20"
+        }
+      ]
     }
   },
   "sources": [
@@ -477,15 +523,15 @@
     },
     {
       "title": "Principales Cambios en la Nueva Ley de Nacionalidad (Ley 32421)",
-      "publisher": "Migraciones Peru (gob.pe)",
       "url": "https://www.gob.pe/institucion/migraciones/noticias/1227835-conoce-los-principales-cambios-en-la-nueva-ley-de-nacionalidad",
-      "verified_date": "2026-12-20"
+      "verified_date": "2026-12-20",
+      "authority": "Migraciones Peru (gob.pe)"
     },
     {
       "title": "Ley 32421 Nueva Ley de Nacionalidad",
-      "publisher": "Diario Oficial El Peruano",
       "url": "https://busquedas.elperuano.pe/dispositivo/NL/2428226-2",
-      "verified_date": "2026-12-20"
+      "verified_date": "2026-12-20",
+      "authority": "Diario Oficial El Peruano"
     },
     {
       "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
@@ -551,6 +597,12 @@
       "url": "https://www.numbeo.com/cost-of-living/in/Lima",
       "authority": "Numbeo Cost of Living (crowdsourced)",
       "title": "Lima: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://cdn.www.gob.pe/uploads/document/file/7406171/5651-viaja_con_tu_mascota.pdf",
+      "authority": "SENASA (Peru)",
+      "title": "Viaja con tu mascota: requisitos para el ingreso de mascotas al Peru",
       "verified_date": "2026-12-20"
     }
   ]

@@ -1,0 +1,584 @@
+{
+  "slug": "cyprus",
+  "name": "Cyprus",
+  "iso2": "CY",
+  "region": "Europe",
+  "hub_url": "https://pastcustoms.com/expat/cyprus",
+  "last_verified": "2026-12-20",
+  "datasets": {
+    "tax_treaty": {
+      "irs_income_tax_treaty": "Yes",
+      "treaty_in_force_date": "1984 (in force Dec 31, 1985)",
+      "saving_clause_notes": "Standard US saving clause (Art. 1(3)); Art. 24 allocates Social Security benefits to the payer state (US) with treaty relief under Art. 5.",
+      "ssa_totalization": "No",
+      "totalization_in_force_date": null,
+      "tax_system": "Worldwide",
+      "special_expat_regimes": [
+        {
+          "name": "Non-Domiciled (Non-Dom) Regime & 50% Employment Exemption",
+          "summary": "Non-Dom residents pay 0% Special Defence Contribution on worldwide dividends and interest for 17 years; inbound employees earning over EUR 55,000/yr can claim a 50% income tax exemption for up to 17 years; foreign pensions taxed at 5% above EUR 3,420/yr.",
+          "duration_years": 17,
+          "eligibility": "Foreign-born/non-domiciled tax residents (60-day or 183-day rule)"
+        }
+      ],
+      "roth_ira_treatment": "No explicit Roth IRA clause; foreign pensions qualify for Cyprus's 5% flat rate above EUR 3,420/yr (or standard progressive scale), while dividends/interest are 0% SDC for Non-Doms.",
+      "sources": [
+        {
+          "url": "https://www.irs.gov/businesses/international-businesses/cyprus-tax-treaty-documents",
+          "authority": "IRS",
+          "title": "Cyprus Tax Treaty Documents (1984 Convention)",
+          "verified_date": "2026-12-21"
+        },
+        {
+          "url": "https://www.ssa.gov/international/agreements_overview.html",
+          "authority": "SSA",
+          "title": "U.S. International Social Security Agreements",
+          "verified_date": "2026-12-21",
+          "notes": "Confirmed no US-Cyprus totalization agreement"
+        },
+        {
+          "url": "https://www.mof.gov.cy/mof/tax/taxdep.nsf/index_en/index_en",
+          "authority": "Tax Department (Cyprus)",
+          "title": "Cyprus Non-Domicile & Foreign Pension Tax Rules",
+          "verified_date": "2026-12-21"
+        }
+      ]
+    },
+    "visa_thresholds": {
+      "fx_rate_date": "2026-12-20",
+      "has_digital_nomad_visa": true,
+      "has_passive_retirement_visa": true,
+      "has_active_investor_visa": true,
+      "lowest_monthly_income_usd": 2138,
+      "yoy_change_note": "Cyprus maintains EUR 3,500/mo net for its Digital Nomad Visa (extended program) and EUR 300,000+ for Fast-Track Permanent Residency (Reg 6(2)).",
+      "pathways": [
+        {
+          "visa_name": "Cyprus Digital Nomad Visa",
+          "category": "digital_nomad",
+          "status": "Active",
+          "min_monthly_income_local": 3500,
+          "min_annual_income_local": 42000,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": "EUR",
+          "min_monthly_income_usd": 3741,
+          "min_annual_income_usd": 44891,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": "2026-12-20",
+          "dependent_addon_notes": "+20% for spouse (EUR 4,200/mo) and +15% per child",
+          "max_duration_notes": "1 year, renewable for 2 additional years (3 years max)",
+          "effective_date": null,
+          "yoy_change_pct": null,
+          "notes": "Requires EUR 3,500/mo net income from non-Cypriot employers/clients."
+        },
+        {
+          "visa_name": "Category F / Visitor Temporary Residence (Pink Slip)",
+          "category": "retirement_passive",
+          "status": "Active",
+          "min_monthly_income_local": 2000,
+          "min_annual_income_local": 24000,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": "EUR",
+          "min_monthly_income_usd": 2138,
+          "min_annual_income_usd": 25652,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": "2026-12-20",
+          "dependent_addon_notes": "+20% for spouse and +15% per child",
+          "max_duration_notes": "1 year renewable (Pink Slip) or Permanent Residence (Category F)",
+          "effective_date": null,
+          "yoy_change_pct": null,
+          "notes": "Pink Slip visitor residence requires EUR 24,000/yr (EUR 2,000/mo) verifiable foreign income plus bank deposit; Category F PR requires EUR 9,568/yr statutory floor (higher in practice)."
+        },
+        {
+          "visa_name": "Fast-Track Permanent Residency (Regulation 6(2))",
+          "category": "investor",
+          "status": "Active",
+          "min_monthly_income_local": 4167,
+          "min_annual_income_local": 50004,
+          "min_savings_local": null,
+          "min_investment_local": 300000,
+          "local_currency": "EUR",
+          "min_monthly_income_usd": 4454,
+          "min_annual_income_usd": 53446,
+          "min_savings_usd": null,
+          "min_investment_usd": 320648,
+          "fx_rate_date": "2026-12-20",
+          "dependent_addon_notes": "+EUR 15,000/yr insured foreign income for spouse, +EUR 10,000/yr per child",
+          "max_duration_notes": "Permanent Residence (visit once every 2 years to maintain)",
+          "effective_date": null,
+          "yoy_change_pct": null,
+          "notes": "EUR 300,000 (+VAT) new residential/commercial property or qualifying Cyprus company/fund investment plus EUR 50,000/yr (EUR 4,167/mo) foreign income."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.mip.gov.cy/dmm/md.nsf/home_en/home_en",
+          "authority": "Migration Department (Cyprus)",
+          "title": "Digital Nomad Visa, Visitor Pink Slip & Reg 6(2) Permanent Residency",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "social_security": {
+      "ssa_year": 2027,
+      "ssa_cola_pct": 3.6,
+      "ssa_single_avg_usd": 2170,
+      "ssa_couple_avg_usd": 3355,
+      "benchmark_cities": "Limassol / Paphos",
+      "solo_monthly_cost_usd": 1519,
+      "couple_monthly_cost_usd": 2740,
+      "single_monthly_surplus_usd": 651,
+      "single_pct_of_ssa_required": 70.0,
+      "single_ssa_covers_100pct": true,
+      "couple_monthly_surplus_usd": 615,
+      "couple_pct_of_ssa_required": 81.7,
+      "couple_ssa_covers_100pct": true,
+      "retirement_visa_program": "Category F / Visitor Temporary Residence (Pink Slip)",
+      "retirement_visa_floor_usd": 2138,
+      "retirement_visa_gap_usd": 32,
+      "single_ssa_qualifies_retirement_visa": "Yes",
+      "ssa_payments_abroad_allowed": true,
+      "ssa_idd_available": true,
+      "local_tax_category": "Exempt Locally (Treaty - US Only)",
+      "local_tax_exempt": true,
+      "local_tax_notes": "US-Cyprus Treaty Art. 24 allocates Social Security payments exclusively to the payer state (US).",
+      "sources": [
+        {
+          "url": "https://www.ssa.gov/cola/factsheets/2027.html",
+          "authority": "Social Security Administration (SSA)",
+          "title": "2027 Cost-of-Living Adjustment (COLA) Fact Sheet (3.6% COLA; $2,170 Single / $3,355 Couple)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ssa.gov/international/countrylist6.htm",
+          "authority": "Social Security Administration (SSA)",
+          "title": "Country List 6: International Direct Deposit (IDD) Eligible Countries",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ssa.gov/pubs/EN-05-10137.pdf",
+          "authority": "Social Security Administration (SSA)",
+          "title": "Your Payments While You Are Outside the United States (Pub. EN-05-10137)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "authority": "Past Customs Research",
+          "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (World Bank PPP + BLS + BEA)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "citizenship_clock": {
+      "years_to_permanent_residency": 5,
+      "pr_notes": "5 yrs legal residence (or immediate Fast-Track PR under Reg 6(2) with EUR 300,000 investment).",
+      "years_to_citizenship": 8,
+      "citizenship_clock_notes": "8 yrs cumulative legal residence within the preceding 11 years (with continuous final 12 months); fast-tracked to 4-5 yrs for highly skilled tech/research workers with A2/B1 Greek under the 2023-2024 amendment.",
+      "physical_presence_days_per_year": 183,
+      "physical_presence_rule": "At least 7 yrs cumulative physical stay in 10 yrs prior to the final continuous 12-month period (max 90 days absent in final year).",
+      "language_level_required": "B1 Greek (A2 for 5-yr highly skilled track)",
+      "language_cefr_tier": "B1+",
+      "dual_citizenship_allowed": "Yes",
+      "dual_citizenship_notes": "Cyprus permits full dual citizenship; US citizens retain US nationality.",
+      "citizenship_by_descent": "Parent (1st generation born abroad to a Cypriot citizen parent).",
+      "citizenship_test_required": "Yes",
+      "recent_law_change_2024_2026": "Civil Registry Law amendment (Dec 2023 / effective 2024) introduced 4-year (B1 Greek) and 5-year (A2 Greek) fast-track naturalization for highly skilled foreign employees.",
+      "sources": [
+        {
+          "title": "Acquisition of Cypriot Citizenship by Naturalization",
+          "authority": "Migration Department (Cyprus)",
+          "url": "https://www.mip.gov.cy/dmm/md.nsf/home_en/home_en",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "healthcare": {
+      "public_healthcare_system": "GESY (General Healthcare System)",
+      "public_access_tier": "Contributory / Buy-In",
+      "public_eligibility_wait_label": "On PR or local employment (2.65% contribution)",
+      "public_eligibility_wait_months": 0,
+      "public_eligibility_notes": "Permanent Residents (including Reg 6(2)) and locally employed work-permit holders enroll in GESY by paying 2.65% of income (capped at EUR 180,000/yr); Pink Slip / DNV temporary visitors must carry private insurance.",
+      "statutory_buy_in_type": "Employment / PR Only",
+      "statutory_buy_in_local": "2.65% of income (GESY beneficiary contribution)",
+      "statutory_buy_in_usd_monthly": null,
+      "private_insurance_monthly_usd_age_40": [
+        90,
+        195
+      ],
+      "private_insurance_monthly_usd_age_60": [
+        210,
+        450
+      ],
+      "private_insurance_notes": "Private Cyprus inpatient/outpatient policies are widely used by Pink Slip visitors and Digital Nomads prior to PR.",
+      "visa_private_insurance_mandate": "Yes",
+      "visa_insurance_notes": "Digital Nomad Visa and Pink Slip applications require comprehensive private health insurance valid in Cyprus.",
+      "medicare_abroad_covered": false,
+      "sources": [
+        {
+          "title": "GESY Beneficiary Eligibility",
+          "authority": "Health Insurance Organisation (Cyprus)",
+          "url": "https://www.gesy.org.cy/",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "banking_fatca": {
+      "fatca_iga_model": "Model 1",
+      "fatca_iga_status": "Model 1 - In Force",
+      "fatca_iga_date": "2015-09-21",
+      "fatca_iga_notes": "Reciprocal Model 1 IGA entered into force Sept 21, 2015.",
+      "eu_basic_payment_account_right": true,
+      "local_tax_id_required": "Yes",
+      "local_tax_id_name": "TIC (Tax Identification Code)",
+      "residency_card_required": "Resident Strongly Preferred",
+      "non_resident_account_possible": true,
+      "w9_or_fatca_self_cert_required": "Yes",
+      "fatca_friction_tier": "Moderate",
+      "retail_checking_friction": "Moderate",
+      "investment_brokerage_friction": "High",
+      "typical_days_to_open": "7-21 days",
+      "typical_days_to_open_min": 7,
+      "typical_days_to_open_max": 21,
+      "fbar_and_8938_applicable": true,
+      "us_citizen_friction_notes": "EU basic payment account right applies to legal residents; Cypriot banks (Bank of Cyprus, Hellenic) enforce thorough AML/source-of-funds KYC and W-9 collection, taking 1-3 weeks.",
+      "friction_score": 3,
+      "sources": [
+        {
+          "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
+          "authority": "U.S. Department of the Treasury",
+          "title": "Foreign Account Tax Compliance Act (FATCA) Intergovernmental Agreement (IGA) Archive",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://eur-lex.europa.eu/eli/dir/2014/92/oj",
+          "authority": "European Union (EUR-Lex)",
+          "title": "Directive 2014/92/EU on Payment Accounts (Basic Payment Account Right for Legal Residents)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.fincen.gov/report-foreign-bank-and-financial-accounts",
+          "authority": "Financial Crimes Enforcement Network (FinCEN)",
+          "title": "Report of Foreign Bank and Financial Accounts (FBAR, FinCEN Form 114 - $10,000 Aggregate Threshold)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.irs.gov/businesses/corporations/summary-of-fatca-reporting-for-us-taxpayers",
+          "authority": "Internal Revenue Service (IRS)",
+          "title": "Summary of FATCA Reporting for U.S. Taxpayers (Form 8938 Thresholds & Comparison to FBAR)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.centralbank.cy/en",
+          "authority": "Central Bank of Cyprus",
+          "title": "Central Bank of Cyprus Payment Accounts & AML Directives",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "paperwork_apostille": {
+      "hague_apostille_member": "Yes",
+      "hague_apostille_party": "Yes",
+      "hague_apostille_date": "1973-04-30",
+      "hague_status_note": "Apostille Convention in force; US federal and state apostilles replace consular legalization.",
+      "fbi_background_check_required": "Yes",
+      "fbi_check_validity_days": 180,
+      "fbi_background_check_validity_days": 180,
+      "fbi_check_validity_note": "FBI background check must be issued within 6 months",
+      "fbi_federal_apostille_required": "Yes: FBI Identity History Summary is a federal document and needs a U.S. Department of State apostille (not a state apostille)",
+      "fbi_check_notes": "Requires U.S. Department of State federal apostille for Digital Nomad Visa, Pink Slip, and Reg 6(2) Permanent Residency.",
+      "sworn_translation_required": "Certified",
+      "sworn_translator_term": "PIO / Sworn Translator (English documents generally accepted)",
+      "translation_notes": "English-language US documents are widely accepted by the Cyprus Migration Department without Greek translation.",
+      "consular_filing_required": "In-Country Allowed",
+      "consular_filing_notes": "US citizens enter visa-free for 90 days and file Digital Nomad, Pink Slip, or Reg 6(2) applications directly with the Civil Registry & Migration Department in Nicosia.",
+      "post_arrival_registration_days": 90,
+      "post_arrival_registration_note": "Must submit residence permit application and biometrics at Migration Department within 90 days of entry (ARC issued on filing).",
+      "biometrics_card_wait_weeks": "6-12 weeks",
+      "us_license_exchange": "No Exchange",
+      "us_license_exchange_notes": "US driver licenses are valid for 6 months of residency; no direct US-Cyprus exchange agreement, so Cyprus theory and road tests are required.",
+      "paperwork_friction_tier": "High",
+      "paperwork_friction_score": 3.5,
+      "friction_score_breakdown": {
+        "fbi_background_check": 1.0,
+        "tight_validity_window": 0.0,
+        "sworn_translation": 0.5,
+        "consular_filing": 0.0,
+        "us_license_exchange": 1.0
+      },
+      "sources": [
+        {
+          "url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+          "authority": "HCCH (Hague Conference on Private International Law)",
+          "title": "Status Table: Convention of 5 October 1961 Abolishing the Requirement of Legalisation for Foreign Public Documents (Apostille Convention)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.fbi.gov/services/cjis/identity-history-summary-checks",
+          "authority": "FBI, Criminal Justice Information Services (CJIS)",
+          "title": "Identity History Summary Checks (FBI Background Check)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/office-of-authentications.html",
+          "authority": "U.S. Department of State, Office of Authentications",
+          "title": "Office of Authentications: Federal Apostilles for FBI and Other Federal Documents",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.mip.gov.cy/dmm/md.nsf/home_en/home_en",
+          "authority": "Migration Department (Cyprus)",
+          "title": "Document Legalization & Biometric ARC Procedures",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "family_schools": {
+      "school_hub_city": "Nicosia / Limassol",
+      "intl_school_tuition_low_usd": 13467,
+      "intl_school_tuition_median_usd": 15819,
+      "intl_school_tuition_high_usd": 19132,
+      "intl_school_tuition_bands": {
+        "band_1": 13467,
+        "band_2": 15819,
+        "band_3": 19132
+      },
+      "benchmark_school_examples": [
+        "American International School in Cyprus (AISC, Nicosia)"
+      ],
+      "tuition_school_year": "2026-2027",
+      "tuition_currency_original": "EUR",
+      "public_school_access": "Free (Local Language)",
+      "public_school_language": "Greek",
+      "public_school_notes": "Public Greek-language schools are free; Cyprus has a large, affordable British/American private international school sector (EUR 8,000-18,000/yr).",
+      "childcare_monthly_usd": 481,
+      "childcare_monthly_usd_range": [
+        321,
+        695
+      ],
+      "childcare_subsidy_notes": "No national fee cap applied to the figure; reported private full-day preschool fees in the hub city.",
+      "family_4_baseline_source_usd": 4037,
+      "family_4_monthly_cost_no_school_usd": 4037,
+      "family_4_monthly_cost_with_2_intl_schools_usd": 6673,
+      "family_cost_formula": "family_comfortable_usd 4,037 (Past Customs 2027 Affordability Index) + 2 x median tuition 15,819 / 12 = 4,037 + 2,636 = 6,673",
+      "dependent_visa_addon_notes": "Digital Nomad Visa adds +20% for spouse and +15% per child; Reg 6(2) adds +EUR 15,000/yr spouse and +EUR 10,000/yr per child.",
+      "family_affordability_tier": "Premium",
+      "fx_rate_date": "2026-12-20",
+      "verified_date": "2026-12-20",
+      "intl_school_annual_tuition_usd_range": [
+        13467,
+        19132
+      ],
+      "dependent_income_addon_notes": "Digital Nomad Visa adds +20% for spouse and +15% per child; Reg 6(2) adds +EUR 15,000/yr spouse and +EUR 10,000/yr per child.",
+      "sources": [
+        {
+          "url": "https://www.aisc.ac.cy/admissions/tuition-and-fees/",
+          "authority": "American International School in Cyprus",
+          "title": "AISC Tuition & Fees Schedule",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Nicosia",
+          "authority": "Numbeo Cost of Living (crowdsourced)",
+          "title": "Nicosia: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "authority": "Past Customs",
+          "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (family_comfortable_usd)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "pet_import": {
+      "iso_microchip_required": "Yes",
+      "microchip_notes": "ISO 11784/11785 microchip implanted before the rabies vaccination.",
+      "rabies_vaccine_wait_days": 21,
+      "rabies_vaccine_notes": "Primary rabies vaccination at 12 weeks or older, at least 21 days before travel.",
+      "rabies_titer_test_required": "No",
+      "rabies_titer_notes": "No rabies antibody test: the United States is listed in Annex II to Implementing Regulation (EU) 2026/636.",
+      "usda_aphis_endorsement_required": "Yes",
+      "usda_endorsement_notes": "EU animal health certificate issued by a USDA-accredited veterinarian and endorsed by USDA APHIS; APHIS requires original ink endorsement.",
+      "usda_certificate_validity_days": 10,
+      "certificate_validity_notes": "Certificate valid 10 days from issue until the entry check; USDA must endorse it within 10 days of arrival. Valid for onward EU travel up to 6 months.",
+      "mandatory_quarantine": "No",
+      "quarantine_notes": "No quarantine when requirements are met; non-compliant pets may be refused, returned, or quarantined at the owner's expense.",
+      "tapeworm_treatment_dogs": "No",
+      "import_permit_required": "No",
+      "extra_requirements": "Owner declaration of non-commercial movement; entry through a designated travellers' point of entry. Nobivac NXT rabies vaccine does not meet EU requirements.",
+      "banned_or_restricted_breeds": "No national breed-specific import ban identified in the sources reviewed; local or municipal rules may still apply.",
+      "breed_import_ban": "No",
+      "regulatory_framework": "EU non-commercial pet movement rules (Commission Delegated Regulation (EU) 2026/131), applied by Cyprus",
+      "pet_friction_score": 1.75,
+      "pet_friction_tier": "Low",
+      "friction_score_breakdown": {
+        "base": 1.0,
+        "microchip": 0.25,
+        "rabies_wait": 0.0,
+        "rabies_titer": 0.0,
+        "usda_endorsement": 0.25,
+        "short_certificate_window": 0.25,
+        "quarantine": 0.0,
+        "tapeworm": 0.0,
+        "breed_ban": 0.0,
+        "permit_or_consular": 0.0
+      },
+      "primary_source_url": "https://food.ec.europa.eu/animals/live-animal-movements/dogs-cats-and-ferrets/bringing-pet-eu-non-eu-country_en",
+      "primary_source_title": "Bringing a pet into the EU from a non-EU country (Commission Delegated Regulation (EU) 2026/131)",
+      "primary_source_authority": "European Commission, DG SANTE",
+      "verified_date": "2026-12-20",
+      "sources": [
+        {
+          "url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-cyprus",
+          "authority": "USDA APHIS, Pet Travel",
+          "title": "Pet Travel From the United States to Cyprus",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://food.ec.europa.eu/animals/live-animal-movements/dogs-cats-and-ferrets/bringing-pet-eu-non-eu-country_en",
+          "authority": "European Commission, DG SANTE",
+          "title": "Bringing a pet into the EU from a non-EU country (Commission Delegated Regulation (EU) 2026/131)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://food.ec.europa.eu/animals/live-animal-movements/dogs-cats-and-ferrets/listing-territories-and-non-eu-countries_en",
+          "authority": "European Commission, DG SANTE",
+          "title": "Listing of territories and non-EU countries (Implementing Regulation (EU) 2026/636, Annex II includes the United States)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.irs.gov/businesses/international-businesses/cyprus-tax-treaty-documents",
+      "authority": "IRS",
+      "title": "Cyprus Tax Treaty Documents (1984 Convention)",
+      "verified_date": "2026-12-21"
+    },
+    {
+      "url": "https://www.ssa.gov/international/agreements_overview.html",
+      "authority": "SSA",
+      "title": "U.S. International Social Security Agreements",
+      "verified_date": "2026-12-21",
+      "notes": "Confirmed no US-Cyprus totalization agreement"
+    },
+    {
+      "url": "https://www.mof.gov.cy/mof/tax/taxdep.nsf/index_en/index_en",
+      "authority": "Tax Department (Cyprus)",
+      "title": "Cyprus Non-Domicile & Foreign Pension Tax Rules",
+      "verified_date": "2026-12-21"
+    },
+    {
+      "url": "https://www.mip.gov.cy/dmm/md.nsf/home_en/home_en",
+      "authority": "Migration Department (Cyprus)",
+      "title": "Digital Nomad Visa, Visitor Pink Slip & Reg 6(2) Permanent Residency",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/cola/factsheets/2027.html",
+      "authority": "Social Security Administration (SSA)",
+      "title": "2027 Cost-of-Living Adjustment (COLA) Fact Sheet (3.6% COLA; $2,170 Single / $3,355 Couple)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/international/countrylist6.htm",
+      "authority": "Social Security Administration (SSA)",
+      "title": "Country List 6: International Direct Deposit (IDD) Eligible Countries",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/pubs/EN-05-10137.pdf",
+      "authority": "Social Security Administration (SSA)",
+      "title": "Your Payments While You Are Outside the United States (Pub. EN-05-10137)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+      "authority": "Past Customs Research",
+      "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (World Bank PPP + BLS + BEA)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
+      "authority": "U.S. Department of the Treasury",
+      "title": "Foreign Account Tax Compliance Act (FATCA) Intergovernmental Agreement (IGA) Archive",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://eur-lex.europa.eu/eli/dir/2014/92/oj",
+      "authority": "European Union (EUR-Lex)",
+      "title": "Directive 2014/92/EU on Payment Accounts (Basic Payment Account Right for Legal Residents)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.fincen.gov/report-foreign-bank-and-financial-accounts",
+      "authority": "Financial Crimes Enforcement Network (FinCEN)",
+      "title": "Report of Foreign Bank and Financial Accounts (FBAR, FinCEN Form 114 - $10,000 Aggregate Threshold)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.irs.gov/businesses/corporations/summary-of-fatca-reporting-for-us-taxpayers",
+      "authority": "Internal Revenue Service (IRS)",
+      "title": "Summary of FATCA Reporting for U.S. Taxpayers (Form 8938 Thresholds & Comparison to FBAR)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.centralbank.cy/en",
+      "authority": "Central Bank of Cyprus",
+      "title": "Central Bank of Cyprus Payment Accounts & AML Directives",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+      "authority": "HCCH (Hague Conference on Private International Law)",
+      "title": "Status Table: Convention of 5 October 1961 Abolishing the Requirement of Legalisation for Foreign Public Documents (Apostille Convention)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.fbi.gov/services/cjis/identity-history-summary-checks",
+      "authority": "FBI, Criminal Justice Information Services (CJIS)",
+      "title": "Identity History Summary Checks (FBI Background Check)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/office-of-authentications.html",
+      "authority": "U.S. Department of State, Office of Authentications",
+      "title": "Office of Authentications: Federal Apostilles for FBI and Other Federal Documents",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.aisc.ac.cy/admissions/tuition-and-fees/",
+      "authority": "American International School in Cyprus",
+      "title": "AISC Tuition & Fees Schedule",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.numbeo.com/cost-of-living/in/Nicosia",
+      "authority": "Numbeo Cost of Living (crowdsourced)",
+      "title": "Nicosia: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-cyprus",
+      "authority": "USDA APHIS, Pet Travel",
+      "title": "Pet Travel From the United States to Cyprus",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://food.ec.europa.eu/animals/live-animal-movements/dogs-cats-and-ferrets/bringing-pet-eu-non-eu-country_en",
+      "authority": "European Commission, DG SANTE",
+      "title": "Bringing a pet into the EU from a non-EU country (Commission Delegated Regulation (EU) 2026/131)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://food.ec.europa.eu/animals/live-animal-movements/dogs-cats-and-ferrets/listing-territories-and-non-eu-countries_en",
+      "authority": "European Commission, DG SANTE",
+      "title": "Listing of territories and non-EU countries (Implementing Regulation (EU) 2026/636, Annex II includes the United States)",
+      "verified_date": "2026-12-20"
+    }
+  ]
+}

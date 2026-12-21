@@ -417,6 +417,58 @@
           "verified_date": "2026-12-20"
         }
       ]
+    },
+    "pet_import": {
+      "iso_microchip_required": "No",
+      "microchip_notes": "Microchip not listed as mandatory.",
+      "rabies_vaccine_wait_days": 30,
+      "rabies_vaccine_notes": "Rabies vaccination from 3 months of age with at least 30 days since the first vaccination; animals under 4 months are not allowed.",
+      "rabies_titer_test_required": "No",
+      "rabies_titer_notes": "No rabies antibody test required.",
+      "usda_aphis_endorsement_required": "Yes",
+      "usda_endorsement_notes": "Health certificate signed by a USDA-accredited veterinarian, endorsed by APHIS, then stamped and signed by a Panamanian consulate or embassy.",
+      "usda_certificate_validity_days": "See certificate",
+      "certificate_validity_notes": "No fixed validity window published in the sources reviewed.",
+      "mandatory_quarantine": "Conditional",
+      "quarantine_notes": "Home quarantine procedure: owner must file a Home Quarantine Request at least 3 days before arrival.",
+      "tapeworm_treatment_dogs": "No",
+      "import_permit_required": "No",
+      "extra_requirements": "Panamanian consular stamp required; apostille requirement waived since December 31, 2020.",
+      "banned_or_restricted_breeds": "No national breed-specific import ban identified in the sources reviewed; local or municipal rules may still apply.",
+      "breed_import_ban": "No",
+      "regulatory_framework": "MIDA / MINSA requirements for pet dogs, cats, and ferrets",
+      "pet_friction_score": 2.25,
+      "pet_friction_tier": "Moderate",
+      "friction_score_breakdown": {
+        "base": 1.0,
+        "microchip": 0.0,
+        "rabies_wait": 0.25,
+        "rabies_titer": 0.0,
+        "usda_endorsement": 0.25,
+        "short_certificate_window": 0.0,
+        "quarantine": 0.5,
+        "tapeworm": 0.0,
+        "breed_ban": 0.0,
+        "permit_or_consular": 0.25
+      },
+      "primary_source_url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-panama",
+      "primary_source_title": "Pet Travel From the United States to Panama",
+      "primary_source_authority": "USDA APHIS, Pet Travel",
+      "verified_date": "2026-12-20",
+      "sources": [
+        {
+          "url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-panama",
+          "authority": "USDA APHIS, Pet Travel",
+          "title": "Pet Travel From the United States to Panama",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://mida.gob.pa/2026/11/26/mida-recuerda-requisitos-sanitarios-obligatorios-para-viajes-con-mascotas/",
+          "authority": "MIDA (Panama)",
+          "title": "MIDA recuerda requisitos sanitarios obligatorios para viajes con mascotas",
+          "verified_date": "2026-12-20"
+        }
+      ]
     }
   },
   "sources": [
@@ -484,15 +536,15 @@
     },
     {
       "title": "Requisitos de Naturalizacion (Constitucion Art. 10)",
-      "publisher": "Servicio Nacional de Migracion Panama",
       "url": "https://www.migracion.gob.pa/wp-content/uploads/2025/09/REQUISITOS-DE-NATURALIZACION-ACTUALIZADO.pdf",
-      "verified_date": "2026-12-20"
+      "verified_date": "2026-12-20",
+      "authority": "Servicio Nacional de Migracion Panama"
     },
     {
       "title": "Servicio Nacional de Migracion Panama",
-      "publisher": "SNM Panama",
       "url": "https://www.migracion.gob.pa/",
-      "verified_date": "2026-12-20"
+      "verified_date": "2026-12-20",
+      "authority": "SNM Panama"
     },
     {
       "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
@@ -558,6 +610,18 @@
       "url": "https://www.numbeo.com/cost-of-living/in/Panama-City",
       "authority": "Numbeo Cost of Living (crowdsourced)",
       "title": "Panama City: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-panama",
+      "authority": "USDA APHIS, Pet Travel",
+      "title": "Pet Travel From the United States to Panama",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://mida.gob.pa/2026/11/26/mida-recuerda-requisitos-sanitarios-obligatorios-para-viajes-con-mascotas/",
+      "authority": "MIDA (Panama)",
+      "title": "MIDA recuerda requisitos sanitarios obligatorios para viajes con mascotas",
       "verified_date": "2026-12-20"
     }
   ]

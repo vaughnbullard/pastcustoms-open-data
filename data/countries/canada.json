@@ -1,0 +1,553 @@
+{
+  "slug": "canada",
+  "name": "Canada",
+  "iso2": "CA",
+  "region": "North America",
+  "hub_url": "https://pastcustoms.com/expat/canada",
+  "last_verified": "2026-12-20",
+  "datasets": {
+    "tax_treaty": {
+      "irs_income_tax_treaty": "Yes",
+      "treaty_in_force_date": "1980 (in force Aug 16, 1984; 5th Protocol 2007)",
+      "saving_clause_notes": "Saving clause (Art. XXIX(2)) with major exceptions including Art. XVIII(5) Social Security (85% inclusion in Canada, exempt in US for Canadian residents) and Art. XVIII(7) Roth IRA election.",
+      "ssa_totalization": "Yes",
+      "totalization_in_force_date": "1984-08-01",
+      "tax_system": "Worldwide",
+      "special_expat_regimes": [],
+      "roth_ira_treatment": "Explicitly protected under Art. XVIII(7) (5th Protocol) if a one-time CRA treaty election is filed by the first Canadian tax deadline and no Canadian-resident contributions are made.",
+      "sources": [
+        {
+          "url": "https://www.irs.gov/businesses/international-businesses/canada-tax-treaty-documents",
+          "authority": "IRS",
+          "title": "Canada Tax Treaty Documents (1980 Convention & Protocols)",
+          "verified_date": "2026-12-21"
+        },
+        {
+          "url": "https://www.ssa.gov/international/agreements_overview.html",
+          "authority": "SSA",
+          "title": "U.S. International Social Security Agreements",
+          "verified_date": "2026-12-21",
+          "notes": "Canada entry into force: August 1, 1984"
+        },
+        {
+          "url": "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/income-tax/income-tax-folios-index/series-5-international-residency/folio-3-cross-border-issues/income-tax-folio-s5-f3-c1-taxation-roth-ira.html",
+          "authority": "CRA (Canada)",
+          "title": "Income Tax Folio S5-F3-C1: Taxation of a Roth IRA",
+          "verified_date": "2026-12-21"
+        }
+      ]
+    },
+    "visa_thresholds": {
+      "fx_rate_date": "2026-12-20",
+      "has_digital_nomad_visa": true,
+      "has_passive_retirement_visa": false,
+      "has_active_investor_visa": false,
+      "lowest_monthly_income_usd": null,
+      "yoy_change_note": "IRCC increased Express Entry proof-of-funds minimums in 2025-2026 to CAD 15,263 for a single applicant; US citizens can work remotely for a foreign employer for up to 6 months as visitors.",
+      "pathways": [
+        {
+          "visa_name": "Visitor Remote Work (Digital Nomad Strategy)",
+          "category": "digital_nomad",
+          "status": "Active",
+          "min_monthly_income_local": null,
+          "min_annual_income_local": null,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": null,
+          "min_monthly_income_usd": null,
+          "min_annual_income_usd": null,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": null,
+          "dependent_addon_notes": "Standard visitor entry for accompanying family",
+          "max_duration_notes": "Up to 6 months as a visitor (no separate DNV permit)",
+          "effective_date": null,
+          "yoy_change_pct": null,
+          "notes": "IRCC confirms foreign nationals may work remotely for a non-Canadian employer for up to 6 months on visitor status with no fixed statutory income floor."
+        },
+        {
+          "visa_name": "None",
+          "category": "retirement_passive",
+          "status": "None",
+          "min_monthly_income_local": null,
+          "min_annual_income_local": null,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": null,
+          "min_monthly_income_usd": null,
+          "min_annual_income_usd": null,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": null,
+          "dependent_addon_notes": null,
+          "max_duration_notes": null,
+          "effective_date": null,
+          "yoy_change_pct": null,
+          "notes": "Canada has no retirement or passive-income permanent residence visa."
+        },
+        {
+          "visa_name": "Express Entry (FSW) / CUSMA (USMCA) Work Permit",
+          "category": "work",
+          "status": "Active",
+          "min_monthly_income_local": null,
+          "min_annual_income_local": null,
+          "min_savings_local": 15263,
+          "min_investment_local": null,
+          "local_currency": "CAD",
+          "min_monthly_income_usd": null,
+          "min_annual_income_usd": null,
+          "min_savings_usd": 10587,
+          "min_investment_usd": null,
+          "fx_rate_date": "2026-12-20",
+          "dependent_addon_notes": "+CAD 3,738 for 2nd family member (CAD 19,001 for couple; CAD 28,362 for family of 4)",
+          "max_duration_notes": "Permanent residence (Express Entry) or 3-year renewable CUSMA work permit",
+          "effective_date": null,
+          "yoy_change_pct": null,
+          "notes": "Express Entry Federal Skilled Worker requires CAD 15,263 settlement funds for 1 person unless holding a valid Canadian job offer."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/documents/proof-funds.html",
+          "authority": "IRCC (Canada)",
+          "title": "Express Entry Proof of Funds Requirements",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "social_security": {
+      "ssa_year": 2027,
+      "ssa_cola_pct": 3.6,
+      "ssa_single_avg_usd": 2170,
+      "ssa_couple_avg_usd": 3355,
+      "benchmark_cities": "Toronto / Vancouver",
+      "solo_monthly_cost_usd": 2069,
+      "couple_monthly_cost_usd": 3725,
+      "single_monthly_surplus_usd": 101,
+      "single_pct_of_ssa_required": 95.3,
+      "single_ssa_covers_100pct": true,
+      "couple_monthly_surplus_usd": -370,
+      "couple_pct_of_ssa_required": 111.0,
+      "couple_ssa_covers_100pct": false,
+      "retirement_visa_program": null,
+      "retirement_visa_floor_usd": null,
+      "retirement_visa_gap_usd": null,
+      "single_ssa_qualifies_retirement_visa": "No Visa Track",
+      "ssa_payments_abroad_allowed": true,
+      "ssa_idd_available": true,
+      "local_tax_category": "Taxable Locally (Treaty / FTC)",
+      "local_tax_exempt": false,
+      "local_tax_notes": "US-Canada Treaty Art. XVIII(5) taxes US Social Security solely in Canada for Canadian residents (with a 15% statutory deduction, so 85% is included in Canadian taxable income).",
+      "sources": [
+        {
+          "url": "https://www.ssa.gov/cola/factsheets/2027.html",
+          "authority": "Social Security Administration (SSA)",
+          "title": "2027 Cost-of-Living Adjustment (COLA) Fact Sheet (3.6% COLA; $2,170 Single / $3,355 Couple)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ssa.gov/international/countrylist6.htm",
+          "authority": "Social Security Administration (SSA)",
+          "title": "Country List 6: International Direct Deposit (IDD) Eligible Countries",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ssa.gov/pubs/EN-05-10137.pdf",
+          "authority": "Social Security Administration (SSA)",
+          "title": "Your Payments While You Are Outside the United States (Pub. EN-05-10137)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "authority": "Past Customs Research",
+          "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (World Bank PPP + BLS + BEA)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "citizenship_clock": {
+      "years_to_permanent_residency": 0,
+      "pr_notes": "Direct Permanent Residence via Express Entry (FSW/CEC) or 1-2 yrs Canadian work experience for CEC.",
+      "years_to_citizenship": 3,
+      "citizenship_clock_notes": "1,095 days (3 yrs) of physical presence in Canada as a Permanent Resident within the 5 years before applying (up to 365 days of prior temporary residence credited at half-day rate).",
+      "physical_presence_days_per_year": 219,
+      "physical_presence_rule": "1,095 physical days in Canada within 5 yrs before applying; must file Canadian income taxes for at least 3 of those 5 yrs.",
+      "language_level_required": "CLB 4 (English or French; ages 18-54)",
+      "language_cefr_tier": "None / English",
+      "dual_citizenship_allowed": "Yes",
+      "dual_citizenship_notes": "Canada permits full dual citizenship; US citizens retain US nationality.",
+      "citizenship_by_descent": "Parent (1st generation born abroad; Bill C-3 / Bjorkquist reform expanding beyond 1st generation with substantial connection test).",
+      "citizenship_test_required": "Yes",
+      "recent_law_change_2024_2026": "Substantial-connection descent reform (following Ontario Superior Court Bjorkquist ruling) progressed through Parliament in 2025-2026.",
+      "sources": [
+        {
+          "title": "Apply for Canadian Citizenship: Who Can Apply",
+          "authority": "IRCC (Canada)",
+          "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/canadian-citizenship/become-canadian-citizen/eligibility.html",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "healthcare": {
+      "public_healthcare_system": "Provincial Health Insurance (OHIP / MSP / RAMQ)",
+      "public_access_tier": "Wait Period Required",
+      "public_eligibility_wait_label": "0-3 months (varies by province)",
+      "public_eligibility_wait_months": 3,
+      "public_eligibility_notes": "Eligible work-permit holders (6+ mo full-time job) and Permanent Residents qualify for provincial Medicare; Ontario (OHIP) has 0-day wait, while BC (MSP) and Quebec (RAMQ) impose up to a 3-month waiting period.",
+      "statutory_buy_in_type": "Universal Tax-Funded (No Fee)",
+      "statutory_buy_in_local": "Free (tax-funded; CAD 0 provincial premiums)",
+      "statutory_buy_in_usd_monthly": 0,
+      "private_insurance_monthly_usd_age_40": [
+        110,
+        230
+      ],
+      "private_insurance_monthly_usd_age_60": [
+        260,
+        520
+      ],
+      "private_insurance_notes": "Provincial Medicare excludes outpatient prescription drugs, dental, and vision; most residents carry employer extended benefits or private gap cover.",
+      "visa_private_insurance_mandate": "No",
+      "visa_insurance_notes": "Work permits and Express Entry PR do not mandate private insurance (Super Visa and IEC working holiday visas do).",
+      "medicare_abroad_covered": false,
+      "sources": [
+        {
+          "title": "Canada's Health Care System & Provincial Plans",
+          "authority": "Health Canada",
+          "url": "https://www.canada.ca/en/health-canada/services/health-care-system/reports-publications/health-care-system/canada.html",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "banking_fatca": {
+      "fatca_iga_model": "Model 1",
+      "fatca_iga_status": "Model 1 - In Force",
+      "fatca_iga_date": "2014-06-27",
+      "fatca_iga_notes": "Reciprocal Model 1 IGA entered into force June 27, 2014.",
+      "eu_basic_payment_account_right": false,
+      "local_tax_id_required": "Yes",
+      "local_tax_id_name": "SIN (Social Insurance Number - for interest/work accounts)",
+      "residency_card_required": "No (Non-Resident Possible)",
+      "non_resident_account_possible": true,
+      "w9_or_fatca_self_cert_required": "Yes",
+      "fatca_friction_tier": "Low",
+      "retail_checking_friction": "Low",
+      "investment_brokerage_friction": "Low",
+      "typical_days_to_open": "1-3 days",
+      "typical_days_to_open_min": 1,
+      "typical_days_to_open_max": 3,
+      "fbar_and_8938_applicable": true,
+      "us_citizen_friction_notes": "Lowest FATCA friction in the world for US citizens: Big Five banks (RBC, TD, BMO, Scotiabank, CIBC) offer dedicated US-Canada cross-border accounts, fast onboarding, and mature W-9/IRS reporting.",
+      "friction_score": 1,
+      "sources": [
+        {
+          "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
+          "authority": "U.S. Department of the Treasury",
+          "title": "Foreign Account Tax Compliance Act (FATCA) Intergovernmental Agreement (IGA) Archive",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.fincen.gov/report-foreign-bank-and-financial-accounts",
+          "authority": "Financial Crimes Enforcement Network (FinCEN)",
+          "title": "Report of Foreign Bank and Financial Accounts (FBAR, FinCEN Form 114 - $10,000 Aggregate Threshold)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.irs.gov/businesses/corporations/summary-of-fatca-reporting-for-us-taxpayers",
+          "authority": "Internal Revenue Service (IRS)",
+          "title": "Summary of FATCA Reporting for U.S. Taxpayers (Form 8938 Thresholds & Comparison to FBAR)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.canada.ca/en/revenue-agency/services/tax/international-non-residents/enhanced-financial-account-information-reporting.html",
+          "authority": "CRA (Canada)",
+          "title": "Enhanced Financial Account Information Reporting (FATCA)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "paperwork_apostille": {
+      "hague_apostille_member": "Yes",
+      "hague_apostille_party": "Yes",
+      "hague_apostille_date": "2024-01-11",
+      "hague_status_note": "Canada acceded May 12, 2023 and the Apostille Convention entered into force Jan 11, 2024; US apostilles are now accepted without consular legalization.",
+      "fbi_background_check_required": "Yes",
+      "fbi_check_validity_days": 180,
+      "fbi_background_check_validity_days": 180,
+      "fbi_check_validity_note": "FBI Identity History Summary must be issued within 6 months for Express Entry PR",
+      "fbi_federal_apostille_required": "Yes: FBI Identity History Summary is a federal document and needs a U.S. Department of State apostille (not a state apostille)",
+      "fbi_check_notes": "Required for Express Entry PR and certain work permits; uploaded digitally to IRCC (apostille not required for IRCC).",
+      "sworn_translation_required": "No",
+      "sworn_translator_term": "Certified translator (non-English/French docs only)",
+      "translation_notes": "US English-language documents require no translation.",
+      "consular_filing_required": "Both",
+      "consular_filing_notes": "Online IRCC portal (Express Entry / work permits); US citizens can also apply for CUSMA work permits directly at a Canadian Port of Entry.",
+      "post_arrival_registration_days": null,
+      "post_arrival_registration_note": "No police/municipal address registration; obtain SIN immediately at Service Canada and enroll in provincial health plan.",
+      "biometrics_card_wait_weeks": "4-8 weeks (PR card)",
+      "us_license_exchange": "Full Reciprocity",
+      "us_license_exchange_notes": "All Canadian provinces (Ontario, BC, Quebec, Alberta, etc.) offer direct 1-for-1 US driver license exchange without road or written tests.",
+      "paperwork_friction_tier": "Moderate",
+      "paperwork_friction_score": 2.25,
+      "friction_score_breakdown": {
+        "fbi_background_check": 1.0,
+        "tight_validity_window": 0.0,
+        "sworn_translation": 0.0,
+        "consular_filing": 0.25,
+        "us_license_exchange": 0.0
+      },
+      "sources": [
+        {
+          "url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+          "authority": "HCCH (Hague Conference on Private International Law)",
+          "title": "Status Table: Convention of 5 October 1961 Abolishing the Requirement of Legalisation for Foreign Public Documents (Apostille Convention)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.fbi.gov/services/cjis/identity-history-summary-checks",
+          "authority": "FBI, Criminal Justice Information Services (CJIS)",
+          "title": "Identity History Summary Checks (FBI Background Check)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/office-of-authentications.html",
+          "authority": "U.S. Department of State, Office of Authentications",
+          "title": "Office of Authentications: Federal Apostilles for FBI and Other Federal Documents",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/application/medical-police/police-certificates/how/united-states.html",
+          "authority": "IRCC (Canada)",
+          "title": "How to Get a Police Certificate - United States",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "family_schools": {
+      "school_hub_city": "Toronto / Vancouver",
+      "intl_school_tuition_low_usd": 26359,
+      "intl_school_tuition_median_usd": 28787,
+      "intl_school_tuition_high_usd": 30868,
+      "intl_school_tuition_bands": {
+        "band_1": 26359,
+        "band_2": 28787,
+        "band_3": 30868
+      },
+      "benchmark_school_examples": [
+        "Branksome Hall / Upper Canada College (private IB benchmark; public K-12 is FREE in English/French for work permit & PR holders)"
+      ],
+      "tuition_school_year": "2026-2027",
+      "tuition_currency_original": "CAD",
+      "public_school_access": "Free for Legal Residents",
+      "public_school_language": "English or French",
+      "public_school_notes": "Public K-12 schools are completely FREE in English or French for children of Canadian PR holders and valid work-permit holders; federal $10/day subsidized childcare (CWELCC) significantly lowers preschool costs.",
+      "childcare_monthly_usd": 451,
+      "childcare_monthly_usd_range": [
+        277,
+        971
+      ],
+      "childcare_subsidy_notes": "No national fee cap applied to the figure; reported private full-day preschool fees in the hub city.",
+      "family_4_baseline_source_usd": 5495,
+      "family_4_monthly_cost_no_school_usd": 5495,
+      "family_4_monthly_cost_with_2_intl_schools_usd": 10293,
+      "family_cost_formula": "family_comfortable_usd 5,495 (Past Customs 2027 Affordability Index) + 2 x median tuition 28,787 / 12 = 5,495 + 4,798 = 10,293",
+      "dependent_visa_addon_notes": "Express Entry settlement funds add CAD 3,738 for 2nd member and ~CAD 4,300 per additional child (CAD 28,362 for family of 4).",
+      "family_affordability_tier": "Ultra-Premium",
+      "fx_rate_date": "2026-12-20",
+      "verified_date": "2026-12-20",
+      "intl_school_annual_tuition_usd_range": [
+        26359,
+        30868
+      ],
+      "dependent_income_addon_notes": "Express Entry settlement funds add CAD 3,738 for 2nd member and ~CAD 4,300 per additional child (CAD 28,362 for family of 4).",
+      "sources": [
+        {
+          "url": "https://www.branksome.on.ca/admissions/tuition-and-fees",
+          "authority": "Branksome Hall Toronto",
+          "title": "Published Tuition & Fees Schedule",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Toronto",
+          "authority": "Numbeo Cost of Living (crowdsourced)",
+          "title": "Toronto: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "authority": "Past Customs",
+          "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (family_comfortable_usd)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "pet_import": {
+      "iso_microchip_required": "No",
+      "microchip_notes": "No microchip required for adult personal dogs or cats entering from the United States.",
+      "rabies_vaccine_wait_days": 0,
+      "rabies_vaccine_notes": "Valid rabies vaccination certificate signed by a licensed US veterinarian (no waiting period for adult personal pets; dogs/cats under 3 months exempt from rabies cert).",
+      "rabies_titer_test_required": "No",
+      "rabies_titer_notes": "No rabies antibody titer test required.",
+      "usda_aphis_endorsement_required": "No",
+      "usda_endorsement_notes": "No USDA APHIS endorsement required for personal companion dogs and cats traveling with their owner from the US.",
+      "usda_certificate_validity_days": 365,
+      "certificate_validity_notes": "Rabies certificate must be valid on the date of entry (1-year or 3-year US vaccine accepted).",
+      "mandatory_quarantine": "No",
+      "quarantine_notes": "No quarantine when accompanied by a valid US rabies vaccination certificate.",
+      "tapeworm_treatment_dogs": "No",
+      "import_permit_required": "No",
+      "extra_requirements": "Lowest-friction pet move from the US; commercial dogs (or dogs under 8 mos unaccompanied) have separate CFIA rules.",
+      "banned_or_restricted_breeds": "No federal breed ban; Ontario enforces a provincial Pit Bull ban (American Pit Bull, Staffordshire Bull, American Staffordshire Terrier).",
+      "breed_import_ban": "No",
+      "regulatory_framework": "CFIA United States Personal Pet Import Rules",
+      "pet_friction_score": 1.0,
+      "pet_friction_tier": "Low",
+      "friction_score_breakdown": {
+        "base": 1.0,
+        "microchip": 0.0,
+        "rabies_wait": 0.0,
+        "rabies_titer": 0.0,
+        "usda_endorsement": 0.0,
+        "short_certificate_window": 0.0,
+        "quarantine": 0.0,
+        "tapeworm": 0.0,
+        "breed_ban": 0.0,
+        "permit_or_consular": 0.0
+      },
+      "primary_source_url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-canada",
+      "primary_source_title": "Pet Travel From the United States to Canada",
+      "primary_source_authority": "USDA APHIS, Pet Travel",
+      "verified_date": "2026-12-20",
+      "sources": [
+        {
+          "url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-canada",
+          "authority": "USDA APHIS, Pet Travel",
+          "title": "Pet Travel From the United States to Canada",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.irs.gov/businesses/international-businesses/canada-tax-treaty-documents",
+      "authority": "IRS",
+      "title": "Canada Tax Treaty Documents (1980 Convention & Protocols)",
+      "verified_date": "2026-12-21"
+    },
+    {
+      "url": "https://www.ssa.gov/international/agreements_overview.html",
+      "authority": "SSA",
+      "title": "U.S. International Social Security Agreements",
+      "verified_date": "2026-12-21",
+      "notes": "Canada entry into force: August 1, 1984"
+    },
+    {
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/income-tax/income-tax-folios-index/series-5-international-residency/folio-3-cross-border-issues/income-tax-folio-s5-f3-c1-taxation-roth-ira.html",
+      "authority": "CRA (Canada)",
+      "title": "Income Tax Folio S5-F3-C1: Taxation of a Roth IRA",
+      "verified_date": "2026-12-21"
+    },
+    {
+      "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/documents/proof-funds.html",
+      "authority": "IRCC (Canada)",
+      "title": "Express Entry Proof of Funds Requirements",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/cola/factsheets/2027.html",
+      "authority": "Social Security Administration (SSA)",
+      "title": "2027 Cost-of-Living Adjustment (COLA) Fact Sheet (3.6% COLA; $2,170 Single / $3,355 Couple)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/international/countrylist6.htm",
+      "authority": "Social Security Administration (SSA)",
+      "title": "Country List 6: International Direct Deposit (IDD) Eligible Countries",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/pubs/EN-05-10137.pdf",
+      "authority": "Social Security Administration (SSA)",
+      "title": "Your Payments While You Are Outside the United States (Pub. EN-05-10137)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+      "authority": "Past Customs Research",
+      "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (World Bank PPP + BLS + BEA)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "title": "Apply for Canadian Citizenship: Who Can Apply",
+      "authority": "IRCC (Canada)",
+      "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/canadian-citizenship/become-canadian-citizen/eligibility.html",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
+      "authority": "U.S. Department of the Treasury",
+      "title": "Foreign Account Tax Compliance Act (FATCA) Intergovernmental Agreement (IGA) Archive",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.fincen.gov/report-foreign-bank-and-financial-accounts",
+      "authority": "Financial Crimes Enforcement Network (FinCEN)",
+      "title": "Report of Foreign Bank and Financial Accounts (FBAR, FinCEN Form 114 - $10,000 Aggregate Threshold)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.irs.gov/businesses/corporations/summary-of-fatca-reporting-for-us-taxpayers",
+      "authority": "Internal Revenue Service (IRS)",
+      "title": "Summary of FATCA Reporting for U.S. Taxpayers (Form 8938 Thresholds & Comparison to FBAR)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/international-non-residents/enhanced-financial-account-information-reporting.html",
+      "authority": "CRA (Canada)",
+      "title": "Enhanced Financial Account Information Reporting (FATCA)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+      "authority": "HCCH (Hague Conference on Private International Law)",
+      "title": "Status Table: Convention of 5 October 1961 Abolishing the Requirement of Legalisation for Foreign Public Documents (Apostille Convention)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.fbi.gov/services/cjis/identity-history-summary-checks",
+      "authority": "FBI, Criminal Justice Information Services (CJIS)",
+      "title": "Identity History Summary Checks (FBI Background Check)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/office-of-authentications.html",
+      "authority": "U.S. Department of State, Office of Authentications",
+      "title": "Office of Authentications: Federal Apostilles for FBI and Other Federal Documents",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/application/medical-police/police-certificates/how/united-states.html",
+      "authority": "IRCC (Canada)",
+      "title": "How to Get a Police Certificate - United States",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.branksome.on.ca/admissions/tuition-and-fees",
+      "authority": "Branksome Hall Toronto",
+      "title": "Published Tuition & Fees Schedule",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.numbeo.com/cost-of-living/in/Toronto",
+      "authority": "Numbeo Cost of Living (crowdsourced)",
+      "title": "Toronto: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-canada",
+      "authority": "USDA APHIS, Pet Travel",
+      "title": "Pet Travel From the United States to Canada",
+      "verified_date": "2026-12-20"
+    }
+  ]
+}

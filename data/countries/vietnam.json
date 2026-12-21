@@ -1,0 +1,549 @@
+{
+  "slug": "vietnam",
+  "name": "Vietnam",
+  "iso2": "VN",
+  "region": "Asia",
+  "hub_url": "https://pastcustoms.com/expat/vietnam",
+  "last_verified": "2026-12-20",
+  "datasets": {
+    "tax_treaty": {
+      "irs_income_tax_treaty": "No",
+      "treaty_in_force_date": null,
+      "saving_clause_notes": "US-Vietnam income tax treaty was signed July 7, 2015, but has not entered into force (pending US Senate ratification). US citizens rely on FEIE and Foreign Tax Credit.",
+      "ssa_totalization": "No",
+      "totalization_in_force_date": null,
+      "tax_system": "Worldwide",
+      "special_expat_regimes": [],
+      "roth_ira_treatment": "No treaty in force; Vietnamese tax residents (183+ days) are taxed on worldwide income, though statutory social-insurance pension payouts are exempt under domestic PIT law.",
+      "sources": [
+        {
+          "url": "https://www.irs.gov/businesses/international-businesses/united-states-income-tax-treaties-a-to-z",
+          "authority": "IRS",
+          "title": "United States Income Tax Treaties - A to Z",
+          "verified_date": "2026-12-21",
+          "notes": "Confirmed US-Vietnam 2015 treaty not yet in force"
+        },
+        {
+          "url": "https://www.ssa.gov/international/agreements_overview.html",
+          "authority": "SSA",
+          "title": "U.S. International Social Security Agreements",
+          "verified_date": "2026-12-21",
+          "notes": "Confirmed no US-Vietnam totalization agreement"
+        },
+        {
+          "url": "https://www.gdt.gov.vn/",
+          "authority": "General Department of Taxation (Vietnam)",
+          "title": "Vietnam Personal Income Tax Law (183-Day Worldwide Residency)",
+          "verified_date": "2026-12-21"
+        }
+      ]
+    },
+    "visa_thresholds": {
+      "fx_rate_date": "2026-12-20",
+      "has_digital_nomad_visa": false,
+      "has_passive_retirement_visa": false,
+      "has_active_investor_visa": true,
+      "lowest_monthly_income_usd": null,
+      "yoy_change_note": "Vietnam has no Digital Nomad or Retirement Visa; US citizens rely on 90-day multiple-entry e-visas, employer-sponsored TRC work permits, or DT Investor Visas (VND 3B+ for multi-year TRC).",
+      "pathways": [
+        {
+          "visa_name": "None (90-Day e-Visa Only)",
+          "category": "digital_nomad",
+          "status": "None",
+          "min_monthly_income_local": null,
+          "min_annual_income_local": null,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": null,
+          "min_monthly_income_usd": null,
+          "min_annual_income_usd": null,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": null,
+          "dependent_addon_notes": null,
+          "max_duration_notes": "90 days (e-visa, renewable via exit/re-entry)",
+          "effective_date": null,
+          "yoy_change_pct": null,
+          "notes": "Vietnam has no Digital Nomad Visa; remote workers cannot legally obtain a long-term TRC without a Vietnamese sponsor or company."
+        },
+        {
+          "visa_name": "None",
+          "category": "retirement_passive",
+          "status": "None",
+          "min_monthly_income_local": null,
+          "min_annual_income_local": null,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": null,
+          "min_monthly_income_usd": null,
+          "min_annual_income_usd": null,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": null,
+          "dependent_addon_notes": null,
+          "max_duration_notes": null,
+          "effective_date": null,
+          "yoy_change_pct": null,
+          "notes": "Vietnam has no retirement or passive-income visa track."
+        },
+        {
+          "visa_name": "Investor Visa (DT3 - 3-Year TRC)",
+          "category": "investor",
+          "status": "Active",
+          "min_monthly_income_local": null,
+          "min_annual_income_local": null,
+          "min_savings_local": null,
+          "min_investment_local": 3000000000,
+          "local_currency": "VND",
+          "min_monthly_income_usd": null,
+          "min_annual_income_usd": null,
+          "min_savings_usd": null,
+          "min_investment_usd": 115133,
+          "fx_rate_date": "2026-12-20",
+          "dependent_addon_notes": null,
+          "max_duration_notes": "Up to 3 years TRC (DT3: VND 3B-50B; DT4 under VND 3B gets max 12-mo visa only)",
+          "effective_date": null,
+          "yoy_change_pct": null,
+          "notes": "VND 3 billion (~USD 115,000) capital contribution in a Vietnamese enterprise qualifies for a 3-year Temporary Residence Card (DT3)."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://evisa.gov.vn/",
+          "authority": "Vietnam Immigration Department",
+          "title": "Official e-Visa & Law 23/2023/QH15 Visa/TRC Categories",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "social_security": {
+      "ssa_year": 2027,
+      "ssa_cola_pct": 3.6,
+      "ssa_single_avg_usd": 2170,
+      "ssa_couple_avg_usd": 3355,
+      "benchmark_cities": "Ho Chi Minh City / Da Nang",
+      "solo_monthly_cost_usd": 640,
+      "couple_monthly_cost_usd": 1160,
+      "single_monthly_surplus_usd": 1530,
+      "single_pct_of_ssa_required": 29.5,
+      "single_ssa_covers_100pct": true,
+      "couple_monthly_surplus_usd": 2195,
+      "couple_pct_of_ssa_required": 34.6,
+      "couple_ssa_covers_100pct": true,
+      "retirement_visa_program": null,
+      "retirement_visa_floor_usd": null,
+      "retirement_visa_gap_usd": null,
+      "single_ssa_qualifies_retirement_visa": "No Visa Track",
+      "ssa_payments_abroad_allowed": true,
+      "ssa_idd_available": true,
+      "local_tax_category": "Taxable Locally (Worldwide, No Treaty)",
+      "local_tax_exempt": false,
+      "local_tax_notes": "US-Vietnam 2015 treaty is not yet in force; Vietnam taxes residents (183+ days) on worldwide income, though statutory social-insurance pension exemptions may apply on documentation.",
+      "sources": [
+        {
+          "url": "https://www.ssa.gov/cola/factsheets/2027.html",
+          "authority": "Social Security Administration (SSA)",
+          "title": "2027 Cost-of-Living Adjustment (COLA) Fact Sheet (3.6% COLA; $2,170 Single / $3,355 Couple)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ssa.gov/international/countrylist6.htm",
+          "authority": "Social Security Administration (SSA)",
+          "title": "Country List 6: International Direct Deposit (IDD) Eligible Countries",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ssa.gov/pubs/EN-05-10137.pdf",
+          "authority": "Social Security Administration (SSA)",
+          "title": "Your Payments While You Are Outside the United States (Pub. EN-05-10137)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "authority": "Past Customs Research",
+          "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (World Bank PPP + BLS + BEA)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "citizenship_clock": {
+      "years_to_permanent_residency": 3,
+      "pr_notes": "3 consecutive yrs temporary residence (limited to spouses/parents/children of Vietnamese citizens or extraordinary contributors).",
+      "years_to_citizenship": 5,
+      "citizenship_clock_notes": "5 yrs holding Permanent Residence Card + fluent Vietnamese + Vietnamese name; rarely granted to non-ethnic-Vietnamese foreigners.",
+      "physical_presence_days_per_year": 183,
+      "physical_presence_rule": "5 continuous years holding Permanent Residence in Vietnam.",
+      "language_level_required": "Fluent Vietnamese",
+      "language_cefr_tier": "B1+",
+      "dual_citizenship_allowed": "Restricted",
+      "dual_citizenship_notes": "Standard naturalization requires renouncing US citizenship unless granted a rare Presidential exemption (2025 Law on Vietnamese Nationality amendment expanded dual-citizenship retention primarily for Vietnamese diaspora/spouses).",
+      "citizenship_by_descent": "Parent (1st generation; 2025 Nationality Law amendment eased restoration for former Vietnamese citizens and descendants).",
+      "citizenship_test_required": "No",
+      "recent_law_change_2024_2026": "June 2025 National Assembly amendment to the Law on Vietnamese Nationality relaxed dual-citizenship rules for overseas Vietnamese and spouses/children of citizens.",
+      "sources": [
+        {
+          "title": "Law on Vietnamese Nationality (Amended 2025)",
+          "authority": "Ministry of Justice (Vietnam)",
+          "url": "https://moj.gov.vn/en/Pages/home.aspx",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "healthcare": {
+      "public_healthcare_system": "Vietnam Social Security (VSS - Locally Employed Only)",
+      "public_access_tier": "Private Required / Limited Public",
+      "public_eligibility_wait_label": "Private required (VSS only for local labor contracts)",
+      "public_eligibility_wait_months": null,
+      "public_eligibility_notes": "Foreigners on local Vietnamese labor contracts (>=12 mos) contribute to Vietnam Social Security health insurance; remote workers, investors, and retirees rely on private international hospitals (FV Hospital, Vinmec, Raffles) and private insurance.",
+      "statutory_buy_in_type": "Employment / PR Only",
+      "statutory_buy_in_local": "1.5% employee VSS (local labor contract only); private standard",
+      "statutory_buy_in_usd_monthly": null,
+      "private_insurance_monthly_usd_age_40": [
+        80,
+        175
+      ],
+      "private_insurance_monthly_usd_age_60": [
+        200,
+        460
+      ],
+      "private_insurance_notes": "International expat health plans with regional evacuation (to Singapore or Bangkok) are standard for US expats in Ho Chi Minh City, Hanoi, and Da Nang.",
+      "visa_private_insurance_mandate": "No",
+      "visa_insurance_notes": "Standard e-visas and DT investor visas do not enforce a statutory insurance floor, though comprehensive private insurance is strongly recommended.",
+      "medicare_abroad_covered": false,
+      "sources": [
+        {
+          "title": "Vietnam Social Security (VSS) Health Insurance",
+          "authority": "Vietnam Social Security",
+          "url": "https://vss.gov.vn/english/",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "banking_fatca": {
+      "fatca_iga_model": "Model 1",
+      "fatca_iga_status": "Model 1 - In Force",
+      "fatca_iga_date": "2016-07-07",
+      "fatca_iga_notes": "Model 1 IGA entered into force July 7, 2016.",
+      "eu_basic_payment_account_right": false,
+      "local_tax_id_required": "No",
+      "local_tax_id_name": "MST (Tax Code - only required for local salary/taxpayers)",
+      "residency_card_required": "Yes (Resident Only)",
+      "non_resident_account_possible": false,
+      "w9_or_fatca_self_cert_required": "Yes",
+      "fatca_friction_tier": "High",
+      "retail_checking_friction": "High",
+      "investment_brokerage_friction": "High",
+      "typical_days_to_open": "5-14 days",
+      "typical_days_to_open_min": 5,
+      "typical_days_to_open_max": 14,
+      "fbar_and_8938_applicable": true,
+      "us_citizen_friction_notes": "State Bank of Vietnam regulations require a valid visa/TRC of at least 12 months (90-day e-visa holders are generally refused at Vietcombank, Timo, HSBC Vietnam) plus W-9 and strict outbound FX transfer documentation.",
+      "friction_score": 4,
+      "sources": [
+        {
+          "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
+          "authority": "U.S. Department of the Treasury",
+          "title": "Foreign Account Tax Compliance Act (FATCA) Intergovernmental Agreement (IGA) Archive",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.fincen.gov/report-foreign-bank-and-financial-accounts",
+          "authority": "Financial Crimes Enforcement Network (FinCEN)",
+          "title": "Report of Foreign Bank and Financial Accounts (FBAR, FinCEN Form 114 - $10,000 Aggregate Threshold)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.irs.gov/businesses/corporations/summary-of-fatca-reporting-for-us-taxpayers",
+          "authority": "Internal Revenue Service (IRS)",
+          "title": "Summary of FATCA Reporting for U.S. Taxpayers (Form 8938 Thresholds & Comparison to FBAR)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.sbv.gov.vn/webcenter/portal/en/home",
+          "authority": "State Bank of Vietnam (SBV)",
+          "title": "SBV Circular 17/2024 Payment Account Regulations",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "paperwork_apostille": {
+      "hague_apostille_member": "Yes",
+      "hague_apostille_party": "Yes",
+      "hague_apostille_date": "2026-09-11",
+      "hague_status_note": "Vietnam acceded Dec 31, 2025 and the Apostille Convention entered into force Sept 11, 2026 (HCCH cid=41).",
+      "fbi_background_check_required": "Yes",
+      "fbi_check_validity_days": 180,
+      "fbi_background_check_validity_days": 180,
+      "fbi_check_validity_note": "FBI background check required within 6 months for Work Permit / TRC",
+      "fbi_federal_apostille_required": "Yes: FBI Identity History Summary is a federal document and needs a U.S. Department of State apostille (not a state apostille)",
+      "fbi_check_notes": "Vietnam acceded to the Hague Apostille Convention Dec 31, 2025 (entered into force Sept 11, 2026), replacing prior consular legalization for US federal apostilles.",
+      "sworn_translation_required": "Yes",
+      "sworn_translator_term": "Notarized Vietnamese translation (Cong chung)",
+      "translation_notes": "Foreign degrees, marriage certificates, and FBI checks for Work Permits/TRC must be apostilled and translated into notarized Vietnamese.",
+      "consular_filing_required": "Both",
+      "consular_filing_notes": "90-day e-Visa is 100% online; Work Permits and TRC are sponsored by a Vietnamese employer/company with in-country TRC conversion.",
+      "post_arrival_registration_days": 1,
+      "post_arrival_registration_note": "Landlord/hotel must register foreign guest residence with local ward police (Cong an phuong) within 24 hours of arrival.",
+      "biometrics_card_wait_weeks": "2-3 weeks (TRC)",
+      "us_license_exchange": "Full Reciprocity",
+      "us_license_exchange_notes": "Valid US driver license (car) can be converted to a Vietnamese driver license via Department of Transport with notarized translation and valid TRC/visa >= 3 months (no driving test for car; test required for >175cc moto).",
+      "paperwork_friction_tier": "High",
+      "paperwork_friction_score": 3.25,
+      "friction_score_breakdown": {
+        "fbi_background_check": 1.0,
+        "tight_validity_window": 0.0,
+        "sworn_translation": 1.0,
+        "consular_filing": 0.25,
+        "us_license_exchange": 0.0
+      },
+      "sources": [
+        {
+          "url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+          "authority": "HCCH (Hague Conference on Private International Law)",
+          "title": "Status Table: Convention of 5 October 1961 Abolishing the Requirement of Legalisation for Foreign Public Documents (Apostille Convention)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.fbi.gov/services/cjis/identity-history-summary-checks",
+          "authority": "FBI, Criminal Justice Information Services (CJIS)",
+          "title": "Identity History Summary Checks (FBI Background Check)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/office-of-authentications.html",
+          "authority": "U.S. Department of State, Office of Authentications",
+          "title": "Office of Authentications: Federal Apostilles for FBI and Other Federal Documents",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://evisa.gov.vn/",
+          "authority": "Vietnam Immigration Department",
+          "title": "e-Visa, Work Permit & Temporary Residence Card Procedures",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "family_schools": {
+      "school_hub_city": "Ho Chi Minh City / Hanoi",
+      "intl_school_tuition_low_usd": 24945,
+      "intl_school_tuition_median_usd": 28399,
+      "intl_school_tuition_high_usd": 31470,
+      "intl_school_tuition_bands": {
+        "band_1": 24945,
+        "band_2": 28399,
+        "band_3": 31470
+      },
+      "benchmark_school_examples": [
+        "Saigon South International School (SSIS) / UNIS Hanoi"
+      ],
+      "tuition_school_year": "2026-2027",
+      "tuition_currency_original": "VND",
+      "public_school_access": "Limited",
+      "public_school_language": "Vietnamese",
+      "public_school_notes": "Expat families use international schools in HCMC, Hanoi, and Da Nang (mid-tier options $10,000-$18,000/yr; flagship SSIS/UNIS $25,000-$33,000/yr).",
+      "childcare_monthly_usd": 365,
+      "childcare_monthly_usd_range": [
+        211,
+        614
+      ],
+      "childcare_subsidy_notes": "No national fee cap applied to the figure; reported private full-day preschool fees in the hub city.",
+      "family_4_baseline_source_usd": 1704,
+      "family_4_monthly_cost_no_school_usd": 1704,
+      "family_4_monthly_cost_with_2_intl_schools_usd": 6437,
+      "family_cost_formula": "family_comfortable_usd 1,704 (Past Customs 2027 Affordability Index) + 2 x median tuition 28,399 / 12 = 1,704 + 4,733 = 6,437",
+      "dependent_visa_addon_notes": "Work-permit/TRC holders sponsor spouse and children under 18 on TT Family Visit Visas / dependent TRCs.",
+      "family_affordability_tier": "Premium",
+      "fx_rate_date": "2026-12-20",
+      "verified_date": "2026-12-20",
+      "intl_school_annual_tuition_usd_range": [
+        24945,
+        31470
+      ],
+      "dependent_income_addon_notes": "Work-permit/TRC holders sponsor spouse and children under 18 on TT Family Visit Visas / dependent TRCs.",
+      "sources": [
+        {
+          "url": "https://www.ssis.edu.vn/admissions/tuition-and-fees",
+          "authority": "Saigon South International School",
+          "title": "SSIS Published Tuition Schedule",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Ho-Chi-Minh-City",
+          "authority": "Numbeo Cost of Living (crowdsourced)",
+          "title": "Ho Chi Minh City: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "authority": "Past Customs",
+          "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (family_comfortable_usd)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "pet_import": {
+      "iso_microchip_required": "Yes",
+      "microchip_notes": "ISO microchip strongly recommended/required by airlines and border vet.",
+      "rabies_vaccine_wait_days": 30,
+      "rabies_vaccine_notes": "Rabies vaccination at least 30 days and not more than 12 months before arrival.",
+      "rabies_titer_test_required": "No",
+      "rabies_titer_notes": "No rabies antibody titer test required from the US.",
+      "usda_aphis_endorsement_required": "Yes",
+      "usda_endorsement_notes": "USDA APHIS-endorsed International Health Certificate required.",
+      "usda_certificate_validity_days": 10,
+      "certificate_validity_notes": "Health certificate issued and endorsed within 10 days of arrival.",
+      "mandatory_quarantine": "No",
+      "quarantine_notes": "No quarantine when accompanied by owner with valid rabies vaccine and USDA-endorsed certificate (border vet inspection at SGN/HAN).",
+      "tapeworm_treatment_dogs": "No",
+      "import_permit_required": "No",
+      "extra_requirements": "Advance notification to airport animal quarantine office recommended 5-7 days before arrival.",
+      "banned_or_restricted_breeds": "No national breed import ban published.",
+      "breed_import_ban": "No",
+      "regulatory_framework": "Department of Animal Health (DAH / MARD) Companion Pet Entry",
+      "pet_friction_score": 2.0,
+      "pet_friction_tier": "Moderate",
+      "friction_score_breakdown": {
+        "base": 1.0,
+        "microchip": 0.25,
+        "rabies_wait": 0.25,
+        "rabies_titer": 0.0,
+        "usda_endorsement": 0.25,
+        "short_certificate_window": 0.25,
+        "quarantine": 0.0,
+        "tapeworm": 0.0,
+        "breed_ban": 0.0,
+        "permit_or_consular": 0.0
+      },
+      "primary_source_url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-vietnam",
+      "primary_source_title": "Pet Travel From the United States to Vietnam",
+      "primary_source_authority": "USDA APHIS, Pet Travel",
+      "verified_date": "2026-12-20",
+      "sources": [
+        {
+          "url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-vietnam",
+          "authority": "USDA APHIS, Pet Travel",
+          "title": "Pet Travel From the United States to Vietnam",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.irs.gov/businesses/international-businesses/united-states-income-tax-treaties-a-to-z",
+      "authority": "IRS",
+      "title": "United States Income Tax Treaties - A to Z",
+      "verified_date": "2026-12-21",
+      "notes": "Confirmed US-Vietnam 2015 treaty not yet in force"
+    },
+    {
+      "url": "https://www.ssa.gov/international/agreements_overview.html",
+      "authority": "SSA",
+      "title": "U.S. International Social Security Agreements",
+      "verified_date": "2026-12-21",
+      "notes": "Confirmed no US-Vietnam totalization agreement"
+    },
+    {
+      "url": "https://www.gdt.gov.vn/",
+      "authority": "General Department of Taxation (Vietnam)",
+      "title": "Vietnam Personal Income Tax Law (183-Day Worldwide Residency)",
+      "verified_date": "2026-12-21"
+    },
+    {
+      "url": "https://evisa.gov.vn/",
+      "authority": "Vietnam Immigration Department",
+      "title": "Official e-Visa & Law 23/2023/QH15 Visa/TRC Categories",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/cola/factsheets/2027.html",
+      "authority": "Social Security Administration (SSA)",
+      "title": "2027 Cost-of-Living Adjustment (COLA) Fact Sheet (3.6% COLA; $2,170 Single / $3,355 Couple)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/international/countrylist6.htm",
+      "authority": "Social Security Administration (SSA)",
+      "title": "Country List 6: International Direct Deposit (IDD) Eligible Countries",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/pubs/EN-05-10137.pdf",
+      "authority": "Social Security Administration (SSA)",
+      "title": "Your Payments While You Are Outside the United States (Pub. EN-05-10137)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+      "authority": "Past Customs Research",
+      "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (World Bank PPP + BLS + BEA)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "title": "Law on Vietnamese Nationality (Amended 2025)",
+      "authority": "Ministry of Justice (Vietnam)",
+      "url": "https://moj.gov.vn/en/Pages/home.aspx",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
+      "authority": "U.S. Department of the Treasury",
+      "title": "Foreign Account Tax Compliance Act (FATCA) Intergovernmental Agreement (IGA) Archive",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.fincen.gov/report-foreign-bank-and-financial-accounts",
+      "authority": "Financial Crimes Enforcement Network (FinCEN)",
+      "title": "Report of Foreign Bank and Financial Accounts (FBAR, FinCEN Form 114 - $10,000 Aggregate Threshold)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.irs.gov/businesses/corporations/summary-of-fatca-reporting-for-us-taxpayers",
+      "authority": "Internal Revenue Service (IRS)",
+      "title": "Summary of FATCA Reporting for U.S. Taxpayers (Form 8938 Thresholds & Comparison to FBAR)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.sbv.gov.vn/webcenter/portal/en/home",
+      "authority": "State Bank of Vietnam (SBV)",
+      "title": "SBV Circular 17/2024 Payment Account Regulations",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+      "authority": "HCCH (Hague Conference on Private International Law)",
+      "title": "Status Table: Convention of 5 October 1961 Abolishing the Requirement of Legalisation for Foreign Public Documents (Apostille Convention)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.fbi.gov/services/cjis/identity-history-summary-checks",
+      "authority": "FBI, Criminal Justice Information Services (CJIS)",
+      "title": "Identity History Summary Checks (FBI Background Check)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/office-of-authentications.html",
+      "authority": "U.S. Department of State, Office of Authentications",
+      "title": "Office of Authentications: Federal Apostilles for FBI and Other Federal Documents",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssis.edu.vn/admissions/tuition-and-fees",
+      "authority": "Saigon South International School",
+      "title": "SSIS Published Tuition Schedule",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.numbeo.com/cost-of-living/in/Ho-Chi-Minh-City",
+      "authority": "Numbeo Cost of Living (crowdsourced)",
+      "title": "Ho Chi Minh City: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-vietnam",
+      "authority": "USDA APHIS, Pet Travel",
+      "title": "Pet Travel From the United States to Vietnam",
+      "verified_date": "2026-12-20"
+    }
+  ]
+}

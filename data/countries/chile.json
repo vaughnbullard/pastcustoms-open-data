@@ -410,6 +410,52 @@
           "verified_date": "2026-12-20"
         }
       ]
+    },
+    "pet_import": {
+      "iso_microchip_required": "No",
+      "microchip_notes": "Microchip not listed as mandatory on the SAG entry requirement page.",
+      "rabies_vaccine_wait_days": 30,
+      "rabies_vaccine_notes": "Rabies vaccination at least one month and at most 12 months before shipment, or a rabies antibody test 3 to 24 months before travel.",
+      "rabies_titer_test_required": "No",
+      "rabies_titer_notes": "Rabies antibody test is an alternative to the vaccination timing, not a requirement.",
+      "usda_aphis_endorsement_required": "Yes",
+      "usda_endorsement_notes": "Health certificate from the official sanitary authority of origin, completed by a USDA-accredited veterinarian and endorsed by USDA APHIS; no consular endorsement for personal pets.",
+      "usda_certificate_validity_days": 10,
+      "certificate_validity_notes": "Health certificate valid for a maximum of 10 days.",
+      "mandatory_quarantine": "Conditional",
+      "quarantine_notes": "After arrival pets must stay confined at the destination address for 10 days; official observation of at least 30 days may be required.",
+      "tapeworm_treatment_dogs": "No",
+      "import_permit_required": "No",
+      "extra_requirements": "Internal and external parasite treatment within 30 days before shipment; certificate in Spanish and English.",
+      "banned_or_restricted_breeds": "No national breed-specific import ban identified in the sources reviewed; local or municipal rules may still apply.",
+      "breed_import_ban": "No",
+      "regulatory_framework": "SAG entry requirements for pet dogs and cats",
+      "pet_friction_score": 2.25,
+      "pet_friction_tier": "Moderate",
+      "friction_score_breakdown": {
+        "base": 1.0,
+        "microchip": 0.0,
+        "rabies_wait": 0.25,
+        "rabies_titer": 0.0,
+        "usda_endorsement": 0.25,
+        "short_certificate_window": 0.25,
+        "quarantine": 0.5,
+        "tapeworm": 0.0,
+        "breed_ban": 0.0,
+        "permit_or_consular": 0.0
+      },
+      "primary_source_url": "https://www.sag.gob.cl/tramites/solicitud-de-autorizacion-sanitaria-para-ingresar-chile-con-perros-y-gatos-mascotas",
+      "primary_source_title": "Solicitud de Autorizacion Sanitaria para Ingresar a Chile con Perros y Gatos Mascotas",
+      "primary_source_authority": "SAG (Chile)",
+      "verified_date": "2026-12-20",
+      "sources": [
+        {
+          "url": "https://www.sag.gob.cl/tramites/solicitud-de-autorizacion-sanitaria-para-ingresar-chile-con-perros-y-gatos-mascotas",
+          "authority": "SAG (Chile)",
+          "title": "Solicitud de Autorizacion Sanitaria para Ingresar a Chile con Perros y Gatos Mascotas",
+          "verified_date": "2026-12-20"
+        }
+      ]
     }
   },
   "sources": [
@@ -470,15 +516,15 @@
     },
     {
       "title": "Solicitud de Nacionalizacion (Carta de Nacionalizacion)",
-      "publisher": "Servicio Nacional de Migraciones Chile",
       "url": "https://serviciomigraciones.cl/nacionalidad/carta-de-nacionalizacion/",
-      "verified_date": "2026-12-20"
+      "verified_date": "2026-12-20",
+      "authority": "Servicio Nacional de Migraciones Chile"
     },
     {
       "title": "Residencia Definitiva (Ley 21.325)",
-      "publisher": "Servicio Nacional de Migraciones Chile",
       "url": "https://serviciomigraciones.cl/residencia-definitiva/",
-      "verified_date": "2026-12-20"
+      "verified_date": "2026-12-20",
+      "authority": "Servicio Nacional de Migraciones Chile"
     },
     {
       "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
@@ -544,6 +590,12 @@
       "url": "https://www.numbeo.com/cost-of-living/in/Santiago",
       "authority": "Numbeo Cost of Living (crowdsourced)",
       "title": "Santiago: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.sag.gob.cl/tramites/solicitud-de-autorizacion-sanitaria-para-ingresar-chile-con-perros-y-gatos-mascotas",
+      "authority": "SAG (Chile)",
+      "title": "Solicitud de Autorizacion Sanitaria para Ingresar a Chile con Perros y Gatos Mascotas",
       "verified_date": "2026-12-20"
     }
   ]

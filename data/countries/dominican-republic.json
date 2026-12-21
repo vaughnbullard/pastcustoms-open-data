@@ -417,6 +417,52 @@
           "verified_date": "2026-12-20"
         }
       ]
+    },
+    "pet_import": {
+      "iso_microchip_required": "No",
+      "microchip_notes": "Microchip or tattoo recorded for identification; not listed as mandatory.",
+      "rabies_vaccine_wait_days": 30,
+      "rabies_vaccine_notes": "Inactivated rabies vaccine given no more than 12 months and no less than 30 days before departure (adult boosters exempt from the 30-day wait).",
+      "rabies_titer_test_required": "No",
+      "rabies_titer_notes": "No rabies antibody test required for entry.",
+      "usda_aphis_endorsement_required": "Yes",
+      "usda_endorsement_notes": "Health certificate signed by a veterinarian and endorsed and stamped by an official veterinarian at the port of embarkation.",
+      "usda_certificate_validity_days": "See certificate",
+      "certificate_validity_notes": "Exam within 72 hours before departure.",
+      "mandatory_quarantine": "No",
+      "quarantine_notes": "No quarantine when requirements are met.",
+      "tapeworm_treatment_dogs": "No",
+      "import_permit_required": "No",
+      "extra_requirements": "Vaccination record with vaccine labels; internal and external parasite treatment recorded.",
+      "banned_or_restricted_breeds": "No national breed-specific import ban identified in the sources reviewed; local or municipal rules may still apply.",
+      "breed_import_ban": "No",
+      "regulatory_framework": "DIGEGA requirements for the import of dogs and cats",
+      "pet_friction_score": 1.5,
+      "pet_friction_tier": "Low",
+      "friction_score_breakdown": {
+        "base": 1.0,
+        "microchip": 0.0,
+        "rabies_wait": 0.25,
+        "rabies_titer": 0.0,
+        "usda_endorsement": 0.25,
+        "short_certificate_window": 0.0,
+        "quarantine": 0.0,
+        "tapeworm": 0.0,
+        "breed_ban": 0.0,
+        "permit_or_consular": 0.0
+      },
+      "primary_source_url": "https://ganaderia.gob.do/servicios/requisitos-de-importacion-y-exportacion-canino/",
+      "primary_source_title": "Requisitos de importacion y exportacion canino",
+      "primary_source_authority": "Direccion General de Ganaderia (DIGEGA, Dominican Republic)",
+      "verified_date": "2026-12-20",
+      "sources": [
+        {
+          "url": "https://ganaderia.gob.do/servicios/requisitos-de-importacion-y-exportacion-canino/",
+          "authority": "Direccion General de Ganaderia (DIGEGA, Dominican Republic)",
+          "title": "Requisitos de importacion y exportacion canino",
+          "verified_date": "2026-12-20"
+        }
+      ]
     }
   },
   "sources": [
@@ -484,15 +530,15 @@
     },
     {
       "title": "Ley No. 1683 sobre Naturalizacion",
-      "publisher": "Ministerio de Interior y Policia DR",
       "url": "https://mip.gob.do/wp-content/uploads/2026/02/Ley-No.1683-Sobre-Naturalizacion.pdf",
-      "verified_date": "2026-12-20"
+      "verified_date": "2026-12-20",
+      "authority": "Ministerio de Interior y Policia DR"
     },
     {
       "title": "Naturalizacion Ordinaria",
-      "publisher": "Ministerio de Interior y Policia DR",
       "url": "https://mip.gob.do/",
-      "verified_date": "2026-12-20"
+      "verified_date": "2026-12-20",
+      "authority": "Ministerio de Interior y Policia DR"
     },
     {
       "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
@@ -558,6 +604,12 @@
       "url": "https://www.numbeo.com/cost-of-living/in/Santo-Domingo",
       "authority": "Numbeo Cost of Living (crowdsourced)",
       "title": "Santo Domingo: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://ganaderia.gob.do/servicios/requisitos-de-importacion-y-exportacion-canino/",
+      "authority": "Direccion General de Ganaderia (DIGEGA, Dominican Republic)",
+      "title": "Requisitos de importacion y exportacion canino",
       "verified_date": "2026-12-20"
     }
   ]

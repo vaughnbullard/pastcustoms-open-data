@@ -417,6 +417,52 @@
           "verified_date": "2026-12-20"
         }
       ]
+    },
+    "pet_import": {
+      "iso_microchip_required": "Yes",
+      "microchip_notes": "Dogs must be microchipped under DGSG Resolution No. 273 of August 27, 2018.",
+      "rabies_vaccine_wait_days": 21,
+      "rabies_vaccine_notes": "Rabies vaccination required; 21 days after primary vaccination.",
+      "rabies_titer_test_required": "No",
+      "rabies_titer_notes": "No rabies antibody test required. Dogs from countries not declared free of Leishmaniosis need a negative Leishmaniosis test within 60 days before entry.",
+      "usda_aphis_endorsement_required": "Yes",
+      "usda_endorsement_notes": "CVI, or official passport validated by an official veterinarian of the country of origin; APHIS endorsement required for the US certificate.",
+      "usda_certificate_validity_days": 60,
+      "certificate_validity_notes": "CVI valid 60 days from issue under the MERCOSUR rules.",
+      "mandatory_quarantine": "No",
+      "quarantine_notes": "No quarantine when requirements are met.",
+      "tapeworm_treatment_dogs": "No",
+      "import_permit_required": "No",
+      "extra_requirements": "Internal (praziquantel) and external parasite treatment within 15 days before the CVI; negative Leishmaniosis test for dogs.",
+      "banned_or_restricted_breeds": "No national breed-specific import ban identified in the sources reviewed; local or municipal rules may still apply.",
+      "breed_import_ban": "No",
+      "regulatory_framework": "MGAP requirements (MERCOSUR rules plus national chip and Leishmaniosis rules)",
+      "pet_friction_score": 1.5,
+      "pet_friction_tier": "Low",
+      "friction_score_breakdown": {
+        "base": 1.0,
+        "microchip": 0.25,
+        "rabies_wait": 0.0,
+        "rabies_titer": 0.0,
+        "usda_endorsement": 0.25,
+        "short_certificate_window": 0.0,
+        "quarantine": 0.0,
+        "tapeworm": 0.0,
+        "breed_ban": 0.0,
+        "permit_or_consular": 0.0
+      },
+      "primary_source_url": "https://www.gub.uy/tramites/solicitud-ingreso-mascotas-uruguay",
+      "primary_source_title": "Solicitud de ingreso con mascotas al Uruguay",
+      "primary_source_authority": "MGAP (Uruguay)",
+      "verified_date": "2026-12-20",
+      "sources": [
+        {
+          "url": "https://www.gub.uy/tramites/solicitud-ingreso-mascotas-uruguay",
+          "authority": "MGAP (Uruguay)",
+          "title": "Solicitud de ingreso con mascotas al Uruguay",
+          "verified_date": "2026-12-20"
+        }
+      ]
     }
   },
   "sources": [
@@ -484,9 +530,9 @@
     },
     {
       "title": "Carta de Ciudadania (Constitucion Art. 75)",
-      "publisher": "Corte Electoral Uruguay",
-      "url": "https://www.gub.uy/corte-electoral/tramites-y-servicios/tramites/carta-ciudadania",
-      "verified_date": "2026-12-20"
+      "url": "https://www.gub.uy/tramites/carta-ciudadania",
+      "verified_date": "2026-12-20",
+      "authority": "Corte Electoral Uruguay"
     },
     {
       "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
@@ -552,6 +598,18 @@
       "url": "https://www.numbeo.com/cost-of-living/in/Montevideo",
       "authority": "Numbeo Cost of Living (crowdsourced)",
       "title": "Montevideo: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.gub.uy/tramites/solicitud-ingreso-mascotas-uruguay",
+      "authority": "MGAP (Uruguay)",
+      "title": "Solicitud de ingreso con mascotas al Uruguay",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "title": "Carta de Ciudadania (Constitucion Art. 75)",
+      "authority": "Corte Electoral Uruguay",
+      "url": "https://www.gub.uy/corte-electoral/tramites-y-servicios/tramites/carta-ciudadania",
       "verified_date": "2026-12-20"
     }
   ]

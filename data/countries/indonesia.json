@@ -1,0 +1,554 @@
+{
+  "slug": "indonesia",
+  "name": "Indonesia",
+  "iso2": "ID",
+  "region": "Asia",
+  "hub_url": "https://pastcustoms.com/expat/indonesia",
+  "last_verified": "2026-12-20",
+  "datasets": {
+    "tax_treaty": {
+      "irs_income_tax_treaty": "Yes",
+      "treaty_in_force_date": "1988 (in force Dec 30, 1990; 1996 Protocol)",
+      "saving_clause_notes": "Standard US saving clause (Art. 28(3)); Art. 21(2) grants exclusive taxing rights on US Social Security to the payer state (US).",
+      "ssa_totalization": "No",
+      "totalization_in_force_date": null,
+      "tax_system": "Worldwide",
+      "special_expat_regimes": [
+        {
+          "name": "4-Year Territorial Exemption for Qualifying Skilled Foreigners (Omnibus Law)",
+          "summary": "Foreign citizens with designated specialized skills (PMK 18/2021) who become Indonesian tax residents are taxed only on Indonesian-source income for their first 4 years.",
+          "duration_years": 4,
+          "eligibility": "Foreign tax residents meeting specialized skill criteria under PMK 18/2021"
+        }
+      ],
+      "roth_ira_treatment": "No explicit Roth IRA exemption in the 1988 treaty; Indonesian tax residents outside the 4-year skilled-foreigner exemption face worldwide progressive tax.",
+      "sources": [
+        {
+          "url": "https://www.irs.gov/businesses/international-businesses/indonesia-tax-treaty-documents",
+          "authority": "IRS",
+          "title": "Indonesia Tax Treaty Documents (1988 Convention & 1996 Protocol)",
+          "verified_date": "2026-12-21"
+        },
+        {
+          "url": "https://www.ssa.gov/international/agreements_overview.html",
+          "authority": "SSA",
+          "title": "U.S. International Social Security Agreements",
+          "verified_date": "2026-12-21",
+          "notes": "Confirmed no US-Indonesia totalization agreement"
+        },
+        {
+          "url": "https://www.pajak.go.id/en",
+          "authority": "Directorate General of Taxes (Indonesia)",
+          "title": "DJP Personal Income Tax & Foreign Tax Resident Rules",
+          "verified_date": "2026-12-21"
+        }
+      ]
+    },
+    "visa_thresholds": {
+      "fx_rate_date": "2026-12-20",
+      "has_digital_nomad_visa": true,
+      "has_passive_retirement_visa": true,
+      "has_active_investor_visa": true,
+      "lowest_monthly_income_usd": 3000,
+      "yoy_change_note": "Indonesia launched the E33G Remote Worker KITAS (USD 60,000/yr income) and E33F Silver Hair Retirement KITAS (USD 3,000/mo pension + USD 50,000 deposit) alongside the Golden Visa.",
+      "pathways": [
+        {
+          "visa_name": "Remote Worker KITAS (Index E33G)",
+          "category": "digital_nomad",
+          "status": "Active",
+          "min_monthly_income_local": 5000,
+          "min_annual_income_local": 60000,
+          "min_savings_local": 2000,
+          "min_investment_local": null,
+          "local_currency": "USD",
+          "min_monthly_income_usd": 5000,
+          "min_annual_income_usd": 60000,
+          "min_savings_usd": 2000,
+          "min_investment_usd": null,
+          "fx_rate_date": "2026-12-20",
+          "dependent_addon_notes": "Dependents eligible for family KITAS",
+          "max_duration_notes": "1 year, renewable for 1 additional year",
+          "effective_date": "2024-04-01",
+          "yoy_change_pct": null,
+          "notes": "Requires USD 60,000/yr (USD 5,000/mo) remote employment contract with a non-Indonesian company plus USD 2,000 bank statement."
+        },
+        {
+          "visa_name": "Silver Hair Retirement KITAS (Index E33F)",
+          "category": "retirement_passive",
+          "status": "Active",
+          "min_monthly_income_local": 3000,
+          "min_annual_income_local": 36000,
+          "min_savings_local": 50000,
+          "min_investment_local": null,
+          "local_currency": "USD",
+          "min_monthly_income_usd": 3000,
+          "min_annual_income_usd": 36000,
+          "min_savings_usd": 50000,
+          "min_investment_usd": null,
+          "fx_rate_date": "2026-12-20",
+          "dependent_addon_notes": "Spouse eligible for dependent KITAS",
+          "max_duration_notes": "5 years, renewable",
+          "effective_date": null,
+          "yoy_change_pct": null,
+          "notes": "Age 60+ only; requires USD 3,000/mo living/pension income plus USD 50,000 deposited in an Indonesian state-owned bank within 90 days."
+        },
+        {
+          "visa_name": "Indonesia Golden Visa (Individual Investor)",
+          "category": "investor",
+          "status": "Active",
+          "min_monthly_income_local": null,
+          "min_annual_income_local": null,
+          "min_savings_local": null,
+          "min_investment_local": 350000,
+          "local_currency": "USD",
+          "min_monthly_income_usd": null,
+          "min_annual_income_usd": null,
+          "min_savings_usd": null,
+          "min_investment_usd": 350000,
+          "fx_rate_date": "2026-12-20",
+          "dependent_addon_notes": null,
+          "max_duration_notes": "5 years (USD 350K) or 10 years (USD 700K)",
+          "effective_date": null,
+          "yoy_change_pct": null,
+          "notes": "USD 350,000 in Indonesian government bonds, public shares, or state bank deposits for 5-year stay (USD 700,000 for 10 years)."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://evisa.imigrasi.go.id/",
+          "authority": "Directorate General of Immigration (Indonesia)",
+          "title": "Official e-Visa Portal: E33G Remote Worker, E33F Silver Hair & Golden Visa",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "social_security": {
+      "ssa_year": 2027,
+      "ssa_cola_pct": 3.6,
+      "ssa_single_avg_usd": 2170,
+      "ssa_couple_avg_usd": 3355,
+      "benchmark_cities": "Bali / Jakarta",
+      "solo_monthly_cost_usd": 666,
+      "couple_monthly_cost_usd": 1206,
+      "single_monthly_surplus_usd": 1504,
+      "single_pct_of_ssa_required": 30.7,
+      "single_ssa_covers_100pct": true,
+      "couple_monthly_surplus_usd": 2149,
+      "couple_pct_of_ssa_required": 35.9,
+      "couple_ssa_covers_100pct": true,
+      "retirement_visa_program": "Silver Hair Retirement KITAS (Index E33F)",
+      "retirement_visa_floor_usd": 3000,
+      "retirement_visa_gap_usd": -830,
+      "single_ssa_qualifies_retirement_visa": "No",
+      "ssa_payments_abroad_allowed": true,
+      "ssa_idd_available": true,
+      "local_tax_category": "Exempt Locally (Treaty - US Only)",
+      "local_tax_exempt": true,
+      "local_tax_notes": "US-Indonesia Treaty Art. 21(2) grants exclusive taxing rights on US Social Security to the payer state (US).",
+      "sources": [
+        {
+          "url": "https://www.ssa.gov/cola/factsheets/2027.html",
+          "authority": "Social Security Administration (SSA)",
+          "title": "2027 Cost-of-Living Adjustment (COLA) Fact Sheet (3.6% COLA; $2,170 Single / $3,355 Couple)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ssa.gov/international/countrylist6.htm",
+          "authority": "Social Security Administration (SSA)",
+          "title": "Country List 6: International Direct Deposit (IDD) Eligible Countries",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ssa.gov/pubs/EN-05-10137.pdf",
+          "authority": "Social Security Administration (SSA)",
+          "title": "Your Payments While You Are Outside the United States (Pub. EN-05-10137)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "authority": "Past Customs Research",
+          "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (World Bank PPP + BLS + BEA)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "citizenship_clock": {
+      "years_to_permanent_residency": 5,
+      "pr_notes": "5 consecutive yrs on the same KITAS sponsor category to convert to KITAP (Permanent Stay Permit).",
+      "years_to_citizenship": 5,
+      "citizenship_clock_notes": "5 consecutive yrs (or 10 non-consecutive yrs) of legal residence in Indonesia + Indonesian language (Bahasa Indonesia) and Pancasila civics competence.",
+      "physical_presence_days_per_year": 183,
+      "physical_presence_rule": "5 consecutive years of legal domicile in Indonesia (or 10 cumulative years).",
+      "language_level_required": "Conversational Bahasa Indonesia",
+      "language_cefr_tier": "Oral / Basic",
+      "dual_citizenship_allowed": "No",
+      "dual_citizenship_notes": "Indonesia strictly prohibits adult dual citizenship under Law 12/2006; US citizens must renounce US citizenship to naturalize.",
+      "citizenship_by_descent": "Parent (limited dual citizenship for children only until age 18-21, after which one nationality must be chosen).",
+      "citizenship_test_required": "Yes",
+      "recent_law_change_2024_2026": null,
+      "sources": [
+        {
+          "title": "Law No. 12 of 2006 on Citizenship of the Republic of Indonesia",
+          "authority": "Directorate General of AHU (Indonesia)",
+          "url": "https://ahu.go.id/",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "healthcare": {
+      "public_healthcare_system": "BPJS Kesehatan (JKN National Health)",
+      "public_access_tier": "Wait Period Required",
+      "public_eligibility_wait_label": "6 months on KITAS / KITAP",
+      "public_eligibility_wait_months": 6,
+      "public_eligibility_notes": "Foreigners working or residing legally in Indonesia for 6+ months on KITAS/KITAP are legally required to enroll in BPJS Kesehatan (Class 1 is IDR 150,000/mo, ~$8/mo), though most expats use private/international hospitals.",
+      "statutory_buy_in_type": "Mandatory Resident Fee",
+      "statutory_buy_in_local": "IDR 150,000/mo (BPJS Class 1)",
+      "statutory_buy_in_usd_monthly": 8,
+      "private_insurance_monthly_usd_age_40": [
+        95,
+        210
+      ],
+      "private_insurance_monthly_usd_age_60": [
+        240,
+        540
+      ],
+      "private_insurance_notes": "International expat plans with medical evacuation to Singapore are strongly recommended for Bali and outer islands.",
+      "visa_private_insurance_mandate": "Yes",
+      "visa_insurance_notes": "E33G Remote Worker, E33F Silver Hair Retirement, and Golden Visa rules require valid health insurance.",
+      "medicare_abroad_covered": false,
+      "sources": [
+        {
+          "title": "BPJS Kesehatan Foreign Participant Registration",
+          "authority": "BPJS Kesehatan (Indonesia)",
+          "url": "https://www.bpjs-kesehatan.go.id/",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "banking_fatca": {
+      "fatca_iga_model": "Model 1",
+      "fatca_iga_status": "Model 1 - Agreement in Substance",
+      "fatca_iga_date": "2014-06-30",
+      "fatca_iga_notes": "Model 1 IGA treated as in effect since June 30, 2014 (Agreement in Substance).",
+      "eu_basic_payment_account_right": false,
+      "local_tax_id_required": "Partial",
+      "local_tax_id_name": "NPWP (Indonesian Tax ID - required for KITAS residents)",
+      "residency_card_required": "Yes (Resident Only)",
+      "non_resident_account_possible": false,
+      "w9_or_fatca_self_cert_required": "Yes",
+      "fatca_friction_tier": "Moderate",
+      "retail_checking_friction": "Moderate",
+      "investment_brokerage_friction": "High",
+      "typical_days_to_open": "3-10 days",
+      "typical_days_to_open_min": 3,
+      "typical_days_to_open_max": 10,
+      "fbar_and_8938_applicable": true,
+      "us_citizen_friction_notes": "KITAS/KITAP residence card is normally required at major banks (BCA, Mandiri, Permata, HSBC Indonesia) along with W-9; tourist non-resident opening is restricted to select expat packages.",
+      "friction_score": 3,
+      "sources": [
+        {
+          "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
+          "authority": "U.S. Department of the Treasury",
+          "title": "Foreign Account Tax Compliance Act (FATCA) Intergovernmental Agreement (IGA) Archive",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.fincen.gov/report-foreign-bank-and-financial-accounts",
+          "authority": "Financial Crimes Enforcement Network (FinCEN)",
+          "title": "Report of Foreign Bank and Financial Accounts (FBAR, FinCEN Form 114 - $10,000 Aggregate Threshold)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.irs.gov/businesses/corporations/summary-of-fatca-reporting-for-us-taxpayers",
+          "authority": "Internal Revenue Service (IRS)",
+          "title": "Summary of FATCA Reporting for U.S. Taxpayers (Form 8938 Thresholds & Comparison to FBAR)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ojk.go.id/en/",
+          "authority": "OJK (Indonesia)",
+          "title": "Financial Services Authority (OJK) Banking & FATCA Rules",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "paperwork_apostille": {
+      "hague_apostille_member": "Yes",
+      "hague_apostille_party": "Yes",
+      "hague_apostille_date": "2022-06-04",
+      "hague_status_note": "Apostille Convention in force; US federal and state apostilles replace consular legalization.",
+      "fbi_background_check_required": "No",
+      "fbi_check_validity_days": null,
+      "fbi_background_check_validity_days": null,
+      "fbi_check_validity_note": "Not required for E33G Remote Worker, E33F Retirement, or Golden Visa e-Visas",
+      "fbi_federal_apostille_required": "Not applicable: no FBI certificate required for the standard long-stay route",
+      "fbi_check_notes": "Standard Indonesian e-Visas (E33G, E33F, investor KITAS) do not require an FBI background check.",
+      "sworn_translation_required": "No",
+      "sworn_translator_term": "Sworn translator (Penerjemah Tersumpah) for non-English civil docs",
+      "translation_notes": "English-language contracts, bank statements, and marriage certificates are accepted on evisa.imigrasi.go.id.",
+      "consular_filing_required": "Both",
+      "consular_filing_notes": "Fully online e-Visa application at evisa.imigrasi.go.id; e-ITAS is issued automatically upon airport entry.",
+      "post_arrival_registration_days": 30,
+      "post_arrival_registration_note": "Digital ITAS issued on arrival; report local address (SKTT) at civil registry (Disdukcapil) within 14-30 days.",
+      "biometrics_card_wait_weeks": "1-2 weeks (e-ITAS)",
+      "us_license_exchange": "No Exchange",
+      "us_license_exchange_notes": "No US-Indonesia driver license exchange; KITAS holders take a local SIM A/C test at the Satpas police office.",
+      "paperwork_friction_tier": "Moderate",
+      "paperwork_friction_score": 2.25,
+      "friction_score_breakdown": {
+        "fbi_background_check": 0.0,
+        "tight_validity_window": 0.0,
+        "sworn_translation": 0.0,
+        "consular_filing": 0.25,
+        "us_license_exchange": 1.0
+      },
+      "sources": [
+        {
+          "url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+          "authority": "HCCH (Hague Conference on Private International Law)",
+          "title": "Status Table: Convention of 5 October 1961 Abolishing the Requirement of Legalisation for Foreign Public Documents (Apostille Convention)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.fbi.gov/services/cjis/identity-history-summary-checks",
+          "authority": "FBI, Criminal Justice Information Services (CJIS)",
+          "title": "Identity History Summary Checks (FBI Background Check)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/office-of-authentications.html",
+          "authority": "U.S. Department of State, Office of Authentications",
+          "title": "Office of Authentications: Federal Apostilles for FBI and Other Federal Documents",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://evisa.imigrasi.go.id/",
+          "authority": "Directorate General of Immigration (Indonesia)",
+          "title": "Official e-Visa & e-ITAS Procedures",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "family_schools": {
+      "school_hub_city": "Jakarta / Bali",
+      "intl_school_tuition_low_usd": 28500,
+      "intl_school_tuition_median_usd": 33000,
+      "intl_school_tuition_high_usd": 35500,
+      "intl_school_tuition_bands": {
+        "band_1": 28500,
+        "band_2": 33000,
+        "band_3": 35500
+      },
+      "benchmark_school_examples": [
+        "Jakarta Intercultural School (JIS) / Green School Bali"
+      ],
+      "tuition_school_year": "2026-2027",
+      "tuition_currency_original": "USD",
+      "public_school_access": "Limited",
+      "public_school_language": "Indonesian (Bahasa Indonesia)",
+      "public_school_notes": "Expat families almost universally use international schools (Bali mid-tier options run $8,000-$18,000/yr; top tier JIS/Green School $25,000-$36,000/yr).",
+      "childcare_monthly_usd": 298,
+      "childcare_monthly_usd_range": [
+        163,
+        516
+      ],
+      "childcare_subsidy_notes": "No national fee cap applied to the figure; reported private full-day preschool fees in the hub city.",
+      "family_4_baseline_source_usd": 1773,
+      "family_4_monthly_cost_no_school_usd": 1773,
+      "family_4_monthly_cost_with_2_intl_schools_usd": 7273,
+      "family_cost_formula": "family_comfortable_usd 1,773 (Past Customs 2027 Affordability Index) + 2 x median tuition 33,000 / 12 = 1,773 + 5,500 = 7,273",
+      "dependent_visa_addon_notes": "Dependent KITAS permits cover spouse and minor children under the primary KITAS sponsor.",
+      "family_affordability_tier": "Premium",
+      "fx_rate_date": "2026-12-20",
+      "verified_date": "2026-12-20",
+      "intl_school_annual_tuition_usd_range": [
+        28500,
+        35500
+      ],
+      "dependent_income_addon_notes": "Dependent KITAS permits cover spouse and minor children under the primary KITAS sponsor.",
+      "sources": [
+        {
+          "url": "https://www.jisedu.or.id/admissions/tuition-and-fees",
+          "authority": "Jakarta Intercultural School",
+          "title": "JIS Tuition & Capital Levy Schedule",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Jakarta",
+          "authority": "Numbeo Cost of Living (crowdsourced)",
+          "title": "Jakarta: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "authority": "Past Customs",
+          "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (family_comfortable_usd)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "pet_import": {
+      "iso_microchip_required": "Yes",
+      "microchip_notes": "ISO microchip required prior to rabies vaccination and titer blood draw.",
+      "rabies_vaccine_wait_days": 30,
+      "rabies_vaccine_notes": "Rabies vaccination >=30 days and <=12 months before travel; followed by rabies titer test >=0.5 IU/mL.",
+      "rabies_titer_test_required": "Yes",
+      "rabies_titer_notes": "FAVN rabies antibody titer test (>=0.5 IU/mL) required at least 30 days after vaccination.",
+      "usda_aphis_endorsement_required": "Yes",
+      "usda_endorsement_notes": "USDA APHIS-endorsed health certificate + Ministry of Agriculture Import Permit (SPP) required before travel.",
+      "usda_certificate_validity_days": 10,
+      "certificate_validity_notes": "Health certificate valid 10 days prior to arrival.",
+      "mandatory_quarantine": "Yes",
+      "quarantine_notes": "Mandatory 7-14 day quarantine at Soekarno-Hatta (Jakarta) Quarantine Station; NOTE: Bali is legally closed to ALL dog and cat imports (rabies-free zone ban).",
+      "tapeworm_treatment_dogs": "No",
+      "import_permit_required": "Yes",
+      "extra_requirements": "CRITICAL: Bali strictly prohibits dog and cat imports under local regulation; pets must enter via Jakarta (CGK) and cannot legally be brought into Bali.",
+      "banned_or_restricted_breeds": "No national breed ban, but Bali strictly bans all dog and cat imports.",
+      "breed_import_ban": "No",
+      "regulatory_framework": "Indonesian Quarantine Authority (Barantin) & Ministry of Agriculture Import Permit",
+      "pet_friction_score": 4.25,
+      "pet_friction_tier": "High",
+      "friction_score_breakdown": {
+        "base": 1.0,
+        "microchip": 0.25,
+        "rabies_wait": 0.25,
+        "rabies_titer": 1.0,
+        "usda_endorsement": 0.25,
+        "short_certificate_window": 0.25,
+        "quarantine": 1.0,
+        "tapeworm": 0.0,
+        "breed_ban": 0.0,
+        "permit_or_consular": 0.25
+      },
+      "primary_source_url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-indonesia",
+      "primary_source_title": "Pet Travel From the United States to Indonesia",
+      "primary_source_authority": "USDA APHIS, Pet Travel",
+      "verified_date": "2026-12-20",
+      "sources": [
+        {
+          "url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-indonesia",
+          "authority": "USDA APHIS, Pet Travel",
+          "title": "Pet Travel From the United States to Indonesia",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.irs.gov/businesses/international-businesses/indonesia-tax-treaty-documents",
+      "authority": "IRS",
+      "title": "Indonesia Tax Treaty Documents (1988 Convention & 1996 Protocol)",
+      "verified_date": "2026-12-21"
+    },
+    {
+      "url": "https://www.ssa.gov/international/agreements_overview.html",
+      "authority": "SSA",
+      "title": "U.S. International Social Security Agreements",
+      "verified_date": "2026-12-21",
+      "notes": "Confirmed no US-Indonesia totalization agreement"
+    },
+    {
+      "url": "https://www.pajak.go.id/en",
+      "authority": "Directorate General of Taxes (Indonesia)",
+      "title": "DJP Personal Income Tax & Foreign Tax Resident Rules",
+      "verified_date": "2026-12-21"
+    },
+    {
+      "url": "https://evisa.imigrasi.go.id/",
+      "authority": "Directorate General of Immigration (Indonesia)",
+      "title": "Official e-Visa Portal: E33G Remote Worker, E33F Silver Hair & Golden Visa",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/cola/factsheets/2027.html",
+      "authority": "Social Security Administration (SSA)",
+      "title": "2027 Cost-of-Living Adjustment (COLA) Fact Sheet (3.6% COLA; $2,170 Single / $3,355 Couple)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/international/countrylist6.htm",
+      "authority": "Social Security Administration (SSA)",
+      "title": "Country List 6: International Direct Deposit (IDD) Eligible Countries",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/pubs/EN-05-10137.pdf",
+      "authority": "Social Security Administration (SSA)",
+      "title": "Your Payments While You Are Outside the United States (Pub. EN-05-10137)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+      "authority": "Past Customs Research",
+      "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (World Bank PPP + BLS + BEA)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "title": "Law No. 12 of 2006 on Citizenship of the Republic of Indonesia",
+      "authority": "Directorate General of AHU (Indonesia)",
+      "url": "https://ahu.go.id/",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
+      "authority": "U.S. Department of the Treasury",
+      "title": "Foreign Account Tax Compliance Act (FATCA) Intergovernmental Agreement (IGA) Archive",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.fincen.gov/report-foreign-bank-and-financial-accounts",
+      "authority": "Financial Crimes Enforcement Network (FinCEN)",
+      "title": "Report of Foreign Bank and Financial Accounts (FBAR, FinCEN Form 114 - $10,000 Aggregate Threshold)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.irs.gov/businesses/corporations/summary-of-fatca-reporting-for-us-taxpayers",
+      "authority": "Internal Revenue Service (IRS)",
+      "title": "Summary of FATCA Reporting for U.S. Taxpayers (Form 8938 Thresholds & Comparison to FBAR)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ojk.go.id/en/",
+      "authority": "OJK (Indonesia)",
+      "title": "Financial Services Authority (OJK) Banking & FATCA Rules",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+      "authority": "HCCH (Hague Conference on Private International Law)",
+      "title": "Status Table: Convention of 5 October 1961 Abolishing the Requirement of Legalisation for Foreign Public Documents (Apostille Convention)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.fbi.gov/services/cjis/identity-history-summary-checks",
+      "authority": "FBI, Criminal Justice Information Services (CJIS)",
+      "title": "Identity History Summary Checks (FBI Background Check)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/office-of-authentications.html",
+      "authority": "U.S. Department of State, Office of Authentications",
+      "title": "Office of Authentications: Federal Apostilles for FBI and Other Federal Documents",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.jisedu.or.id/admissions/tuition-and-fees",
+      "authority": "Jakarta Intercultural School",
+      "title": "JIS Tuition & Capital Levy Schedule",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.numbeo.com/cost-of-living/in/Jakarta",
+      "authority": "Numbeo Cost of Living (crowdsourced)",
+      "title": "Jakarta: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-indonesia",
+      "authority": "USDA APHIS, Pet Travel",
+      "title": "Pet Travel From the United States to Indonesia",
+      "verified_date": "2026-12-20"
+    }
+  ]
+}

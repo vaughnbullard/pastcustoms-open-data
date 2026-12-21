@@ -410,6 +410,64 @@
           "verified_date": "2026-12-20"
         }
       ]
+    },
+    "pet_import": {
+      "iso_microchip_required": "Yes",
+      "microchip_notes": "ISO 11784/11785 microchip implanted before the rabies vaccination.",
+      "rabies_vaccine_wait_days": 21,
+      "rabies_vaccine_notes": "Primary rabies vaccination at 12 weeks or older, at least 21 days before travel.",
+      "rabies_titer_test_required": "No",
+      "rabies_titer_notes": "No rabies antibody test: the United States is listed in Annex II to Implementing Regulation (EU) 2026/636.",
+      "usda_aphis_endorsement_required": "Yes",
+      "usda_endorsement_notes": "EU animal health certificate issued by a USDA-accredited veterinarian and endorsed by USDA APHIS; APHIS requires original ink endorsement.",
+      "usda_certificate_validity_days": 10,
+      "certificate_validity_notes": "Certificate valid 10 days from issue until the entry check; USDA must endorse it within 10 days of arrival. Valid for onward EU travel up to 6 months.",
+      "mandatory_quarantine": "No",
+      "quarantine_notes": "No quarantine when requirements are met; non-compliant pets may be refused, returned, or quarantined at the owner's expense.",
+      "tapeworm_treatment_dogs": "Yes",
+      "import_permit_required": "No",
+      "extra_requirements": "Owner declaration of non-commercial movement; entry through a designated travellers' point of entry. Nobivac NXT rabies vaccine does not meet EU requirements.",
+      "banned_or_restricted_breeds": "No national breed-specific import ban identified in the sources reviewed; local or municipal rules may still apply.",
+      "breed_import_ban": "No",
+      "regulatory_framework": "EU non-commercial pet movement rules (Commission Delegated Regulation (EU) 2026/131), applied by Finland",
+      "pet_friction_score": 2.25,
+      "pet_friction_tier": "Moderate",
+      "friction_score_breakdown": {
+        "base": 1.0,
+        "microchip": 0.25,
+        "rabies_wait": 0.0,
+        "rabies_titer": 0.0,
+        "usda_endorsement": 0.25,
+        "short_certificate_window": 0.25,
+        "quarantine": 0.0,
+        "tapeworm": 0.5,
+        "breed_ban": 0.0,
+        "permit_or_consular": 0.0
+      },
+      "primary_source_url": "https://food.ec.europa.eu/animals/live-animal-movements/dogs-cats-and-ferrets/bringing-pet-eu-non-eu-country_en",
+      "primary_source_title": "Bringing a pet into the EU from a non-EU country (Commission Delegated Regulation (EU) 2026/131)",
+      "primary_source_authority": "European Commission, DG SANTE",
+      "verified_date": "2026-12-20",
+      "sources": [
+        {
+          "url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-finland-malta-ireland-including-northern",
+          "authority": "USDA APHIS, Pet Travel",
+          "title": "Pet Travel From the United States to Finland",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://food.ec.europa.eu/animals/live-animal-movements/dogs-cats-and-ferrets/bringing-pet-eu-non-eu-country_en",
+          "authority": "European Commission, DG SANTE",
+          "title": "Bringing a pet into the EU from a non-EU country (Commission Delegated Regulation (EU) 2026/131)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://food.ec.europa.eu/animals/live-animal-movements/dogs-cats-and-ferrets/listing-territories-and-non-eu-countries_en",
+          "authority": "European Commission, DG SANTE",
+          "title": "Listing of territories and non-EU countries (Implementing Regulation (EU) 2026/636, Annex II includes the United States)",
+          "verified_date": "2026-12-20"
+        }
+      ]
     }
   },
   "sources": [
@@ -470,15 +528,15 @@
     },
     {
       "title": "Period of Residence for Finnish Citizenship (Oct 2024 Rules)",
-      "publisher": "Finnish Immigration Service (Migri)",
       "url": "https://migri.fi/en/period-of-residence",
-      "verified_date": "2026-12-20"
+      "verified_date": "2026-12-20",
+      "authority": "Finnish Immigration Service (Migri)"
     },
     {
       "title": "Longer Period of Residence Required as of 1 October 2024",
-      "publisher": "Finnish Immigration Service (Migri)",
       "url": "https://migri.fi/en/-/longer-period-of-residence-required-for-citizenship-as-of-1-october-2024",
-      "verified_date": "2026-12-20"
+      "verified_date": "2026-12-20",
+      "authority": "Finnish Immigration Service (Migri)"
     },
     {
       "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
@@ -544,6 +602,24 @@
       "url": "https://www.numbeo.com/cost-of-living/in/Helsinki",
       "authority": "Numbeo Cost of Living (crowdsourced)",
       "title": "Helsinki: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-finland-malta-ireland-including-northern",
+      "authority": "USDA APHIS, Pet Travel",
+      "title": "Pet Travel From the United States to Finland",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://food.ec.europa.eu/animals/live-animal-movements/dogs-cats-and-ferrets/bringing-pet-eu-non-eu-country_en",
+      "authority": "European Commission, DG SANTE",
+      "title": "Bringing a pet into the EU from a non-EU country (Commission Delegated Regulation (EU) 2026/131)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://food.ec.europa.eu/animals/live-animal-movements/dogs-cats-and-ferrets/listing-territories-and-non-eu-countries_en",
+      "authority": "European Commission, DG SANTE",
+      "title": "Listing of territories and non-EU countries (Implementing Regulation (EU) 2026/636, Annex II includes the United States)",
       "verified_date": "2026-12-20"
     }
   ]

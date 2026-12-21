@@ -404,6 +404,58 @@
           "verified_date": "2026-12-20"
         }
       ]
+    },
+    "pet_import": {
+      "iso_microchip_required": "No",
+      "microchip_notes": "Microchip not mandatory; if used it must meet ISO 11784/11785 and be recorded on the certificate.",
+      "rabies_vaccine_wait_days": 21,
+      "rabies_vaccine_notes": "Rabies vaccination required from 90 days of age; 21 days after primary vaccination.",
+      "rabies_titer_test_required": "No",
+      "rabies_titer_notes": "No rabies antibody test required.",
+      "usda_aphis_endorsement_required": "Yes",
+      "usda_endorsement_notes": "International Veterinary Certificate (CVI) issued by the official veterinary authority of the country of origin.",
+      "usda_certificate_validity_days": 60,
+      "certificate_validity_notes": "CVI valid 60 days from issue while the rabies vaccination remains valid (APHIS: 60 days from the vet's signature).",
+      "mandatory_quarantine": "No",
+      "quarantine_notes": "No quarantine when requirements are met.",
+      "tapeworm_treatment_dogs": "No",
+      "import_permit_required": "No",
+      "extra_requirements": "Internal and external parasite treatment within 15 days before the CVI is issued; clinical exam within 10 days before issue.",
+      "banned_or_restricted_breeds": "No national breed-specific import ban identified in the sources reviewed; local or municipal rules may still apply.",
+      "breed_import_ban": "No",
+      "regulatory_framework": "MERCOSUR requirements adopted by Portaria MAPA no 741/2024",
+      "pet_friction_score": 1.25,
+      "pet_friction_tier": "Low",
+      "friction_score_breakdown": {
+        "base": 1.0,
+        "microchip": 0.0,
+        "rabies_wait": 0.0,
+        "rabies_titer": 0.0,
+        "usda_endorsement": 0.25,
+        "short_certificate_window": 0.0,
+        "quarantine": 0.0,
+        "tapeworm": 0.0,
+        "breed_ban": 0.0,
+        "permit_or_consular": 0.0
+      },
+      "primary_source_url": "https://www.gov.br/agricultura/pt-br/assuntos/vigilancia-agropecuaria/animais-estimacao/entrar-no-brasil",
+      "primary_source_title": "Entrar no Brasil: caes e gatos (Portaria MAPA no 741/2024)",
+      "primary_source_authority": "Ministerio da Agricultura e Pecuaria (MAPA, Brazil)",
+      "verified_date": "2026-12-20",
+      "sources": [
+        {
+          "url": "https://www.gov.br/agricultura/pt-br/assuntos/vigilancia-agropecuaria/animais-estimacao/entrar-no-brasil",
+          "authority": "Ministerio da Agricultura e Pecuaria (MAPA, Brazil)",
+          "title": "Entrar no Brasil: caes e gatos (Portaria MAPA no 741/2024)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.gov.br/agricultura/pt-br/assuntos/vigilancia-agropecuaria/animais-estimacao/portaria-mapa-no-741_2024-caninos-e-felinos-domesticos-1.pdf",
+          "authority": "Ministerio da Agricultura e Pecuaria (MAPA, Brazil)",
+          "title": "Portaria MAPA no 741, de 10 de dezembro de 2024 (MERCOSUR requirements for dogs and cats)",
+          "verified_date": "2026-12-20"
+        }
+      ]
     }
   },
   "sources": [
@@ -465,15 +517,15 @@
     },
     {
       "title": "Naturalizacao Ordinaria (Lei 13.445/2017)",
-      "publisher": "Gov.br Ministry of Justice",
-      "url": "https://www.gov.br/pt-br/servicos/solicitar-naturalizacao-ordinaria",
-      "verified_date": "2026-12-20"
+      "url": "https://www.gov.br/mj/pt-br/assuntos/seus-direitos/migracoes/naturalizacao",
+      "verified_date": "2026-12-20",
+      "authority": "Gov.br Ministry of Justice"
     },
     {
       "title": "Emenda Constitucional 131/2023",
-      "publisher": "Planalto Brazil",
       "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc131.htm",
-      "verified_date": "2026-12-20"
+      "verified_date": "2026-12-20",
+      "authority": "Planalto Brazil"
     },
     {
       "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
@@ -539,6 +591,24 @@
       "url": "https://www.numbeo.com/cost-of-living/in/Sao-Paulo",
       "authority": "Numbeo Cost of Living (crowdsourced)",
       "title": "Sao Paulo: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.gov.br/agricultura/pt-br/assuntos/vigilancia-agropecuaria/animais-estimacao/entrar-no-brasil",
+      "authority": "Ministerio da Agricultura e Pecuaria (MAPA, Brazil)",
+      "title": "Entrar no Brasil: caes e gatos (Portaria MAPA no 741/2024)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.gov.br/agricultura/pt-br/assuntos/vigilancia-agropecuaria/animais-estimacao/portaria-mapa-no-741_2024-caninos-e-felinos-domesticos-1.pdf",
+      "authority": "Ministerio da Agricultura e Pecuaria (MAPA, Brazil)",
+      "title": "Portaria MAPA no 741, de 10 de dezembro de 2024 (MERCOSUR requirements for dogs and cats)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "title": "Naturalizacao Ordinaria (Lei 13.445/2017)",
+      "authority": "Gov.br Ministry of Justice",
+      "url": "https://www.gov.br/pt-br/servicos/solicitar-naturalizacao-ordinaria",
       "verified_date": "2026-12-20"
     }
   ]

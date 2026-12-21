@@ -182,7 +182,7 @@
       "years_to_permanent_residency": 3,
       "pr_notes": "3 yrs temporary residence for non-Mercosur citizens (Ley 25.871 Art. 22); immediate PR for parent of Argentine child.",
       "years_to_citizenship": 2,
-      "citizenship_clock_notes": "2 continuous legal years under Ley 346 (as amended by Decree 366/2025); fastest standard statutory naturalization clock in the 37-country index.",
+      "citizenship_clock_notes": "2 continuous legal years under Ley 346 (as amended by Decree 366/2025); fastest standard statutory naturalization clock in the 60-country index.",
       "physical_presence_days_per_year": 365,
       "physical_presence_rule": "2 consecutive years of continuous legal residence in Argentina prior to filing (Decree 366/2025).",
       "language_level_required": "Basic Spanish (Oral / Reading)",
@@ -410,6 +410,52 @@
           "verified_date": "2026-12-20"
         }
       ]
+    },
+    "pet_import": {
+      "iso_microchip_required": "No",
+      "microchip_notes": "Microchip not listed as mandatory for entry.",
+      "rabies_vaccine_wait_days": 21,
+      "rabies_vaccine_notes": "Rabies vaccination required; 21 days after primary vaccination.",
+      "rabies_titer_test_required": "No",
+      "rabies_titer_notes": "No rabies antibody test required.",
+      "usda_aphis_endorsement_required": "Yes",
+      "usda_endorsement_notes": "CVI issued, signed, and sealed by the official veterinary authority of the country of origin, or a legalized official passport; one language must be Spanish.",
+      "usda_certificate_validity_days": 60,
+      "certificate_validity_notes": "CVI valid 60 calendar days from issue or legalization.",
+      "mandatory_quarantine": "No",
+      "quarantine_notes": "No quarantine; SENASA checks documents, the pet, and identity at the border.",
+      "tapeworm_treatment_dogs": "No",
+      "import_permit_required": "No",
+      "extra_requirements": "Parasite treatment within 15 days before the CVI; no prior import request needed for accompanied pets.",
+      "banned_or_restricted_breeds": "No national breed-specific import ban identified in the sources reviewed; local or municipal rules may still apply.",
+      "breed_import_ban": "No",
+      "regulatory_framework": "MERCOSUR Resolution GMC 17/15 requirements applied by SENASA",
+      "pet_friction_score": 1.25,
+      "pet_friction_tier": "Low",
+      "friction_score_breakdown": {
+        "base": 1.0,
+        "microchip": 0.0,
+        "rabies_wait": 0.0,
+        "rabies_titer": 0.0,
+        "usda_endorsement": 0.25,
+        "short_certificate_window": 0.0,
+        "quarantine": 0.0,
+        "tapeworm": 0.0,
+        "breed_ban": 0.0,
+        "permit_or_consular": 0.0
+      },
+      "primary_source_url": "https://www.argentina.gob.ar/senasa/informacion-al-viajero/ingresar-o-regresar-al-pais/ingresos-con-perros-yo-gatos",
+      "primary_source_title": "Ingresos con perros y/o gatos",
+      "primary_source_authority": "SENASA (Argentina)",
+      "verified_date": "2026-12-20",
+      "sources": [
+        {
+          "url": "https://www.argentina.gob.ar/senasa/informacion-al-viajero/ingresar-o-regresar-al-pais/ingresos-con-perros-yo-gatos",
+          "authority": "SENASA (Argentina)",
+          "title": "Ingresos con perros y/o gatos",
+          "verified_date": "2026-12-20"
+        }
+      ]
     }
   },
   "sources": [
@@ -477,15 +523,15 @@
     },
     {
       "title": "Ley 346 de Ciudadania (Updated Text with Decree 366/2025)",
-      "publisher": "Argentina.gob.ar",
       "url": "https://www.argentina.gob.ar/normativa/nacional/norma-48854/actualizacion",
-      "verified_date": "2026-12-20"
+      "verified_date": "2026-12-20",
+      "authority": "Argentina.gob.ar"
     },
     {
       "title": "Obtener Ciudadania Argentina por Naturalizacion",
-      "publisher": "Argentina.gob.ar",
       "url": "https://www.argentina.gob.ar/servicio/obtener-ciudadania-argentina-por-naturalizacion",
-      "verified_date": "2026-12-20"
+      "verified_date": "2026-12-20",
+      "authority": "Argentina.gob.ar"
     },
     {
       "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
@@ -551,6 +597,12 @@
       "url": "https://www.numbeo.com/cost-of-living/in/Buenos-Aires",
       "authority": "Numbeo Cost of Living (crowdsourced)",
       "title": "Buenos Aires: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.argentina.gob.ar/senasa/informacion-al-viajero/ingresar-o-regresar-al-pais/ingresos-con-perros-yo-gatos",
+      "authority": "SENASA (Argentina)",
+      "title": "Ingresos con perros y/o gatos",
       "verified_date": "2026-12-20"
     }
   ]

@@ -405,6 +405,58 @@
           "verified_date": "2026-12-20"
         }
       ]
+    },
+    "pet_import": {
+      "iso_microchip_required": "No",
+      "microchip_notes": "Microchip not mandatory under the MERCOSUR rules; if used it must meet ISO 11784/11785.",
+      "rabies_vaccine_wait_days": 21,
+      "rabies_vaccine_notes": "Rabies vaccination required from 90 days of age; 21 days after primary vaccination.",
+      "rabies_titer_test_required": "No",
+      "rabies_titer_notes": "No rabies antibody test required for entry from the US.",
+      "usda_aphis_endorsement_required": "Yes",
+      "usda_endorsement_notes": "CVI issued by the official veterinary authority of the exporting country; APHIS has not published Paraguay requirements and suggests an endorsed certificate.",
+      "usda_certificate_validity_days": 60,
+      "certificate_validity_notes": "CVI valid 60 calendar days from issue under the MERCOSUR rules.",
+      "mandatory_quarantine": "No",
+      "quarantine_notes": "No quarantine; SENACSA inspects documents and the pet at the point of entry.",
+      "tapeworm_treatment_dogs": "No",
+      "import_permit_required": "No",
+      "extra_requirements": "Parasite treatment within 15 days and clinical exam within 10 days before the CVI is issued. More than 5 pets counts as a commercial shipment.",
+      "banned_or_restricted_breeds": "No national breed-specific import ban identified in the sources reviewed; local or municipal rules may still apply.",
+      "breed_import_ban": "No",
+      "regulatory_framework": "MERCOSUR Resolution 20/2024 requirements applied by SENACSA",
+      "pet_friction_score": 1.25,
+      "pet_friction_tier": "Low",
+      "friction_score_breakdown": {
+        "base": 1.0,
+        "microchip": 0.0,
+        "rabies_wait": 0.0,
+        "rabies_titer": 0.0,
+        "usda_endorsement": 0.25,
+        "short_certificate_window": 0.0,
+        "quarantine": 0.0,
+        "tapeworm": 0.0,
+        "breed_ban": 0.0,
+        "permit_or_consular": 0.0
+      },
+      "primary_source_url": "https://senacsa.gov.py/servicios/sanidad-animal-identidad-y-trazabilidad/cuarentena/viajar-con-mascotas/",
+      "primary_source_title": "Viajar con Mascotas: Ingreso/Egreso de Animales de Compania (MERCOSUR Resolution 20/2024)",
+      "primary_source_authority": "SENACSA (Paraguay)",
+      "verified_date": "2026-12-20",
+      "sources": [
+        {
+          "url": "https://senacsa.gov.py/servicios/sanidad-animal-identidad-y-trazabilidad/cuarentena/viajar-con-mascotas/",
+          "authority": "SENACSA (Paraguay)",
+          "title": "Viajar con Mascotas: Ingreso/Egreso de Animales de Compania (MERCOSUR Resolution 20/2024)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.gov.br/agricultura/pt-br/assuntos/vigilancia-agropecuaria/animais-estimacao/portaria-mapa-no-741_2024-caninos-e-felinos-domesticos-1.pdf",
+          "authority": "Ministerio da Agricultura e Pecuaria (MAPA, Brazil)",
+          "title": "Portaria MAPA no 741, de 10 de dezembro de 2024 (MERCOSUR requirements for dogs and cats)",
+          "verified_date": "2026-12-20"
+        }
+      ]
     }
   },
   "sources": [
@@ -466,15 +518,15 @@
     },
     {
       "title": "Direccion Nacional de Migraciones (Ley 6984/2022)",
-      "publisher": "Migraciones Paraguay",
       "url": "https://www.migraciones.gov.py/",
-      "verified_date": "2026-12-20"
+      "verified_date": "2026-12-20",
+      "authority": "Migraciones Paraguay"
     },
     {
       "title": "Carta de Naturalizacion (Acordada 464/07)",
-      "publisher": "Corte Suprema de Justicia Paraguay",
       "url": "https://www.pj.gov.py/",
-      "verified_date": "2026-12-20"
+      "verified_date": "2026-12-20",
+      "authority": "Corte Suprema de Justicia Paraguay"
     },
     {
       "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
@@ -528,6 +580,18 @@
       "url": "https://www.numbeo.com/cost-of-living/in/Asuncion",
       "authority": "Numbeo Cost of Living (crowdsourced)",
       "title": "Asuncion: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://senacsa.gov.py/servicios/sanidad-animal-identidad-y-trazabilidad/cuarentena/viajar-con-mascotas/",
+      "authority": "SENACSA (Paraguay)",
+      "title": "Viajar con Mascotas: Ingreso/Egreso de Animales de Compania (MERCOSUR Resolution 20/2024)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.gov.br/agricultura/pt-br/assuntos/vigilancia-agropecuaria/animais-estimacao/portaria-mapa-no-741_2024-caninos-e-felinos-domesticos-1.pdf",
+      "authority": "Ministerio da Agricultura e Pecuaria (MAPA, Brazil)",
+      "title": "Portaria MAPA no 741, de 10 de dezembro de 2024 (MERCOSUR requirements for dogs and cats)",
       "verified_date": "2026-12-20"
     }
   ]

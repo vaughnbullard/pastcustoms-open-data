@@ -1,0 +1,590 @@
+{
+  "slug": "bulgaria",
+  "name": "Bulgaria",
+  "iso2": "BG",
+  "region": "Europe",
+  "hub_url": "https://pastcustoms.com/expat/bulgaria",
+  "last_verified": "2026-12-20",
+  "datasets": {
+    "tax_treaty": {
+      "irs_income_tax_treaty": "Yes",
+      "treaty_in_force_date": "2007 (in force Dec 15, 2008)",
+      "saving_clause_notes": "Standard US saving clause (Art. 1(4)) preserves US citizen taxation; exceptions include Art. 17(2) Social Security (taxable only in US) and Art. 22 double-tax relief.",
+      "ssa_totalization": "No",
+      "totalization_in_force_date": null,
+      "tax_system": "Worldwide",
+      "special_expat_regimes": [
+        {
+          "name": "10% Flat Personal Income Tax",
+          "summary": "Bulgaria levies a statutory 10% flat personal income tax on worldwide resident income (5% on dividends), one of the lowest standard rates in the EU.",
+          "duration_years": null,
+          "eligibility": "All Bulgarian tax residents (183+ days or center of vital interests)"
+        }
+      ],
+      "roth_ira_treatment": "No explicit Roth IRA exemption in the 2007 treaty; however, Bulgarian domestic law exempts certain mandatory/statutory pension payouts while private withdrawals may face 10% flat tax.",
+      "sources": [
+        {
+          "url": "https://www.irs.gov/businesses/international-businesses/bulgaria-tax-treaty-documents",
+          "authority": "IRS",
+          "title": "Bulgaria Tax Treaty Documents (2007 Convention)",
+          "verified_date": "2026-12-21"
+        },
+        {
+          "url": "https://www.ssa.gov/international/agreements_overview.html",
+          "authority": "SSA",
+          "title": "U.S. International Social Security Agreements",
+          "verified_date": "2026-12-21",
+          "notes": "Confirmed no US-Bulgaria totalization agreement"
+        },
+        {
+          "url": "https://nra.bg/wps/portal/nra/taxes/godishen-danak-varhu-dohodite",
+          "authority": "National Revenue Agency (Bulgaria)",
+          "title": "Personal Income Tax Rates (10% Flat Tax)",
+          "verified_date": "2026-12-21"
+        }
+      ]
+    },
+    "visa_thresholds": {
+      "fx_rate_date": "2026-12-20",
+      "has_digital_nomad_visa": true,
+      "has_passive_retirement_visa": true,
+      "has_active_investor_visa": true,
+      "lowest_monthly_income_usd": 589,
+      "yoy_change_note": "Bulgaria adopted the Euro on Jan 1, 2026 (fixed rate 1.95583 BGN = 1 EUR) and enacted a Digital Nomad Residence Permit framework in 2025-2026 alongside its Pensioner D-Visa.",
+      "pathways": [
+        {
+          "visa_name": "Digital Nomad Residence Permit (Foreigners Act Art. 24)",
+          "category": "digital_nomad",
+          "status": "Active",
+          "min_monthly_income_local": 2350,
+          "min_annual_income_local": 28200,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": "EUR",
+          "min_monthly_income_usd": 2512,
+          "min_annual_income_usd": 30141,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": "2026-12-20",
+          "dependent_addon_notes": "Additional proof of means and housing for dependents",
+          "max_duration_notes": "1 year, renewable once for 1 year",
+          "effective_date": null,
+          "yoy_change_pct": null,
+          "notes": "Requires annual foreign remote income of at least 50x Bulgarian monthly minimum wage (~EUR 28,200/yr or ~EUR 2,350/mo)."
+        },
+        {
+          "visa_name": "D-Type Long-Stay Visa for Pensioners (Art. 24(1)(10))",
+          "category": "retirement_passive",
+          "status": "Active",
+          "min_monthly_income_local": 551,
+          "min_annual_income_local": 6612,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": "EUR",
+          "min_monthly_income_usd": 589,
+          "min_annual_income_usd": 7067,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": "2026-12-20",
+          "dependent_addon_notes": "Spouse must qualify independently or via family reunification with sufficient means",
+          "max_duration_notes": "1 year, renewable annually toward 5-year PR",
+          "effective_date": null,
+          "yoy_change_pct": null,
+          "notes": "Must prove a pension at least equal to the Bulgarian minimum monthly wage (~EUR 551/mo in 2026) plus housing and Bulgarian bank account."
+        },
+        {
+          "visa_name": "Trade Representative Office (TRO) / Investor",
+          "category": "investor",
+          "status": "Active",
+          "min_monthly_income_local": null,
+          "min_annual_income_local": null,
+          "min_savings_local": null,
+          "min_investment_local": 512000,
+          "local_currency": "EUR",
+          "min_monthly_income_usd": null,
+          "min_annual_income_usd": null,
+          "min_savings_usd": null,
+          "min_investment_usd": 547239,
+          "fx_rate_date": "2026-12-20",
+          "dependent_addon_notes": null,
+          "max_duration_notes": "Permanent residence pathway via BGN 1M / EUR 512K qualifying fund investment",
+          "effective_date": null,
+          "yoy_change_pct": null,
+          "notes": "TRO route requires an active foreign company (2+ yrs old) with tax compliance; investor PR requires EUR 512,000+ in licensed Bulgarian funds."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.mfa.bg/en/services-travel/consular-services/travel-bulgaria/visa-bulgaria",
+          "authority": "Ministry of Foreign Affairs (Bulgaria)",
+          "title": "Long-Stay Type D Visa Requirements (Pensioner & TRO)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "social_security": {
+      "ssa_year": 2027,
+      "ssa_cola_pct": 3.6,
+      "ssa_single_avg_usd": 2170,
+      "ssa_couple_avg_usd": 3355,
+      "benchmark_cities": "Sofia / Plovdiv",
+      "solo_monthly_cost_usd": 505,
+      "couple_monthly_cost_usd": 918,
+      "single_monthly_surplus_usd": 1665,
+      "single_pct_of_ssa_required": 23.3,
+      "single_ssa_covers_100pct": true,
+      "couple_monthly_surplus_usd": 2437,
+      "couple_pct_of_ssa_required": 27.4,
+      "couple_ssa_covers_100pct": true,
+      "retirement_visa_program": "D-Type Long-Stay Visa for Pensioners (Art. 24(1)(10))",
+      "retirement_visa_floor_usd": 589,
+      "retirement_visa_gap_usd": 1581,
+      "single_ssa_qualifies_retirement_visa": "Yes",
+      "ssa_payments_abroad_allowed": true,
+      "ssa_idd_available": true,
+      "local_tax_category": "Exempt Locally (Treaty - US Only)",
+      "local_tax_exempt": true,
+      "local_tax_notes": "US-Bulgaria Treaty Art. 17(2) allocates taxing rights on US Social Security exclusively to the payer state (US).",
+      "sources": [
+        {
+          "url": "https://www.ssa.gov/cola/factsheets/2027.html",
+          "authority": "Social Security Administration (SSA)",
+          "title": "2027 Cost-of-Living Adjustment (COLA) Fact Sheet (3.6% COLA; $2,170 Single / $3,355 Couple)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ssa.gov/international/countrylist6.htm",
+          "authority": "Social Security Administration (SSA)",
+          "title": "Country List 6: International Direct Deposit (IDD) Eligible Countries",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ssa.gov/pubs/EN-05-10137.pdf",
+          "authority": "Social Security Administration (SSA)",
+          "title": "Your Payments While You Are Outside the United States (Pub. EN-05-10137)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "authority": "Past Customs Research",
+          "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (World Bank PPP + BLS + BEA)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "citizenship_clock": {
+      "years_to_permanent_residency": 5,
+      "pr_notes": "5 yrs continuous legal residence (max 30 months total absence in 5 yrs) for Permanent Residence.",
+      "years_to_citizenship": 10,
+      "citizenship_clock_notes": "5 yrs holding Permanent Residence (10 yrs total from initial temporary residence) under the Bulgarian Citizenship Act.",
+      "physical_presence_days_per_year": 183,
+      "physical_presence_rule": "Continuous residence during temporary stay (max 30 months absence in 5 yrs) plus 5 yrs PR before naturalization.",
+      "language_level_required": "Bulgarian Language Exam (Ministry of Education)",
+      "language_cefr_tier": "A1-A2",
+      "dual_citizenship_allowed": "Restricted",
+      "dual_citizenship_notes": "General naturalization requires renunciation of prior citizenship (unless spouse of Bulgarian citizen, EU/EEA/Swiss citizen, or origin-based).",
+      "citizenship_by_descent": "Bulgarian origin (up to 3rd generation via documented Bulgarian ancestor).",
+      "citizenship_test_required": "No",
+      "recent_law_change_2024_2026": null,
+      "sources": [
+        {
+          "title": "Bulgarian Citizenship Act & Naturalization",
+          "authority": "Ministry of Justice (Bulgaria)",
+          "url": "https://www.justice.government.bg/home/index/21b78290-9f5e-4e43-8a7f-f0024956108b",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "healthcare": {
+      "public_healthcare_system": "National Health Insurance Fund (NHIF / NZOK)",
+      "public_access_tier": "Wait Period Required",
+      "public_eligibility_wait_label": "On Permanent Residency (or local employment)",
+      "public_eligibility_wait_months": 60,
+      "public_eligibility_notes": "Non-EU temporary residents (such as Pensioner D-Visa or Digital Nomad holders) are NOT eligible for NHIF unless employed by a Bulgarian entity; NHIF access begins on Permanent Residence (5 yrs).",
+      "statutory_buy_in_type": "Employment / PR Only",
+      "statutory_buy_in_local": "8% of insurable income (or ~EUR 22/mo self-insured once PR)",
+      "statutory_buy_in_usd_monthly": 24,
+      "private_insurance_monthly_usd_age_40": [
+        80,
+        175
+      ],
+      "private_insurance_monthly_usd_age_60": [
+        190,
+        410
+      ],
+      "private_insurance_notes": "Mandatory local/international private medical insurance (EUR 30,000 minimum coverage) is inexpensive for age 40 and moderate for age 60+.",
+      "visa_private_insurance_mandate": "Yes",
+      "visa_insurance_notes": "Type D long-stay visa and annual residence renewals strictly require private medical insurance covering at least EUR 30,000.",
+      "medicare_abroad_covered": false,
+      "sources": [
+        {
+          "title": "National Health Insurance Fund (NHIF)",
+          "authority": "NHIF / NZOK (Bulgaria)",
+          "url": "https://www.nhif.bg/en",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "banking_fatca": {
+      "fatca_iga_model": "Model 1",
+      "fatca_iga_status": "Model 1 - In Force",
+      "fatca_iga_date": "2015-06-30",
+      "fatca_iga_notes": "Reciprocal Model 1 IGA entered into force June 30, 2015.",
+      "eu_basic_payment_account_right": true,
+      "local_tax_id_required": "Yes",
+      "local_tax_id_name": "LNCh (Foreigner Personal Number)",
+      "residency_card_required": "Resident Strongly Preferred",
+      "non_resident_account_possible": true,
+      "w9_or_fatca_self_cert_required": "Yes",
+      "fatca_friction_tier": "Moderate",
+      "retail_checking_friction": "Moderate",
+      "investment_brokerage_friction": "High",
+      "typical_days_to_open": "3-10 days",
+      "typical_days_to_open_min": 3,
+      "typical_days_to_open_max": 10,
+      "fbar_and_8938_applicable": true,
+      "us_citizen_friction_notes": "EU basic payment account right applies to legal residents; non-resident US citizens can open accounts at select banks for Type D visa proof-of-funds with passport, W-9, and notarized source-of-funds.",
+      "friction_score": 3,
+      "sources": [
+        {
+          "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
+          "authority": "U.S. Department of the Treasury",
+          "title": "Foreign Account Tax Compliance Act (FATCA) Intergovernmental Agreement (IGA) Archive",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://eur-lex.europa.eu/eli/dir/2014/92/oj",
+          "authority": "European Union (EUR-Lex)",
+          "title": "Directive 2014/92/EU on Payment Accounts (Basic Payment Account Right for Legal Residents)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.fincen.gov/report-foreign-bank-and-financial-accounts",
+          "authority": "Financial Crimes Enforcement Network (FinCEN)",
+          "title": "Report of Foreign Bank and Financial Accounts (FBAR, FinCEN Form 114 - $10,000 Aggregate Threshold)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.irs.gov/businesses/corporations/summary-of-fatca-reporting-for-us-taxpayers",
+          "authority": "Internal Revenue Service (IRS)",
+          "title": "Summary of FATCA Reporting for U.S. Taxpayers (Form 8938 Thresholds & Comparison to FBAR)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.bnb.bg/",
+          "authority": "Bulgarian National Bank (BNB)",
+          "title": "BNB Payment Account & Banking Supervision",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "paperwork_apostille": {
+      "hague_apostille_member": "Yes",
+      "hague_apostille_party": "Yes",
+      "hague_apostille_date": "2001-04-29",
+      "hague_status_note": "Apostille Convention in force; US federal and state apostilles replace consular legalization.",
+      "fbi_background_check_required": "Yes",
+      "fbi_check_validity_days": 180,
+      "fbi_background_check_validity_days": 180,
+      "fbi_check_validity_note": "FBI background check must be issued within 6 months",
+      "fbi_federal_apostille_required": "Yes: FBI Identity History Summary is a federal document and needs a U.S. Department of State apostille (not a state apostille)",
+      "fbi_check_notes": "Requires U.S. Department of State federal apostille for Type D long-stay visa (Pensioner, TRO, Digital Nomad).",
+      "sworn_translation_required": "Yes",
+      "sworn_translator_term": "Licensed Bulgarian sworn translator (MFA-certified)",
+      "translation_notes": "Documents must be translated into Bulgarian and certified by a Bulgarian notary or consular officer.",
+      "consular_filing_required": "Consular Required",
+      "consular_filing_notes": "Type D visa must be filed in person at the Bulgarian Embassy or Consulate in the US.",
+      "post_arrival_registration_days": 5,
+      "post_arrival_registration_note": "Address registration within 5 days of entry (landlord/hotel); apply for residence card at Migration Directorate.",
+      "biometrics_card_wait_weeks": "3-6 weeks",
+      "us_license_exchange": "No Exchange",
+      "us_license_exchange_notes": "No US-Bulgaria driver license reciprocity; must pass Bulgarian driving exams to obtain a Bulgarian license after 1 year.",
+      "paperwork_friction_tier": "High",
+      "paperwork_friction_score": 4.5,
+      "friction_score_breakdown": {
+        "fbi_background_check": 1.0,
+        "tight_validity_window": 0.0,
+        "sworn_translation": 1.0,
+        "consular_filing": 0.5,
+        "us_license_exchange": 1.0
+      },
+      "sources": [
+        {
+          "url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+          "authority": "HCCH (Hague Conference on Private International Law)",
+          "title": "Status Table: Convention of 5 October 1961 Abolishing the Requirement of Legalisation for Foreign Public Documents (Apostille Convention)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.fbi.gov/services/cjis/identity-history-summary-checks",
+          "authority": "FBI, Criminal Justice Information Services (CJIS)",
+          "title": "Identity History Summary Checks (FBI Background Check)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/office-of-authentications.html",
+          "authority": "U.S. Department of State, Office of Authentications",
+          "title": "Office of Authentications: Federal Apostilles for FBI and Other Federal Documents",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.mfa.bg/en/services-travel/consular-services/travel-bulgaria/visa-bulgaria",
+          "authority": "Ministry of Foreign Affairs (Bulgaria)",
+          "title": "Type D Visa Documentation & Apostille Requirements",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "family_schools": {
+      "school_hub_city": "Sofia",
+      "intl_school_tuition_low_usd": 26614,
+      "intl_school_tuition_median_usd": 29072,
+      "intl_school_tuition_high_usd": 31424,
+      "intl_school_tuition_bands": {
+        "band_1": 26614,
+        "band_2": 29072,
+        "band_3": 31424
+      },
+      "benchmark_school_examples": [
+        "Anglo-American School of Sofia (AAS)"
+      ],
+      "tuition_school_year": "2026-2027",
+      "tuition_currency_original": "EUR",
+      "public_school_access": "Free (Local Language)",
+      "public_school_language": "Bulgarian",
+      "public_school_notes": "Public schools are free for legal residents; English-speaking private schools in Sofia range from EUR 8,000 (local private) to EUR 29,400 (AAS).",
+      "childcare_monthly_usd": 449,
+      "childcare_monthly_usd_range": [
+        267,
+        695
+      ],
+      "childcare_subsidy_notes": "No national fee cap applied to the figure; reported private full-day preschool fees in the hub city.",
+      "family_4_baseline_source_usd": 1348,
+      "family_4_monthly_cost_no_school_usd": 1348,
+      "family_4_monthly_cost_with_2_intl_schools_usd": 6193,
+      "family_cost_formula": "family_comfortable_usd 1,348 (Past Customs 2027 Affordability Index) + 2 x median tuition 29,072 / 12 = 1,348 + 4,845 = 6,193",
+      "dependent_visa_addon_notes": "Dependent family members apply for family reunification after principal receives residence card, proving housing and minimum wage means.",
+      "family_affordability_tier": "Premium",
+      "fx_rate_date": "2026-12-20",
+      "verified_date": "2026-12-20",
+      "intl_school_annual_tuition_usd_range": [
+        26614,
+        31424
+      ],
+      "dependent_income_addon_notes": "Dependent family members apply for family reunification after principal receives residence card, proving housing and minimum wage means.",
+      "sources": [
+        {
+          "url": "https://www.aas-sofia.org/admissions/tuition-and-fees",
+          "authority": "Anglo-American School of Sofia",
+          "title": "AAS Sofia Tuition & Fees Schedule",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Sofia",
+          "authority": "Numbeo Cost of Living (crowdsourced)",
+          "title": "Sofia: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "authority": "Past Customs",
+          "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (family_comfortable_usd)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "pet_import": {
+      "iso_microchip_required": "Yes",
+      "microchip_notes": "ISO 11784/11785 microchip implanted before the rabies vaccination.",
+      "rabies_vaccine_wait_days": 21,
+      "rabies_vaccine_notes": "Primary rabies vaccination at 12 weeks or older, at least 21 days before travel.",
+      "rabies_titer_test_required": "No",
+      "rabies_titer_notes": "No rabies antibody test: the United States is listed in Annex II to Implementing Regulation (EU) 2026/636.",
+      "usda_aphis_endorsement_required": "Yes",
+      "usda_endorsement_notes": "EU animal health certificate issued by a USDA-accredited veterinarian and endorsed by USDA APHIS; APHIS requires original ink endorsement.",
+      "usda_certificate_validity_days": 10,
+      "certificate_validity_notes": "Certificate valid 10 days from issue until the entry check; USDA must endorse it within 10 days of arrival. Valid for onward EU travel up to 6 months.",
+      "mandatory_quarantine": "No",
+      "quarantine_notes": "No quarantine when requirements are met; non-compliant pets may be refused, returned, or quarantined at the owner's expense.",
+      "tapeworm_treatment_dogs": "No",
+      "import_permit_required": "No",
+      "extra_requirements": "Owner declaration of non-commercial movement; entry through a designated travellers' point of entry. Nobivac NXT rabies vaccine does not meet EU requirements.",
+      "banned_or_restricted_breeds": "No national breed-specific import ban identified in the sources reviewed; local or municipal rules may still apply.",
+      "breed_import_ban": "No",
+      "regulatory_framework": "EU non-commercial pet movement rules (Commission Delegated Regulation (EU) 2026/131), applied by Bulgaria",
+      "pet_friction_score": 1.75,
+      "pet_friction_tier": "Low",
+      "friction_score_breakdown": {
+        "base": 1.0,
+        "microchip": 0.25,
+        "rabies_wait": 0.0,
+        "rabies_titer": 0.0,
+        "usda_endorsement": 0.25,
+        "short_certificate_window": 0.25,
+        "quarantine": 0.0,
+        "tapeworm": 0.0,
+        "breed_ban": 0.0,
+        "permit_or_consular": 0.0
+      },
+      "primary_source_url": "https://food.ec.europa.eu/animals/live-animal-movements/dogs-cats-and-ferrets/bringing-pet-eu-non-eu-country_en",
+      "primary_source_title": "Bringing a pet into the EU from a non-EU country (Commission Delegated Regulation (EU) 2026/131)",
+      "primary_source_authority": "European Commission, DG SANTE",
+      "verified_date": "2026-12-20",
+      "sources": [
+        {
+          "url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-bulgaria",
+          "authority": "USDA APHIS, Pet Travel",
+          "title": "Pet Travel From the United States to Bulgaria",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://food.ec.europa.eu/animals/live-animal-movements/dogs-cats-and-ferrets/bringing-pet-eu-non-eu-country_en",
+          "authority": "European Commission, DG SANTE",
+          "title": "Bringing a pet into the EU from a non-EU country (Commission Delegated Regulation (EU) 2026/131)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://food.ec.europa.eu/animals/live-animal-movements/dogs-cats-and-ferrets/listing-territories-and-non-eu-countries_en",
+          "authority": "European Commission, DG SANTE",
+          "title": "Listing of territories and non-EU countries (Implementing Regulation (EU) 2026/636, Annex II includes the United States)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.irs.gov/businesses/international-businesses/bulgaria-tax-treaty-documents",
+      "authority": "IRS",
+      "title": "Bulgaria Tax Treaty Documents (2007 Convention)",
+      "verified_date": "2026-12-21"
+    },
+    {
+      "url": "https://www.ssa.gov/international/agreements_overview.html",
+      "authority": "SSA",
+      "title": "U.S. International Social Security Agreements",
+      "verified_date": "2026-12-21",
+      "notes": "Confirmed no US-Bulgaria totalization agreement"
+    },
+    {
+      "url": "https://nra.bg/wps/portal/nra/taxes/godishen-danak-varhu-dohodite",
+      "authority": "National Revenue Agency (Bulgaria)",
+      "title": "Personal Income Tax Rates (10% Flat Tax)",
+      "verified_date": "2026-12-21"
+    },
+    {
+      "url": "https://www.mfa.bg/en/services-travel/consular-services/travel-bulgaria/visa-bulgaria",
+      "authority": "Ministry of Foreign Affairs (Bulgaria)",
+      "title": "Long-Stay Type D Visa Requirements (Pensioner & TRO)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/cola/factsheets/2027.html",
+      "authority": "Social Security Administration (SSA)",
+      "title": "2027 Cost-of-Living Adjustment (COLA) Fact Sheet (3.6% COLA; $2,170 Single / $3,355 Couple)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/international/countrylist6.htm",
+      "authority": "Social Security Administration (SSA)",
+      "title": "Country List 6: International Direct Deposit (IDD) Eligible Countries",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/pubs/EN-05-10137.pdf",
+      "authority": "Social Security Administration (SSA)",
+      "title": "Your Payments While You Are Outside the United States (Pub. EN-05-10137)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+      "authority": "Past Customs Research",
+      "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (World Bank PPP + BLS + BEA)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "title": "Bulgarian Citizenship Act & Naturalization",
+      "authority": "Ministry of Justice (Bulgaria)",
+      "url": "https://www.justice.government.bg/home/index/21b78290-9f5e-4e43-8a7f-f0024956108b",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
+      "authority": "U.S. Department of the Treasury",
+      "title": "Foreign Account Tax Compliance Act (FATCA) Intergovernmental Agreement (IGA) Archive",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://eur-lex.europa.eu/eli/dir/2014/92/oj",
+      "authority": "European Union (EUR-Lex)",
+      "title": "Directive 2014/92/EU on Payment Accounts (Basic Payment Account Right for Legal Residents)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.fincen.gov/report-foreign-bank-and-financial-accounts",
+      "authority": "Financial Crimes Enforcement Network (FinCEN)",
+      "title": "Report of Foreign Bank and Financial Accounts (FBAR, FinCEN Form 114 - $10,000 Aggregate Threshold)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.irs.gov/businesses/corporations/summary-of-fatca-reporting-for-us-taxpayers",
+      "authority": "Internal Revenue Service (IRS)",
+      "title": "Summary of FATCA Reporting for U.S. Taxpayers (Form 8938 Thresholds & Comparison to FBAR)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.bnb.bg/",
+      "authority": "Bulgarian National Bank (BNB)",
+      "title": "BNB Payment Account & Banking Supervision",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+      "authority": "HCCH (Hague Conference on Private International Law)",
+      "title": "Status Table: Convention of 5 October 1961 Abolishing the Requirement of Legalisation for Foreign Public Documents (Apostille Convention)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.fbi.gov/services/cjis/identity-history-summary-checks",
+      "authority": "FBI, Criminal Justice Information Services (CJIS)",
+      "title": "Identity History Summary Checks (FBI Background Check)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/office-of-authentications.html",
+      "authority": "U.S. Department of State, Office of Authentications",
+      "title": "Office of Authentications: Federal Apostilles for FBI and Other Federal Documents",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.aas-sofia.org/admissions/tuition-and-fees",
+      "authority": "Anglo-American School of Sofia",
+      "title": "AAS Sofia Tuition & Fees Schedule",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.numbeo.com/cost-of-living/in/Sofia",
+      "authority": "Numbeo Cost of Living (crowdsourced)",
+      "title": "Sofia: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-bulgaria",
+      "authority": "USDA APHIS, Pet Travel",
+      "title": "Pet Travel From the United States to Bulgaria",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://food.ec.europa.eu/animals/live-animal-movements/dogs-cats-and-ferrets/bringing-pet-eu-non-eu-country_en",
+      "authority": "European Commission, DG SANTE",
+      "title": "Bringing a pet into the EU from a non-EU country (Commission Delegated Regulation (EU) 2026/131)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://food.ec.europa.eu/animals/live-animal-movements/dogs-cats-and-ferrets/listing-territories-and-non-eu-countries_en",
+      "authority": "European Commission, DG SANTE",
+      "title": "Listing of territories and non-EU countries (Implementing Regulation (EU) 2026/636, Annex II includes the United States)",
+      "verified_date": "2026-12-20"
+    }
+  ]
+}
