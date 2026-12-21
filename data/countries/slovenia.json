@@ -42,7 +42,7 @@
       "has_digital_nomad_visa": true,
       "has_passive_retirement_visa": false,
       "has_active_investor_visa": false,
-      "lowest_monthly_income_usd": 3420,
+      "lowest_monthly_income_usd": 3418,
       "yoy_change_note": "Slovenia enacted its Digital Nomad Temporary Residence Permit in 2025 (effective Nov 21, 2025) with a 2x average net salary threshold (~EUR 3,200/mo).",
       "pathways": [
         {
@@ -54,8 +54,8 @@
           "min_savings_local": null,
           "min_investment_local": null,
           "local_currency": "EUR",
-          "min_monthly_income_usd": 3420,
-          "min_annual_income_usd": 41043,
+          "min_monthly_income_usd": 3418,
+          "min_annual_income_usd": 41021,
           "min_savings_usd": null,
           "min_investment_usd": null,
           "fx_rate_date": "2026-12-20",
@@ -97,7 +97,7 @@
           "min_monthly_income_usd": null,
           "min_annual_income_usd": null,
           "min_savings_usd": null,
-          "min_investment_usd": 53441,
+          "min_investment_usd": 53413,
           "fx_rate_date": "2026-12-20",
           "dependent_addon_notes": null,
           "max_duration_notes": "1 year, renewable toward 5-year PR",
@@ -330,13 +330,13 @@
     },
     "family_schools": {
       "school_hub_city": "Ljubljana",
-      "intl_school_tuition_low_usd": 20842,
-      "intl_school_tuition_median_usd": 24049,
-      "intl_school_tuition_high_usd": 25652,
+      "intl_school_tuition_low_usd": 20831,
+      "intl_school_tuition_median_usd": 24036,
+      "intl_school_tuition_high_usd": 25638,
       "intl_school_tuition_bands": {
-        "band_1": 20842,
-        "band_2": 24049,
-        "band_3": 25652
+        "band_1": 20831,
+        "band_2": 24036,
+        "band_3": 25638
       },
       "benchmark_school_examples": [
         "Quality Schools International (QSI) Ljubljana / Danila Kumar International School"
@@ -354,15 +354,15 @@
       "childcare_subsidy_notes": "No national fee cap applied to the figure; reported private full-day preschool fees in the hub city.",
       "family_4_baseline_source_usd": 4044,
       "family_4_monthly_cost_no_school_usd": 4044,
-      "family_4_monthly_cost_with_2_intl_schools_usd": 8052,
-      "family_cost_formula": "family_comfortable_usd 4,044 (Past Customs 2027 Affordability Index) + 2 x median tuition 24,049 / 12 = 4,044 + 4,008 = 8,052",
+      "family_4_monthly_cost_with_2_intl_schools_usd": 8050,
+      "family_cost_formula": "family_comfortable_usd 4,044 (Past Customs 2027 Affordability Index) + 2 x median tuition 24,036 / 12 = 4,044 + 4,006 = 8,050",
       "dependent_visa_addon_notes": "Digital Nomad Permit allows immediate family reunification; standard permits require proof of sufficient means per family member.",
       "family_affordability_tier": "Premium",
       "fx_rate_date": "2026-12-20",
       "verified_date": "2026-12-20",
       "intl_school_annual_tuition_usd_range": [
-        20842,
-        25652
+        20831,
+        25638
       ],
       "dependent_income_addon_notes": "Digital Nomad Permit allows immediate family reunification; standard permits require proof of sufficient means per family member.",
       "sources": [

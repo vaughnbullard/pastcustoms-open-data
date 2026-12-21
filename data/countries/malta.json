@@ -55,7 +55,7 @@
       "has_digital_nomad_visa": true,
       "has_passive_retirement_visa": true,
       "has_active_investor_visa": true,
-      "lowest_monthly_income_usd": 3741,
+      "lowest_monthly_income_usd": 3739,
       "yoy_change_note": "Nomad Residence Permit remains EUR 42,000/yr gross (raised from EUR 32,400 in April 2024); MPRP updated property minimums to EUR 375,000 purchase / EUR 14,000/yr rent under LN 310/2024 and LN 146/2025.",
       "pathways": [
         {
@@ -67,8 +67,8 @@
           "min_savings_local": null,
           "min_investment_local": null,
           "local_currency": "EUR",
-          "min_monthly_income_usd": 3741,
-          "min_annual_income_usd": 44891,
+          "min_monthly_income_usd": 3739,
+          "min_annual_income_usd": 44867,
           "min_savings_usd": null,
           "min_investment_usd": null,
           "fx_rate_date": "2026-12-20",
@@ -90,7 +90,7 @@
           "min_monthly_income_usd": null,
           "min_annual_income_usd": null,
           "min_savings_usd": null,
-          "min_investment_usd": 293927,
+          "min_investment_usd": 293772,
           "fx_rate_date": "2026-12-20",
           "dependent_addon_notes": "Spouse and dependents covered under primary GRP status",
           "max_duration_notes": "Renewable special tax/residence status",
@@ -110,7 +110,7 @@
           "min_monthly_income_usd": null,
           "min_annual_income_usd": null,
           "min_savings_usd": null,
-          "min_investment_usd": 400810,
+          "min_investment_usd": 400598,
           "fx_rate_date": "2026-12-20",
           "dependent_addon_notes": null,
           "max_duration_notes": "Permanent residency certificate (5-year property holding obligation)",
@@ -385,8 +385,8 @@
       "public_school_notes": "State schools are free for resident children; Maltese and English are both languages of instruction.",
       "childcare_monthly_usd": 265,
       "childcare_monthly_usd_range": [
-        242,
-        289
+        241,
+        288
       ],
       "childcare_subsidy_notes": "The free childcare scheme covers children of working or studying parents in registered childcare centers.",
       "family_4_baseline_source_usd": 4177,

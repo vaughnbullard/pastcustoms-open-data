@@ -42,7 +42,7 @@
       "has_digital_nomad_visa": true,
       "has_passive_retirement_visa": false,
       "has_active_investor_visa": true,
-      "lowest_monthly_income_usd": 4810,
+      "lowest_monthly_income_usd": 4807,
       "yoy_change_note": "Estonia updated sufficient-funds regulations in 2026; e-Residency and PPA apply EUR 4,500/mo gross while MFA Washington cites EUR 3,960 on select pages.",
       "pathways": [
         {
@@ -54,8 +54,8 @@
           "min_savings_local": null,
           "min_investment_local": null,
           "local_currency": "EUR",
-          "min_monthly_income_usd": 4810,
-          "min_annual_income_usd": 57717,
+          "min_monthly_income_usd": 4807,
+          "min_annual_income_usd": 57686,
           "min_savings_usd": null,
           "min_investment_usd": null,
           "fx_rate_date": "2026-12-20",
@@ -97,7 +97,7 @@
           "min_monthly_income_usd": null,
           "min_annual_income_usd": null,
           "min_savings_usd": null,
-          "min_investment_usd": 1068827,
+          "min_investment_usd": 1068262,
           "fx_rate_date": "2026-12-20",
           "dependent_addon_notes": null,
           "max_duration_notes": "Up to 5 years, renewable",
@@ -364,9 +364,9 @@
       "public_school_access": "Free for Legal Residents",
       "public_school_language": "Estonian",
       "public_school_notes": "Public schools are free for children of legal residents and teach in the local language; English-language international schools are the usual choice for newly arrived US families.",
-      "childcare_monthly_usd": 677,
+      "childcare_monthly_usd": 676,
       "childcare_monthly_usd_range": [
-        321,
+        320,
         934
       ],
       "childcare_subsidy_notes": "Municipal kindergarten participation fees are capped by law as a share of the minimum wage.",

@@ -209,7 +209,7 @@
       "public_eligibility_notes": "All residents subject to Dutch social security (including DAFT self-employed entrepreneurs) must purchase community-rated Dutch Zvw basic health insurance within 4 months of BSN registration; insurers cannot reject applicants or charge more for age.",
       "statutory_buy_in_type": "Mandatory Resident Fee",
       "statutory_buy_in_local": "EUR 169.83/mo avg (EUR 2,038/yr 2027 Rijksoverheid avg + EUR 385/yr deductible)",
-      "statutory_buy_in_usd_monthly": 182,
+      "statutory_buy_in_usd_monthly": 181,
       "private_insurance_monthly_usd_age_40": [
         185,
         320
@@ -218,7 +218,7 @@
         250,
         480
       ],
-      "private_insurance_notes": "Because Dutch Zvw basic insurance is community-rated regardless of age, age-60 expats pay the exact same basic premium as age-40 expats (plus optional dental/supplemental).",
+      "private_insurance_notes": "Because Dutch Zvw basic insurance is community-rated regardless of age, age-66 expats pay the exact same basic premium as age-40 expats (plus optional dental/supplemental).",
       "visa_private_insurance_mandate": "Public Accepted",
       "visa_insurance_notes": "Mandatory Dutch Zvw basic health insurance satisfies residency requirements once registered in the BRP/BSN system.",
       "medicare_abroad_covered": false,
@@ -371,10 +371,10 @@
       "public_school_access": "Free for Legal Residents",
       "public_school_language": "Dutch",
       "public_school_notes": "Publicly funded schools are free of tuition for resident children; Dutch is the main language, with international streams in some cities.",
-      "childcare_monthly_usd": 2582,
+      "childcare_monthly_usd": 2580,
       "childcare_monthly_usd_range": [
-        1870,
-        3474
+        1869,
+        3472
       ],
       "childcare_subsidy_notes": "No national fee cap applied to the figure; reported private full-day preschool fees in the hub city.",
       "family_4_baseline_source_usd": 5322,

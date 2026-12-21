@@ -102,8 +102,8 @@
           "min_savings_local": null,
           "min_investment_local": null,
           "local_currency": "GBP",
-          "min_monthly_income_usd": 4440,
-          "min_annual_income_usd": 53279,
+          "min_monthly_income_usd": 4442,
+          "min_annual_income_usd": 53304,
           "min_savings_usd": null,
           "min_investment_usd": null,
           "fx_rate_date": "2026-12-20",
@@ -332,13 +332,13 @@
     },
     "family_schools": {
       "school_hub_city": "Edinburgh / Glasgow",
-      "intl_school_tuition_low_usd": 21082,
-      "intl_school_tuition_median_usd": 24915,
-      "intl_school_tuition_high_usd": 27470,
+      "intl_school_tuition_low_usd": 21092,
+      "intl_school_tuition_median_usd": 24926,
+      "intl_school_tuition_high_usd": 27483,
       "intl_school_tuition_bands": {
-        "band_1": 21082,
-        "band_2": 24915,
-        "band_3": 27470
+        "band_1": 21092,
+        "band_2": 24926,
+        "band_3": 27483
       },
       "benchmark_school_examples": [
         "George Watson's College / Fettes College (independent benchmark; Scottish state K-12 is FREE in English)"
@@ -348,23 +348,23 @@
       "public_school_access": "Free for Legal Residents",
       "public_school_language": "English",
       "public_school_notes": "Scottish state schools are completely FREE in English for children of UK work/family visa holders; Scotland also provides 1,140 hours/yr of funded early learning/childcare for ages 3-4 (note UK added 20% VAT to private school fees in Jan 2025).",
-      "childcare_monthly_usd": 1469,
+      "childcare_monthly_usd": 1470,
       "childcare_monthly_usd_range": [
-        1022,
-        1980
+        1023,
+        1981
       ],
       "childcare_subsidy_notes": "No national fee cap applied to the figure; reported private full-day preschool fees in the hub city.",
       "family_4_baseline_source_usd": 5632,
       "family_4_monthly_cost_no_school_usd": 5632,
-      "family_4_monthly_cost_with_2_intl_schools_usd": 9784,
-      "family_cost_formula": "family_comfortable_usd 5,632 (Past Customs 2027 Affordability Index) + 2 x median tuition 24,915 / 12 = 5,632 + 4,152 = 9,784",
+      "family_4_monthly_cost_with_2_intl_schools_usd": 9786,
+      "family_cost_formula": "family_comfortable_usd 5,632 (Past Customs 2027 Affordability Index) + 2 x median tuition 24,926 / 12 = 5,632 + 4,154 = 9,786",
       "dependent_visa_addon_notes": "UK Skilled Worker adds GBP 315 savings for 1st child, GBP 200 per extra child, plus GBP 776/yr IHS per child.",
       "family_affordability_tier": "Ultra-Premium",
       "fx_rate_date": "2026-12-20",
       "verified_date": "2026-12-20",
       "intl_school_annual_tuition_usd_range": [
-        21082,
-        27470
+        21092,
+        27483
       ],
       "dependent_income_addon_notes": "UK Skilled Worker adds GBP 315 savings for 1st child, GBP 200 per extra child, plus GBP 776/yr IHS per child.",
       "sources": [

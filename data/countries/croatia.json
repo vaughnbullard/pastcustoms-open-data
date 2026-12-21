@@ -50,7 +50,7 @@
       "has_digital_nomad_visa": true,
       "has_passive_retirement_visa": true,
       "has_active_investor_visa": false,
-      "lowest_monthly_income_usd": 428,
+      "lowest_monthly_income_usd": 427,
       "yoy_change_note": "Croatia extended Digital Nomad Temporary Stay from 12 to 18 months (Amendments to Aliens Act, 2025) and indexed the monthly income floor to 2.5x average net salary (EUR 3,295/mo in 2026).",
       "pathways": [
         {
@@ -62,9 +62,9 @@
           "min_savings_local": 39540,
           "min_investment_local": null,
           "local_currency": "EUR",
-          "min_monthly_income_usd": 3522,
-          "min_annual_income_usd": 42261,
-          "min_savings_usd": 42261,
+          "min_monthly_income_usd": 3520,
+          "min_annual_income_usd": 42239,
+          "min_savings_usd": 42239,
           "min_investment_usd": null,
           "fx_rate_date": "2026-12-20",
           "dependent_addon_notes": "+10% per additional family member",
@@ -82,8 +82,8 @@
           "min_savings_local": null,
           "min_investment_local": null,
           "local_currency": "EUR",
-          "min_monthly_income_usd": 428,
-          "min_annual_income_usd": 5130,
+          "min_monthly_income_usd": 427,
+          "min_annual_income_usd": 5128,
           "min_savings_usd": null,
           "min_investment_usd": null,
           "fx_rate_date": "2026-12-20",
@@ -138,8 +138,8 @@
       "couple_pct_of_ssa_required": 71.4,
       "couple_ssa_covers_100pct": true,
       "retirement_visa_program": "Temporary Stay for Other Purposes (Non-Lucrative)",
-      "retirement_visa_floor_usd": 428,
-      "retirement_visa_gap_usd": 1742,
+      "retirement_visa_floor_usd": 427,
+      "retirement_visa_gap_usd": 1743,
       "single_ssa_qualifies_retirement_visa": "Yes",
       "ssa_payments_abroad_allowed": true,
       "ssa_idd_available": true,
@@ -338,13 +338,13 @@
     },
     "family_schools": {
       "school_hub_city": "Zagreb",
-      "intl_school_tuition_low_usd": 22980,
-      "intl_school_tuition_median_usd": 25117,
-      "intl_school_tuition_high_usd": 26934,
+      "intl_school_tuition_low_usd": 22968,
+      "intl_school_tuition_median_usd": 25104,
+      "intl_school_tuition_high_usd": 26920,
       "intl_school_tuition_bands": {
-        "band_1": 22980,
-        "band_2": 25117,
-        "band_3": 26934
+        "band_1": 22968,
+        "band_2": 25104,
+        "band_3": 26920
       },
       "benchmark_school_examples": [
         "American International School of Zagreb (AISZ)"
@@ -362,15 +362,15 @@
       "childcare_subsidy_notes": "No national fee cap applied to the figure; reported private full-day preschool fees in the hub city.",
       "family_4_baseline_source_usd": 3530,
       "family_4_monthly_cost_no_school_usd": 3530,
-      "family_4_monthly_cost_with_2_intl_schools_usd": 7716,
-      "family_cost_formula": "family_comfortable_usd 3,530 (Past Customs 2027 Affordability Index) + 2 x median tuition 25,117 / 12 = 3,530 + 4,186 = 7,716",
+      "family_4_monthly_cost_with_2_intl_schools_usd": 7714,
+      "family_cost_formula": "family_comfortable_usd 3,530 (Past Customs 2027 Affordability Index) + 2 x median tuition 25,104 / 12 = 3,530 + 4,184 = 7,714",
       "dependent_visa_addon_notes": "Digital Nomad Temporary Stay adds +10% monthly income threshold per accompanying family member.",
       "family_affordability_tier": "Premium",
       "fx_rate_date": "2026-12-20",
       "verified_date": "2026-12-20",
       "intl_school_annual_tuition_usd_range": [
-        22980,
-        26934
+        22968,
+        26920
       ],
       "dependent_income_addon_notes": "Digital Nomad Temporary Stay adds +10% monthly income threshold per accompanying family member.",
       "sources": [

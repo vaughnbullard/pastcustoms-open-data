@@ -61,8 +61,8 @@
           "min_savings_local": null,
           "min_investment_local": null,
           "local_currency": "EUR",
-          "min_monthly_income_usd": 2512,
-          "min_annual_income_usd": 30141,
+          "min_monthly_income_usd": 2510,
+          "min_annual_income_usd": 30125,
           "min_savings_usd": null,
           "min_investment_usd": null,
           "fx_rate_date": "2026-12-20",
@@ -82,7 +82,7 @@
           "min_investment_local": null,
           "local_currency": "EUR",
           "min_monthly_income_usd": 589,
-          "min_annual_income_usd": 7067,
+          "min_annual_income_usd": 7063,
           "min_savings_usd": null,
           "min_investment_usd": null,
           "fx_rate_date": "2026-12-20",
@@ -104,7 +104,7 @@
           "min_monthly_income_usd": null,
           "min_annual_income_usd": null,
           "min_savings_usd": null,
-          "min_investment_usd": 547239,
+          "min_investment_usd": 546950,
           "fx_rate_date": "2026-12-20",
           "dependent_addon_notes": null,
           "max_duration_notes": "Permanent residence pathway via BGN 1M / EUR 512K qualifying fund investment",
@@ -337,13 +337,13 @@
     },
     "family_schools": {
       "school_hub_city": "Sofia",
-      "intl_school_tuition_low_usd": 26614,
-      "intl_school_tuition_median_usd": 29072,
-      "intl_school_tuition_high_usd": 31424,
+      "intl_school_tuition_low_usd": 26600,
+      "intl_school_tuition_median_usd": 29057,
+      "intl_school_tuition_high_usd": 31407,
       "intl_school_tuition_bands": {
-        "band_1": 26614,
-        "band_2": 29072,
-        "band_3": 31424
+        "band_1": 26600,
+        "band_2": 29057,
+        "band_3": 31407
       },
       "benchmark_school_examples": [
         "Anglo-American School of Sofia (AAS)"
@@ -356,20 +356,20 @@
       "childcare_monthly_usd": 449,
       "childcare_monthly_usd_range": [
         267,
-        695
+        694
       ],
       "childcare_subsidy_notes": "No national fee cap applied to the figure; reported private full-day preschool fees in the hub city.",
       "family_4_baseline_source_usd": 1348,
       "family_4_monthly_cost_no_school_usd": 1348,
-      "family_4_monthly_cost_with_2_intl_schools_usd": 6193,
-      "family_cost_formula": "family_comfortable_usd 1,348 (Past Customs 2027 Affordability Index) + 2 x median tuition 29,072 / 12 = 1,348 + 4,845 = 6,193",
+      "family_4_monthly_cost_with_2_intl_schools_usd": 6191,
+      "family_cost_formula": "family_comfortable_usd 1,348 (Past Customs 2027 Affordability Index) + 2 x median tuition 29,057 / 12 = 1,348 + 4,843 = 6,191",
       "dependent_visa_addon_notes": "Dependent family members apply for family reunification after principal receives residence card, proving housing and minimum wage means.",
       "family_affordability_tier": "Premium",
       "fx_rate_date": "2026-12-20",
       "verified_date": "2026-12-20",
       "intl_school_annual_tuition_usd_range": [
-        26614,
-        31424
+        26600,
+        31407
       ],
       "dependent_income_addon_notes": "Dependent family members apply for family reunification after principal receives residence card, proving housing and minimum wage means.",
       "sources": [

@@ -101,8 +101,8 @@
           "min_savings_local": null,
           "min_investment_local": null,
           "local_currency": "EUR",
-          "min_monthly_income_usd": 4360,
-          "min_annual_income_usd": 52317,
+          "min_monthly_income_usd": 4357,
+          "min_annual_income_usd": 52289,
           "min_savings_usd": null,
           "min_investment_usd": null,
           "fx_rate_date": "2026-12-20",
@@ -337,13 +337,13 @@
     },
     "family_schools": {
       "school_hub_city": "Brussels / Antwerp",
-      "intl_school_tuition_low_usd": 40990,
-      "intl_school_tuition_median_usd": 45318,
-      "intl_school_tuition_high_usd": 48792,
+      "intl_school_tuition_low_usd": 40968,
+      "intl_school_tuition_median_usd": 45294,
+      "intl_school_tuition_high_usd": 48766,
       "intl_school_tuition_bands": {
-        "band_1": 40990,
-        "band_2": 45318,
-        "band_3": 48792
+        "band_1": 40968,
+        "band_2": 45294,
+        "band_3": 48766
       },
       "benchmark_school_examples": [
         "International School of Brussels (ISB)"
@@ -353,23 +353,23 @@
       "public_school_access": "Free (Local Language)",
       "public_school_language": "French or Dutch (German in East Belgium)",
       "public_school_notes": "Free public and subsidized network schools for all legal residents; European Schools also serve EU-affiliated families.",
-      "childcare_monthly_usd": 834,
+      "childcare_monthly_usd": 833,
       "childcare_monthly_usd_range": [
         481,
-        1283
+        1282
       ],
       "childcare_subsidy_notes": "No national fee cap applied to the figure; reported private full-day preschool fees in the hub city.",
       "family_4_baseline_source_usd": 5306,
       "family_4_monthly_cost_no_school_usd": 5306,
-      "family_4_monthly_cost_with_2_intl_schools_usd": 12859,
-      "family_cost_formula": "family_comfortable_usd 5,306 (Past Customs 2027 Affordability Index) + 2 x median tuition 45,318 / 12 = 5,306 + 7,553 = 12,859",
+      "family_4_monthly_cost_with_2_intl_schools_usd": 12855,
+      "family_cost_formula": "family_comfortable_usd 5,306 (Past Customs 2027 Affordability Index) + 2 x median tuition 45,294 / 12 = 5,306 + 7,549 = 12,855",
       "dependent_visa_addon_notes": "Family reunification requires stable income of at least 120% of the Belgian social integration rate (~EUR 2,131/mo net).",
       "family_affordability_tier": "Ultra-Premium",
       "fx_rate_date": "2026-12-20",
       "verified_date": "2026-12-20",
       "intl_school_annual_tuition_usd_range": [
-        40990,
-        48792
+        40968,
+        48766
       ],
       "dependent_income_addon_notes": "Family reunification requires stable income of at least 120% of the Belgian social integration rate (~EUR 2,131/mo net).",
       "sources": [

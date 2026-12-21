@@ -48,7 +48,7 @@
       "has_digital_nomad_visa": true,
       "has_passive_retirement_visa": false,
       "has_active_investor_visa": true,
-      "lowest_monthly_income_usd": 3206,
+      "lowest_monthly_income_usd": 3205,
       "yoy_change_note": "Hungary repealed the EUR 500,000 direct residential property Golden Visa track on Jan 1, 2025, leaving the EUR 250,000 real estate fund and EUR 1M donation tracks active; White Card stays at EUR 3,000/mo net.",
       "pathways": [
         {
@@ -60,8 +60,8 @@
           "min_savings_local": null,
           "min_investment_local": null,
           "local_currency": "EUR",
-          "min_monthly_income_usd": 3206,
-          "min_annual_income_usd": 38478,
+          "min_monthly_income_usd": 3205,
+          "min_annual_income_usd": 38457,
           "min_savings_usd": null,
           "min_investment_usd": null,
           "fx_rate_date": "2026-12-20",
@@ -103,7 +103,7 @@
           "min_monthly_income_usd": null,
           "min_annual_income_usd": null,
           "min_savings_usd": null,
-          "min_investment_usd": 267207,
+          "min_investment_usd": 267065,
           "fx_rate_date": "2026-12-20",
           "dependent_addon_notes": null,
           "max_duration_notes": "10-year residence permit, renewable for 10 years",

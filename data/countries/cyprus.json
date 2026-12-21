@@ -49,7 +49,7 @@
       "has_digital_nomad_visa": true,
       "has_passive_retirement_visa": true,
       "has_active_investor_visa": true,
-      "lowest_monthly_income_usd": 2138,
+      "lowest_monthly_income_usd": 2137,
       "yoy_change_note": "Cyprus maintains EUR 3,500/mo net for its Digital Nomad Visa (extended program) and EUR 300,000+ for Fast-Track Permanent Residency (Reg 6(2)).",
       "pathways": [
         {
@@ -61,8 +61,8 @@
           "min_savings_local": null,
           "min_investment_local": null,
           "local_currency": "EUR",
-          "min_monthly_income_usd": 3741,
-          "min_annual_income_usd": 44891,
+          "min_monthly_income_usd": 3739,
+          "min_annual_income_usd": 44867,
           "min_savings_usd": null,
           "min_investment_usd": null,
           "fx_rate_date": "2026-12-20",
@@ -81,8 +81,8 @@
           "min_savings_local": null,
           "min_investment_local": null,
           "local_currency": "EUR",
-          "min_monthly_income_usd": 2138,
-          "min_annual_income_usd": 25652,
+          "min_monthly_income_usd": 2137,
+          "min_annual_income_usd": 25638,
           "min_savings_usd": null,
           "min_investment_usd": null,
           "fx_rate_date": "2026-12-20",
@@ -101,10 +101,10 @@
           "min_savings_local": null,
           "min_investment_local": 300000,
           "local_currency": "EUR",
-          "min_monthly_income_usd": 4454,
-          "min_annual_income_usd": 53446,
+          "min_monthly_income_usd": 4451,
+          "min_annual_income_usd": 53417,
           "min_savings_usd": null,
-          "min_investment_usd": 320648,
+          "min_investment_usd": 320479,
           "fx_rate_date": "2026-12-20",
           "dependent_addon_notes": "+EUR 15,000/yr insured foreign income for spouse, +EUR 10,000/yr per child",
           "max_duration_notes": "Permanent Residence (visit once every 2 years to maintain)",
@@ -137,8 +137,8 @@
       "couple_pct_of_ssa_required": 81.7,
       "couple_ssa_covers_100pct": true,
       "retirement_visa_program": "Category F / Visitor Temporary Residence (Pink Slip)",
-      "retirement_visa_floor_usd": 2138,
-      "retirement_visa_gap_usd": 32,
+      "retirement_visa_floor_usd": 2137,
+      "retirement_visa_gap_usd": 33,
       "single_ssa_qualifies_retirement_visa": "Yes",
       "ssa_payments_abroad_allowed": true,
       "ssa_idd_available": true,
@@ -337,13 +337,13 @@
     },
     "family_schools": {
       "school_hub_city": "Nicosia / Limassol",
-      "intl_school_tuition_low_usd": 13467,
-      "intl_school_tuition_median_usd": 15819,
-      "intl_school_tuition_high_usd": 19132,
+      "intl_school_tuition_low_usd": 13460,
+      "intl_school_tuition_median_usd": 15810,
+      "intl_school_tuition_high_usd": 19122,
       "intl_school_tuition_bands": {
-        "band_1": 13467,
-        "band_2": 15819,
-        "band_3": 19132
+        "band_1": 13460,
+        "band_2": 15810,
+        "band_3": 19122
       },
       "benchmark_school_examples": [
         "American International School in Cyprus (AISC, Nicosia)"
@@ -355,21 +355,21 @@
       "public_school_notes": "Public Greek-language schools are free; Cyprus has a large, affordable British/American private international school sector (EUR 8,000-18,000/yr).",
       "childcare_monthly_usd": 481,
       "childcare_monthly_usd_range": [
-        321,
-        695
+        320,
+        694
       ],
       "childcare_subsidy_notes": "No national fee cap applied to the figure; reported private full-day preschool fees in the hub city.",
       "family_4_baseline_source_usd": 4037,
       "family_4_monthly_cost_no_school_usd": 4037,
-      "family_4_monthly_cost_with_2_intl_schools_usd": 6673,
-      "family_cost_formula": "family_comfortable_usd 4,037 (Past Customs 2027 Affordability Index) + 2 x median tuition 15,819 / 12 = 4,037 + 2,636 = 6,673",
+      "family_4_monthly_cost_with_2_intl_schools_usd": 6672,
+      "family_cost_formula": "family_comfortable_usd 4,037 (Past Customs 2027 Affordability Index) + 2 x median tuition 15,810 / 12 = 4,037 + 2,635 = 6,672",
       "dependent_visa_addon_notes": "Digital Nomad Visa adds +20% for spouse and +15% per child; Reg 6(2) adds +EUR 15,000/yr spouse and +EUR 10,000/yr per child.",
       "family_affordability_tier": "Premium",
       "fx_rate_date": "2026-12-20",
       "verified_date": "2026-12-20",
       "intl_school_annual_tuition_usd_range": [
-        13467,
-        19132
+        13460,
+        19122
       ],
       "dependent_income_addon_notes": "Digital Nomad Visa adds +20% for spouse and +15% per child; Reg 6(2) adds +EUR 15,000/yr spouse and +EUR 10,000/yr per child.",
       "sources": [

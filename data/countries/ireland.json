@@ -55,7 +55,7 @@
       "has_digital_nomad_visa": false,
       "has_passive_retirement_visa": true,
       "has_active_investor_visa": false,
-      "lowest_monthly_income_usd": 4453,
+      "lowest_monthly_income_usd": 4451,
       "yoy_change_note": "Stamp 0 remains EUR 50,000/yr per person (EUR 100,000/couple); Ireland's Immigrant Investor Programme (IIP) remains permanently closed since Feb 2023.",
       "pathways": [
         {
@@ -87,8 +87,8 @@
           "min_savings_local": null,
           "min_investment_local": null,
           "local_currency": "EUR",
-          "min_monthly_income_usd": 4453,
-          "min_annual_income_usd": 53441,
+          "min_monthly_income_usd": 4451,
+          "min_annual_income_usd": 53413,
           "min_savings_usd": null,
           "min_investment_usd": null,
           "fx_rate_date": "2026-12-20",
@@ -149,8 +149,8 @@
       "couple_pct_of_ssa_required": 126.2,
       "couple_ssa_covers_100pct": false,
       "retirement_visa_program": "Stamp 0 - Person of Independent Means (ISD)",
-      "retirement_visa_floor_usd": 4453,
-      "retirement_visa_gap_usd": -2283,
+      "retirement_visa_floor_usd": 4451,
+      "retirement_visa_gap_usd": -2281,
       "single_ssa_qualifies_retirement_visa": "No",
       "ssa_payments_abroad_allowed": true,
       "ssa_idd_available": true,
@@ -377,9 +377,9 @@
       "public_school_access": "Free (Local Language)",
       "public_school_language": "English (Irish taught)",
       "public_school_notes": "State-funded primary and post-primary schools are free for resident children; instruction is in English (Irish is also taught).",
-      "childcare_monthly_usd": 1193,
+      "childcare_monthly_usd": 1192,
       "childcare_monthly_usd_range": [
-        909,
+        908,
         1496
       ],
       "childcare_subsidy_notes": "The National Childcare Scheme subsidizes fees at participating providers; the figure is before subsidy.",

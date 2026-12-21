@@ -82,7 +82,7 @@
           "min_investment_local": null,
           "local_currency": "EUR",
           "min_monthly_income_usd": 1524,
-          "min_annual_income_usd": 18294,
+          "min_annual_income_usd": 18284,
           "min_savings_usd": null,
           "min_investment_usd": null,
           "fx_rate_date": "2026-12-20",
@@ -104,7 +104,7 @@
           "min_monthly_income_usd": null,
           "min_annual_income_usd": null,
           "min_savings_usd": null,
-          "min_investment_usd": 320648,
+          "min_investment_usd": 320479,
           "fx_rate_date": "2026-12-20",
           "dependent_addon_notes": null,
           "max_duration_notes": "Up to 4 years, renewable",
@@ -383,10 +383,10 @@
       "public_school_access": "Free for Legal Residents",
       "public_school_language": "French",
       "public_school_notes": "Public schools are free for children of legal residents and teach in the local language; English-language international schools are the usual choice for newly arrived US families.",
-      "childcare_monthly_usd": 1826,
+      "childcare_monthly_usd": 1825,
       "childcare_monthly_usd_range": [
-        1598,
-        2208
+        1597,
+        2207
       ],
       "childcare_subsidy_notes": "Public creche fees follow the CAF income-based scale; the figure reflects private preschool pricing in Paris.",
       "family_4_baseline_source_usd": 5044,

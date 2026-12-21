@@ -42,7 +42,7 @@
       "has_digital_nomad_visa": true,
       "has_passive_retirement_visa": false,
       "has_active_investor_visa": true,
-      "lowest_monthly_income_usd": 4850,
+      "lowest_monthly_income_usd": 4847,
       "yoy_change_note": "PMLP updated the 2.5x average wage DNV floor in Feb 2026 using CSB 2025 average gross monthly wage (EUR 1,815 x 2.5 = EUR 4,537.50/mo).",
       "pathways": [
         {
@@ -54,8 +54,8 @@
           "min_savings_local": null,
           "min_investment_local": null,
           "local_currency": "EUR",
-          "min_monthly_income_usd": 4850,
-          "min_annual_income_usd": 58198,
+          "min_monthly_income_usd": 4847,
+          "min_annual_income_usd": 58167,
           "min_savings_usd": null,
           "min_investment_usd": null,
           "fx_rate_date": "2026-12-20",
@@ -97,7 +97,7 @@
           "min_monthly_income_usd": null,
           "min_annual_income_usd": null,
           "min_savings_usd": null,
-          "min_investment_usd": 53441,
+          "min_investment_usd": 53413,
           "fx_rate_date": "2026-12-20",
           "dependent_addon_notes": null,
           "max_duration_notes": "5-year temporary residence permit, renewable",
@@ -366,8 +366,8 @@
       "public_school_notes": "Public schools are free for children of legal residents and teach in the local language; English-language international schools are the usual choice for newly arrived US families.",
       "childcare_monthly_usd": 750,
       "childcare_monthly_usd_range": [
-        321,
-        1069
+        320,
+        1068
       ],
       "childcare_subsidy_notes": "No national fee cap applied to the figure; reported private full-day preschool fees in the hub city.",
       "family_4_baseline_source_usd": 3727,

@@ -372,10 +372,10 @@
       "public_school_access": "Free (Local Language)",
       "public_school_language": "English",
       "public_school_notes": "State schools in England are free for children of residents; places depend on local authority admissions and catchment.",
-      "childcare_monthly_usd": 2756,
+      "childcare_monthly_usd": 2757,
       "childcare_monthly_usd_range": [
-        2522,
-        3194
+        2524,
+        3196
       ],
       "childcare_subsidy_notes": "Funded early-years hours reduce nursery bills for eligible working parents; the figure is before funded hours.",
       "family_4_baseline_source_usd": 5626,

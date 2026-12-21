@@ -49,7 +49,7 @@
       "has_digital_nomad_visa": true,
       "has_passive_retirement_visa": true,
       "has_active_investor_visa": true,
-      "lowest_monthly_income_usd": 3741,
+      "lowest_monthly_income_usd": 3739,
       "yoy_change_note": "Greece raised FIP (Financially Independent Person) minimum to EUR 3,500/mo net (matching the Digital Nomad Visa) and increased Golden Visa real estate tiers to EUR 400,000 / EUR 800,000 (EUR 250,000 only for commercial-to-residential conversions).",
       "pathways": [
         {
@@ -61,8 +61,8 @@
           "min_savings_local": null,
           "min_investment_local": null,
           "local_currency": "EUR",
-          "min_monthly_income_usd": 3741,
-          "min_annual_income_usd": 44891,
+          "min_monthly_income_usd": 3739,
+          "min_annual_income_usd": 44867,
           "min_savings_usd": null,
           "min_investment_usd": null,
           "fx_rate_date": "2026-12-20",
@@ -81,8 +81,8 @@
           "min_savings_local": null,
           "min_investment_local": null,
           "local_currency": "EUR",
-          "min_monthly_income_usd": 3741,
-          "min_annual_income_usd": 44891,
+          "min_monthly_income_usd": 3739,
+          "min_annual_income_usd": 44867,
           "min_savings_usd": null,
           "min_investment_usd": null,
           "fx_rate_date": "2026-12-20",
@@ -104,7 +104,7 @@
           "min_monthly_income_usd": null,
           "min_annual_income_usd": null,
           "min_savings_usd": null,
-          "min_investment_usd": 267207,
+          "min_investment_usd": 267065,
           "fx_rate_date": "2026-12-20",
           "dependent_addon_notes": "Covers spouse, children under 21, and parents",
           "max_duration_notes": "5-year renewable residence permit (no minimum stay required)",
@@ -137,8 +137,8 @@
       "couple_pct_of_ssa_required": 79.9,
       "couple_ssa_covers_100pct": true,
       "retirement_visa_program": "Financially Independent Person (FIP) Permit (Law 5038/2023)",
-      "retirement_visa_floor_usd": 3741,
-      "retirement_visa_gap_usd": -1571,
+      "retirement_visa_floor_usd": 3739,
+      "retirement_visa_gap_usd": -1569,
       "single_ssa_qualifies_retirement_visa": "No",
       "ssa_payments_abroad_allowed": true,
       "ssa_idd_available": true,
@@ -337,13 +337,13 @@
     },
     "family_schools": {
       "school_hub_city": "Athens / Thessaloniki",
-      "intl_school_tuition_low_usd": 15177,
-      "intl_school_tuition_median_usd": 16994,
-      "intl_school_tuition_high_usd": 18598,
+      "intl_school_tuition_low_usd": 15169,
+      "intl_school_tuition_median_usd": 16985,
+      "intl_school_tuition_high_usd": 18588,
       "intl_school_tuition_bands": {
-        "band_1": 15177,
-        "band_2": 16994,
-        "band_3": 18598
+        "band_1": 15169,
+        "band_2": 16985,
+        "band_3": 18588
       },
       "benchmark_school_examples": [
         "American Community Schools (ACS) Athens"
@@ -355,21 +355,21 @@
       "public_school_notes": "Public schools are free for legal residents; Athens and Thessaloniki offer established American and British IB schools at EUR 10,000-18,000/yr.",
       "childcare_monthly_usd": 513,
       "childcare_monthly_usd_range": [
-        321,
-        802
+        320,
+        801
       ],
       "childcare_subsidy_notes": "No national fee cap applied to the figure; reported private full-day preschool fees in the hub city.",
       "family_4_baseline_source_usd": 3950,
       "family_4_monthly_cost_no_school_usd": 3950,
-      "family_4_monthly_cost_with_2_intl_schools_usd": 6782,
-      "family_cost_formula": "family_comfortable_usd 3,950 (Past Customs 2027 Affordability Index) + 2 x median tuition 16,994 / 12 = 3,950 + 2,832 = 6,782",
+      "family_4_monthly_cost_with_2_intl_schools_usd": 6781,
+      "family_cost_formula": "family_comfortable_usd 3,950 (Past Customs 2027 Affordability Index) + 2 x median tuition 16,985 / 12 = 3,950 + 2,831 = 6,781",
       "dependent_visa_addon_notes": "FIP and Digital Nomad visas add +20% monthly net income for spouse and +15% per dependent child.",
       "family_affordability_tier": "Premium",
       "fx_rate_date": "2026-12-20",
       "verified_date": "2026-12-20",
       "intl_school_annual_tuition_usd_range": [
-        15177,
-        18598
+        15169,
+        18588
       ],
       "dependent_income_addon_notes": "FIP and Digital Nomad visas add +20% monthly net income for spouse and +15% per dependent child.",
       "sources": [
