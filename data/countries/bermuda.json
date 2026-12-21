@@ -1,0 +1,574 @@
+{
+  "slug": "bermuda",
+  "name": "Bermuda",
+  "iso2": "BM",
+  "region": "Central America & Caribbean",
+  "hub_url": "https://pastcustoms.com/expat/bermuda",
+  "last_verified": "2026-12-20",
+  "datasets": {
+    "visa_thresholds": {
+      "fx_rate_date": "2026-12-20",
+      "has_digital_nomad_visa": true,
+      "has_passive_retirement_visa": false,
+      "has_active_investor_visa": true,
+      "lowest_monthly_income_usd": null,
+      "yoy_change_note": "Work from Bermuda 1-Year Residential Certificate remains USD 275 with 0% local income and payroll tax; EIRC investor residency requires BMD 2.5M qualifying investment.",
+      "pathways": [
+        {
+          "visa_name": "Work from Bermuda One Year Residential Certificate",
+          "category": "digital_nomad",
+          "status": "Active",
+          "min_monthly_income_local": null,
+          "min_annual_income_local": null,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": "USD",
+          "min_monthly_income_usd": null,
+          "min_annual_income_usd": null,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": "2026-12-20",
+          "dependent_addon_notes": "Each dependent submits a linked USD 275 application",
+          "max_duration_notes": "12 months (renewable annually)",
+          "effective_date": "2020-08-01",
+          "yoy_change_pct": null,
+          "notes": "USD 275 fee, 5-10 business days online approval, proof of non-Bermudian employment/study and active health insurance; 0% local income and payroll tax."
+        },
+        {
+          "visa_name": "Standard / Global Work Permit",
+          "category": "work",
+          "status": "Active",
+          "min_monthly_income_local": null,
+          "min_annual_income_local": null,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": "USD",
+          "min_monthly_income_usd": null,
+          "min_annual_income_usd": null,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": "2026-12-20",
+          "dependent_addon_notes": null,
+          "max_duration_notes": "1 to 5 years (renewable)",
+          "effective_date": "2020-01-01",
+          "yoy_change_pct": null,
+          "notes": "Employer-sponsored permits for Hamilton reinsurance, finance, fintech, and legal roles; Global Work Permit waives local advertising for 1-year+ company transfers."
+        },
+        {
+          "visa_name": "Economic Investment Residential Certificate (EIRC)",
+          "category": "investor",
+          "status": "Active",
+          "min_monthly_income_local": null,
+          "min_annual_income_local": null,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": "USD",
+          "min_monthly_income_usd": null,
+          "min_annual_income_usd": null,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": "2026-12-20",
+          "dependent_addon_notes": null,
+          "max_duration_notes": "Indefinite residence (5-year investment hold)",
+          "effective_date": "2023-03-31",
+          "yoy_change_pct": null,
+          "notes": "Requires BMD 2,500,000 (USD 2.5M) investment in qualifying Bermuda real estate, government bonds, or approved businesses; 90 days/yr stay during first 5 years."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.gov.bm/work-from-bermuda",
+          "authority": "Government of Bermuda",
+          "title": "Work from Bermuda Residential Certificate",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.gov.bm/economic-investment-residential-certificate",
+          "authority": "Government of Bermuda",
+          "title": "Economic Investment Residential Certificate",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "citizenship_clock": {
+      "years_to_permanent_residency": 0,
+      "pr_notes": "EIRC grants immediate indefinite residence (BMD 2.5M investment); full Bermudian Status is highly restricted and generally requires 20+ years or qualifying family ties.",
+      "years_to_citizenship": 10,
+      "citizenship_clock_notes": "BOTC naturalization possible after 5+ years of qualifying indefinite residence (EIRC/PRC), while full Bermudian Status requires strict statutory domicile (20+ years) or Bermudian parentage.",
+      "physical_presence_days_per_year": 183,
+      "physical_presence_rule": "EIRC requires 90 days/year physical presence during the first 5 years; BOTC naturalization enforces strict British Nationality Act absence caps.",
+      "language_level_required": "English",
+      "language_cefr_tier": "Native / Fluent",
+      "dual_citizenship_allowed": "Yes",
+      "dual_citizenship_notes": "British Overseas Territories Citizenship (BOTC) allows dual citizenship with the US.",
+      "citizenship_by_descent": "Bermudian parent under Bermuda Immigration and Protection Act.",
+      "citizenship_test_required": "No",
+      "recent_law_change_2024_2026": null,
+      "sources": [
+        {
+          "title": "Government of Bermuda - Department of Immigration",
+          "authority": "Government of Bermuda",
+          "url": "https://www.gov.bm/department/immigration",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "banking_fatca": {
+      "fatca_iga_model": "Model 2",
+      "fatca_iga_status": "Model 2 IGA",
+      "fatca_iga_date": "2014-08-19",
+      "fatca_iga_notes": "US-Bermuda Model 2 FATCA IGA in force since 2014; Bermudian banks report directly to the IRS with customer consent and strictly require Form W-9.",
+      "eu_basic_payment_account_right": true,
+      "local_tax_id_required": "Yes",
+      "local_tax_id_name": "Work Permit / Work from Bermuda Certificate / EIRC + local lease + US bank reference + Form W-9",
+      "residency_card_required": "Yes (Resident Only)",
+      "non_resident_account_possible": false,
+      "w9_or_fatca_self_cert_required": "Yes",
+      "fatca_friction_tier": "Moderate",
+      "retail_checking_friction": "Moderate",
+      "investment_brokerage_friction": "High",
+      "typical_days_to_open": "21-42 days",
+      "typical_days_to_open_min": 21,
+      "typical_days_to_open_max": 42,
+      "fbar_and_8938_applicable": true,
+      "us_citizen_friction_notes": "Bank of N.T. Butterfield, HSBC Bermuda, and Clarien Bank open BMD (1:1 USD) accounts; note Bermuda's 1.25% Foreign Currency Purchase Tax when converting BMD out to USD.",
+      "friction_score": 4,
+      "sources": [
+        {
+          "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
+          "authority": "U.S. Department of the Treasury",
+          "title": "Foreign Account Tax Compliance Act (FATCA) Intergovernmental Agreement (IGA) Archive",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://eur-lex.europa.eu/eli/dir/2014/92/oj",
+          "authority": "European Union (EUR-Lex)",
+          "title": "Directive 2014/92/EU on Payment Accounts (Basic Payment Account Right for Legal Residents)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.fincen.gov/report-foreign-bank-and-financial-accounts",
+          "authority": "Financial Crimes Enforcement Network (FinCEN)",
+          "title": "Report of Foreign Bank and Financial Accounts (FBAR, FinCEN Form 114 - $10,000 Aggregate Threshold)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.irs.gov/businesses/corporations/summary-of-fatca-reporting-for-us-taxpayers",
+          "authority": "Internal Revenue Service (IRS)",
+          "title": "Summary of FATCA Reporting for U.S. Taxpayers (Form 8938 Thresholds & Comparison to FBAR)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.bma.bm/",
+          "authority": "Bermuda Monetary Authority (BMA)",
+          "title": "Banking Supervision",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "healthcare": {
+      "public_healthcare_system": "King Edward VII Memorial Hospital (Paget) + US East Coast Medevac",
+      "public_access_tier": "Private Required / Limited Public",
+      "public_eligibility_wait_label": "Immediate access at KEMH; local employers must provide Standard Health Benefit (SHB)",
+      "public_eligibility_wait_months": 0,
+      "public_eligibility_notes": "King Edward VII Memorial Hospital (KEMH) handles acute island care, while complex surgical or oncology cases evacuate to Boston or New York (2 hours away). Work from Bermuda requires active health insurance.",
+      "statutory_buy_in_type": "Comprehensive International or Local Bermuda Health + US Medevac",
+      "statutory_buy_in_local": "Mandatory for Work from Bermuda Certificate and legally required via employers for Work Permits",
+      "statutory_buy_in_usd_monthly": 520,
+      "private_insurance_monthly_usd_age_40": [
+        400,
+        850
+      ],
+      "private_insurance_monthly_usd_age_60": [
+        820,
+        1650
+      ],
+      "private_insurance_notes": "High island medical costs and proximity to Boston/NYC make comprehensive plans ($400-$850/month at age 40) essential.",
+      "visa_private_insurance_mandate": "Yes",
+      "visa_insurance_notes": "Proof of valid health insurance covering Bermuda is mandatory for Work from Bermuda Certificate approval.",
+      "medicare_abroad_covered": false,
+      "sources": [
+        {
+          "title": "Bermuda Health Council",
+          "authority": "Government of Bermuda",
+          "url": "https://www.bhec.bm/",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "paperwork_apostille": {
+      "hague_apostille_member": "Yes",
+      "hague_apostille_party": "Yes",
+      "hague_apostille_date": true,
+      "hague_status_note": "Hague Apostille Convention applies via UK extension (1965); US apostilled records are accepted by Bermuda Immigration.",
+      "fbi_background_check_required": "Yes",
+      "fbi_check_validity_days": 180,
+      "fbi_background_check_validity_days": 180,
+      "fbi_check_validity_note": "Clean background declaration for Work from Bermuda; full FBI police clearance required for Work Permits and EIRC",
+      "fbi_federal_apostille_required": "Yes: FBI Identity History Summary is a federal document and needs a U.S. Department of State apostille (not a state apostille)",
+      "fbi_check_notes": "Hague Apostille accepted.",
+      "sworn_translation_required": "No",
+      "sworn_translator_term": "English is the official language",
+      "translation_notes": "All Government of Bermuda Immigration and BDA filings are in English.",
+      "consular_filing_required": "In-Country Allowed",
+      "consular_filing_notes": "Work from Bermuda filed 100% online (5-10 business days); Work Permits and EIRC filed with Bermuda Immigration.",
+      "post_arrival_registration_days": 14,
+      "post_arrival_registration_note": "Present Work from Bermuda PDF certificate on arrival at BDA; local car ownership requires an unused residential assessment number.",
+      "biometrics_card_wait_weeks": "Work from Bermuda Certificate / EIRC",
+      "us_license_exchange": "No Exchange",
+      "us_license_exchange_notes": "No automatic US license exchange; residents must pass the Bermuda Transport Control Department (TCD) written and road test to drive a car (drive on the left).",
+      "paperwork_friction_tier": "Moderate",
+      "paperwork_friction_score": 3.0,
+      "friction_score_breakdown": {
+        "fbi_background_check": 1.0,
+        "tight_validity_window": 0.0,
+        "sworn_translation": 0.0,
+        "consular_filing": 0.0,
+        "us_license_exchange": 1.0
+      },
+      "sources": [
+        {
+          "url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+          "authority": "HCCH (Hague Conference on Private International Law)",
+          "title": "Status Table: Convention of 5 October 1961 Abolishing the Requirement of Legalisation for Foreign Public Documents (Apostille Convention)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.fbi.gov/services/cjis/identity-history-summary-checks",
+          "authority": "FBI, Criminal Justice Information Services (CJIS)",
+          "title": "Identity History Summary Checks (FBI Background Check)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/office-of-authentications.html",
+          "authority": "U.S. Department of State, Office of Authentications",
+          "title": "Office of Authentications: Federal Apostilles for FBI and Other Federal Documents",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.gov.bm/work-from-bermuda",
+          "authority": "Government of Bermuda",
+          "title": "Work from Bermuda Application",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "pet_import": {
+      "iso_microchip_required": "Yes",
+      "microchip_notes": "ISO 15-digit microchip mandatory prior to vaccinations.",
+      "rabies_vaccine_wait_days": 30,
+      "rabies_vaccine_notes": "Two rabies vaccinations required for dogs/cats from the US (or proof of continuous current vaccination at least 30 days before arrival); pets must be at least 10 months old for standard entry.",
+      "rabies_titer_test_required": "No",
+      "rabies_titer_notes": "No rabies antibody titer test required from the US when two-vaccination continuous history is documented.",
+      "usda_aphis_endorsement_required": "Yes",
+      "usda_endorsement_notes": "USDA-accredited veterinarian Health Certificate (USDA APHIS endorsement required).",
+      "usda_certificate_validity_days": 10,
+      "certificate_validity_notes": "Health certificate must be issued within 10 days of arrival in Bermuda.",
+      "mandatory_quarantine": "No",
+      "quarantine_notes": "No quarantine when DENR Import Permit and 10-day health certificate are approved before travel.",
+      "tapeworm_treatment_dogs": "No",
+      "import_permit_required": "Yes",
+      "extra_requirements": "Bermuda enforces strict prohibited and restricted dog breed lists; obtain DENR Import Permit before booking flights.",
+      "banned_or_restricted_breeds": "Pit Bull Terrier, American Pit Bull Terrier, Dogo Argentino, Fila Brasileiro, Japanese Tosa, and several restricted breeds are banned or require special approval in Bermuda.",
+      "breed_import_ban": "Yes",
+      "regulatory_framework": "Bermuda Department of Environment and Natural Resources (DENR)",
+      "pet_friction_score": 2.75,
+      "pet_friction_tier": "Moderate",
+      "friction_score_breakdown": {
+        "base": 1.0,
+        "microchip": 0.25,
+        "rabies_wait": 0.25,
+        "rabies_titer": 0.0,
+        "usda_endorsement": 0.25,
+        "short_certificate_window": 0.25,
+        "quarantine": 0.0,
+        "tapeworm": 0.0,
+        "breed_ban": 0.5,
+        "permit_or_consular": 0.25
+      },
+      "primary_source_url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-bermuda",
+      "primary_source_title": "Pet Travel From the United States to Bermuda",
+      "primary_source_authority": "USDA APHIS, Pet Travel",
+      "verified_date": "2026-12-20",
+      "sources": [
+        {
+          "url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-bermuda",
+          "authority": "USDA APHIS, Pet Travel",
+          "title": "Pet Travel From the United States to Bermuda",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "tax_treaty": {
+      "irs_income_tax_treaty": "No",
+      "treaty_in_force_date": null,
+      "saving_clause_notes": "The US-Bermuda tax treaty is narrow (covering insurance enterprises and mutual assistance rather than general personal income), and there is no SSA totalization agreement. Bermuda levies 0% personal income tax and 0% capital gains tax; US citizens file Form 1040 worldwide.",
+      "ssa_totalization": "No",
+      "totalization_in_force_date": null,
+      "tax_system": "Territorial",
+      "special_expat_regimes": [
+        {
+          "name": "Work from Bermuda Payroll Tax Exemption",
+          "summary": "Remote workers on the Work from Bermuda Certificate working for non-Bermudian employers owe 0% local income tax and 0% Bermuda Payroll Tax."
+        }
+      ],
+      "roth_ira_treatment": "0% local personal income tax and capital gains tax in Bermuda; Roth IRA distributions are untaxed locally (US rules still apply)",
+      "sources": [
+        {
+          "title": "United States Income Tax Treaties A to Z",
+          "authority": "IRS",
+          "url": "https://www.irs.gov/businesses/international-businesses/united-states-income-tax-treaties-a-to-z",
+          "verified_date": "2026-12-21"
+        },
+        {
+          "title": "Status of International Social Security Agreements",
+          "authority": "SSA",
+          "url": "https://www.ssa.gov/international/status.html",
+          "verified_date": "2026-12-21"
+        },
+        {
+          "title": "Government of Bermuda - Office of the Tax Commissioner",
+          "authority": "Government of Bermuda",
+          "url": "https://www.gov.bm/department/office-tax-commissioner",
+          "verified_date": "2026-12-21"
+        }
+      ]
+    },
+    "social_security": {
+      "ssa_year": 2027,
+      "ssa_cola_pct": 3.6,
+      "ssa_single_avg_usd": 2170,
+      "ssa_couple_avg_usd": 3355,
+      "benchmark_cities": "Hamilton",
+      "solo_monthly_cost_usd": 3341,
+      "couple_monthly_cost_usd": 6010,
+      "single_monthly_surplus_usd": -1171,
+      "single_pct_of_ssa_required": 154.0,
+      "single_ssa_covers_100pct": false,
+      "couple_monthly_surplus_usd": -2655,
+      "couple_pct_of_ssa_required": 179.1,
+      "couple_ssa_covers_100pct": false,
+      "retirement_visa_program": null,
+      "retirement_visa_floor_usd": null,
+      "retirement_visa_gap_usd": null,
+      "single_ssa_qualifies_retirement_visa": "No Visa Track",
+      "ssa_payments_abroad_allowed": true,
+      "ssa_idd_available": true,
+      "local_tax_category": "Exempt Locally (0% Personal Income Tax)",
+      "local_tax_exempt": false,
+      "local_tax_notes": "Bermuda levies 0% personal income tax on all individual income including US Social Security; benefits remain reportable only on US Form 1040.",
+      "sources": [
+        {
+          "url": "https://www.ssa.gov/cola/factsheets/2027.html",
+          "authority": "Social Security Administration (SSA)",
+          "title": "2027 Cost-of-Living Adjustment (COLA) Fact Sheet (3.6% COLA; $2,170 Single / $3,355 Couple)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ssa.gov/international/countrylist6.htm",
+          "authority": "Social Security Administration (SSA)",
+          "title": "Country List 6: International Direct Deposit (IDD) Eligible Countries",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ssa.gov/pubs/EN-05-10137.pdf",
+          "authority": "Social Security Administration (SSA)",
+          "title": "Your Payments While You Are Outside the United States (Pub. EN-05-10137)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "authority": "Past Customs Research",
+          "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (World Bank PPP + BLS + BEA)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "family_schools": {
+      "school_hub_city": "Hamilton",
+      "intl_school_tuition_low_usd": 23000,
+      "intl_school_tuition_median_usd": 25000,
+      "intl_school_tuition_high_usd": 27500,
+      "intl_school_tuition_bands": {
+        "band_1": 23000,
+        "band_2": 25000,
+        "band_3": 27500
+      },
+      "benchmark_school_examples": [
+        "Saltus Grammar School / Bermuda High School (IB)"
+      ],
+      "tuition_school_year": "2026-2027",
+      "tuition_currency_original": "USD",
+      "public_school_access": "Private / International Standard",
+      "public_school_language": "English",
+      "public_school_notes": "Expat families in Bermuda overwhelmingly choose private schools including Saltus Grammar School, Warwick Academy (IB), Bermuda High School, or Somersfield Academy.",
+      "childcare_monthly_usd": 1400,
+      "childcare_monthly_usd_range": [
+        1100,
+        1900
+      ],
+      "childcare_subsidy_notes": "No national fee cap applied to the figure; reported private full-day preschool fees in the hub city.",
+      "family_4_baseline_source_usd": 8866,
+      "family_4_monthly_cost_no_school_usd": 8866,
+      "family_4_monthly_cost_with_2_intl_schools_usd": 13033,
+      "family_cost_formula": "family_comfortable_usd 8,866 (Past Customs 2027 Affordability Index) + 2 x median tuition 25,000 / 12 = 8,866 + 4,167 = 13,033",
+      "dependent_visa_addon_notes": "Work from Bermuda dependents each pay USD 275; EIRC and Work Permits endorse spouse and dependent children with school enrollment rights.",
+      "family_affordability_tier": "Ultra-Premium",
+      "fx_rate_date": "2026-12-20",
+      "verified_date": "2026-12-20",
+      "intl_school_annual_tuition_usd_range": [
+        23000,
+        27500
+      ],
+      "dependent_income_addon_notes": "Work from Bermuda dependents each pay USD 275; EIRC and Work Permits endorse spouse and dependent children with school enrollment rights.",
+      "sources": [
+        {
+          "url": "https://www.saltus.bm/",
+          "authority": "Saltus Grammar School",
+          "title": "Published Annual Tuition Schedule",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Hamilton",
+          "authority": "Numbeo Cost of Living (crowdsourced)",
+          "title": "Hamilton: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "authority": "Past Customs",
+          "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (family_comfortable_usd)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.gov.bm/work-from-bermuda",
+      "authority": "Government of Bermuda",
+      "title": "Work from Bermuda Residential Certificate",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.gov.bm/economic-investment-residential-certificate",
+      "authority": "Government of Bermuda",
+      "title": "Economic Investment Residential Certificate",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "title": "Government of Bermuda - Department of Immigration",
+      "authority": "Government of Bermuda",
+      "url": "https://www.gov.bm/department/immigration",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
+      "authority": "U.S. Department of the Treasury",
+      "title": "Foreign Account Tax Compliance Act (FATCA) Intergovernmental Agreement (IGA) Archive",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://eur-lex.europa.eu/eli/dir/2014/92/oj",
+      "authority": "European Union (EUR-Lex)",
+      "title": "Directive 2014/92/EU on Payment Accounts (Basic Payment Account Right for Legal Residents)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.fincen.gov/report-foreign-bank-and-financial-accounts",
+      "authority": "Financial Crimes Enforcement Network (FinCEN)",
+      "title": "Report of Foreign Bank and Financial Accounts (FBAR, FinCEN Form 114 - $10,000 Aggregate Threshold)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.irs.gov/businesses/corporations/summary-of-fatca-reporting-for-us-taxpayers",
+      "authority": "Internal Revenue Service (IRS)",
+      "title": "Summary of FATCA Reporting for U.S. Taxpayers (Form 8938 Thresholds & Comparison to FBAR)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.bma.bm/",
+      "authority": "Bermuda Monetary Authority (BMA)",
+      "title": "Banking Supervision",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+      "authority": "HCCH (Hague Conference on Private International Law)",
+      "title": "Status Table: Convention of 5 October 1961 Abolishing the Requirement of Legalisation for Foreign Public Documents (Apostille Convention)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.fbi.gov/services/cjis/identity-history-summary-checks",
+      "authority": "FBI, Criminal Justice Information Services (CJIS)",
+      "title": "Identity History Summary Checks (FBI Background Check)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/office-of-authentications.html",
+      "authority": "U.S. Department of State, Office of Authentications",
+      "title": "Office of Authentications: Federal Apostilles for FBI and Other Federal Documents",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-bermuda",
+      "authority": "USDA APHIS, Pet Travel",
+      "title": "Pet Travel From the United States to Bermuda",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "title": "United States Income Tax Treaties A to Z",
+      "authority": "IRS",
+      "url": "https://www.irs.gov/businesses/international-businesses/united-states-income-tax-treaties-a-to-z",
+      "verified_date": "2026-12-21"
+    },
+    {
+      "title": "Status of International Social Security Agreements",
+      "authority": "SSA",
+      "url": "https://www.ssa.gov/international/status.html",
+      "verified_date": "2026-12-21"
+    },
+    {
+      "title": "Government of Bermuda - Office of the Tax Commissioner",
+      "authority": "Government of Bermuda",
+      "url": "https://www.gov.bm/department/office-tax-commissioner",
+      "verified_date": "2026-12-21"
+    },
+    {
+      "url": "https://www.ssa.gov/cola/factsheets/2027.html",
+      "authority": "Social Security Administration (SSA)",
+      "title": "2027 Cost-of-Living Adjustment (COLA) Fact Sheet (3.6% COLA; $2,170 Single / $3,355 Couple)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/international/countrylist6.htm",
+      "authority": "Social Security Administration (SSA)",
+      "title": "Country List 6: International Direct Deposit (IDD) Eligible Countries",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/pubs/EN-05-10137.pdf",
+      "authority": "Social Security Administration (SSA)",
+      "title": "Your Payments While You Are Outside the United States (Pub. EN-05-10137)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+      "authority": "Past Customs Research",
+      "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (World Bank PPP + BLS + BEA)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.saltus.bm/",
+      "authority": "Saltus Grammar School",
+      "title": "Published Annual Tuition Schedule",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.numbeo.com/cost-of-living/in/Hamilton",
+      "authority": "Numbeo Cost of Living (crowdsourced)",
+      "title": "Hamilton: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+      "verified_date": "2026-12-20"
+    }
+  ]
+}

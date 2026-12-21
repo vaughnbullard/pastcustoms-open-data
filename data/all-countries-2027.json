@@ -1,8 +1,8 @@
 {
-  "title": "Past Customs 2027 All-Countries US Expat Dataset (84 Countries)",
+  "title": "Past Customs 2027 All-Countries US Expat Dataset (90 Countries)",
   "publisher": "Past Customs",
   "license": "CC BY 4.0",
-  "country_count": 84,
+  "country_count": 90,
   "updated": "2026-12-21",
   "countries": [
     {
@@ -681,6 +681,104 @@
       }
     },
     {
+      "slug": "barbados",
+      "name": "Barbados",
+      "region": "Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/barbados",
+      "affordability": {
+        "benchmark_cities": "Bridgetown",
+        "price_level_index_us_100": 131.9,
+        "solo_modest_usd": 3054,
+        "couple_comfortable_usd": 5494,
+        "couple_pct_vs_us_baseline": 32.0,
+        "family_comfortable_usd": 8102
+      },
+      "tax_treaty": {
+        "irs_income_tax_treaty": "Yes",
+        "treaty_in_force_date": "1986-02-28",
+        "ssa_totalization": "No",
+        "totalization_in_force_date": null,
+        "tax_system": "Remittance",
+        "special_expat_regimes": [
+          "12-Month Barbados Welcome Stamp Tax Exemption: Remote workers on the 12-Month Welcome Stamp are statutorily exempt from Barbados personal income tax on foreign-source remote work earnings.",
+          "Non-Domiciled Remittance Basis: Resident but non-domiciled expats (e.g., SERP holders) are taxed in Barbados only on Barbados-source income and foreign-source income remitted into Barbados."
+        ]
+      },
+      "visa": {
+        "lowest_monthly_income_usd": 4167,
+        "digital_nomad": {
+          "name": "12-Month Barbados Welcome Stamp",
+          "status": "Active",
+          "min_monthly_income_usd": 4167
+        },
+        "retirement_passive": {
+          "name": null,
+          "status": "Not offered",
+          "min_monthly_income_usd": null
+        }
+      },
+      "social_security": {
+        "solo_monthly_cost_usd": 3054,
+        "single_monthly_surplus_usd": -884,
+        "single_pct_of_ssa_required": 140.7,
+        "single_ssa_covers_100pct": false,
+        "couple_monthly_surplus_usd": -2139,
+        "single_ssa_qualifies_retirement_visa": "No Visa Track",
+        "local_tax_category": "Exempt Locally (Treaty + Remittance Relief)"
+      },
+      "citizenship_clock": {
+        "years_to_permanent_residency": 5,
+        "years_to_citizenship": 7,
+        "physical_presence_days_per_year": 183,
+        "language_level_required": "English",
+        "dual_citizenship_allowed": "Yes",
+        "citizenship_test_required": "No"
+      },
+      "healthcare": {
+        "public_healthcare_system": "Bayview Hospital & Private Clinics + Queen Elizabeth Hospital",
+        "public_access_tier": "Private Required / Limited Public",
+        "public_eligibility_wait_label": "Immediate private access in Bridgetown and Holetown; public QEH covers emergencies",
+        "private_insurance_monthly_usd_age_40": [
+          190,
+          420
+        ],
+        "private_insurance_monthly_usd_age_60": [
+          400,
+          860
+        ],
+        "visa_private_insurance_mandate": "Yes"
+      },
+      "banking_fatca": {
+        "fatca_iga_status": "Model 1A IGA (Reciprocal)",
+        "fatca_friction_tier": "Moderate",
+        "non_resident_account_possible": false,
+        "local_tax_id_required": "Yes",
+        "local_tax_id_name": "Welcome Stamp / Work Permit / SERP letter + local address + 2 references + Form W-9",
+        "eu_basic_payment_account_right": true,
+        "typical_days_to_open": "14-28 days",
+        "investment_brokerage_friction": "High"
+      },
+      "paperwork": {
+        "hague_apostille_member": "Yes",
+        "fbi_background_check_required": "Yes",
+        "sworn_translation_required": "No",
+        "consular_filing_required": "In-Country Allowed",
+        "us_license_exchange": "Partial",
+        "paperwork_friction_tier": "Moderate",
+        "paperwork_friction_score": 2.5
+      },
+      "family_schools": {
+        "school_hub_city": "Bridgetown",
+        "intl_school_tuition_median_usd": 18500,
+        "childcare_monthly_usd": 650,
+        "public_school_access": "Private / International Standard",
+        "public_school_language": "English",
+        "family_4_monthly_cost_no_school_usd": 8102,
+        "family_4_monthly_cost_with_2_intl_schools_usd": 11185,
+        "family_affordability_tier": "Ultra-Premium"
+      }
+    },
+    {
       "slug": "belgium",
       "name": "Belgium",
       "region": "Europe",
@@ -872,6 +970,103 @@
         "family_4_monthly_cost_no_school_usd": 3213,
         "family_4_monthly_cost_with_2_intl_schools_usd": 5363,
         "family_affordability_tier": "Moderate"
+      }
+    },
+    {
+      "slug": "bermuda",
+      "name": "Bermuda",
+      "region": "Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/bermuda",
+      "affordability": {
+        "benchmark_cities": "Hamilton",
+        "price_level_index_us_100": 144.1,
+        "solo_modest_usd": 3341,
+        "couple_comfortable_usd": 6010,
+        "couple_pct_vs_us_baseline": 44.4,
+        "family_comfortable_usd": 8866
+      },
+      "tax_treaty": {
+        "irs_income_tax_treaty": "No",
+        "treaty_in_force_date": null,
+        "ssa_totalization": "No",
+        "totalization_in_force_date": null,
+        "tax_system": "Territorial",
+        "special_expat_regimes": [
+          "Work from Bermuda Payroll Tax Exemption: Remote workers on the Work from Bermuda Certificate working for non-Bermudian employers owe 0% local income tax and 0% Bermuda Payroll Tax."
+        ]
+      },
+      "visa": {
+        "lowest_monthly_income_usd": null,
+        "digital_nomad": {
+          "name": "Work from Bermuda One Year Residential Certificate",
+          "status": "Active",
+          "min_monthly_income_usd": null
+        },
+        "retirement_passive": {
+          "name": null,
+          "status": "Not offered",
+          "min_monthly_income_usd": null
+        }
+      },
+      "social_security": {
+        "solo_monthly_cost_usd": 3341,
+        "single_monthly_surplus_usd": -1171,
+        "single_pct_of_ssa_required": 154.0,
+        "single_ssa_covers_100pct": false,
+        "couple_monthly_surplus_usd": -2655,
+        "single_ssa_qualifies_retirement_visa": "No Visa Track",
+        "local_tax_category": "Exempt Locally (0% Personal Income Tax)"
+      },
+      "citizenship_clock": {
+        "years_to_permanent_residency": 0,
+        "years_to_citizenship": 10,
+        "physical_presence_days_per_year": 183,
+        "language_level_required": "English",
+        "dual_citizenship_allowed": "Yes",
+        "citizenship_test_required": "No"
+      },
+      "healthcare": {
+        "public_healthcare_system": "King Edward VII Memorial Hospital (Paget) + US East Coast Medevac",
+        "public_access_tier": "Private Required / Limited Public",
+        "public_eligibility_wait_label": "Immediate access at KEMH; local employers must provide Standard Health Benefit (SHB)",
+        "private_insurance_monthly_usd_age_40": [
+          400,
+          850
+        ],
+        "private_insurance_monthly_usd_age_60": [
+          820,
+          1650
+        ],
+        "visa_private_insurance_mandate": "Yes"
+      },
+      "banking_fatca": {
+        "fatca_iga_status": "Model 2 IGA",
+        "fatca_friction_tier": "Moderate",
+        "non_resident_account_possible": false,
+        "local_tax_id_required": "Yes",
+        "local_tax_id_name": "Work Permit / Work from Bermuda Certificate / EIRC + local lease + US bank reference + Form W-9",
+        "eu_basic_payment_account_right": true,
+        "typical_days_to_open": "21-42 days",
+        "investment_brokerage_friction": "High"
+      },
+      "paperwork": {
+        "hague_apostille_member": "Yes",
+        "fbi_background_check_required": "Yes",
+        "sworn_translation_required": "No",
+        "consular_filing_required": "In-Country Allowed",
+        "us_license_exchange": "No Exchange",
+        "paperwork_friction_tier": "Moderate",
+        "paperwork_friction_score": 3.0
+      },
+      "family_schools": {
+        "school_hub_city": "Hamilton",
+        "intl_school_tuition_median_usd": 25000,
+        "childcare_monthly_usd": 1400,
+        "public_school_access": "Private / International Standard",
+        "public_school_language": "English",
+        "family_4_monthly_cost_no_school_usd": 8866,
+        "family_4_monthly_cost_with_2_intl_schools_usd": 13033,
+        "family_affordability_tier": "Ultra-Premium"
       }
     },
     {
@@ -1350,6 +1545,101 @@
         "public_school_language": "English or French",
         "family_4_monthly_cost_no_school_usd": 5495,
         "family_4_monthly_cost_with_2_intl_schools_usd": 10293,
+        "family_affordability_tier": "Ultra-Premium"
+      }
+    },
+    {
+      "slug": "cayman-islands",
+      "name": "Cayman Islands",
+      "region": "Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/cayman-islands",
+      "affordability": {
+        "benchmark_cities": "George Town",
+        "price_level_index_us_100": 140.1,
+        "solo_modest_usd": 3247,
+        "couple_comfortable_usd": 5841,
+        "couple_pct_vs_us_baseline": 40.3,
+        "family_comfortable_usd": 8615
+      },
+      "tax_treaty": {
+        "irs_income_tax_treaty": "No",
+        "treaty_in_force_date": null,
+        "ssa_totalization": "No",
+        "totalization_in_force_date": null,
+        "tax_system": "Territorial",
+        "special_expat_regimes": []
+      },
+      "visa": {
+        "lowest_monthly_income_usd": 8333,
+        "digital_nomad": {
+          "name": "Global Citizen Concierge Program (GCCP)",
+          "status": "Active",
+          "min_monthly_income_usd": 8333
+        },
+        "retirement_passive": {
+          "name": null,
+          "status": "Not offered",
+          "min_monthly_income_usd": null
+        }
+      },
+      "social_security": {
+        "solo_monthly_cost_usd": 3247,
+        "single_monthly_surplus_usd": -1077,
+        "single_pct_of_ssa_required": 149.6,
+        "single_ssa_covers_100pct": false,
+        "couple_monthly_surplus_usd": -2486,
+        "single_ssa_qualifies_retirement_visa": "No Visa Track",
+        "local_tax_category": "Exempt Locally (0% Personal Income Tax)"
+      },
+      "citizenship_clock": {
+        "years_to_permanent_residency": 8,
+        "years_to_citizenship": 13,
+        "physical_presence_days_per_year": 183,
+        "language_level_required": "English",
+        "dual_citizenship_allowed": "Yes",
+        "citizenship_test_required": "No"
+      },
+      "healthcare": {
+        "public_healthcare_system": "Health City Cayman Islands (JCI-Accredited) & Doctors Hospital",
+        "public_access_tier": "Private Required / Limited Public",
+        "public_eligibility_wait_label": "Immediate private access on Grand Cayman; mandatory island health insurance law",
+        "private_insurance_monthly_usd_age_40": [
+          350,
+          750
+        ],
+        "private_insurance_monthly_usd_age_60": [
+          720,
+          1450
+        ],
+        "visa_private_insurance_mandate": "Yes"
+      },
+      "banking_fatca": {
+        "fatca_iga_status": "Model 1B IGA (Non-Reciprocal)",
+        "fatca_friction_tier": "Moderate",
+        "non_resident_account_possible": false,
+        "local_tax_id_required": "Yes",
+        "local_tax_id_name": "Work Permit / GCCP / Residency Certificate + employer/income proof + notarized bank reference + Form W-9",
+        "eu_basic_payment_account_right": true,
+        "typical_days_to_open": "14-28 days",
+        "investment_brokerage_friction": "High"
+      },
+      "paperwork": {
+        "hague_apostille_member": "Yes",
+        "fbi_background_check_required": "Yes",
+        "sworn_translation_required": "No",
+        "consular_filing_required": "In-Country Allowed",
+        "us_license_exchange": "Partial",
+        "paperwork_friction_tier": "Moderate",
+        "paperwork_friction_score": 2.5
+      },
+      "family_schools": {
+        "school_hub_city": "George Town",
+        "intl_school_tuition_median_usd": 25500,
+        "childcare_monthly_usd": 1300,
+        "public_school_access": "Private / International Standard",
+        "public_school_language": "English",
+        "family_4_monthly_cost_no_school_usd": 8615,
+        "family_4_monthly_cost_with_2_intl_schools_usd": 12865,
         "family_affordability_tier": "Ultra-Premium"
       }
     },
@@ -1951,7 +2241,7 @@
         "totalization_in_force_date": "2008-10-01",
         "tax_system": "Worldwide",
         "special_expat_regimes": [
-          "Researcher & High-Earner Tax Scheme (48E-F): Flat 27% income tax plus 8% labor market contribution (32.84% effective rate) on Danish employment income for up to 7 years (84 months)."
+          "Researcher & High-Earner Tax Scheme (48E-F): Flat 27% income tax plus 8% labor market contribution (32.84% effective rate) on Danish employment income for up to 7 years (90 months)."
         ]
       },
       "visa": {
@@ -3864,6 +4154,103 @@
         "family_4_monthly_cost_no_school_usd": 4401,
         "family_4_monthly_cost_with_2_intl_schools_usd": 9017,
         "family_affordability_tier": "Ultra-Premium"
+      }
+    },
+    {
+      "slug": "jamaica",
+      "name": "Jamaica",
+      "region": "Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/jamaica",
+      "affordability": {
+        "benchmark_cities": "Kingston / Montego Bay",
+        "price_level_index_us_100": 61.7,
+        "solo_modest_usd": 1398,
+        "couple_comfortable_usd": 2519,
+        "couple_pct_vs_us_baseline": -39.5,
+        "family_comfortable_usd": 3713
+      },
+      "tax_treaty": {
+        "irs_income_tax_treaty": "Yes",
+        "treaty_in_force_date": "1981-12-29",
+        "ssa_totalization": "No",
+        "totalization_in_force_date": null,
+        "tax_system": "Worldwide",
+        "special_expat_regimes": [
+          "Senior and Pensioner Statutory Income Tax Exemption: Qualifying pensioners and residents aged 65+ receive additional statutory Jamaican income tax exemptions on pension income."
+        ]
+      },
+      "visa": {
+        "lowest_monthly_income_usd": null,
+        "digital_nomad": {
+          "name": null,
+          "status": "Not offered",
+          "min_monthly_income_usd": null
+        },
+        "retirement_passive": {
+          "name": null,
+          "status": "Not offered",
+          "min_monthly_income_usd": null
+        }
+      },
+      "social_security": {
+        "solo_monthly_cost_usd": 1398,
+        "single_monthly_surplus_usd": 772,
+        "single_pct_of_ssa_required": 64.4,
+        "single_ssa_covers_100pct": true,
+        "couple_monthly_surplus_usd": 836,
+        "single_ssa_qualifies_retirement_visa": "No Visa Track",
+        "local_tax_category": "Exempt Locally (Treaty Article 19)"
+      },
+      "citizenship_clock": {
+        "years_to_permanent_residency": 0,
+        "years_to_citizenship": 5,
+        "physical_presence_days_per_year": 183,
+        "language_level_required": "English",
+        "dual_citizenship_allowed": "Yes",
+        "citizenship_test_required": "No"
+      },
+      "healthcare": {
+        "public_healthcare_system": "Andrews Memorial & Medical Associates (Kingston) + Hospiten (Montego Bay)",
+        "public_access_tier": "Private Required / Limited Public",
+        "public_eligibility_wait_label": "Immediate private access in Kingston and Montego Bay; public hospitals face long waits",
+        "private_insurance_monthly_usd_age_40": [
+          180,
+          390
+        ],
+        "private_insurance_monthly_usd_age_60": [
+          380,
+          820
+        ],
+        "visa_private_insurance_mandate": "No"
+      },
+      "banking_fatca": {
+        "fatca_iga_status": "Model 1A IGA (Reciprocal)",
+        "fatca_friction_tier": "High",
+        "non_resident_account_possible": false,
+        "local_tax_id_required": "Yes",
+        "local_tax_id_name": "Jamaican TRN + passport + proof of address + 2 professional/JP references + Form W-9",
+        "eu_basic_payment_account_right": true,
+        "typical_days_to_open": "21-42 days",
+        "investment_brokerage_friction": "Moderate"
+      },
+      "paperwork": {
+        "hague_apostille_member": "Yes",
+        "fbi_background_check_required": "Yes",
+        "sworn_translation_required": "No",
+        "consular_filing_required": "In-Country Allowed",
+        "us_license_exchange": "Partial",
+        "paperwork_friction_tier": "Moderate",
+        "paperwork_friction_score": 2.5
+      },
+      "family_schools": {
+        "school_hub_city": "Kingston",
+        "intl_school_tuition_median_usd": 18500,
+        "childcare_monthly_usd": 450,
+        "public_school_access": "Private / International Standard",
+        "public_school_language": "English",
+        "family_4_monthly_cost_no_school_usd": 3713,
+        "family_4_monthly_cost_with_2_intl_schools_usd": 6796,
+        "family_affordability_tier": "Premium"
       }
     },
     {
@@ -6374,6 +6761,103 @@
       }
     },
     {
+      "slug": "saint-lucia",
+      "name": "Saint Lucia",
+      "region": "Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/saint-lucia",
+      "affordability": {
+        "benchmark_cities": "Castries",
+        "price_level_index_us_100": 59.1,
+        "solo_modest_usd": 1336,
+        "couple_comfortable_usd": 2409,
+        "couple_pct_vs_us_baseline": -42.1,
+        "family_comfortable_usd": 3549
+      },
+      "tax_treaty": {
+        "irs_income_tax_treaty": "No",
+        "treaty_in_force_date": null,
+        "ssa_totalization": "No",
+        "totalization_in_force_date": null,
+        "tax_system": "Remittance",
+        "special_expat_regimes": [
+          "Non-Domiciled Remittance Basis: Resident but non-domiciled expats (including Live It visa holders) pay 0% Saint Lucia tax on foreign-source income kept outside Saint Lucia and 0% capital gains tax."
+        ]
+      },
+      "visa": {
+        "lowest_monthly_income_usd": null,
+        "digital_nomad": {
+          "name": "Live It 1-Year Non-Immigrant Multiple-Entry Visa",
+          "status": "Active",
+          "min_monthly_income_usd": null
+        },
+        "retirement_passive": {
+          "name": null,
+          "status": "Not offered",
+          "min_monthly_income_usd": null
+        }
+      },
+      "social_security": {
+        "solo_monthly_cost_usd": 1336,
+        "single_monthly_surplus_usd": 834,
+        "single_pct_of_ssa_required": 61.6,
+        "single_ssa_covers_100pct": true,
+        "couple_monthly_surplus_usd": 946,
+        "single_ssa_qualifies_retirement_visa": "No Visa Track",
+        "local_tax_category": "Exempt Locally if Unremitted (Remittance Basis)"
+      },
+      "citizenship_clock": {
+        "years_to_permanent_residency": 5,
+        "years_to_citizenship": 7,
+        "physical_presence_days_per_year": 183,
+        "language_level_required": "English",
+        "dual_citizenship_allowed": "Yes",
+        "citizenship_test_required": "Yes"
+      },
+      "healthcare": {
+        "public_healthcare_system": "Tapion Hospital (Private) & Owen King EU Hospital (Castries)",
+        "public_access_tier": "Private Required / Limited Public",
+        "public_eligibility_wait_label": "Immediate private clinic access in Castries/Rodney Bay; serious trauma evacuates to Miami/Barbados",
+        "private_insurance_monthly_usd_age_40": [
+          180,
+          400
+        ],
+        "private_insurance_monthly_usd_age_60": [
+          390,
+          820
+        ],
+        "visa_private_insurance_mandate": "Yes"
+      },
+      "banking_fatca": {
+        "fatca_iga_status": "Model 1A IGA (Reciprocal)",
+        "fatca_friction_tier": "Moderate",
+        "non_resident_account_possible": false,
+        "local_tax_id_required": "Yes",
+        "local_tax_id_name": "Live It / Work Permit / CBI certificate + lease/utility bill + 2 reference letters + Form W-9",
+        "eu_basic_payment_account_right": true,
+        "typical_days_to_open": "14-28 days",
+        "investment_brokerage_friction": "High"
+      },
+      "paperwork": {
+        "hague_apostille_member": "Yes",
+        "fbi_background_check_required": "Yes",
+        "sworn_translation_required": "No",
+        "consular_filing_required": "In-Country Allowed",
+        "us_license_exchange": "Partial",
+        "paperwork_friction_tier": "Moderate",
+        "paperwork_friction_score": 2.5
+      },
+      "family_schools": {
+        "school_hub_city": "Castries",
+        "intl_school_tuition_median_usd": 10500,
+        "childcare_monthly_usd": 400,
+        "public_school_access": "Private / International Standard",
+        "public_school_language": "English",
+        "family_4_monthly_cost_no_school_usd": 3549,
+        "family_4_monthly_cost_with_2_intl_schools_usd": 5299,
+        "family_affordability_tier": "Moderate"
+      }
+    },
+    {
       "slug": "saudi-arabia",
       "name": "Saudi Arabia",
       "region": "Middle East",
@@ -7625,6 +8109,101 @@
         "public_school_language": "Thai",
         "family_4_monthly_cost_no_school_usd": 1873,
         "family_4_monthly_cost_with_2_intl_schools_usd": 6984,
+        "family_affordability_tier": "Premium"
+      }
+    },
+    {
+      "slug": "trinidad-and-tobago",
+      "name": "Trinidad and Tobago",
+      "region": "Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/trinidad-and-tobago",
+      "affordability": {
+        "benchmark_cities": "Port of Spain",
+        "price_level_index_us_100": 56.9,
+        "solo_modest_usd": 1282,
+        "couple_comfortable_usd": 2316,
+        "couple_pct_vs_us_baseline": -44.4,
+        "family_comfortable_usd": 3412
+      },
+      "tax_treaty": {
+        "irs_income_tax_treaty": "Yes",
+        "treaty_in_force_date": "1970-12-30",
+        "ssa_totalization": "No",
+        "totalization_in_force_date": null,
+        "tax_system": "Worldwide",
+        "special_expat_regimes": []
+      },
+      "visa": {
+        "lowest_monthly_income_usd": null,
+        "digital_nomad": {
+          "name": null,
+          "status": "Not offered",
+          "min_monthly_income_usd": null
+        },
+        "retirement_passive": {
+          "name": null,
+          "status": "Not offered",
+          "min_monthly_income_usd": null
+        }
+      },
+      "social_security": {
+        "solo_monthly_cost_usd": 1282,
+        "single_monthly_surplus_usd": 888,
+        "single_pct_of_ssa_required": 59.1,
+        "single_ssa_covers_100pct": true,
+        "couple_monthly_surplus_usd": 1039,
+        "single_ssa_qualifies_retirement_visa": "No Visa Track",
+        "local_tax_category": "Taxable Locally (FTC Eligible under 1970 Treaty)"
+      },
+      "citizenship_clock": {
+        "years_to_permanent_residency": 5,
+        "years_to_citizenship": 5,
+        "physical_presence_days_per_year": 183,
+        "language_level_required": "English",
+        "dual_citizenship_allowed": "Yes",
+        "citizenship_test_required": "No"
+      },
+      "healthcare": {
+        "public_healthcare_system": "St. Clair Medical Centre & Westshore Medical Private Hospital (Port of Spain)",
+        "public_access_tier": "Private Required / Limited Public",
+        "public_eligibility_wait_label": "Immediate private access in Port of Spain; public hospitals are free but overcrowded",
+        "private_insurance_monthly_usd_age_40": [
+          180,
+          400
+        ],
+        "private_insurance_monthly_usd_age_60": [
+          390,
+          840
+        ],
+        "visa_private_insurance_mandate": "No"
+      },
+      "banking_fatca": {
+        "fatca_iga_status": "Model 1A IGA (Reciprocal)",
+        "fatca_friction_tier": "High",
+        "non_resident_account_possible": false,
+        "local_tax_id_required": "Yes",
+        "local_tax_id_name": "Work Permit / PR + BIR tax number + utility bill + employer letter + Form W-9",
+        "eu_basic_payment_account_right": true,
+        "typical_days_to_open": "21-42 days",
+        "investment_brokerage_friction": "Moderate"
+      },
+      "paperwork": {
+        "hague_apostille_member": "Yes",
+        "fbi_background_check_required": "Yes",
+        "sworn_translation_required": "No",
+        "consular_filing_required": "In-Country Allowed",
+        "us_license_exchange": "Partial",
+        "paperwork_friction_tier": "Moderate",
+        "paperwork_friction_score": 2.5
+      },
+      "family_schools": {
+        "school_hub_city": "Port of Spain",
+        "intl_school_tuition_median_usd": 21500,
+        "childcare_monthly_usd": 450,
+        "public_school_access": "Private / International Standard",
+        "public_school_language": "English",
+        "family_4_monthly_cost_no_school_usd": 3412,
+        "family_4_monthly_cost_with_2_intl_schools_usd": 6995,
         "family_affordability_tier": "Premium"
       }
     },

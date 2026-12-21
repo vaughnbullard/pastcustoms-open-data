@@ -1,0 +1,572 @@
+{
+  "slug": "barbados",
+  "name": "Barbados",
+  "iso2": "BB",
+  "region": "Central America & Caribbean",
+  "hub_url": "https://pastcustoms.com/expat/barbados",
+  "last_verified": "2026-12-20",
+  "datasets": {
+    "visa_thresholds": {
+      "fx_rate_date": "2026-12-20",
+      "has_digital_nomad_visa": true,
+      "has_passive_retirement_visa": false,
+      "has_active_investor_visa": true,
+      "lowest_monthly_income_usd": 4167,
+      "yoy_change_note": "12-Month Barbados Welcome Stamp remains permanent at USD 50,000/yr minimum income ($2,000 individual / $3,000 family) with 0% local income tax; SERP retiree route starts at USD 300k real estate (age 60+).",
+      "pathways": [
+        {
+          "visa_name": "12-Month Barbados Welcome Stamp",
+          "category": "digital_nomad",
+          "status": "Active",
+          "min_monthly_income_local": 4167,
+          "min_annual_income_local": 50004,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": "USD",
+          "min_monthly_income_usd": 4167,
+          "min_annual_income_usd": 50004,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": "2026-12-20",
+          "dependent_addon_notes": "USD 3,000 family bundle fee covers spouse/partner and dependents (vs USD 2,000 individual)",
+          "max_duration_notes": "12 months (renewable annually)",
+          "effective_date": "2020-07-24",
+          "yoy_change_pct": null,
+          "notes": "Requires USD 50,000/yr expected foreign income; statutorily exempt from Barbados personal income tax on remote earnings."
+        },
+        {
+          "visa_name": "Special Entry and Reside Permit (SERP - Retiree 60+)",
+          "category": "retirement",
+          "status": "Active",
+          "min_monthly_income_local": null,
+          "min_annual_income_local": null,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": "USD",
+          "min_monthly_income_usd": null,
+          "min_annual_income_usd": null,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": "2026-12-20",
+          "dependent_addon_notes": null,
+          "max_duration_notes": "Indefinite",
+          "effective_date": "2020-01-01",
+          "yoy_change_pct": null,
+          "notes": "Requires age 60+ and USD 300,000+ Barbados real estate or qualifying assets plus proof of pension/passive income; USD 3,500 fee."
+        },
+        {
+          "visa_name": "Special Entry and Reside Permit (SERP - High-Net-Worth)",
+          "category": "investor",
+          "status": "Active",
+          "min_monthly_income_local": null,
+          "min_annual_income_local": null,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": "USD",
+          "min_monthly_income_usd": null,
+          "min_annual_income_usd": null,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": "2026-12-20",
+          "dependent_addon_notes": null,
+          "max_duration_notes": "5 years renewable (indefinite at age 60)",
+          "effective_date": "2020-01-01",
+          "yoy_change_pct": null,
+          "notes": "Requires USD 5,000,000 net worth and USD 2,000,000+ investment in Barbados real estate or approved financial assets; USD 5,000 fee."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://immigration.gov.bb/",
+          "authority": "Barbados Immigration Department",
+          "title": "Visas, Work Permits & SERP",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.barbadoswelcomestamp.bb/",
+          "authority": "Government of Barbados",
+          "title": "12-Month Barbados Welcome Stamp Portal",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "citizenship_clock": {
+      "years_to_permanent_residency": 5,
+      "pr_notes": "Immigrant Status (permanent residence equivalent) is typically available after 5 years of continuous legal residence on Long-Term Work Permits (SERP grants long-stay/indefinite residence directly).",
+      "years_to_citizenship": 7,
+      "citizenship_clock_notes": "5 to 7 years of continuous legal residence (including 12 months immediately prior) for discretionary naturalization; 5 years for Immigrant Status.",
+      "physical_presence_days_per_year": 183,
+      "physical_presence_rule": "Maintain continuous lawful residence without long breaks during the 5-year qualifying period.",
+      "language_level_required": "English",
+      "language_cefr_tier": "Native / Fluent",
+      "dual_citizenship_allowed": "Yes",
+      "dual_citizenship_notes": "Barbados permits dual citizenship; US citizens do not need to renounce US citizenship.",
+      "citizenship_by_descent": "Barbadian parent (birth or descent).",
+      "citizenship_test_required": "No",
+      "recent_law_change_2024_2026": null,
+      "sources": [
+        {
+          "title": "Barbados Immigration Department - Citizenship & Immigrant Status",
+          "authority": "Government of Barbados",
+          "url": "https://immigration.gov.bb/",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "banking_fatca": {
+      "fatca_iga_model": "Model 1",
+      "fatca_iga_status": "Model 1A IGA (Reciprocal)",
+      "fatca_iga_date": "2015-09-25",
+      "fatca_iga_notes": "US-Barbados Model 1 FATCA IGA in force since Sept 2015; local banks enforce Form W-9 and Central Bank Exchange Control registration for foreign capital inflows.",
+      "eu_basic_payment_account_right": true,
+      "local_tax_id_required": "Yes",
+      "local_tax_id_name": "Welcome Stamp / Work Permit / SERP letter + local address + 2 references + Form W-9",
+      "residency_card_required": "Yes (Resident Only)",
+      "non_resident_account_possible": false,
+      "w9_or_fatca_self_cert_required": "Yes",
+      "fatca_friction_tier": "Moderate",
+      "retail_checking_friction": "Moderate",
+      "investment_brokerage_friction": "High",
+      "typical_days_to_open": "14-28 days",
+      "typical_days_to_open_min": 14,
+      "typical_days_to_open_max": 28,
+      "fbar_and_8938_applicable": true,
+      "us_citizen_friction_notes": "Republic Bank, CIBC Caribbean, and Scotiabank open BBD (2:1 USD-pegged) accounts for permitted residents; property buyers must register USD inflows with the Central Bank.",
+      "friction_score": 4,
+      "sources": [
+        {
+          "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
+          "authority": "U.S. Department of the Treasury",
+          "title": "Foreign Account Tax Compliance Act (FATCA) Intergovernmental Agreement (IGA) Archive",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://eur-lex.europa.eu/eli/dir/2014/92/oj",
+          "authority": "European Union (EUR-Lex)",
+          "title": "Directive 2014/92/EU on Payment Accounts (Basic Payment Account Right for Legal Residents)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.fincen.gov/report-foreign-bank-and-financial-accounts",
+          "authority": "Financial Crimes Enforcement Network (FinCEN)",
+          "title": "Report of Foreign Bank and Financial Accounts (FBAR, FinCEN Form 114 - $10,000 Aggregate Threshold)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.irs.gov/businesses/corporations/summary-of-fatca-reporting-for-us-taxpayers",
+          "authority": "Internal Revenue Service (IRS)",
+          "title": "Summary of FATCA Reporting for U.S. Taxpayers (Form 8938 Thresholds & Comparison to FBAR)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.centralbank.org.bb/",
+          "authority": "Central Bank of Barbados",
+          "title": "Exchange Control & Banking Guidelines",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "healthcare": {
+      "public_healthcare_system": "Bayview Hospital & Private Clinics + Queen Elizabeth Hospital",
+      "public_access_tier": "Private Required / Limited Public",
+      "public_eligibility_wait_label": "Immediate private access in Bridgetown and Holetown; public QEH covers emergencies",
+      "public_eligibility_wait_months": 0,
+      "public_eligibility_notes": "Welcome Stamp and SERP holders rely on private clinics (Sandy Crest, Urgent Care Mobile) and Bayview Hospital, backed by international health insurance with Miami medevac for complex surgery.",
+      "statutory_buy_in_type": "Private International Health + Medevac Insurance",
+      "statutory_buy_in_local": "Active health insurance covering Barbados is mandatory for Welcome Stamp approval",
+      "statutory_buy_in_usd_monthly": 240,
+      "private_insurance_monthly_usd_age_40": [
+        190,
+        420
+      ],
+      "private_insurance_monthly_usd_age_60": [
+        400,
+        860
+      ],
+      "private_insurance_notes": "International expat plans covering Barbados and US medical evacuation typically run $190-$420/month at age 40.",
+      "visa_private_insurance_mandate": "Yes",
+      "visa_insurance_notes": "Proof of active medical insurance covering Barbados is mandatory for 12-Month Welcome Stamp approval.",
+      "medicare_abroad_covered": false,
+      "sources": [
+        {
+          "title": "U.S. Embassy Bridgetown: Medical Assistance",
+          "authority": "U.S. Embassy Bridgetown",
+          "url": "https://bb.usembassy.gov/u-s-citizen-services/medical-assistance/",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "paperwork_apostille": {
+      "hague_apostille_member": "Yes",
+      "hague_apostille_party": "Yes",
+      "hague_apostille_date": true,
+      "hague_status_note": "Hague Apostille Convention member since 1966; US apostilled FBI background checks and vital records are accepted for SERP and Work Permits.",
+      "fbi_background_check_required": "Yes",
+      "fbi_check_validity_days": 180,
+      "fbi_background_check_validity_days": 180,
+      "fbi_check_validity_note": "Apostilled FBI check required for SERP and Long-Term Work Permits (not required for standard Welcome Stamp)",
+      "fbi_federal_apostille_required": "Yes: FBI Identity History Summary is a federal document and needs a U.S. Department of State apostille (not a state apostille)",
+      "fbi_check_notes": "Hague Apostille accepted.",
+      "sworn_translation_required": "No",
+      "sworn_translator_term": "English is the official language",
+      "translation_notes": "All Barbados Immigration, CAIPO, and Central Bank filings are in English.",
+      "consular_filing_required": "In-Country Allowed",
+      "consular_filing_notes": "Welcome Stamp is 100% online (7-14 business days); SERP and extensions filed with Barbados Immigration.",
+      "post_arrival_registration_days": 14,
+      "post_arrival_registration_note": "Present Welcome Stamp approval at BGI airport; register property purchase inflows with Central Bank Exchange Control.",
+      "biometrics_card_wait_weeks": "Welcome Stamp / SERP Certificate",
+      "us_license_exchange": "Partial",
+      "us_license_exchange_notes": "US driver's license holders obtain a Barbados Visitor's Driving Permit (BBD 10 for 2 mo / BBD 100 for 1 yr) without a test; drive on the left.",
+      "paperwork_friction_tier": "Moderate",
+      "paperwork_friction_score": 2.5,
+      "friction_score_breakdown": {
+        "fbi_background_check": 1.0,
+        "tight_validity_window": 0.0,
+        "sworn_translation": 0.0,
+        "consular_filing": 0.0,
+        "us_license_exchange": 0.5
+      },
+      "sources": [
+        {
+          "url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+          "authority": "HCCH (Hague Conference on Private International Law)",
+          "title": "Status Table: Convention of 5 October 1961 Abolishing the Requirement of Legalisation for Foreign Public Documents (Apostille Convention)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.fbi.gov/services/cjis/identity-history-summary-checks",
+          "authority": "FBI, Criminal Justice Information Services (CJIS)",
+          "title": "Identity History Summary Checks (FBI Background Check)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/office-of-authentications.html",
+          "authority": "U.S. Department of State, Office of Authentications",
+          "title": "Office of Authentications: Federal Apostilles for FBI and Other Federal Documents",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://immigration.gov.bb/",
+          "authority": "Barbados Immigration Department",
+          "title": "Permit & Residency Procedures",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "pet_import": {
+      "iso_microchip_required": "Yes",
+      "microchip_notes": "ISO 11784/11785 15-digit microchip mandatory prior to rabies vaccination.",
+      "rabies_vaccine_wait_days": 35,
+      "rabies_vaccine_notes": "Valid rabies vaccination after microchipping; US pets follow Category 2 rules requiring rabies vaccination and FAVN titer test.",
+      "rabies_titer_test_required": "Yes",
+      "rabies_titer_notes": "FAVN rabies antibody titer test (>= 0.5 IU/mL) required at least 35 days after vaccination (or country-specific waiting rules per Barbados Veterinary Services).",
+      "usda_aphis_endorsement_required": "Yes",
+      "usda_endorsement_notes": "USDA APHIS-endorsed Official Veterinary Health Certificate required.",
+      "usda_certificate_validity_days": 7,
+      "certificate_validity_notes": "Health certificate must be issued and endorsed within 7 days of travel to Barbados.",
+      "mandatory_quarantine": "No",
+      "quarantine_notes": "No quarantine when all Category 2 microchip, FAVN, tick/tapeworm treatment, and Import Permit steps are completed.",
+      "tapeworm_treatment_dogs": "No",
+      "import_permit_required": "Yes",
+      "extra_requirements": "Obtain a Barbados Veterinary Services Import Permit before travel; tapeworm and tick treatments required within 7 days of departure.",
+      "banned_or_restricted_breeds": "No blanket breed ban for standard domestic breeds, though restricted dangerous dogs require prior clearance.",
+      "breed_import_ban": "No",
+      "regulatory_framework": "Barbados Ministry of Agriculture Veterinary Services (Category 2 - US)",
+      "pet_friction_score": 3.25,
+      "pet_friction_tier": "High",
+      "friction_score_breakdown": {
+        "base": 1.0,
+        "microchip": 0.25,
+        "rabies_wait": 0.25,
+        "rabies_titer": 1.0,
+        "usda_endorsement": 0.25,
+        "short_certificate_window": 0.25,
+        "quarantine": 0.0,
+        "tapeworm": 0.0,
+        "breed_ban": 0.0,
+        "permit_or_consular": 0.25
+      },
+      "primary_source_url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-barbados",
+      "primary_source_title": "Pet Travel From the United States to Barbados",
+      "primary_source_authority": "USDA APHIS, Pet Travel",
+      "verified_date": "2026-12-20",
+      "sources": [
+        {
+          "url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-barbados",
+          "authority": "USDA APHIS, Pet Travel",
+          "title": "Pet Travel From the United States to Barbados",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "tax_treaty": {
+      "irs_income_tax_treaty": "Yes",
+      "treaty_in_force_date": "1986-02-28",
+      "saving_clause_notes": "US-Barbados Income Tax Treaty (in force Feb 28, 1986; protocols 1991 and 2004) includes a saving clause; US citizens file Form 1040 worldwide and use Foreign Tax Credit (Form 1116) or FEIE (Form 2555). No US-Barbados SSA totalization agreement exists.",
+      "ssa_totalization": "No",
+      "totalization_in_force_date": null,
+      "tax_system": "Remittance",
+      "special_expat_regimes": [
+        {
+          "name": "12-Month Barbados Welcome Stamp Tax Exemption",
+          "summary": "Remote workers on the 12-Month Welcome Stamp are statutorily exempt from Barbados personal income tax on foreign-source remote work earnings."
+        },
+        {
+          "name": "Non-Domiciled Remittance Basis",
+          "summary": "Resident but non-domiciled expats (e.g., SERP holders) are taxed in Barbados only on Barbados-source income and foreign-source income remitted into Barbados."
+        }
+      ],
+      "roth_ira_treatment": "Not explicitly protected by the US-Barbados treaty; foreign distributions kept outside Barbados are untaxed locally for non-domiciled residents under remittance rules",
+      "sources": [
+        {
+          "title": "United States Income Tax Treaties A to Z",
+          "authority": "IRS",
+          "url": "https://www.irs.gov/businesses/international-businesses/united-states-income-tax-treaties-a-to-z",
+          "verified_date": "2026-12-21"
+        },
+        {
+          "title": "Status of International Social Security Agreements",
+          "authority": "SSA",
+          "url": "https://www.ssa.gov/international/status.html",
+          "verified_date": "2026-12-21"
+        },
+        {
+          "title": "Barbados Revenue Authority - Personal Income Tax",
+          "authority": "Government of Barbados",
+          "url": "https://bra.gov.bb/",
+          "verified_date": "2026-12-21"
+        }
+      ]
+    },
+    "social_security": {
+      "ssa_year": 2027,
+      "ssa_cola_pct": 3.6,
+      "ssa_single_avg_usd": 2170,
+      "ssa_couple_avg_usd": 3355,
+      "benchmark_cities": "Bridgetown",
+      "solo_monthly_cost_usd": 3054,
+      "couple_monthly_cost_usd": 5494,
+      "single_monthly_surplus_usd": -884,
+      "single_pct_of_ssa_required": 140.7,
+      "single_ssa_covers_100pct": false,
+      "couple_monthly_surplus_usd": -2139,
+      "couple_pct_of_ssa_required": 163.8,
+      "couple_ssa_covers_100pct": false,
+      "retirement_visa_program": null,
+      "retirement_visa_floor_usd": null,
+      "retirement_visa_gap_usd": null,
+      "single_ssa_qualifies_retirement_visa": "No Visa Track",
+      "ssa_payments_abroad_allowed": true,
+      "ssa_idd_available": true,
+      "local_tax_category": "Exempt Locally (Treaty + Remittance Relief)",
+      "local_tax_exempt": true,
+      "local_tax_notes": "Under the US-Barbados tax treaty (Article 18), US Social Security benefits are taxable only by the United States; non-domiciled residents also avoid local tax on unremitted foreign pensions.",
+      "sources": [
+        {
+          "url": "https://www.ssa.gov/cola/factsheets/2027.html",
+          "authority": "Social Security Administration (SSA)",
+          "title": "2027 Cost-of-Living Adjustment (COLA) Fact Sheet (3.6% COLA; $2,170 Single / $3,355 Couple)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ssa.gov/international/countrylist6.htm",
+          "authority": "Social Security Administration (SSA)",
+          "title": "Country List 6: International Direct Deposit (IDD) Eligible Countries",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ssa.gov/pubs/EN-05-10137.pdf",
+          "authority": "Social Security Administration (SSA)",
+          "title": "Your Payments While You Are Outside the United States (Pub. EN-05-10137)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "authority": "Past Customs Research",
+          "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (World Bank PPP + BLS + BEA)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "family_schools": {
+      "school_hub_city": "Bridgetown",
+      "intl_school_tuition_low_usd": 15500,
+      "intl_school_tuition_median_usd": 18500,
+      "intl_school_tuition_high_usd": 21500,
+      "intl_school_tuition_bands": {
+        "band_1": 15500,
+        "band_2": 18500,
+        "band_3": 21500
+      },
+      "benchmark_school_examples": [
+        "Codrington School (The International School of Barbados - IB)"
+      ],
+      "tuition_school_year": "2026-2027",
+      "tuition_currency_original": "USD",
+      "public_school_access": "Private / International Standard",
+      "public_school_language": "English",
+      "public_school_notes": "Expat families typically choose The Codrington School (IB World School), Providence Elementary, or Lockerbie College.",
+      "childcare_monthly_usd": 650,
+      "childcare_monthly_usd_range": [
+        450,
+        950
+      ],
+      "childcare_subsidy_notes": "No national fee cap applied to the figure; reported private full-day preschool fees in the hub city.",
+      "family_4_baseline_source_usd": 8102,
+      "family_4_monthly_cost_no_school_usd": 8102,
+      "family_4_monthly_cost_with_2_intl_schools_usd": 11185,
+      "family_cost_formula": "family_comfortable_usd 8,102 (Past Customs 2027 Affordability Index) + 2 x median tuition 18,500 / 12 = 8,102 + 3,083 = 11,185",
+      "dependent_visa_addon_notes": "Welcome Stamp family bundle (USD 3,000 total) covers spouse/partner and dependents under 26 in full-time education.",
+      "family_affordability_tier": "Ultra-Premium",
+      "fx_rate_date": "2026-12-20",
+      "verified_date": "2026-12-20",
+      "intl_school_annual_tuition_usd_range": [
+        15500,
+        21500
+      ],
+      "dependent_income_addon_notes": "Welcome Stamp family bundle (USD 3,000 total) covers spouse/partner and dependents under 26 in full-time education.",
+      "sources": [
+        {
+          "url": "https://www.codrington.edu.bb/",
+          "authority": "The Codrington School",
+          "title": "Published Tuition Schedule (IB PYP/MYP/DP)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Bridgetown",
+          "authority": "Numbeo Cost of Living (crowdsourced)",
+          "title": "Bridgetown: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "authority": "Past Customs",
+          "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (family_comfortable_usd)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    }
+  },
+  "sources": [
+    {
+      "url": "https://immigration.gov.bb/",
+      "authority": "Barbados Immigration Department",
+      "title": "Visas, Work Permits & SERP",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.barbadoswelcomestamp.bb/",
+      "authority": "Government of Barbados",
+      "title": "12-Month Barbados Welcome Stamp Portal",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
+      "authority": "U.S. Department of the Treasury",
+      "title": "Foreign Account Tax Compliance Act (FATCA) Intergovernmental Agreement (IGA) Archive",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://eur-lex.europa.eu/eli/dir/2014/92/oj",
+      "authority": "European Union (EUR-Lex)",
+      "title": "Directive 2014/92/EU on Payment Accounts (Basic Payment Account Right for Legal Residents)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.fincen.gov/report-foreign-bank-and-financial-accounts",
+      "authority": "Financial Crimes Enforcement Network (FinCEN)",
+      "title": "Report of Foreign Bank and Financial Accounts (FBAR, FinCEN Form 114 - $10,000 Aggregate Threshold)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.irs.gov/businesses/corporations/summary-of-fatca-reporting-for-us-taxpayers",
+      "authority": "Internal Revenue Service (IRS)",
+      "title": "Summary of FATCA Reporting for U.S. Taxpayers (Form 8938 Thresholds & Comparison to FBAR)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.centralbank.org.bb/",
+      "authority": "Central Bank of Barbados",
+      "title": "Exchange Control & Banking Guidelines",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+      "authority": "HCCH (Hague Conference on Private International Law)",
+      "title": "Status Table: Convention of 5 October 1961 Abolishing the Requirement of Legalisation for Foreign Public Documents (Apostille Convention)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.fbi.gov/services/cjis/identity-history-summary-checks",
+      "authority": "FBI, Criminal Justice Information Services (CJIS)",
+      "title": "Identity History Summary Checks (FBI Background Check)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/office-of-authentications.html",
+      "authority": "U.S. Department of State, Office of Authentications",
+      "title": "Office of Authentications: Federal Apostilles for FBI and Other Federal Documents",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-barbados",
+      "authority": "USDA APHIS, Pet Travel",
+      "title": "Pet Travel From the United States to Barbados",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "title": "United States Income Tax Treaties A to Z",
+      "authority": "IRS",
+      "url": "https://www.irs.gov/businesses/international-businesses/united-states-income-tax-treaties-a-to-z",
+      "verified_date": "2026-12-21"
+    },
+    {
+      "title": "Status of International Social Security Agreements",
+      "authority": "SSA",
+      "url": "https://www.ssa.gov/international/status.html",
+      "verified_date": "2026-12-21"
+    },
+    {
+      "title": "Barbados Revenue Authority - Personal Income Tax",
+      "authority": "Government of Barbados",
+      "url": "https://bra.gov.bb/",
+      "verified_date": "2026-12-21"
+    },
+    {
+      "url": "https://www.ssa.gov/cola/factsheets/2027.html",
+      "authority": "Social Security Administration (SSA)",
+      "title": "2027 Cost-of-Living Adjustment (COLA) Fact Sheet (3.6% COLA; $2,170 Single / $3,355 Couple)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/international/countrylist6.htm",
+      "authority": "Social Security Administration (SSA)",
+      "title": "Country List 6: International Direct Deposit (IDD) Eligible Countries",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/pubs/EN-05-10137.pdf",
+      "authority": "Social Security Administration (SSA)",
+      "title": "Your Payments While You Are Outside the United States (Pub. EN-05-10137)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+      "authority": "Past Customs Research",
+      "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (World Bank PPP + BLS + BEA)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.codrington.edu.bb/",
+      "authority": "The Codrington School",
+      "title": "Published Tuition Schedule (IB PYP/MYP/DP)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.numbeo.com/cost-of-living/in/Bridgetown",
+      "authority": "Numbeo Cost of Living (crowdsourced)",
+      "title": "Bridgetown: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+      "verified_date": "2026-12-20"
+    }
+  ]
+}

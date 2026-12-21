@@ -1,7 +1,7 @@
 {
   "registry": "Past Customs US Expat Open Data: canonical 60-country registry",
   "source": "Live /var/www/pastcustoms/expat/*.html and /assets/data/2027-us-expat-affordability-index.csv",
-  "count": 84,
+  "count": 90,
   "countries": [
     {
       "slug": "albania",
@@ -53,6 +53,13 @@
       "hub_url": "https://pastcustoms.com/expat/bahamas"
     },
     {
+      "slug": "barbados",
+      "name": "Barbados",
+      "iso2": "BB",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/barbados"
+    },
+    {
       "slug": "belgium",
       "name": "Belgium",
       "iso2": "BE",
@@ -65,6 +72,13 @@
       "iso2": "BZ",
       "region": "Central America & Caribbean",
       "hub_url": "https://pastcustoms.com/expat/belize"
+    },
+    {
+      "slug": "bermuda",
+      "name": "Bermuda",
+      "iso2": "BM",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/bermuda"
     },
     {
       "slug": "bolivia",
@@ -100,6 +114,13 @@
       "iso2": "CA",
       "region": "North America",
       "hub_url": "https://pastcustoms.com/expat/canada"
+    },
+    {
+      "slug": "cayman-islands",
+      "name": "Cayman Islands",
+      "iso2": "KY",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/cayman-islands"
     },
     {
       "slug": "chile",
@@ -286,6 +307,13 @@
       "hub_url": "https://pastcustoms.com/expat/italy"
     },
     {
+      "slug": "jamaica",
+      "name": "Jamaica",
+      "iso2": "JM",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/jamaica"
+    },
+    {
       "slug": "japan",
       "name": "Japan",
       "iso2": "JP",
@@ -468,6 +496,13 @@
       "hub_url": "https://pastcustoms.com/expat/romania"
     },
     {
+      "slug": "saint-lucia",
+      "name": "Saint Lucia",
+      "iso2": "LC",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/saint-lucia"
+    },
+    {
       "slug": "saudi-arabia",
       "name": "Saudi Arabia",
       "iso2": "SA",
@@ -558,6 +593,13 @@
       "iso2": "TH",
       "region": "Asia",
       "hub_url": "https://pastcustoms.com/expat/thailand"
+    },
+    {
+      "slug": "trinidad-and-tobago",
+      "name": "Trinidad and Tobago",
+      "iso2": "TT",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/trinidad-and-tobago"
     },
     {
       "slug": "turkey",

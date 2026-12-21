@@ -1,0 +1,563 @@
+{
+  "slug": "cayman-islands",
+  "name": "Cayman Islands",
+  "iso2": "KY",
+  "region": "Central America & Caribbean",
+  "hub_url": "https://pastcustoms.com/expat/cayman-islands",
+  "last_verified": "2026-12-20",
+  "datasets": {
+    "visa_thresholds": {
+      "fx_rate_date": "2026-12-20",
+      "has_digital_nomad_visa": true,
+      "has_passive_retirement_visa": false,
+      "has_active_investor_visa": true,
+      "lowest_monthly_income_usd": 8333,
+      "yoy_change_note": "Global Citizen Concierge Program (GCCP) grants up to 2 years of remote residency ($100k single / $150k couple); Independent Means PR requires KYD 2M (~$2.4M) developed real estate.",
+      "pathways": [
+        {
+          "visa_name": "Global Citizen Concierge Program (GCCP)",
+          "category": "digital_nomad",
+          "status": "Active",
+          "min_monthly_income_local": 8333,
+          "min_annual_income_local": 99996,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": "USD",
+          "min_monthly_income_usd": 8333,
+          "min_annual_income_usd": 99996,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": "2026-12-20",
+          "dependent_addon_notes": "USD 150,000/yr minimum for couple; USD 180,000/yr for family with dependents (+$500/yr per extra dependent)",
+          "max_duration_notes": "Up to 2 years",
+          "effective_date": "2020-10-21",
+          "yoy_change_pct": null,
+          "notes": "Requires USD 100,000/yr foreign income for single applicant, USD 1,469/yr fee, 90 days/yr minimum stay, and 0% local income tax."
+        },
+        {
+          "visa_name": "WORC Work Permit / Cayman Enterprise City SEZ",
+          "category": "work",
+          "status": "Active",
+          "min_monthly_income_local": null,
+          "min_annual_income_local": null,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": "KYD",
+          "min_monthly_income_usd": null,
+          "min_annual_income_usd": null,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": "2026-12-20",
+          "dependent_addon_notes": null,
+          "max_duration_notes": "1 to 5 years (9-year rollover limit; PR eligible at 8 years)",
+          "effective_date": "2020-01-01",
+          "yoy_change_pct": null,
+          "notes": "Employer-sponsored WORC permits or 5-year fast-track Cayman Enterprise City SEZ permits for tech/media/commodities firms."
+        },
+        {
+          "visa_name": "Certificate of Residency / PR (Independent Means)",
+          "category": "investor",
+          "status": "Active",
+          "min_monthly_income_local": 10000,
+          "min_annual_income_local": 120000,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": "KYD",
+          "min_monthly_income_usd": 12000,
+          "min_annual_income_usd": 144006,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": "2026-12-20",
+          "dependent_addon_notes": null,
+          "max_duration_notes": "25 years renewable (KYD 1M) or Lifetime PR (KYD 2M)",
+          "effective_date": "2020-01-01",
+          "yoy_change_pct": null,
+          "notes": "25-year Grand Cayman certificate needs KYD 1M invested (KYD 500k developed real estate) + KYD 120k/yr income; Lifetime PR needs KYD 2M developed real estate."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.worc.ky/",
+          "authority": "Workforce Opportunities & Residency Cayman (WORC)",
+          "title": "Residency & Work Permits",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.visitcaymanislands.com/en-us/global-citizen-concierge",
+          "authority": "Cayman Islands Government",
+          "title": "Global Citizen Concierge Program",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "citizenship_clock": {
+      "years_to_permanent_residency": 8,
+      "pr_notes": "Work permit holders become eligible to apply for points-based Permanent Residency after 8 continuous years (before the 9-year rollover); KYD 2M real estate investors qualify for immediate Lifetime PR.",
+      "years_to_citizenship": 13,
+      "citizenship_clock_notes": "5 years of residence after acquiring Permanent Residency (typically 13 years total for work permit holders, or 5 years for Lifetime PR investors) to apply for BOTC naturalization.",
+      "physical_presence_days_per_year": 183,
+      "physical_presence_rule": "BOTC naturalization limits absences under the British Nationality Act (max 450 days in 5 years, 90 days in final year); Lifetime PR requires only 1 day/year to maintain.",
+      "language_level_required": "English",
+      "language_cefr_tier": "Native / Fluent",
+      "dual_citizenship_allowed": "Yes",
+      "dual_citizenship_notes": "British Overseas Territories Citizenship (BOTC) allows dual citizenship with the US.",
+      "citizenship_by_descent": "Caymanian / BOTC parent under British Nationality Act rules.",
+      "citizenship_test_required": "No",
+      "recent_law_change_2024_2026": null,
+      "sources": [
+        {
+          "title": "WORC Cayman - Permanent Residency",
+          "authority": "Cayman Islands Government",
+          "url": "https://www.worc.ky/",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "banking_fatca": {
+      "fatca_iga_model": "Model 1",
+      "fatca_iga_status": "Model 1B IGA (Non-Reciprocal)",
+      "fatca_iga_date": "2014-07-01",
+      "fatca_iga_notes": "US-Cayman Islands Model 1 FATCA IGA in force since 2014; Cayman banks enforce rigorous AML/KYC and IRS Form W-9 compliance.",
+      "eu_basic_payment_account_right": true,
+      "local_tax_id_required": "Yes",
+      "local_tax_id_name": "Work Permit / GCCP / Residency Certificate + employer/income proof + notarized bank reference + Form W-9",
+      "residency_card_required": "Yes (Resident Only)",
+      "non_resident_account_possible": false,
+      "w9_or_fatca_self_cert_required": "Yes",
+      "fatca_friction_tier": "Moderate",
+      "retail_checking_friction": "Moderate",
+      "investment_brokerage_friction": "High",
+      "typical_days_to_open": "14-28 days",
+      "typical_days_to_open_min": 14,
+      "typical_days_to_open_max": 28,
+      "fbar_and_8938_applicable": true,
+      "us_citizen_friction_notes": "Butterfield, Cayman National, CIBC Caribbean, and RBC open KYD (1.20 USD) and USD accounts for permitted residents with strong digital banking once onboarded.",
+      "friction_score": 4,
+      "sources": [
+        {
+          "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
+          "authority": "U.S. Department of the Treasury",
+          "title": "Foreign Account Tax Compliance Act (FATCA) Intergovernmental Agreement (IGA) Archive",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://eur-lex.europa.eu/eli/dir/2014/92/oj",
+          "authority": "European Union (EUR-Lex)",
+          "title": "Directive 2014/92/EU on Payment Accounts (Basic Payment Account Right for Legal Residents)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.fincen.gov/report-foreign-bank-and-financial-accounts",
+          "authority": "Financial Crimes Enforcement Network (FinCEN)",
+          "title": "Report of Foreign Bank and Financial Accounts (FBAR, FinCEN Form 114 - $10,000 Aggregate Threshold)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.irs.gov/businesses/corporations/summary-of-fatca-reporting-for-us-taxpayers",
+          "authority": "Internal Revenue Service (IRS)",
+          "title": "Summary of FATCA Reporting for U.S. Taxpayers (Form 8938 Thresholds & Comparison to FBAR)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.cima.ky/",
+          "authority": "Cayman Islands Monetary Authority (CIMA)",
+          "title": "Banking Supervision",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "healthcare": {
+      "public_healthcare_system": "Health City Cayman Islands (JCI-Accredited) & Doctors Hospital",
+      "public_access_tier": "Private Required / Limited Public",
+      "public_eligibility_wait_label": "Immediate private access on Grand Cayman; mandatory island health insurance law",
+      "public_eligibility_wait_months": 0,
+      "public_eligibility_notes": "Grand Cayman has among the strongest private medical facilities in the Caribbean (Health City Cayman Islands and Doctors Hospital), and carrying approved health insurance is legally mandatory for all residents and work permit holders.",
+      "statutory_buy_in_type": "Mandatory Cayman-Approved Local or International Health Insurance",
+      "statutory_buy_in_local": "Legally mandatory under the Cayman Islands Health Insurance Law for all residents and permit holders",
+      "statutory_buy_in_usd_monthly": 480,
+      "private_insurance_monthly_usd_age_40": [
+        350,
+        750
+      ],
+      "private_insurance_monthly_usd_age_60": [
+        720,
+        1450
+      ],
+      "private_insurance_notes": "Local Cayman insurers (BritCay, CINICO, BAF) or approved international plans run $350-$750/month at age 40 (employers cover at least 50% for work permit staff).",
+      "visa_private_insurance_mandate": "Yes",
+      "visa_insurance_notes": "Active health insurance is legally mandatory for GCCP, WORC Work Permits, and Independent Means residency.",
+      "medicare_abroad_covered": false,
+      "sources": [
+        {
+          "title": "Cayman Islands Health Insurance Commission",
+          "authority": "Cayman Islands Government",
+          "url": "https://www.hic.ky/",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "paperwork_apostille": {
+      "hague_apostille_member": "Yes",
+      "hague_apostille_party": "Yes",
+      "hague_apostille_date": true,
+      "hague_status_note": "Hague Apostille Convention applies via UK extension (1965); US apostilled civil records and FBI checks are accepted by WORC.",
+      "fbi_background_check_required": "Yes",
+      "fbi_check_validity_days": 180,
+      "fbi_background_check_validity_days": 180,
+      "fbi_check_validity_note": "Police clearance / FBI check required for GCCP, WORC Work Permits, and Independent Means Residency",
+      "fbi_federal_apostille_required": "Yes: FBI Identity History Summary is a federal document and needs a U.S. Department of State apostille (not a state apostille)",
+      "fbi_check_notes": "Hague Apostille accepted.",
+      "sworn_translation_required": "No",
+      "sworn_translator_term": "English is the official language",
+      "translation_notes": "All WORC, CBC, and CIMA filings are in English.",
+      "consular_filing_required": "In-Country Allowed",
+      "consular_filing_notes": "GCCP is filed online (3-4 weeks); WORC Work Permits and Independent Means certificates processed through WORC.",
+      "post_arrival_registration_days": 30,
+      "post_arrival_registration_note": "Complete medical exam if required for Work Permit, enroll in mandatory Cayman health insurance, and obtain DVDL license if resident.",
+      "biometrics_card_wait_weeks": "GCCP / WORC Permit / Residency Certificate",
+      "us_license_exchange": "Partial",
+      "us_license_exchange_notes": "Resident US citizens exchange a valid US driver's license after passing the Cayman written traffic exam (no road test); drive on the left.",
+      "paperwork_friction_tier": "Moderate",
+      "paperwork_friction_score": 2.5,
+      "friction_score_breakdown": {
+        "fbi_background_check": 1.0,
+        "tight_validity_window": 0.0,
+        "sworn_translation": 0.0,
+        "consular_filing": 0.0,
+        "us_license_exchange": 0.5
+      },
+      "sources": [
+        {
+          "url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+          "authority": "HCCH (Hague Conference on Private International Law)",
+          "title": "Status Table: Convention of 5 October 1961 Abolishing the Requirement of Legalisation for Foreign Public Documents (Apostille Convention)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.fbi.gov/services/cjis/identity-history-summary-checks",
+          "authority": "FBI, Criminal Justice Information Services (CJIS)",
+          "title": "Identity History Summary Checks (FBI Background Check)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/office-of-authentications.html",
+          "authority": "U.S. Department of State, Office of Authentications",
+          "title": "Office of Authentications: Federal Apostilles for FBI and Other Federal Documents",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.worc.ky/",
+          "authority": "WORC Cayman",
+          "title": "Residency & Permit Procedures",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "pet_import": {
+      "iso_microchip_required": "Yes",
+      "microchip_notes": "ISO 11784/11785 15-digit microchip mandatory prior to rabies vaccination.",
+      "rabies_vaccine_wait_days": 30,
+      "rabies_vaccine_notes": "Valid rabies vaccination after microchipping; strict rabies-free British Overseas Territory protocol.",
+      "rabies_titer_test_required": "Yes",
+      "rabies_titer_notes": "FAVN rabies antibody titer test (>= 0.5 IU/mL) required with at least 30 days between vaccination and blood draw (check DoA wait period).",
+      "usda_aphis_endorsement_required": "Yes",
+      "usda_endorsement_notes": "USDA APHIS-endorsed Official Veterinary Health Certificate required.",
+      "usda_certificate_validity_days": 14,
+      "certificate_validity_notes": "Health certificate and tick/tapeworm treatments must be completed within 14 days of arrival.",
+      "mandatory_quarantine": "No",
+      "quarantine_notes": "No quarantine with valid Cayman DoA Import Permit, FAVN test, and USDA endorsement.",
+      "tapeworm_treatment_dogs": "No",
+      "import_permit_required": "Yes",
+      "extra_requirements": "Cayman DoA enforces strict breed restrictions; apply for Import Permit at least 30 days ahead.",
+      "banned_or_restricted_breeds": "Pit Bull Terrier, Dogo Argentino, Fila Brasileiro, Japanese Tosa, and crosses are prohibited from import into the Cayman Islands.",
+      "breed_import_ban": "Yes",
+      "regulatory_framework": "Cayman Islands Department of Agriculture (DoA)",
+      "pet_friction_score": 3.5,
+      "pet_friction_tier": "High",
+      "friction_score_breakdown": {
+        "base": 1.0,
+        "microchip": 0.25,
+        "rabies_wait": 0.25,
+        "rabies_titer": 1.0,
+        "usda_endorsement": 0.25,
+        "short_certificate_window": 0.0,
+        "quarantine": 0.0,
+        "tapeworm": 0.0,
+        "breed_ban": 0.5,
+        "permit_or_consular": 0.25
+      },
+      "primary_source_url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-cayman-islands",
+      "primary_source_title": "Pet Travel From the United States to Cayman Islands",
+      "primary_source_authority": "USDA APHIS, Pet Travel",
+      "verified_date": "2026-12-20",
+      "sources": [
+        {
+          "url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-cayman-islands",
+          "authority": "USDA APHIS, Pet Travel",
+          "title": "Pet Travel From the United States to Cayman Islands",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "tax_treaty": {
+      "irs_income_tax_treaty": "No",
+      "treaty_in_force_date": null,
+      "saving_clause_notes": "No US-Cayman Islands income tax treaty or SSA totalization agreement is in force. The Cayman Islands levies 0% personal income tax, 0% capital gains tax, and 0% corporate tax; US citizens file Form 1040 worldwide and commonly use FEIE (Form 2555).",
+      "ssa_totalization": "No",
+      "totalization_in_force_date": null,
+      "tax_system": "Territorial",
+      "special_expat_regimes": [],
+      "roth_ira_treatment": "0% local personal income tax and capital gains tax in the Cayman Islands; Roth IRA distributions are untaxed locally (US rules still apply)",
+      "sources": [
+        {
+          "title": "United States Income Tax Treaties A to Z",
+          "authority": "IRS",
+          "url": "https://www.irs.gov/businesses/international-businesses/united-states-income-tax-treaties-a-to-z",
+          "verified_date": "2026-12-21"
+        },
+        {
+          "title": "Status of International Social Security Agreements",
+          "authority": "SSA",
+          "url": "https://www.ssa.gov/international/status.html",
+          "verified_date": "2026-12-21"
+        },
+        {
+          "title": "Cayman Islands Government - Tax Information",
+          "authority": "Cayman Islands Government",
+          "url": "https://www.gov.ky/",
+          "verified_date": "2026-12-21"
+        }
+      ]
+    },
+    "social_security": {
+      "ssa_year": 2027,
+      "ssa_cola_pct": 3.6,
+      "ssa_single_avg_usd": 2170,
+      "ssa_couple_avg_usd": 3355,
+      "benchmark_cities": "George Town",
+      "solo_monthly_cost_usd": 3247,
+      "couple_monthly_cost_usd": 5841,
+      "single_monthly_surplus_usd": -1077,
+      "single_pct_of_ssa_required": 149.6,
+      "single_ssa_covers_100pct": false,
+      "couple_monthly_surplus_usd": -2486,
+      "couple_pct_of_ssa_required": 174.1,
+      "couple_ssa_covers_100pct": false,
+      "retirement_visa_program": null,
+      "retirement_visa_floor_usd": null,
+      "retirement_visa_gap_usd": null,
+      "single_ssa_qualifies_retirement_visa": "No Visa Track",
+      "ssa_payments_abroad_allowed": true,
+      "ssa_idd_available": true,
+      "local_tax_category": "Exempt Locally (0% Personal Income Tax)",
+      "local_tax_exempt": false,
+      "local_tax_notes": "The Cayman Islands levies 0% personal income tax on all individual income including US Social Security; benefits remain reportable only on US Form 1040.",
+      "sources": [
+        {
+          "url": "https://www.ssa.gov/cola/factsheets/2027.html",
+          "authority": "Social Security Administration (SSA)",
+          "title": "2027 Cost-of-Living Adjustment (COLA) Fact Sheet (3.6% COLA; $2,170 Single / $3,355 Couple)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ssa.gov/international/countrylist6.htm",
+          "authority": "Social Security Administration (SSA)",
+          "title": "Country List 6: International Direct Deposit (IDD) Eligible Countries",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ssa.gov/pubs/EN-05-10137.pdf",
+          "authority": "Social Security Administration (SSA)",
+          "title": "Your Payments While You Are Outside the United States (Pub. EN-05-10137)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "authority": "Past Customs Research",
+          "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (World Bank PPP + BLS + BEA)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "family_schools": {
+      "school_hub_city": "George Town",
+      "intl_school_tuition_low_usd": 22000,
+      "intl_school_tuition_median_usd": 25500,
+      "intl_school_tuition_high_usd": 29000,
+      "intl_school_tuition_bands": {
+        "band_1": 22000,
+        "band_2": 25500,
+        "band_3": 29000
+      },
+      "benchmark_school_examples": [
+        "Cayman International School (CIS - Camana Bay, IB/US)"
+      ],
+      "tuition_school_year": "2026-2027",
+      "tuition_currency_original": "USD",
+      "public_school_access": "Private / International Standard",
+      "public_school_language": "English",
+      "public_school_notes": "Non-Caymanian expat children generally attend private schools such as Cayman International School (Camana Bay), St. Ignatius, or Cayman Prep.",
+      "childcare_monthly_usd": 1300,
+      "childcare_monthly_usd_range": [
+        1000,
+        1800
+      ],
+      "childcare_subsidy_notes": "No national fee cap applied to the figure; reported private full-day preschool fees in the hub city.",
+      "family_4_baseline_source_usd": 8615,
+      "family_4_monthly_cost_no_school_usd": 8615,
+      "family_4_monthly_cost_with_2_intl_schools_usd": 12865,
+      "family_cost_formula": "family_comfortable_usd 8,615 (Past Customs 2027 Affordability Index) + 2 x median tuition 25,500 / 12 = 8,615 + 4,250 = 12,865",
+      "dependent_visa_addon_notes": "GCCP family tier requires USD 180,000/yr income; Work Permit dependents require proof of minimum household income and mandatory health insurance.",
+      "family_affordability_tier": "Ultra-Premium",
+      "fx_rate_date": "2026-12-20",
+      "verified_date": "2026-12-20",
+      "intl_school_annual_tuition_usd_range": [
+        22000,
+        29000
+      ],
+      "dependent_income_addon_notes": "GCCP family tier requires USD 180,000/yr income; Work Permit dependents require proof of minimum household income and mandatory health insurance.",
+      "sources": [
+        {
+          "url": "https://www.caymaninternationalschool.org/",
+          "authority": "Cayman International School",
+          "title": "Published Annual Tuition Schedule",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/George Town",
+          "authority": "Numbeo Cost of Living (crowdsourced)",
+          "title": "George Town: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "authority": "Past Customs",
+          "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (family_comfortable_usd)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.worc.ky/",
+      "authority": "Workforce Opportunities & Residency Cayman (WORC)",
+      "title": "Residency & Work Permits",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.visitcaymanislands.com/en-us/global-citizen-concierge",
+      "authority": "Cayman Islands Government",
+      "title": "Global Citizen Concierge Program",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
+      "authority": "U.S. Department of the Treasury",
+      "title": "Foreign Account Tax Compliance Act (FATCA) Intergovernmental Agreement (IGA) Archive",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://eur-lex.europa.eu/eli/dir/2014/92/oj",
+      "authority": "European Union (EUR-Lex)",
+      "title": "Directive 2014/92/EU on Payment Accounts (Basic Payment Account Right for Legal Residents)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.fincen.gov/report-foreign-bank-and-financial-accounts",
+      "authority": "Financial Crimes Enforcement Network (FinCEN)",
+      "title": "Report of Foreign Bank and Financial Accounts (FBAR, FinCEN Form 114 - $10,000 Aggregate Threshold)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.irs.gov/businesses/corporations/summary-of-fatca-reporting-for-us-taxpayers",
+      "authority": "Internal Revenue Service (IRS)",
+      "title": "Summary of FATCA Reporting for U.S. Taxpayers (Form 8938 Thresholds & Comparison to FBAR)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.cima.ky/",
+      "authority": "Cayman Islands Monetary Authority (CIMA)",
+      "title": "Banking Supervision",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+      "authority": "HCCH (Hague Conference on Private International Law)",
+      "title": "Status Table: Convention of 5 October 1961 Abolishing the Requirement of Legalisation for Foreign Public Documents (Apostille Convention)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.fbi.gov/services/cjis/identity-history-summary-checks",
+      "authority": "FBI, Criminal Justice Information Services (CJIS)",
+      "title": "Identity History Summary Checks (FBI Background Check)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/office-of-authentications.html",
+      "authority": "U.S. Department of State, Office of Authentications",
+      "title": "Office of Authentications: Federal Apostilles for FBI and Other Federal Documents",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-cayman-islands",
+      "authority": "USDA APHIS, Pet Travel",
+      "title": "Pet Travel From the United States to Cayman Islands",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "title": "United States Income Tax Treaties A to Z",
+      "authority": "IRS",
+      "url": "https://www.irs.gov/businesses/international-businesses/united-states-income-tax-treaties-a-to-z",
+      "verified_date": "2026-12-21"
+    },
+    {
+      "title": "Status of International Social Security Agreements",
+      "authority": "SSA",
+      "url": "https://www.ssa.gov/international/status.html",
+      "verified_date": "2026-12-21"
+    },
+    {
+      "title": "Cayman Islands Government - Tax Information",
+      "authority": "Cayman Islands Government",
+      "url": "https://www.gov.ky/",
+      "verified_date": "2026-12-21"
+    },
+    {
+      "url": "https://www.ssa.gov/cola/factsheets/2027.html",
+      "authority": "Social Security Administration (SSA)",
+      "title": "2027 Cost-of-Living Adjustment (COLA) Fact Sheet (3.6% COLA; $2,170 Single / $3,355 Couple)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/international/countrylist6.htm",
+      "authority": "Social Security Administration (SSA)",
+      "title": "Country List 6: International Direct Deposit (IDD) Eligible Countries",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/pubs/EN-05-10137.pdf",
+      "authority": "Social Security Administration (SSA)",
+      "title": "Your Payments While You Are Outside the United States (Pub. EN-05-10137)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+      "authority": "Past Customs Research",
+      "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (World Bank PPP + BLS + BEA)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.caymaninternationalschool.org/",
+      "authority": "Cayman International School",
+      "title": "Published Annual Tuition Schedule",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.numbeo.com/cost-of-living/in/George Town",
+      "authority": "Numbeo Cost of Living (crowdsourced)",
+      "title": "George Town: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+      "verified_date": "2026-12-20"
+    }
+  ]
+}
