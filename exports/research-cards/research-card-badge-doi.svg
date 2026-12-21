@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210" height="20" viewBox="0 0 210 20" role="img" aria-label="DOI: 10.5281/zenodo.25455776">
+<rect width="39" height="20" rx="3" fill="#4A463E"/>
+<rect x="39" width="171" height="20" rx="3" fill="#1B3A5C"/>
+<rect x="36" width="6" height="20" fill="#1B3A5C"/>
+<rect x="36" width="3" height="20" fill="#4A463E"/>
+<text x="19.5" y="14" text-anchor="middle" font-family="Helvetica, Arial, 'Liberation Sans', sans-serif" font-size="11" fill="#FFFFFF">DOI</text>
+<text x="124.5" y="14" text-anchor="middle" font-family="Helvetica, Arial, 'Liberation Sans', sans-serif" font-size="11" fill="#FFFFFF">10.5281/zenodo.25455776</text>
+</svg>
