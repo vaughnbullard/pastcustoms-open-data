@@ -8,20 +8,20 @@ Canonical home: https://pastcustoms.com/research
 Author and creator: Vaughn Bullard, Past Customs: The Professional Expat.
 Last verified: December 21, 2026.
 
-## Datasets (72 Countries)
+## Datasets (78 Countries)
 
 | Dataset | Study page | Coverage | Files |
 |---|---|---|---|
-| 2027 US Expat Cost and Visa Affordability Index | https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index | 72 countries (70 ranked) | `data/2027-us-expat-affordability-index.json`, `data/2027-us-expat-affordability-index.csv` |
-| 2027 US Tax Treaties and Totalization Agreements | https://pastcustoms.com/research/us-tax-treaties-2027 | 72 countries | `exports/us-tax-treaties-2027.csv`, `.json` |
-| 2027 Visa Income Thresholds | https://pastcustoms.com/research/visa-income-thresholds-2027 | 72 countries | `exports/visa-income-thresholds-2027.csv`, `.json` |
-| 2027 Social Security Purchasing Power | https://pastcustoms.com/research/social-security-purchasing-power-2027 | 72 countries | `exports/social-security-purchasing-power-2027.csv`, `.json` |
-| 2027 Citizenship and Residency Clock | https://pastcustoms.com/research/citizenship-residency-clock-2027 | 72 countries | `exports/citizenship-residency-clock-2027.csv`, `.json` |
-| 2027 Expat Healthcare Benchmark | https://pastcustoms.com/research/expat-healthcare-benchmark-2027 | 72 countries | `exports/expat-healthcare-benchmark-2027.csv`, `.json` |
-| 2027 US Banking and FATCA Friction Index | https://pastcustoms.com/research/us-banking-fatca-friction-2027 | 72 countries | `exports/us-banking-fatca-friction-2027.csv`, `.json` |
-| 2027 Relocation Paperwork and Apostille Friction Index | https://pastcustoms.com/research/relocation-paperwork-apostille-2027 | 72 countries | `exports/relocation-paperwork-apostille-2027.csv`, `.json` |
-| 2027 Expat Family and International School Cost Index | https://pastcustoms.com/research/expat-family-school-costs-2027 | 72 countries | `exports/expat-family-school-costs-2027.csv`, `.json` |
-| 2027 US Pet Import and Quarantine Matrix | https://pastcustoms.com/research/pet-import-quarantine-2027 | 72 countries | `exports/pet-import-quarantine-2027.csv`, `.json` |
+| 2027 US Expat Cost and Visa Affordability Index | https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index | 78 countries (70 ranked) | `data/2027-us-expat-affordability-index.json`, `data/2027-us-expat-affordability-index.csv` |
+| 2027 US Tax Treaties and Totalization Agreements | https://pastcustoms.com/research/us-tax-treaties-2027 | 78 countries | `exports/us-tax-treaties-2027.csv`, `.json` |
+| 2027 Visa Income Thresholds | https://pastcustoms.com/research/visa-income-thresholds-2027 | 78 countries | `exports/visa-income-thresholds-2027.csv`, `.json` |
+| 2027 Social Security Purchasing Power | https://pastcustoms.com/research/social-security-purchasing-power-2027 | 78 countries | `exports/social-security-purchasing-power-2027.csv`, `.json` |
+| 2027 Citizenship and Residency Clock | https://pastcustoms.com/research/citizenship-residency-clock-2027 | 78 countries | `exports/citizenship-residency-clock-2027.csv`, `.json` |
+| 2027 Expat Healthcare Benchmark | https://pastcustoms.com/research/expat-healthcare-benchmark-2027 | 78 countries | `exports/expat-healthcare-benchmark-2027.csv`, `.json` |
+| 2027 US Banking and FATCA Friction Index | https://pastcustoms.com/research/us-banking-fatca-friction-2027 | 78 countries | `exports/us-banking-fatca-friction-2027.csv`, `.json` |
+| 2027 Relocation Paperwork and Apostille Friction Index | https://pastcustoms.com/research/relocation-paperwork-apostille-2027 | 78 countries | `exports/relocation-paperwork-apostille-2027.csv`, `.json` |
+| 2027 Expat Family and International School Cost Index | https://pastcustoms.com/research/expat-family-school-costs-2027 | 78 countries | `exports/expat-family-school-costs-2027.csv`, `.json` |
+| 2027 US Pet Import and Quarantine Matrix | https://pastcustoms.com/research/pet-import-quarantine-2027 | 78 countries | `exports/pet-import-quarantine-2027.csv`, `.json` |
 
 `data/countries/<slug>.json` holds the combined per-country record across all datasets (one file per country, 72 files). `schema/country-data.schema.json` describes that record.
 
@@ -36,9 +36,9 @@ CITATION.cff                 Citation metadata (GitHub and Zenodo read this)
 LICENSE                      CC BY 4.0
 README.md
 schema/country-data.schema.json
-data/countries/*.json        Combined per-country records (72 countries)
+data/countries/*.json        Combined per-country records (78 countries)
 data/2027-us-expat-affordability-index.csv, .json
-exports/*.csv, exports/*.json  Flat exports per study (72 countries each)
+exports/*.csv, exports/*.json  Flat exports per study (78 countries each)
 scripts/inject_country_factsheets_2027.py  Builds the country hub fact sheets from data/countries
 ```
 

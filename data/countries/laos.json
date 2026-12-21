@@ -1,0 +1,543 @@
+{
+  "slug": "laos",
+  "name": "Laos",
+  "iso2": "LA",
+  "region": "Asia",
+  "hub_url": "https://pastcustoms.com/expat/laos",
+  "last_verified": "2026-12-20",
+  "datasets": {
+    "visa_thresholds": {
+      "fx_rate_date": "2026-12-20",
+      "has_digital_nomad_visa": false,
+      "has_passive_retirement_visa": false,
+      "has_active_investor_visa": true,
+      "lowest_monthly_income_usd": null,
+      "yoy_change_note": "Laos offers no digital nomad or retirement visa; US citizens stay long term via sponsored NI-B2 Business or LA-B2 Labor visas paired with Stay Permits and Work Cards.",
+      "pathways": [
+        {
+          "visa_name": "Business (NI-B2) Visa + Stay Permit",
+          "category": "investor",
+          "status": "Active",
+          "min_monthly_income_local": null,
+          "min_annual_income_local": null,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": "USD",
+          "min_monthly_income_usd": null,
+          "min_annual_income_usd": null,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": "2026-12-20",
+          "dependent_addon_notes": "Dependents receive family Stay Permits via sponsor",
+          "max_duration_notes": "6 or 12 months multiple-entry, renewable annually",
+          "effective_date": "2016-01-01",
+          "yoy_change_pct": null,
+          "notes": "Sponsored by a Lao-registered company or investor's own Lao LLC with MOFA approval letter, Immigration Stay Permit, and MOLSW Work Permit card."
+        },
+        {
+          "visa_name": "Labor (LA-B2) Employment Visa + Stay Permit",
+          "category": "work",
+          "status": "Active",
+          "min_monthly_income_local": null,
+          "min_annual_income_local": null,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": "USD",
+          "min_monthly_income_usd": null,
+          "min_annual_income_usd": null,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": "2026-12-20",
+          "dependent_addon_notes": "Dependents eligible via employer sponsorship",
+          "max_duration_notes": "6 or 12 months, renewable annually",
+          "effective_date": "2016-01-01",
+          "yoy_change_pct": null,
+          "notes": "Requires foreign labor quota from Ministry of Labor and Social Welfare, MOFA visa approval, Stay Permit, and annual Work Card."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://laoevisa.gov.la/",
+          "authority": "Lao PDR Immigration",
+          "title": "Official Lao eVisa Portal",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.mofa.gov.la/",
+          "authority": "Ministry of Foreign Affairs Lao PDR",
+          "title": "Visa and Stay Permit Regulations",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "tax_treaty": {
+      "irs_income_tax_treaty": "No",
+      "treaty_in_force_date": null,
+      "saving_clause_notes": "No US-Laos income tax treaty is in force. Staying 183+ days in a calendar year creates Lao tax residency (progressive PIT up to 25%); US citizens file Form 1040 worldwide and rely on FEIE and Foreign Tax Credit.",
+      "ssa_totalization": "No",
+      "totalization_in_force_date": null,
+      "tax_system": "Worldwide",
+      "special_expat_regimes": [],
+      "roth_ira_treatment": "No treaty protection; confirm local Lao Tax Department treatment if resident 183+ days",
+      "sources": [
+        {
+          "title": "United States Income Tax Treaties A to Z",
+          "authority": "IRS",
+          "url": "https://www.irs.gov/businesses/international-businesses/united-states-income-tax-treaties-a-to-z",
+          "verified_date": "2026-12-21"
+        },
+        {
+          "title": "Status of International Social Security Agreements",
+          "authority": "SSA",
+          "url": "https://www.ssa.gov/international/status.html",
+          "verified_date": "2026-12-21"
+        },
+        {
+          "title": "Ministry of Finance Lao PDR",
+          "authority": "MOF Laos",
+          "url": "https://www.mof.gov.la/",
+          "verified_date": "2026-12-21"
+        }
+      ]
+    },
+    "social_security": {
+      "ssa_year": 2027,
+      "ssa_cola_pct": 3.6,
+      "ssa_single_avg_usd": 2170,
+      "ssa_couple_avg_usd": 3355,
+      "benchmark_cities": "Vientiane / Luang Prabang",
+      "solo_monthly_cost_usd": 618,
+      "couple_monthly_cost_usd": 1120,
+      "single_monthly_surplus_usd": 1552,
+      "single_pct_of_ssa_required": 28.5,
+      "single_ssa_covers_100pct": true,
+      "couple_monthly_surplus_usd": 2235,
+      "couple_pct_of_ssa_required": 33.4,
+      "couple_ssa_covers_100pct": true,
+      "retirement_visa_program": null,
+      "retirement_visa_floor_usd": null,
+      "retirement_visa_gap_usd": null,
+      "single_ssa_qualifies_retirement_visa": "No Visa Track",
+      "ssa_payments_abroad_allowed": true,
+      "ssa_idd_available": true,
+      "local_tax_category": "Taxable Locally (No Treaty / FTC)",
+      "local_tax_exempt": false,
+      "local_tax_notes": "No US-Laos tax treaty; Lao tax residents (183+ days) face domestic worldwide income rules while US Social Security remains reportable to the IRS.",
+      "sources": [
+        {
+          "url": "https://www.ssa.gov/cola/factsheets/2027.html",
+          "authority": "Social Security Administration (SSA)",
+          "title": "2027 Cost-of-Living Adjustment (COLA) Fact Sheet (3.6% COLA; $2,170 Single / $3,355 Couple)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ssa.gov/international/countrylist6.htm",
+          "authority": "Social Security Administration (SSA)",
+          "title": "Country List 6: International Direct Deposit (IDD) Eligible Countries",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ssa.gov/pubs/EN-05-10137.pdf",
+          "authority": "Social Security Administration (SSA)",
+          "title": "Your Payments While You Are Outside the United States (Pub. EN-05-10137)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "authority": "Past Customs Research",
+          "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (World Bank PPP + BLS + BEA)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "citizenship_clock": {
+      "years_to_permanent_residency": 10,
+      "pr_notes": "Permanent Residence requires 10+ years of continuous legal residence and special government approval (very rare for foreigners).",
+      "years_to_citizenship": 10,
+      "citizenship_clock_notes": "10 yrs continuous residence in Lao PDR + Lao language fluency and constitutional knowledge under Law on Lao Nationality.",
+      "physical_presence_days_per_year": 183,
+      "physical_presence_rule": "Continuous legal residence via annual Stay Permits.",
+      "language_level_required": "Lao (speaking, reading, writing)",
+      "language_cefr_tier": "Functional",
+      "dual_citizenship_allowed": "No",
+      "dual_citizenship_notes": "Laos does not permit dual citizenship; naturalization requires renouncing US citizenship.",
+      "citizenship_by_descent": "Parent (both parents Lao citizens, or one parent if born in Laos).",
+      "citizenship_test_required": "No",
+      "recent_law_change_2024_2026": null,
+      "sources": [
+        {
+          "title": "Ministry of Foreign Affairs Lao PDR",
+          "authority": "MOFA Laos",
+          "url": "https://www.mofa.gov.la/",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "healthcare": {
+      "public_healthcare_system": "Vientiane Clinics + Cross-Border Thai Hospitals",
+      "public_access_tier": "Private Required / Limited Public",
+      "public_eligibility_wait_label": "Routine clinics in Vientiane; major care in Udon Thani or Bangkok",
+      "public_eligibility_wait_months": 0,
+      "public_eligibility_notes": "Local Lao hospitals are limited; American expats use Vientiane private clinics (Alliance, Kasemrad) for routine care and cross to Bangkok Hospital Udon Thani or fly to Bangkok for major treatment.",
+      "statutory_buy_in_type": "Private Insurance / Out-of-Pocket",
+      "statutory_buy_in_local": "International health insurance with Thailand coverage and air evacuation essential",
+      "statutory_buy_in_usd_monthly": 135,
+      "private_insurance_monthly_usd_age_40": [
+        100,
+        230
+      ],
+      "private_insurance_monthly_usd_age_60": [
+        230,
+        510
+      ],
+      "private_insurance_notes": "Choose an Asia-wide international medical plan (~$100-$230/mo age 40) covering direct billing at Thai hospitals in Udon Thani and Bangkok plus emergency evacuation.",
+      "visa_private_insurance_mandate": "No",
+      "visa_insurance_notes": "Not strictly enforced on all visa categories, though employers/NGOs require comprehensive evacuation coverage.",
+      "medicare_abroad_covered": false,
+      "sources": [
+        {
+          "title": "U.S. Embassy Laos: Medical Assistance",
+          "authority": "U.S. Embassy Vientiane",
+          "url": "https://la.usembassy.gov/u-s-citizen-services/doctors/",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "banking_fatca": {
+      "fatca_iga_model": "No IGA",
+      "fatca_iga_status": "No FATCA IGA (Direct FFI Reporting)",
+      "fatca_iga_date": null,
+      "fatca_iga_notes": "Laos has no FATCA IGA; BCEL and JDB report US account holders directly as FFIs and require Form W-9.",
+      "eu_basic_payment_account_right": true,
+      "local_tax_id_required": "Yes",
+      "local_tax_id_name": "6- or 12-month Stay Permit + Work Permit Card + employer letter",
+      "residency_card_required": "Yes (Resident Only)",
+      "non_resident_account_possible": false,
+      "w9_or_fatca_self_cert_required": "Yes",
+      "fatca_friction_tier": "Moderate",
+      "retail_checking_friction": "Moderate",
+      "investment_brokerage_friction": "High",
+      "typical_days_to_open": "3-7 days",
+      "typical_days_to_open_min": 3,
+      "typical_days_to_open_max": 7,
+      "fbar_and_8938_applicable": true,
+      "us_citizen_friction_notes": "BCEL and JDB open USD, THB, and LAK accounts for Stay Permit holders; due to kip inflation, expats hold reserves in USD/THB and use BCEL One QR for daily kip spending.",
+      "friction_score": 4,
+      "sources": [
+        {
+          "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
+          "authority": "U.S. Department of the Treasury",
+          "title": "Foreign Account Tax Compliance Act (FATCA) Intergovernmental Agreement (IGA) Archive",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://eur-lex.europa.eu/eli/dir/2014/92/oj",
+          "authority": "European Union (EUR-Lex)",
+          "title": "Directive 2014/92/EU on Payment Accounts (Basic Payment Account Right for Legal Residents)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.fincen.gov/report-foreign-bank-and-financial-accounts",
+          "authority": "Financial Crimes Enforcement Network (FinCEN)",
+          "title": "Report of Foreign Bank and Financial Accounts (FBAR, FinCEN Form 114 - $10,000 Aggregate Threshold)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.irs.gov/businesses/corporations/summary-of-fatca-reporting-for-us-taxpayers",
+          "authority": "Internal Revenue Service (IRS)",
+          "title": "Summary of FATCA Reporting for U.S. Taxpayers (Form 8938 Thresholds & Comparison to FBAR)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.bol.gov.la/",
+          "authority": "Bank of the Lao PDR",
+          "title": "Foreign Exchange & Banking Regulations",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "paperwork_apostille": {
+      "hague_apostille_member": "No",
+      "hague_apostille_party": "No",
+      "hague_apostille_date": false,
+      "hague_status_note": "Not a Hague Apostille member; US degrees or corporate records required for NI-B2/LA-B2 permits need US authentication and Lao Embassy legalization if requested.",
+      "fbi_background_check_required": "Yes",
+      "fbi_check_validity_days": 180,
+      "fbi_background_check_validity_days": 180,
+      "fbi_check_validity_note": "Police clearance sometimes requested for NI-B2/LA-B2 or teaching/NGO roles",
+      "fbi_federal_apostille_required": "Yes: FBI Identity History Summary is a federal document and needs a U.S. Department of State apostille (not a state apostille)",
+      "fbi_check_notes": "Confirm with sponsoring Lao employer or NGO.",
+      "sworn_translation_required": "Yes",
+      "sworn_translator_term": "Certified Lao translation for ministry filings",
+      "translation_notes": "Employment contracts and corporate papers are translated into Lao for MOFA/MOLSW.",
+      "consular_filing_required": "Consular Required",
+      "consular_filing_notes": "Sponsor secures MOFA visa approval letter first; pick up initial NI-B2/LA-B2 at Lao Embassy abroad (e.g., Bangkok/Khon Kaen).",
+      "post_arrival_registration_days": 30,
+      "post_arrival_registration_note": "Apply for Immigration Stay Permit and MOLSW Work Card within 30 days of NI-B2/LA-B2 entry; landlord logs Nai Ban village registration.",
+      "biometrics_card_wait_weeks": "Stay Permit Card + Work Permit Card",
+      "us_license_exchange": "Partial",
+      "us_license_exchange_notes": "Stay Permit holders can convert a valid US license + IDP to a Lao driver's license via Department of Transport.",
+      "paperwork_friction_tier": "High",
+      "paperwork_friction_score": 4.0,
+      "friction_score_breakdown": {
+        "fbi_background_check": 1.0,
+        "tight_validity_window": 0.0,
+        "sworn_translation": 1.0,
+        "consular_filing": 0.5,
+        "us_license_exchange": 0.5
+      },
+      "sources": [
+        {
+          "url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+          "authority": "HCCH (Hague Conference on Private International Law)",
+          "title": "Status Table: Convention of 5 October 1961 Abolishing the Requirement of Legalisation for Foreign Public Documents (Apostille Convention)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.fbi.gov/services/cjis/identity-history-summary-checks",
+          "authority": "FBI, Criminal Justice Information Services (CJIS)",
+          "title": "Identity History Summary Checks (FBI Background Check)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/office-of-authentications.html",
+          "authority": "U.S. Department of State, Office of Authentications",
+          "title": "Office of Authentications: Federal Apostilles for FBI and Other Federal Documents",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.mofa.gov.la/",
+          "authority": "Ministry of Foreign Affairs Lao PDR",
+          "title": "Visa Approval & Stay Permits",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "family_schools": {
+      "school_hub_city": "Vientiane",
+      "intl_school_tuition_low_usd": 17000,
+      "intl_school_tuition_median_usd": 21500,
+      "intl_school_tuition_high_usd": 25500,
+      "intl_school_tuition_bands": {
+        "band_1": 17000,
+        "band_2": 21500,
+        "band_3": 25500
+      },
+      "benchmark_school_examples": [
+        "Vientiane International School (VIS - IB)"
+      ],
+      "tuition_school_year": "2026-2027",
+      "tuition_currency_original": "USD",
+      "public_school_access": "Private / International Standard",
+      "public_school_language": "Lao",
+      "public_school_notes": "Diplomatic, NGO, and corporate families in Vientiane primarily use VIS or Panyathip International School.",
+      "childcare_monthly_usd": 300,
+      "childcare_monthly_usd_range": [
+        180,
+        480
+      ],
+      "childcare_subsidy_notes": "No national fee cap applied to the figure; reported private full-day preschool fees in the hub city.",
+      "family_4_baseline_source_usd": 1648,
+      "family_4_monthly_cost_no_school_usd": 1648,
+      "family_4_monthly_cost_with_2_intl_schools_usd": 5231,
+      "family_cost_formula": "family_comfortable_usd 1,648 (Past Customs 2027 Affordability Index) + 2 x median tuition 21,500 / 12 = 1,648 + 3,583 = 5,231",
+      "dependent_visa_addon_notes": "Spouse and children receive dependent Stay Permits through the primary worker's company or NGO sponsor.",
+      "family_affordability_tier": "Moderate",
+      "fx_rate_date": "2026-12-20",
+      "verified_date": "2026-12-20",
+      "intl_school_annual_tuition_usd_range": [
+        17000,
+        25500
+      ],
+      "dependent_income_addon_notes": "Spouse and children receive dependent Stay Permits through the primary worker's company or NGO sponsor.",
+      "sources": [
+        {
+          "url": "https://www.vislao.com/",
+          "authority": "Vientiane International School",
+          "title": "Published Annual Tuition Schedule",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Vientiane",
+          "authority": "Numbeo Cost of Living (crowdsourced)",
+          "title": "Vientiane: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "authority": "Past Customs",
+          "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (family_comfortable_usd)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "pet_import": {
+      "iso_microchip_required": "Yes",
+      "microchip_notes": "ISO 15-digit microchip recommended prior to vaccination.",
+      "rabies_vaccine_wait_days": 30,
+      "rabies_vaccine_notes": "Valid rabies vaccination at least 30 days before arrival.",
+      "rabies_titer_test_required": "No",
+      "rabies_titer_notes": "No rabies antibody titer test required from the US.",
+      "usda_aphis_endorsement_required": "Yes",
+      "usda_endorsement_notes": "USDA APHIS-endorsed International Health Certificate required.",
+      "usda_certificate_validity_days": 10,
+      "certificate_validity_notes": "Health certificate endorsed within 10 days of arrival.",
+      "mandatory_quarantine": "No",
+      "quarantine_notes": "No mandatory quarantine when arriving with advance DLF import permit and compliant USDA-endorsed health papers.",
+      "tapeworm_treatment_dogs": "No",
+      "import_permit_required": "Yes",
+      "extra_requirements": "Many expats fly pets into Bangkok (Suvarnabhumi) and transit overland via Nong Khai with Thai transit permits and Lao DLF import permit.",
+      "banned_or_restricted_breeds": "No national breed import ban published.",
+      "breed_import_ban": "No",
+      "regulatory_framework": "Department of Livestock and Fisheries (DLF Lao PDR)",
+      "pet_friction_score": 2.25,
+      "pet_friction_tier": "Moderate",
+      "friction_score_breakdown": {
+        "base": 1.0,
+        "microchip": 0.25,
+        "rabies_wait": 0.25,
+        "rabies_titer": 0.0,
+        "usda_endorsement": 0.25,
+        "short_certificate_window": 0.25,
+        "quarantine": 0.0,
+        "tapeworm": 0.0,
+        "breed_ban": 0.0,
+        "permit_or_consular": 0.25
+      },
+      "primary_source_url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-laos",
+      "primary_source_title": "Pet Travel From the United States to Laos",
+      "primary_source_authority": "USDA APHIS, Pet Travel",
+      "verified_date": "2026-12-20",
+      "sources": [
+        {
+          "url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-laos",
+          "authority": "USDA APHIS, Pet Travel",
+          "title": "Pet Travel From the United States to Laos",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    }
+  },
+  "sources": [
+    {
+      "url": "https://laoevisa.gov.la/",
+      "authority": "Lao PDR Immigration",
+      "title": "Official Lao eVisa Portal",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.mofa.gov.la/",
+      "authority": "Ministry of Foreign Affairs Lao PDR",
+      "title": "Visa and Stay Permit Regulations",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "title": "United States Income Tax Treaties A to Z",
+      "authority": "IRS",
+      "url": "https://www.irs.gov/businesses/international-businesses/united-states-income-tax-treaties-a-to-z",
+      "verified_date": "2026-12-21"
+    },
+    {
+      "title": "Status of International Social Security Agreements",
+      "authority": "SSA",
+      "url": "https://www.ssa.gov/international/status.html",
+      "verified_date": "2026-12-21"
+    },
+    {
+      "title": "Ministry of Finance Lao PDR",
+      "authority": "MOF Laos",
+      "url": "https://www.mof.gov.la/",
+      "verified_date": "2026-12-21"
+    },
+    {
+      "url": "https://www.ssa.gov/cola/factsheets/2027.html",
+      "authority": "Social Security Administration (SSA)",
+      "title": "2027 Cost-of-Living Adjustment (COLA) Fact Sheet (3.6% COLA; $2,170 Single / $3,355 Couple)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/international/countrylist6.htm",
+      "authority": "Social Security Administration (SSA)",
+      "title": "Country List 6: International Direct Deposit (IDD) Eligible Countries",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/pubs/EN-05-10137.pdf",
+      "authority": "Social Security Administration (SSA)",
+      "title": "Your Payments While You Are Outside the United States (Pub. EN-05-10137)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+      "authority": "Past Customs Research",
+      "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (World Bank PPP + BLS + BEA)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
+      "authority": "U.S. Department of the Treasury",
+      "title": "Foreign Account Tax Compliance Act (FATCA) Intergovernmental Agreement (IGA) Archive",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://eur-lex.europa.eu/eli/dir/2014/92/oj",
+      "authority": "European Union (EUR-Lex)",
+      "title": "Directive 2014/92/EU on Payment Accounts (Basic Payment Account Right for Legal Residents)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.fincen.gov/report-foreign-bank-and-financial-accounts",
+      "authority": "Financial Crimes Enforcement Network (FinCEN)",
+      "title": "Report of Foreign Bank and Financial Accounts (FBAR, FinCEN Form 114 - $10,000 Aggregate Threshold)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.irs.gov/businesses/corporations/summary-of-fatca-reporting-for-us-taxpayers",
+      "authority": "Internal Revenue Service (IRS)",
+      "title": "Summary of FATCA Reporting for U.S. Taxpayers (Form 8938 Thresholds & Comparison to FBAR)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.bol.gov.la/",
+      "authority": "Bank of the Lao PDR",
+      "title": "Foreign Exchange & Banking Regulations",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+      "authority": "HCCH (Hague Conference on Private International Law)",
+      "title": "Status Table: Convention of 5 October 1961 Abolishing the Requirement of Legalisation for Foreign Public Documents (Apostille Convention)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.fbi.gov/services/cjis/identity-history-summary-checks",
+      "authority": "FBI, Criminal Justice Information Services (CJIS)",
+      "title": "Identity History Summary Checks (FBI Background Check)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/office-of-authentications.html",
+      "authority": "U.S. Department of State, Office of Authentications",
+      "title": "Office of Authentications: Federal Apostilles for FBI and Other Federal Documents",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.vislao.com/",
+      "authority": "Vientiane International School",
+      "title": "Published Annual Tuition Schedule",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.numbeo.com/cost-of-living/in/Vientiane",
+      "authority": "Numbeo Cost of Living (crowdsourced)",
+      "title": "Vientiane: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-laos",
+      "authority": "USDA APHIS, Pet Travel",
+      "title": "Pet Travel From the United States to Laos",
+      "verified_date": "2026-12-20"
+    }
+  ]
+}

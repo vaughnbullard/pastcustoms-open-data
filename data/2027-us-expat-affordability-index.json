@@ -7,8 +7,8 @@
  "date_modified": "2026-12-21",
  "license_note": "Free to cite and reuse with attribution to Vaughn Bullard / Past Customs and a link to the canonical URL. Underlying World Bank data is CC BY 4.0; BLS and BEA data are US public domain.",
  "currency": "USD per month",
- "country_count": 72,
- "ranked_country_count": 70,
+ "country_count": 78,
+ "ranked_country_count": 76,
  "unrated_countries": [
   {
    "country": "Monaco",
@@ -60,6 +60,26 @@
  "countries": [
   {
    "rank": 1,
+   "country": "India",
+   "slug": "india",
+   "region": "Asia",
+   "benchmark_cities": "Bengaluru / Goa",
+   "price_level_index_us_100": 22.8,
+   "price_level_year": "2025",
+   "solo_modest_usd": 478,
+   "couple_comfortable_usd": 872,
+   "family_comfortable_usd": 1279,
+   "couple_pct_vs_us_baseline": -79.1,
+   "primary_long_stay_visa_pathway": "Employment Visa ($25k min salary) / OCI",
+   "irs_income_tax_treaty": "Yes",
+   "ssa_totalization": "No",
+   "monthly_savings_vs_new_york_usd": 4513,
+   "monthly_savings_vs_san_francisco_usd": 5478,
+   "monthly_savings_vs_miami_usd": 4684,
+   "hub_url": "https://pastcustoms.com/expat/india"
+  },
+  {
+   "rank": 2,
    "country": "Bulgaria",
    "slug": "bulgaria",
    "region": "Europe",
@@ -79,7 +99,67 @@
    "hub_url": "https://pastcustoms.com/expat/bulgaria"
   },
   {
-   "rank": 2,
+   "rank": 3,
+   "country": "Sri Lanka",
+   "slug": "sri-lanka",
+   "region": "Asia",
+   "benchmark_cities": "Colombo / Galle",
+   "price_level_index_us_100": 27.0,
+   "price_level_year": "2025",
+   "solo_modest_usd": 578,
+   "couple_comfortable_usd": 1048,
+   "family_comfortable_usd": 1541,
+   "couple_pct_vs_us_baseline": -74.8,
+   "primary_long_stay_visa_pathway": "My Dream Home 55+ ($15k deposit + $1.5k/mo)",
+   "irs_income_tax_treaty": "Yes",
+   "ssa_totalization": "No",
+   "monthly_savings_vs_new_york_usd": 4337,
+   "monthly_savings_vs_san_francisco_usd": 5302,
+   "monthly_savings_vs_miami_usd": 4508,
+   "hub_url": "https://pastcustoms.com/expat/sri-lanka"
+  },
+  {
+   "rank": 4,
+   "country": "Nepal",
+   "slug": "nepal",
+   "region": "Asia",
+   "benchmark_cities": "Kathmandu / Pokhara",
+   "price_level_index_us_100": 28.6,
+   "price_level_year": "2021",
+   "solo_modest_usd": 616,
+   "couple_comfortable_usd": 1116,
+   "family_comfortable_usd": 1641,
+   "couple_pct_vs_us_baseline": -73.2,
+   "primary_long_stay_visa_pathway": "150-day Tourist / FDI Business / Non-Tourist",
+   "irs_income_tax_treaty": "No",
+   "ssa_totalization": "No",
+   "monthly_savings_vs_new_york_usd": 4269,
+   "monthly_savings_vs_san_francisco_usd": 5234,
+   "monthly_savings_vs_miami_usd": 4440,
+   "hub_url": "https://pastcustoms.com/expat/nepal"
+  },
+  {
+   "rank": 5,
+   "country": "Laos",
+   "slug": "laos",
+   "region": "Asia",
+   "benchmark_cities": "Vientiane / Luang Prabang",
+   "price_level_index_us_100": 28.7,
+   "price_level_year": "2025",
+   "solo_modest_usd": 618,
+   "couple_comfortable_usd": 1120,
+   "family_comfortable_usd": 1648,
+   "couple_pct_vs_us_baseline": -73.1,
+   "primary_long_stay_visa_pathway": "Sponsored NI-B2 Business / LA-B2 Work Permit",
+   "irs_income_tax_treaty": "No",
+   "ssa_totalization": "No",
+   "monthly_savings_vs_new_york_usd": 4265,
+   "monthly_savings_vs_san_francisco_usd": 5230,
+   "monthly_savings_vs_miami_usd": 4436,
+   "hub_url": "https://pastcustoms.com/expat/laos"
+  },
+  {
+   "rank": 6,
    "country": "Vietnam",
    "slug": "vietnam",
    "region": "Asia",
@@ -99,7 +179,7 @@
    "hub_url": "https://pastcustoms.com/expat/vietnam"
   },
   {
-   "rank": 3,
+   "rank": 7,
    "country": "Indonesia",
    "slug": "indonesia",
    "region": "Asia",
@@ -119,7 +199,7 @@
    "hub_url": "https://pastcustoms.com/expat/indonesia"
   },
   {
-   "rank": 4,
+   "rank": 8,
    "country": "Thailand",
    "slug": "thailand",
    "region": "Asia",
@@ -139,7 +219,27 @@
    "hub_url": "https://pastcustoms.com/expat/thailand"
   },
   {
-   "rank": 5,
+   "rank": 9,
+   "country": "Mongolia",
+   "slug": "mongolia",
+   "region": "Asia",
+   "benchmark_cities": "Ulaanbaatar",
+   "price_level_index_us_100": 33.3,
+   "price_level_year": "2025",
+   "solo_modest_usd": 727,
+   "couple_comfortable_usd": 1315,
+   "family_comfortable_usd": 1936,
+   "couple_pct_vs_us_baseline": -68.4,
+   "primary_long_stay_visa_pathway": "90-day Visa-Free / HG Work / B Investor ($100k)",
+   "irs_income_tax_treaty": "No",
+   "ssa_totalization": "No",
+   "monthly_savings_vs_new_york_usd": 4070,
+   "monthly_savings_vs_san_francisco_usd": 5035,
+   "monthly_savings_vs_miami_usd": 4241,
+   "hub_url": "https://pastcustoms.com/expat/mongolia"
+  },
+  {
+   "rank": 10,
    "country": "Malaysia",
    "slug": "malaysia",
    "region": "Asia",
@@ -159,7 +259,7 @@
    "hub_url": "https://pastcustoms.com/expat/malaysia"
   },
   {
-   "rank": 6,
+   "rank": 11,
    "country": "Philippines",
    "slug": "philippines",
    "region": "Asia",
@@ -179,7 +279,27 @@
    "hub_url": "https://pastcustoms.com/expat/philippines"
   },
   {
-   "rank": 7,
+   "rank": 12,
+   "country": "Cambodia",
+   "slug": "cambodia",
+   "region": "Asia",
+   "benchmark_cities": "Phnom Penh / Siem Reap",
+   "price_level_index_us_100": 36.7,
+   "price_level_year": "2025",
+   "solo_modest_usd": 807,
+   "couple_comfortable_usd": 1461,
+   "family_comfortable_usd": 2150,
+   "couple_pct_vs_us_baseline": -64.9,
+   "primary_long_stay_visa_pathway": "E-Class EB / ER Retirement ($290-$320/yr)",
+   "irs_income_tax_treaty": "No",
+   "ssa_totalization": "No",
+   "monthly_savings_vs_new_york_usd": 3924,
+   "monthly_savings_vs_san_francisco_usd": 4889,
+   "monthly_savings_vs_miami_usd": 4095,
+   "hub_url": "https://pastcustoms.com/expat/cambodia"
+  },
+  {
+   "rank": 13,
    "country": "Paraguay",
    "slug": "paraguay",
    "region": "South America",
@@ -199,7 +319,7 @@
    "hub_url": "https://pastcustoms.com/expat/paraguay"
   },
   {
-   "rank": 8,
+   "rank": 14,
    "country": "Dominican Republic",
    "slug": "dominican-republic",
    "region": "Central America & Caribbean",
@@ -219,7 +339,7 @@
    "hub_url": "https://pastcustoms.com/expat/dominican-republic"
   },
   {
-   "rank": 9,
+   "rank": 15,
    "country": "Bolivia",
    "slug": "bolivia",
    "region": "South America",
@@ -239,7 +359,7 @@
    "hub_url": "https://pastcustoms.com/expat/bolivia"
   },
   {
-   "rank": 10,
+   "rank": 16,
    "country": "Georgia",
    "slug": "georgia",
    "region": "Europe",
@@ -259,7 +379,7 @@
    "hub_url": "https://pastcustoms.com/expat/georgia"
   },
   {
-   "rank": 11,
+   "rank": 17,
    "country": "Armenia",
    "slug": "armenia",
    "region": "Europe",
@@ -279,7 +399,7 @@
    "hub_url": "https://pastcustoms.com/expat/armenia"
   },
   {
-   "rank": 12,
+   "rank": 18,
    "country": "Colombia",
    "slug": "colombia",
    "region": "South America",
@@ -299,7 +419,7 @@
    "hub_url": "https://pastcustoms.com/expat/colombia"
   },
   {
-   "rank": 13,
+   "rank": 19,
    "country": "Ecuador",
    "slug": "ecuador",
    "region": "South America",
@@ -319,7 +439,7 @@
    "hub_url": "https://pastcustoms.com/expat/ecuador"
   },
   {
-   "rank": 14,
+   "rank": 20,
    "country": "Guatemala",
    "slug": "guatemala",
    "region": "Central America & Caribbean",
@@ -339,7 +459,7 @@
    "hub_url": "https://pastcustoms.com/expat/guatemala"
   },
   {
-   "rank": 15,
+   "rank": 21,
    "country": "Turkey",
    "slug": "turkey",
    "region": "Europe",
@@ -359,7 +479,7 @@
    "hub_url": "https://pastcustoms.com/expat/turkey"
   },
   {
-   "rank": 16,
+   "rank": 22,
    "country": "Argentina",
    "slug": "argentina",
    "region": "South America",
@@ -379,7 +499,7 @@
    "hub_url": "https://pastcustoms.com/expat/argentina"
   },
   {
-   "rank": 17,
+   "rank": 23,
    "country": "Brazil",
    "slug": "brazil",
    "region": "South America",
@@ -399,7 +519,7 @@
    "hub_url": "https://pastcustoms.com/expat/brazil"
   },
   {
-   "rank": 18,
+   "rank": 24,
    "country": "Honduras",
    "slug": "honduras",
    "region": "Central America & Caribbean",
@@ -419,7 +539,7 @@
    "hub_url": "https://pastcustoms.com/expat/honduras"
   },
   {
-   "rank": 19,
+   "rank": 25,
    "country": "Romania",
    "slug": "romania",
    "region": "Europe",
@@ -439,7 +559,7 @@
    "hub_url": "https://pastcustoms.com/expat/romania"
   },
   {
-   "rank": 20,
+   "rank": 26,
    "country": "Montenegro",
    "slug": "montenegro",
    "region": "Europe",
@@ -459,7 +579,7 @@
    "hub_url": "https://pastcustoms.com/expat/montenegro"
   },
   {
-   "rank": 21,
+   "rank": 27,
    "country": "Panama",
    "slug": "panama",
    "region": "Central America & Caribbean",
@@ -479,7 +599,7 @@
    "hub_url": "https://pastcustoms.com/expat/panama"
   },
   {
-   "rank": 22,
+   "rank": 28,
    "country": "Serbia",
    "slug": "serbia",
    "region": "Europe",
@@ -499,7 +619,7 @@
    "hub_url": "https://pastcustoms.com/expat/serbia"
   },
   {
-   "rank": 23,
+   "rank": 29,
    "country": "Chile",
    "slug": "chile",
    "region": "South America",
@@ -519,7 +639,7 @@
    "hub_url": "https://pastcustoms.com/expat/chile"
   },
   {
-   "rank": 24,
+   "rank": 30,
    "country": "Peru",
    "slug": "peru",
    "region": "South America",
@@ -539,7 +659,7 @@
    "hub_url": "https://pastcustoms.com/expat/peru"
   },
   {
-   "rank": 25,
+   "rank": 31,
    "country": "Belize",
    "slug": "belize",
    "region": "Central America & Caribbean",
@@ -559,7 +679,7 @@
    "hub_url": "https://pastcustoms.com/expat/belize"
   },
   {
-   "rank": 26,
+   "rank": 32,
    "country": "Albania",
    "slug": "albania",
    "region": "Europe",
@@ -579,7 +699,7 @@
    "hub_url": "https://pastcustoms.com/expat/albania"
   },
   {
-   "rank": 27,
+   "rank": 33,
    "country": "Poland",
    "slug": "poland",
    "region": "Europe",
@@ -599,7 +719,7 @@
    "hub_url": "https://pastcustoms.com/expat/poland"
   },
   {
-   "rank": 28,
+   "rank": 34,
    "country": "Hungary",
    "slug": "hungary",
    "region": "Europe",
@@ -619,7 +739,7 @@
    "hub_url": "https://pastcustoms.com/expat/hungary"
   },
   {
-   "rank": 29,
+   "rank": 35,
    "country": "Mexico",
    "slug": "mexico",
    "region": "Central America & Caribbean",
@@ -639,7 +759,7 @@
    "hub_url": "https://pastcustoms.com/expat/mexico"
   },
   {
-   "rank": 30,
+   "rank": 36,
    "country": "Croatia",
    "slug": "croatia",
    "region": "Europe",
@@ -659,7 +779,7 @@
    "hub_url": "https://pastcustoms.com/expat/croatia"
   },
   {
-   "rank": 31,
+   "rank": 37,
    "country": "Costa Rica",
    "slug": "costa-rica",
    "region": "Central America & Caribbean",
@@ -679,7 +799,7 @@
    "hub_url": "https://pastcustoms.com/expat/costa-rica"
   },
   {
-   "rank": 32,
+   "rank": 38,
    "country": "South Korea",
    "slug": "south-korea",
    "region": "Asia",
@@ -699,7 +819,7 @@
    "hub_url": "https://pastcustoms.com/expat/south-korea"
   },
   {
-   "rank": 33,
+   "rank": 39,
    "country": "Latvia",
    "slug": "latvia",
    "region": "Europe",
@@ -719,7 +839,7 @@
    "hub_url": "https://pastcustoms.com/expat/latvia"
   },
   {
-   "rank": 34,
+   "rank": 40,
    "country": "Lithuania",
    "slug": "lithuania",
    "region": "Europe",
@@ -739,7 +859,7 @@
    "hub_url": "https://pastcustoms.com/expat/lithuania"
   },
   {
-   "rank": 35,
+   "rank": 41,
    "country": "Slovakia",
    "slug": "slovakia",
    "region": "Europe",
@@ -759,7 +879,7 @@
    "hub_url": "https://pastcustoms.com/expat/slovakia"
   },
   {
-   "rank": 36,
+   "rank": 42,
    "country": "Portugal",
    "slug": "portugal",
    "region": "Europe",
@@ -779,7 +899,7 @@
    "hub_url": "https://pastcustoms.com/expat/portugal"
   },
   {
-   "rank": 37,
+   "rank": 43,
    "country": "Greece",
    "slug": "greece",
    "region": "Europe",
@@ -799,7 +919,7 @@
    "hub_url": "https://pastcustoms.com/expat/greece"
   },
   {
-   "rank": 38,
+   "rank": 44,
    "country": "Czech Republic",
    "slug": "czech-republic",
    "region": "Europe",
@@ -819,7 +939,7 @@
    "hub_url": "https://pastcustoms.com/expat/czech-republic"
   },
   {
-   "rank": 39,
+   "rank": 45,
    "country": "Cyprus",
    "slug": "cyprus",
    "region": "Europe",
@@ -839,7 +959,7 @@
    "hub_url": "https://pastcustoms.com/expat/cyprus"
   },
   {
-   "rank": 40,
+   "rank": 46,
    "country": "Slovenia",
    "slug": "slovenia",
    "region": "Europe",
@@ -859,7 +979,7 @@
    "hub_url": "https://pastcustoms.com/expat/slovenia"
   },
   {
-   "rank": 41,
+   "rank": 47,
    "country": "Spain",
    "slug": "spain",
    "region": "Europe",
@@ -879,7 +999,7 @@
    "hub_url": "https://pastcustoms.com/expat/spain"
   },
   {
-   "rank": 42,
+   "rank": 48,
    "country": "United Arab Emirates",
    "slug": "united-arab-emirates",
    "region": "Middle East",
@@ -899,7 +1019,7 @@
    "hub_url": "https://pastcustoms.com/expat/united-arab-emirates"
   },
   {
-   "rank": 43,
+   "rank": 49,
    "country": "Japan",
    "slug": "japan",
    "region": "Asia",
@@ -919,7 +1039,7 @@
    "hub_url": "https://pastcustoms.com/expat/japan"
   },
   {
-   "rank": 44,
+   "rank": 50,
    "country": "Malta",
    "slug": "malta",
    "region": "Europe",
@@ -939,7 +1059,7 @@
    "hub_url": "https://pastcustoms.com/expat/malta"
   },
   {
-   "rank": 45,
+   "rank": 51,
    "country": "Uruguay",
    "slug": "uruguay",
    "region": "South America",
@@ -959,7 +1079,7 @@
    "hub_url": "https://pastcustoms.com/expat/uruguay"
   },
   {
-   "rank": 46,
+   "rank": 52,
    "country": "Italy",
    "slug": "italy",
    "region": "Europe",
@@ -979,7 +1099,7 @@
    "hub_url": "https://pastcustoms.com/expat/italy"
   },
   {
-   "rank": 47,
+   "rank": 53,
    "country": "Hong Kong",
    "slug": "hong-kong",
    "region": "Asia",
@@ -999,7 +1119,7 @@
    "hub_url": "https://pastcustoms.com/expat/hong-kong"
   },
   {
-   "rank": 48,
+   "rank": 54,
    "country": "Estonia",
    "slug": "estonia",
    "region": "Europe",
@@ -1019,7 +1139,7 @@
    "hub_url": "https://pastcustoms.com/expat/estonia"
   },
   {
-   "rank": 49,
+   "rank": 55,
    "country": "Andorra",
    "slug": "andorra",
    "region": "Europe",
@@ -1039,7 +1159,7 @@
    "hub_url": "https://pastcustoms.com/expat/andorra"
   },
   {
-   "rank": 50,
+   "rank": 56,
    "country": "Singapore",
    "slug": "singapore",
    "region": "Asia",
@@ -1059,7 +1179,7 @@
    "hub_url": "https://pastcustoms.com/expat/singapore"
   },
   {
-   "rank": 51,
+   "rank": 57,
    "country": "Germany",
    "slug": "germany",
    "region": "Europe",
@@ -1079,7 +1199,7 @@
    "hub_url": "https://pastcustoms.com/expat/germany"
   },
   {
-   "rank": 52,
+   "rank": 58,
    "country": "France",
    "slug": "france",
    "region": "Europe",
@@ -1099,7 +1219,7 @@
    "hub_url": "https://pastcustoms.com/expat/france"
   },
   {
-   "rank": 53,
+   "rank": 59,
    "country": "Austria",
    "slug": "austria",
    "region": "Europe",
@@ -1119,7 +1239,7 @@
    "hub_url": "https://pastcustoms.com/expat/austria"
   },
   {
-   "rank": 54,
+   "rank": 60,
    "country": "Belgium",
    "slug": "belgium",
    "region": "Europe",
@@ -1139,7 +1259,7 @@
    "hub_url": "https://pastcustoms.com/expat/belgium"
   },
   {
-   "rank": 55,
+   "rank": 61,
    "country": "Netherlands",
    "slug": "netherlands",
    "region": "Europe",
@@ -1159,7 +1279,7 @@
    "hub_url": "https://pastcustoms.com/expat/netherlands"
   },
   {
-   "rank": 56,
+   "rank": 62,
    "country": "New Zealand",
    "slug": "new-zealand",
    "region": "Oceania",
@@ -1179,7 +1299,7 @@
    "hub_url": "https://pastcustoms.com/expat/new-zealand"
   },
   {
-   "rank": 57,
+   "rank": 63,
    "country": "Canada",
    "slug": "canada",
    "region": "North America",
@@ -1199,7 +1319,7 @@
    "hub_url": "https://pastcustoms.com/expat/canada"
   },
   {
-   "rank": 58,
+   "rank": 64,
    "country": "Finland",
    "slug": "finland",
    "region": "Europe",
@@ -1219,7 +1339,7 @@
    "hub_url": "https://pastcustoms.com/expat/finland"
   },
   {
-   "rank": 59,
+   "rank": 65,
    "country": "Sweden",
    "slug": "sweden",
    "region": "Europe",
@@ -1239,7 +1359,7 @@
    "hub_url": "https://pastcustoms.com/expat/sweden"
   },
   {
-   "rank": 60,
+   "rank": 66,
    "country": "England",
    "slug": "england",
    "region": "Europe",
@@ -1259,7 +1379,7 @@
    "hub_url": "https://pastcustoms.com/expat/england"
   },
   {
-   "rank": 61,
+   "rank": 67,
    "country": "Northern Ireland",
    "slug": "northern-ireland",
    "region": "Europe",
@@ -1279,7 +1399,7 @@
    "hub_url": "https://pastcustoms.com/expat/northern-ireland"
   },
   {
-   "rank": 62,
+   "rank": 68,
    "country": "Scotland",
    "slug": "scotland",
    "region": "Europe",
@@ -1299,7 +1419,7 @@
    "hub_url": "https://pastcustoms.com/expat/scotland"
   },
   {
-   "rank": 63,
+   "rank": 69,
    "country": "Wales",
    "slug": "wales",
    "region": "Europe",
@@ -1319,7 +1439,7 @@
    "hub_url": "https://pastcustoms.com/expat/wales"
   },
   {
-   "rank": 64,
+   "rank": 70,
    "country": "Australia",
    "slug": "australia",
    "region": "Oceania",
@@ -1339,7 +1459,7 @@
    "hub_url": "https://pastcustoms.com/expat/australia"
   },
   {
-   "rank": 65,
+   "rank": 71,
    "country": "Norway",
    "slug": "norway",
    "region": "Europe",
@@ -1359,7 +1479,7 @@
    "hub_url": "https://pastcustoms.com/expat/norway"
   },
   {
-   "rank": 66,
+   "rank": 72,
    "country": "Luxembourg",
    "slug": "luxembourg",
    "region": "Europe",
@@ -1379,7 +1499,7 @@
    "hub_url": "https://pastcustoms.com/expat/luxembourg"
   },
   {
-   "rank": 67,
+   "rank": 73,
    "country": "Ireland",
    "slug": "ireland",
    "region": "Europe",
@@ -1399,7 +1519,7 @@
    "hub_url": "https://pastcustoms.com/expat/ireland"
   },
   {
-   "rank": 68,
+   "rank": 74,
    "country": "Denmark",
    "slug": "denmark",
    "region": "Europe",
@@ -1419,7 +1539,7 @@
    "hub_url": "https://pastcustoms.com/expat/denmark"
   },
   {
-   "rank": 69,
+   "rank": 75,
    "country": "Switzerland",
    "slug": "switzerland",
    "region": "Europe",
@@ -1439,7 +1559,7 @@
    "hub_url": "https://pastcustoms.com/expat/switzerland"
   },
   {
-   "rank": 70,
+   "rank": 76,
    "country": "Iceland",
    "slug": "iceland",
    "region": "Europe",

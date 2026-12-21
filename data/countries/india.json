@@ -1,0 +1,580 @@
+{
+  "slug": "india",
+  "name": "India",
+  "iso2": "IN",
+  "region": "Asia",
+  "hub_url": "https://pastcustoms.com/expat/india",
+  "last_verified": "2026-12-20",
+  "datasets": {
+    "visa_thresholds": {
+      "fx_rate_date": "2026-12-20",
+      "has_digital_nomad_visa": false,
+      "has_passive_retirement_visa": true,
+      "has_active_investor_visa": true,
+      "lowest_monthly_income_usd": null,
+      "yoy_change_note": "India has no digital nomad visa; US citizens use 5-year e-Tourist visas (180-day stay cap), Employment Visas ($25,000 minimum salary), Business Visas, or OCI lifetime residency.",
+      "pathways": [
+        {
+          "visa_name": "Employment (E) Visa",
+          "category": "work",
+          "status": "Active",
+          "min_monthly_income_local": 2083,
+          "min_annual_income_local": 24996,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": "USD",
+          "min_monthly_income_usd": 2083,
+          "min_annual_income_usd": 24996,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": "2026-12-20",
+          "dependent_addon_notes": "Spouse and minor children qualify for dependent Entry (X) visas",
+          "max_duration_notes": "1 to 5 years (renewable via e-FRRO up to 5 years)",
+          "effective_date": "2018-02-01",
+          "yoy_change_pct": null,
+          "notes": "Requires Indian company sponsorship and minimum annual salary of USD 25,000 (INR equivalent), plus e-FRRO registration within 14 days for stays over 180 days."
+        },
+        {
+          "visa_name": "Overseas Citizen of India (OCI) Card",
+          "category": "retirement_passive",
+          "status": "Active",
+          "min_monthly_income_local": null,
+          "min_annual_income_local": null,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": "USD",
+          "min_monthly_income_usd": null,
+          "min_annual_income_usd": null,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": "2026-12-20",
+          "dependent_addon_notes": "Eligible spouses after 2+ years of registered marriage",
+          "max_duration_notes": "Lifelong multiple-entry residency and private-sector work rights",
+          "effective_date": "2005-12-02",
+          "yoy_change_pct": null,
+          "notes": "Available to US citizens of Indian origin or eligible spouses; permanently exempt from FRRO registration."
+        },
+        {
+          "visa_name": "Business (B) Visa",
+          "category": "investor",
+          "status": "Active",
+          "min_monthly_income_local": null,
+          "min_annual_income_local": null,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": "USD",
+          "min_monthly_income_usd": null,
+          "min_annual_income_usd": null,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": "2026-12-20",
+          "dependent_addon_notes": "Family members qualify for dependent Entry (X) visas",
+          "max_duration_notes": "5 to 10 years multiple-entry (180-day stay cap unless FRRO-registered)",
+          "effective_date": "2018-02-01",
+          "yoy_change_pct": null,
+          "notes": "Covers establishing an Indian Pvt Ltd entity, board meetings, and commercial ventures (no local payroll salary)."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://indianvisaonline.gov.in/evisa/tvoa.html",
+          "authority": "Government of India",
+          "title": "Official Indian e-Visa Portal",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://indianfrro.gov.in/",
+          "authority": "Bureau of Immigration India",
+          "title": "e-FRRO Registration Portal",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://ociservices.gov.in/",
+          "authority": "Ministry of Home Affairs India",
+          "title": "OCI Services Portal",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "tax_treaty": {
+      "irs_income_tax_treaty": "Yes",
+      "treaty_in_force_date": "1990-12-18",
+      "saving_clause_notes": "Comprehensive US-India Income Tax Treaty (in force Dec 18, 1990) contains a standard saving clause; US citizens file Form 1040 worldwide and use Foreign Tax Credit (Form 1116) or FEIE (Form 2555). No US-India SSA totalization agreement exists.",
+      "ssa_totalization": "No",
+      "totalization_in_force_date": null,
+      "tax_system": "Worldwide",
+      "special_expat_regimes": [
+        {
+          "name": "Resident but Not Ordinarily Resident (RNOR)",
+          "summary": "New arrivals who were non-residents in 9 of the 10 preceding Indian financial years (April-March) generally qualify for RNOR status for 2 to 3 years, shielding non-Indian foreign income from Indian tax during transition."
+        }
+      ],
+      "roth_ira_treatment": "Not explicitly protected by treaty; RNOR status may shield distributions during initial years, after which ROR worldwide rules apply (consult cross-border CPA)",
+      "sources": [
+        {
+          "title": "United States Income Tax Treaties A to Z",
+          "authority": "IRS",
+          "url": "https://www.irs.gov/businesses/international-businesses/united-states-income-tax-treaties-a-to-z",
+          "verified_date": "2026-12-21"
+        },
+        {
+          "title": "Status of International Social Security Agreements",
+          "authority": "SSA",
+          "url": "https://www.ssa.gov/international/status.html",
+          "verified_date": "2026-12-21"
+        },
+        {
+          "title": "Income Tax Department of India",
+          "authority": "Government of India",
+          "url": "https://www.incometax.gov.in/",
+          "verified_date": "2026-12-21"
+        }
+      ]
+    },
+    "social_security": {
+      "ssa_year": 2027,
+      "ssa_cola_pct": 3.6,
+      "ssa_single_avg_usd": 2170,
+      "ssa_couple_avg_usd": 3355,
+      "benchmark_cities": "Bengaluru / Goa",
+      "solo_monthly_cost_usd": 478,
+      "couple_monthly_cost_usd": 872,
+      "single_monthly_surplus_usd": 1692,
+      "single_pct_of_ssa_required": 22.0,
+      "single_ssa_covers_100pct": true,
+      "couple_monthly_surplus_usd": 2483,
+      "couple_pct_of_ssa_required": 26.0,
+      "couple_ssa_covers_100pct": true,
+      "retirement_visa_program": "Overseas Citizen of India (OCI) Card",
+      "retirement_visa_floor_usd": null,
+      "retirement_visa_gap_usd": null,
+      "single_ssa_qualifies_retirement_visa": "Case-by-Case",
+      "ssa_payments_abroad_allowed": true,
+      "ssa_idd_available": true,
+      "local_tax_category": "Treaty Protected (US-Only / Art. 20)",
+      "local_tax_exempt": false,
+      "local_tax_notes": "Under Article 20(2) of the 1990 US-India Income Tax Treaty, US Social Security benefits paid to a resident of India are taxable only in the United States.",
+      "sources": [
+        {
+          "url": "https://www.ssa.gov/cola/factsheets/2027.html",
+          "authority": "Social Security Administration (SSA)",
+          "title": "2027 Cost-of-Living Adjustment (COLA) Fact Sheet (3.6% COLA; $2,170 Single / $3,355 Couple)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ssa.gov/international/countrylist6.htm",
+          "authority": "Social Security Administration (SSA)",
+          "title": "Country List 6: International Direct Deposit (IDD) Eligible Countries",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ssa.gov/pubs/EN-05-10137.pdf",
+          "authority": "Social Security Administration (SSA)",
+          "title": "Your Payments While You Are Outside the United States (Pub. EN-05-10137)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "authority": "Past Customs Research",
+          "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (World Bank PPP + BLS + BEA)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "citizenship_clock": {
+      "years_to_permanent_residency": null,
+      "pr_notes": "India does not grant standard permanent residency to non-OCI foreigners (OCI provides lifelong residency for eligible diaspora/spouses).",
+      "years_to_citizenship": 12,
+      "citizenship_clock_notes": "12 yrs aggregate residence in India (11 of preceding 14 yrs + continuous 12 mos prior) under Citizenship Act 1955; OCI holders eligible after 5 yrs OCI + 1 yr residence.",
+      "physical_presence_days_per_year": 183,
+      "physical_presence_rule": "Continuous legal residence required during final 12 months before naturalization filing.",
+      "language_level_required": "Eighth Schedule Indian Language (e.g., Hindi, Tamil, Kannada)",
+      "language_cefr_tier": "Functional",
+      "dual_citizenship_allowed": "No",
+      "dual_citizenship_notes": "India prohibits dual citizenship; naturalizing as an Indian citizen requires renouncing US citizenship (most Americans use OCI instead).",
+      "citizenship_by_descent": "OCI available for Indian origin up to great-grandparents or spouses (2+ yrs marriage); full citizenship requires renunciation.",
+      "citizenship_test_required": "No",
+      "recent_law_change_2024_2026": null,
+      "sources": [
+        {
+          "title": "Citizenship Act 1955 & OCI Services",
+          "authority": "Ministry of Home Affairs India",
+          "url": "https://ociservices.gov.in/",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "healthcare": {
+      "public_healthcare_system": "Private Tier-1 Hospital Networks (Apollo, Manipal, Fortis)",
+      "public_access_tier": "Private Required / Limited Public",
+      "public_eligibility_wait_label": "Immediate cash/insurance access at private hospitals",
+      "public_eligibility_wait_months": 0,
+      "public_eligibility_notes": "Foreign expats in India rely on modern JCI-accredited private hospitals (Apollo, Manipal, Fortis, Max) rather than overcrowded public clinics; routine consultations cost $15-$40.",
+      "statutory_buy_in_type": "Private Insurance / Out-of-Pocket",
+      "statutory_buy_in_local": "International expat medical insurance strongly recommended (evacuation + major inpatient)",
+      "statutory_buy_in_usd_monthly": 130,
+      "private_insurance_monthly_usd_age_40": [
+        95,
+        220
+      ],
+      "private_insurance_monthly_usd_age_60": [
+        220,
+        490
+      ],
+      "private_insurance_notes": "Top private hospitals in Bengaluru, Mumbai, and Delhi offer English-speaking specialists at low out-of-pocket costs; international expat plans run ~$95-$220/mo at age 40.",
+      "visa_private_insurance_mandate": "No",
+      "visa_insurance_notes": "Not strictly mandated for all visa tiers, though comprehensive medical insurance with evacuation is essential.",
+      "medicare_abroad_covered": false,
+      "sources": [
+        {
+          "title": "U.S. Embassy India: Medical Assistance",
+          "authority": "U.S. Embassy New Delhi",
+          "url": "https://in.usembassy.gov/u-s-citizen-services/doctors/",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "banking_fatca": {
+      "fatca_iga_model": "Model 1",
+      "fatca_iga_status": "Model 1A IGA (Reciprocal)",
+      "fatca_iga_date": "2015-08-31",
+      "fatca_iga_notes": "US-India Model 1 FATCA IGA in force since Aug 2015; Indian banks require Form W-9, US TIN, and PAN.",
+      "eu_basic_payment_account_right": true,
+      "local_tax_id_required": "Yes",
+      "local_tax_id_name": "FRRO Registration Certificate (or OCI card) + Indian PAN + local address proof",
+      "residency_card_required": "Yes (Resident Only)",
+      "non_resident_account_possible": false,
+      "w9_or_fatca_self_cert_required": "Yes",
+      "fatca_friction_tier": "Moderate",
+      "retail_checking_friction": "Moderate",
+      "investment_brokerage_friction": "High",
+      "typical_days_to_open": "5-14 days",
+      "typical_days_to_open_min": 5,
+      "typical_days_to_open_max": 14,
+      "fbar_and_8938_applicable": true,
+      "us_citizen_friction_notes": "HDFC Bank, ICICI Bank, and Axis Bank open resident INR accounts for Employment Visa holders (with FRRO + PAN) and OCI holders; outbound INR-to-USD repatriation is governed by RBI FEMA rules.",
+      "friction_score": 4,
+      "sources": [
+        {
+          "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
+          "authority": "U.S. Department of the Treasury",
+          "title": "Foreign Account Tax Compliance Act (FATCA) Intergovernmental Agreement (IGA) Archive",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://eur-lex.europa.eu/eli/dir/2014/92/oj",
+          "authority": "European Union (EUR-Lex)",
+          "title": "Directive 2014/92/EU on Payment Accounts (Basic Payment Account Right for Legal Residents)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.fincen.gov/report-foreign-bank-and-financial-accounts",
+          "authority": "Financial Crimes Enforcement Network (FinCEN)",
+          "title": "Report of Foreign Bank and Financial Accounts (FBAR, FinCEN Form 114 - $10,000 Aggregate Threshold)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.irs.gov/businesses/corporations/summary-of-fatca-reporting-for-us-taxpayers",
+          "authority": "Internal Revenue Service (IRS)",
+          "title": "Summary of FATCA Reporting for U.S. Taxpayers (Form 8938 Thresholds & Comparison to FBAR)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.rbi.org.in/",
+          "authority": "Reserve Bank of India (RBI)",
+          "title": "FEMA Non-Resident & Resident Account Rules",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "paperwork_apostille": {
+      "hague_apostille_member": "Yes",
+      "hague_apostille_party": "Yes",
+      "hague_apostille_date": true,
+      "hague_status_note": "Hague Apostille Convention member since 2005; US apostilled marriage/birth/degree records accepted for OCI and Employment Visas.",
+      "fbi_background_check_required": "Yes",
+      "fbi_check_validity_days": 180,
+      "fbi_background_check_validity_days": 180,
+      "fbi_check_validity_note": "FBI check rarely required for standard Employment Visa, though employers or OCI spouse reviews may request police clearance",
+      "fbi_federal_apostille_required": "Yes: FBI Identity History Summary is a federal document and needs a U.S. Department of State apostille (not a state apostille)",
+      "fbi_check_notes": "Confirm with VFS Global for your consular jurisdiction.",
+      "sworn_translation_required": "No",
+      "sworn_translator_term": "English accepted nationwide",
+      "translation_notes": "Official Indian immigration, FRRO, and OCI portals operate in English.",
+      "consular_filing_required": "Consular Required",
+      "consular_filing_notes": "Employment Visas must be applied for from the US via VFS Global; e-Tourist visas cannot convert inside India.",
+      "post_arrival_registration_days": 14,
+      "post_arrival_registration_note": "Mandatory e-FRRO online registration within 14 days of arrival for stays over 180 days (OCI holders exempt); landlord must file Form C.",
+      "biometrics_card_wait_weeks": "e-FRRO Residential Permit (RP)",
+      "us_license_exchange": "No Exchange",
+      "us_license_exchange_notes": "US license + IDP valid up to 1 year; long-term residents apply for an Indian state driving license via local RTO.",
+      "paperwork_friction_tier": "High",
+      "paperwork_friction_score": 3.5,
+      "friction_score_breakdown": {
+        "fbi_background_check": 1.0,
+        "tight_validity_window": 0.0,
+        "sworn_translation": 0.0,
+        "consular_filing": 0.5,
+        "us_license_exchange": 1.0
+      },
+      "sources": [
+        {
+          "url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+          "authority": "HCCH (Hague Conference on Private International Law)",
+          "title": "Status Table: Convention of 5 October 1961 Abolishing the Requirement of Legalisation for Foreign Public Documents (Apostille Convention)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.fbi.gov/services/cjis/identity-history-summary-checks",
+          "authority": "FBI, Criminal Justice Information Services (CJIS)",
+          "title": "Identity History Summary Checks (FBI Background Check)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/office-of-authentications.html",
+          "authority": "U.S. Department of State, Office of Authentications",
+          "title": "Office of Authentications: Federal Apostilles for FBI and Other Federal Documents",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://indianfrro.gov.in/",
+          "authority": "Bureau of Immigration India",
+          "title": "e-FRRO Registration & Form C Rules",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "family_schools": {
+      "school_hub_city": "Bengaluru",
+      "intl_school_tuition_low_usd": 14000,
+      "intl_school_tuition_median_usd": 19500,
+      "intl_school_tuition_high_usd": 26000,
+      "intl_school_tuition_bands": {
+        "band_1": 14000,
+        "band_2": 19500,
+        "band_3": 26000
+      },
+      "benchmark_school_examples": [
+        "Stonehill International School / Canadian International School Bengaluru (IB)"
+      ],
+      "tuition_school_year": "2026-2027",
+      "tuition_currency_original": "USD",
+      "public_school_access": "Private / International Standard",
+      "public_school_language": "English / Local State Languages",
+      "public_school_notes": "Expat families in Bengaluru, Mumbai, and Delhi overwhelmingly enroll in English-medium IB/American international schools (AES Delhi, ASB Mumbai, Stonehill).",
+      "childcare_monthly_usd": 270,
+      "childcare_monthly_usd_range": [
+        162,
+        432
+      ],
+      "childcare_subsidy_notes": "No national fee cap applied to the figure; reported private full-day preschool fees in the hub city.",
+      "family_4_baseline_source_usd": 1279,
+      "family_4_monthly_cost_no_school_usd": 1279,
+      "family_4_monthly_cost_with_2_intl_schools_usd": 4529,
+      "family_cost_formula": "family_comfortable_usd 1,279 (Past Customs 2027 Affordability Index) + 2 x median tuition 19,500 / 12 = 1,279 + 3,250 = 4,529",
+      "dependent_visa_addon_notes": "Spouses and minor children receive dependent Entry (X) visas tied to Employment/Business visas, or full OCI cards if eligible.",
+      "family_affordability_tier": "Moderate",
+      "fx_rate_date": "2026-12-20",
+      "verified_date": "2026-12-20",
+      "intl_school_annual_tuition_usd_range": [
+        14000,
+        26000
+      ],
+      "dependent_income_addon_notes": "Spouses and minor children receive dependent Entry (X) visas tied to Employment/Business visas, or full OCI cards if eligible.",
+      "sources": [
+        {
+          "url": "https://www.stonehill.in/",
+          "authority": "Stonehill International School Bengaluru",
+          "title": "Published Annual Tuition Schedule",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Bengaluru",
+          "authority": "Numbeo Cost of Living (crowdsourced)",
+          "title": "Bengaluru: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "authority": "Past Customs",
+          "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (family_comfortable_usd)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "pet_import": {
+      "iso_microchip_required": "Yes",
+      "microchip_notes": "ISO 11784/11785 15-digit microchip required.",
+      "rabies_vaccine_wait_days": 30,
+      "rabies_vaccine_notes": "Valid rabies vaccination at least 30 days and not more than 12 months before departure.",
+      "rabies_titer_test_required": "No",
+      "rabies_titer_notes": "No rabies antibody titer test required from the US, though strict AQCS No Objection Certificate (NOC) rules apply.",
+      "usda_aphis_endorsement_required": "Yes",
+      "usda_endorsement_notes": "USDA APHIS-endorsed veterinary health certificate required within 10 days of travel.",
+      "usda_certificate_validity_days": 10,
+      "certificate_validity_notes": "Health certificate endorsed within 10 days of arrival; NOC from AQCS required 7-10 days in advance.",
+      "mandatory_quarantine": "Conditional",
+      "quarantine_notes": "Up to 2 pets allowed only for passengers transferring residence (2+ years stay) with AQCS NOC; otherwise strict commercial import/quarantine rules apply.",
+      "tapeworm_treatment_dogs": "No",
+      "import_permit_required": "Yes",
+      "extra_requirements": "Must enter through designated AQCS ports (DEL, BOM, BLR, MAA, CCU, HYD) with pre-approved AQCS No Objection Certificate.",
+      "banned_or_restricted_breeds": "Certain aggressive/guard dog breeds face import restrictions under 2024 Indian government advisories; verify breed eligibility with AQCS before travel.",
+      "breed_import_ban": "Restricted",
+      "regulatory_framework": "Department of Animal Husbandry & Dairying (AQCS India)",
+      "pet_friction_score": 2.75,
+      "pet_friction_tier": "Moderate",
+      "friction_score_breakdown": {
+        "base": 1.0,
+        "microchip": 0.25,
+        "rabies_wait": 0.25,
+        "rabies_titer": 0.0,
+        "usda_endorsement": 0.25,
+        "short_certificate_window": 0.25,
+        "quarantine": 0.5,
+        "tapeworm": 0.0,
+        "breed_ban": 0.0,
+        "permit_or_consular": 0.25
+      },
+      "primary_source_url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-india",
+      "primary_source_title": "Pet Travel From the United States to India",
+      "primary_source_authority": "USDA APHIS, Pet Travel",
+      "verified_date": "2026-12-20",
+      "sources": [
+        {
+          "url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-india",
+          "authority": "USDA APHIS, Pet Travel",
+          "title": "Pet Travel From the United States to India",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    }
+  },
+  "sources": [
+    {
+      "url": "https://indianvisaonline.gov.in/evisa/tvoa.html",
+      "authority": "Government of India",
+      "title": "Official Indian e-Visa Portal",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://indianfrro.gov.in/",
+      "authority": "Bureau of Immigration India",
+      "title": "e-FRRO Registration Portal",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://ociservices.gov.in/",
+      "authority": "Ministry of Home Affairs India",
+      "title": "OCI Services Portal",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "title": "United States Income Tax Treaties A to Z",
+      "authority": "IRS",
+      "url": "https://www.irs.gov/businesses/international-businesses/united-states-income-tax-treaties-a-to-z",
+      "verified_date": "2026-12-21"
+    },
+    {
+      "title": "Status of International Social Security Agreements",
+      "authority": "SSA",
+      "url": "https://www.ssa.gov/international/status.html",
+      "verified_date": "2026-12-21"
+    },
+    {
+      "title": "Income Tax Department of India",
+      "authority": "Government of India",
+      "url": "https://www.incometax.gov.in/",
+      "verified_date": "2026-12-21"
+    },
+    {
+      "url": "https://www.ssa.gov/cola/factsheets/2027.html",
+      "authority": "Social Security Administration (SSA)",
+      "title": "2027 Cost-of-Living Adjustment (COLA) Fact Sheet (3.6% COLA; $2,170 Single / $3,355 Couple)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/international/countrylist6.htm",
+      "authority": "Social Security Administration (SSA)",
+      "title": "Country List 6: International Direct Deposit (IDD) Eligible Countries",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/pubs/EN-05-10137.pdf",
+      "authority": "Social Security Administration (SSA)",
+      "title": "Your Payments While You Are Outside the United States (Pub. EN-05-10137)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+      "authority": "Past Customs Research",
+      "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (World Bank PPP + BLS + BEA)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
+      "authority": "U.S. Department of the Treasury",
+      "title": "Foreign Account Tax Compliance Act (FATCA) Intergovernmental Agreement (IGA) Archive",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://eur-lex.europa.eu/eli/dir/2014/92/oj",
+      "authority": "European Union (EUR-Lex)",
+      "title": "Directive 2014/92/EU on Payment Accounts (Basic Payment Account Right for Legal Residents)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.fincen.gov/report-foreign-bank-and-financial-accounts",
+      "authority": "Financial Crimes Enforcement Network (FinCEN)",
+      "title": "Report of Foreign Bank and Financial Accounts (FBAR, FinCEN Form 114 - $10,000 Aggregate Threshold)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.irs.gov/businesses/corporations/summary-of-fatca-reporting-for-us-taxpayers",
+      "authority": "Internal Revenue Service (IRS)",
+      "title": "Summary of FATCA Reporting for U.S. Taxpayers (Form 8938 Thresholds & Comparison to FBAR)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.rbi.org.in/",
+      "authority": "Reserve Bank of India (RBI)",
+      "title": "FEMA Non-Resident & Resident Account Rules",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+      "authority": "HCCH (Hague Conference on Private International Law)",
+      "title": "Status Table: Convention of 5 October 1961 Abolishing the Requirement of Legalisation for Foreign Public Documents (Apostille Convention)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.fbi.gov/services/cjis/identity-history-summary-checks",
+      "authority": "FBI, Criminal Justice Information Services (CJIS)",
+      "title": "Identity History Summary Checks (FBI Background Check)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/office-of-authentications.html",
+      "authority": "U.S. Department of State, Office of Authentications",
+      "title": "Office of Authentications: Federal Apostilles for FBI and Other Federal Documents",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.stonehill.in/",
+      "authority": "Stonehill International School Bengaluru",
+      "title": "Published Annual Tuition Schedule",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.numbeo.com/cost-of-living/in/Bengaluru",
+      "authority": "Numbeo Cost of Living (crowdsourced)",
+      "title": "Bengaluru: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-india",
+      "authority": "USDA APHIS, Pet Travel",
+      "title": "Pet Travel From the United States to India",
+      "verified_date": "2026-12-20"
+    }
+  ]
+}

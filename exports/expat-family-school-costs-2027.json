@@ -149,6 +149,18 @@
     "verified_date": "2026-12-20"
    },
    {
+    "url": "https://www.ispp.edu.kh/",
+    "authority": "International School of Phnom Penh",
+    "title": "Published Annual Tuition Schedule",
+    "verified_date": "2026-12-20"
+   },
+   {
+    "url": "https://www.numbeo.com/cost-of-living/in/Phnom Penh",
+    "authority": "Numbeo Cost of Living (crowdsourced)",
+    "title": "Phnom Penh: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+    "verified_date": "2026-12-20"
+   },
+   {
     "url": "https://www.branksome.on.ca/admissions/tuition-and-fees",
     "authority": "Branksome Hall Toronto",
     "title": "Published Tuition & Fees Schedule",
@@ -413,6 +425,18 @@
     "verified_date": "2026-12-20"
    },
    {
+    "url": "https://www.stonehill.in/",
+    "authority": "Stonehill International School Bengaluru",
+    "title": "Published Annual Tuition Schedule",
+    "verified_date": "2026-12-20"
+   },
+   {
+    "url": "https://www.numbeo.com/cost-of-living/in/Bengaluru",
+    "authority": "Numbeo Cost of Living (crowdsourced)",
+    "title": "Bengaluru: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+    "verified_date": "2026-12-20"
+   },
+   {
     "url": "https://www.jisedu.or.id/admissions/tuition-and-fees",
     "authority": "Jakarta Intercultural School",
     "title": "JIS Tuition & Capital Levy Schedule",
@@ -458,6 +482,18 @@
     "url": "https://www.numbeo.com/cost-of-living/in/Tokyo",
     "authority": "Numbeo Cost of Living (crowdsourced)",
     "title": "Tokyo: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+    "verified_date": "2026-12-20"
+   },
+   {
+    "url": "https://www.vislao.com/",
+    "authority": "Vientiane International School",
+    "title": "Published Annual Tuition Schedule",
+    "verified_date": "2026-12-20"
+   },
+   {
+    "url": "https://www.numbeo.com/cost-of-living/in/Vientiane",
+    "authority": "Numbeo Cost of Living (crowdsourced)",
+    "title": "Vientiane: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
     "verified_date": "2026-12-20"
    },
    {
@@ -545,6 +581,18 @@
     "verified_date": "2026-12-20"
    },
    {
+    "url": "https://www.isumongolia.edu.mn/",
+    "authority": "International School of Ulaanbaatar",
+    "title": "Published Annual Tuition Schedule",
+    "verified_date": "2026-12-20"
+   },
+   {
+    "url": "https://www.numbeo.com/cost-of-living/in/Ulaanbaatar",
+    "authority": "Numbeo Cost of Living (crowdsourced)",
+    "title": "Ulaanbaatar: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+    "verified_date": "2026-12-20"
+   },
+   {
     "url": "https://www.ksi-montenegro.com/",
     "authority": "Knightsbridge Schools International Montenegro",
     "title": "Published Annual Tuition Schedule",
@@ -554,6 +602,18 @@
     "url": "https://www.numbeo.com/cost-of-living/in/Podgorica",
     "authority": "Numbeo Cost of Living (crowdsourced)",
     "title": "Podgorica: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+    "verified_date": "2026-12-20"
+   },
+   {
+    "url": "https://www.lsnepal.com/",
+    "authority": "Lincoln School Kathmandu",
+    "title": "Published Annual Tuition Schedule",
+    "verified_date": "2026-12-20"
+   },
+   {
+    "url": "https://www.numbeo.com/cost-of-living/in/Kathmandu (Patan)",
+    "authority": "Numbeo Cost of Living (crowdsourced)",
+    "title": "Kathmandu (Patan): Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
     "verified_date": "2026-12-20"
    },
    {
@@ -773,6 +833,18 @@
     "verified_date": "2026-12-20"
    },
    {
+    "url": "https://www.osc.lk/",
+    "authority": "Overseas School of Colombo",
+    "title": "Published Annual Tuition Schedule",
+    "verified_date": "2026-12-20"
+   },
+   {
+    "url": "https://www.numbeo.com/cost-of-living/in/Colombo",
+    "authority": "Numbeo Cost of Living (crowdsourced)",
+    "title": "Colombo: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+    "verified_date": "2026-12-20"
+   },
+   {
     "url": "https://www.state.gov/wp-content/uploads/2026/08/Stockholm-2026-Fact-Sheet-Sweden.pdf",
     "authority": "U.S. Department of State, Office of Overseas Schools",
     "title": "Stockholm International School: 2026 Fact Sheet tuition by division",
@@ -885,8 +957,8 @@
   "fx_rate_date": "2026-12-20",
   "year": 2026,
   "summary": {
-   "total_countries": 72,
-   "median_benchmark_tuition_usd": 24093,
+   "total_countries": 78,
+   "median_benchmark_tuition_usd": 23842,
    "lowest_median_tuition": {
     "country": "Paraguay",
     "usd": 10099
@@ -895,9 +967,9 @@
     "country": "England",
     "usd": 47887
    },
-   "median_private_preschool_monthly_usd": 502,
-   "median_family_4_no_school_usd": 3882,
-   "median_family_4_with_2_schools_usd": 7775,
+   "median_private_preschool_monthly_usd": 480,
+   "median_family_4_no_school_usd": 3726,
+   "median_family_4_with_2_schools_usd": 7440,
    "lowest_family_4_with_2_schools": {
     "country": "Paraguay",
     "usd": 3951
@@ -908,8 +980,8 @@
    },
    "tier_counts": {
     "Budget-Friendly": 1,
-    "Moderate": 9,
-    "Premium": 40,
+    "Moderate": 14,
+    "Premium": 41,
     "Ultra-Premium": 20
    },
    "public_school_english_instruction": 15,
@@ -1040,6 +1112,33 @@
    "verified_date": "2026-12-20"
   },
   {
+   "slug": "india",
+   "country": "India",
+   "iso2": "IN",
+   "region": "Asia",
+   "hub_url": "https://pastcustoms.com/expat/india",
+   "school_hub_city": "Bengaluru",
+   "benchmark_school_examples": "Stonehill International School / Canadian International School Bengaluru (IB)",
+   "tuition_school_year": "2026-2027",
+   "intl_school_tuition_low_usd": 14000,
+   "intl_school_tuition_median_usd": 19500,
+   "intl_school_tuition_high_usd": 26000,
+   "public_school_access": "Private / International Standard",
+   "public_school_language": "English / Local State Languages",
+   "childcare_monthly_usd": 270,
+   "childcare_monthly_low_usd": 162,
+   "childcare_monthly_high_usd": 432,
+   "childcare_subsidy_notes": "No national fee cap applied to the figure; reported private full-day preschool fees in the hub city.",
+   "family_4_monthly_cost_no_school_usd": 1279,
+   "intl_school_monthly_2_children_usd": 3250,
+   "family_4_monthly_cost_with_2_intl_schools_usd": 4529,
+   "family_cost_formula": "family_comfortable_usd 1,279 (Past Customs 2027 Affordability Index) + 2 x median tuition 19,500 / 12 = 1,279 + 3,250 = 4,529",
+   "dependent_visa_addon_notes": "Spouses and minor children receive dependent Entry (X) visas tied to Employment/Business visas, or full OCI cards if eligible.",
+   "family_affordability_tier": "Moderate",
+   "tuition_source_url": "https://www.stonehill.in/",
+   "verified_date": "2026-12-20"
+  },
+  {
    "slug": "honduras",
    "country": "Honduras",
    "iso2": "HN",
@@ -1094,6 +1193,33 @@
    "verified_date": "2026-12-20"
   },
   {
+   "slug": "sri-lanka",
+   "country": "Sri Lanka",
+   "iso2": "LK",
+   "region": "Asia",
+   "hub_url": "https://pastcustoms.com/expat/sri-lanka",
+   "school_hub_city": "Colombo",
+   "benchmark_school_examples": "Overseas School of Colombo (OSC - IB World School)",
+   "tuition_school_year": "2026-2027",
+   "intl_school_tuition_low_usd": 15500,
+   "intl_school_tuition_median_usd": 21500,
+   "intl_school_tuition_high_usd": 27500,
+   "public_school_access": "Private / International Standard",
+   "public_school_language": "Sinhala / Tamil / English",
+   "childcare_monthly_usd": 255,
+   "childcare_monthly_low_usd": 150,
+   "childcare_monthly_high_usd": 390,
+   "childcare_subsidy_notes": "No national fee cap applied to the figure; reported private full-day preschool fees in the hub city.",
+   "family_4_monthly_cost_no_school_usd": 1541,
+   "intl_school_monthly_2_children_usd": 3583,
+   "family_4_monthly_cost_with_2_intl_schools_usd": 5124,
+   "family_cost_formula": "family_comfortable_usd 1,541 (Past Customs 2027 Affordability Index) + 2 x median tuition 21,500 / 12 = 1,541 + 3,583 = 5,124",
+   "dependent_visa_addon_notes": "Spouse and minor children receive linked Residence Visas under BOI/Employment or My Dream Home (extra USD 750/mo remittance per dependent).",
+   "family_affordability_tier": "Moderate",
+   "tuition_source_url": "https://www.osc.lk/",
+   "verified_date": "2026-12-20"
+  },
+  {
    "slug": "colombia",
    "country": "Colombia",
    "iso2": "CO",
@@ -1145,6 +1271,33 @@
    "dependent_visa_addon_notes": "Spouses and children of temporary residence holders qualify for 1-year temporary residence cards (105,000 AMD per adult).",
    "family_affordability_tier": "Moderate",
    "tuition_source_url": "https://yerevan.qsi.org/",
+   "verified_date": "2026-12-20"
+  },
+  {
+   "slug": "laos",
+   "country": "Laos",
+   "iso2": "LA",
+   "region": "Asia",
+   "hub_url": "https://pastcustoms.com/expat/laos",
+   "school_hub_city": "Vientiane",
+   "benchmark_school_examples": "Vientiane International School (VIS - IB)",
+   "tuition_school_year": "2026-2027",
+   "intl_school_tuition_low_usd": 17000,
+   "intl_school_tuition_median_usd": 21500,
+   "intl_school_tuition_high_usd": 25500,
+   "public_school_access": "Private / International Standard",
+   "public_school_language": "Lao",
+   "childcare_monthly_usd": 300,
+   "childcare_monthly_low_usd": 180,
+   "childcare_monthly_high_usd": 480,
+   "childcare_subsidy_notes": "No national fee cap applied to the figure; reported private full-day preschool fees in the hub city.",
+   "family_4_monthly_cost_no_school_usd": 1648,
+   "intl_school_monthly_2_children_usd": 3583,
+   "family_4_monthly_cost_with_2_intl_schools_usd": 5231,
+   "family_cost_formula": "family_comfortable_usd 1,648 (Past Customs 2027 Affordability Index) + 2 x median tuition 21,500 / 12 = 1,648 + 3,583 = 5,231",
+   "dependent_visa_addon_notes": "Spouse and children receive dependent Stay Permits through the primary worker's company or NGO sponsor.",
+   "family_affordability_tier": "Moderate",
+   "tuition_source_url": "https://www.vislao.com/",
    "verified_date": "2026-12-20"
   },
   {
@@ -1229,6 +1382,33 @@
    "verified_date": "2026-12-20"
   },
   {
+   "slug": "mongolia",
+   "country": "Mongolia",
+   "iso2": "MN",
+   "region": "Asia",
+   "hub_url": "https://pastcustoms.com/expat/mongolia",
+   "school_hub_city": "Ulaanbaatar",
+   "benchmark_school_examples": "International School of Ulaanbaatar (ISU - IB)",
+   "tuition_school_year": "2026-2027",
+   "intl_school_tuition_low_usd": 18000,
+   "intl_school_tuition_median_usd": 22500,
+   "intl_school_tuition_high_usd": 26500,
+   "public_school_access": "Private / International Standard",
+   "public_school_language": "Mongolian",
+   "childcare_monthly_usd": 304,
+   "childcare_monthly_low_usd": 193,
+   "childcare_monthly_high_usd": 469,
+   "childcare_subsidy_notes": "No national fee cap applied to the figure; reported private full-day preschool fees in the hub city.",
+   "family_4_monthly_cost_no_school_usd": 1936,
+   "intl_school_monthly_2_children_usd": 3750,
+   "family_4_monthly_cost_with_2_intl_schools_usd": 5686,
+   "family_cost_formula": "family_comfortable_usd 1,936 (Past Customs 2027 Affordability Index) + 2 x median tuition 22,500 / 12 = 1,936 + 3,750 = 5,686",
+   "dependent_visa_addon_notes": "Spouse and minor children qualify for dependent Residence Permits linked to an HG Work or B Investor permit.",
+   "family_affordability_tier": "Moderate",
+   "tuition_source_url": "https://www.isumongolia.edu.mn/",
+   "verified_date": "2026-12-20"
+  },
+  {
    "slug": "panama",
    "country": "Panama",
    "iso2": "PA",
@@ -1280,6 +1460,60 @@
    "dependent_visa_addon_notes": "Rentista or pensionado residency: +$300/mo per dependent.",
    "family_affordability_tier": "Moderate",
    "tuition_source_url": "https://www.state.gov/wp-content/uploads/2026/08/Guatemala-City-2026-Fact-Sheet-Guatemala.pdf",
+   "verified_date": "2026-12-20"
+  },
+  {
+   "slug": "nepal",
+   "country": "Nepal",
+   "iso2": "NP",
+   "region": "Asia",
+   "hub_url": "https://pastcustoms.com/expat/nepal",
+   "school_hub_city": "Kathmandu",
+   "benchmark_school_examples": "Lincoln School Kathmandu (US/AP Curriculum)",
+   "tuition_school_year": "2026-2027",
+   "intl_school_tuition_low_usd": 21000,
+   "intl_school_tuition_median_usd": 25000,
+   "intl_school_tuition_high_usd": 28500,
+   "public_school_access": "Private / International Standard",
+   "public_school_language": "Nepali / English",
+   "childcare_monthly_usd": 236,
+   "childcare_monthly_low_usd": 135,
+   "childcare_monthly_high_usd": 371,
+   "childcare_subsidy_notes": "No national fee cap applied to the figure; reported private full-day preschool fees in the hub city.",
+   "family_4_monthly_cost_no_school_usd": 1641,
+   "intl_school_monthly_2_children_usd": 4167,
+   "family_4_monthly_cost_with_2_intl_schools_usd": 5808,
+   "family_cost_formula": "family_comfortable_usd 1,641 (Past Customs 2027 Affordability Index) + 2 x median tuition 25,000 / 12 = 1,641 + 4,167 = 5,808",
+   "dependent_visa_addon_notes": "Spouse and minor children receive dependent Non-Tourist or Business Visas linked to the principal resident.",
+   "family_affordability_tier": "Moderate",
+   "tuition_source_url": "https://www.lsnepal.com/",
+   "verified_date": "2026-12-20"
+  },
+  {
+   "slug": "cambodia",
+   "country": "Cambodia",
+   "iso2": "KH",
+   "region": "Asia",
+   "hub_url": "https://pastcustoms.com/expat/cambodia",
+   "school_hub_city": "Phnom Penh",
+   "benchmark_school_examples": "International School of Phnom Penh (ISPP - IB)",
+   "tuition_school_year": "2026-2027",
+   "intl_school_tuition_low_usd": 18500,
+   "intl_school_tuition_median_usd": 23500,
+   "intl_school_tuition_high_usd": 28000,
+   "public_school_access": "Private / International Standard",
+   "public_school_language": "Khmer",
+   "childcare_monthly_usd": 350,
+   "childcare_monthly_low_usd": 200,
+   "childcare_monthly_high_usd": 550,
+   "childcare_subsidy_notes": "No national fee cap applied to the figure; reported private full-day preschool fees in the hub city.",
+   "family_4_monthly_cost_no_school_usd": 2150,
+   "intl_school_monthly_2_children_usd": 3917,
+   "family_4_monthly_cost_with_2_intl_schools_usd": 6067,
+   "family_cost_formula": "family_comfortable_usd 2,150 (Past Customs 2027 Affordability Index) + 2 x median tuition 23,500 / 12 = 2,150 + 3,917 = 6,067",
+   "dependent_visa_addon_notes": "Children enroll on ES Student extensions or family EB/EG extensions; domestic childcare and preschool costs are very affordable in USD.",
+   "family_affordability_tier": "Premium",
+   "tuition_source_url": "https://www.ispp.edu.kh/",
    "verified_date": "2026-12-20"
   },
   {

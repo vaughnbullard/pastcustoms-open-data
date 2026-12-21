@@ -1,0 +1,543 @@
+{
+  "slug": "nepal",
+  "name": "Nepal",
+  "iso2": "NP",
+  "region": "Asia",
+  "hub_url": "https://pastcustoms.com/expat/nepal",
+  "last_verified": "2026-12-20",
+  "datasets": {
+    "visa_thresholds": {
+      "fx_rate_date": "2026-12-20",
+      "has_digital_nomad_visa": false,
+      "has_passive_retirement_visa": false,
+      "has_active_investor_visa": true,
+      "lowest_monthly_income_usd": null,
+      "yoy_change_note": "Nepal caps tourist stays at 150 days per calendar year and has no digital nomad visa; year-round US residents use FDI Business, Non-Tourist (work/NGO), Study, or Marriage visas.",
+      "pathways": [
+        {
+          "visa_name": "Non-Tourist (Work / INGO) Visa",
+          "category": "work",
+          "status": "Active",
+          "min_monthly_income_local": null,
+          "min_annual_income_local": null,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": "USD",
+          "min_monthly_income_usd": null,
+          "min_annual_income_usd": null,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": "2026-12-20",
+          "dependent_addon_notes": "Spouse and minor children receive dependent Non-Tourist Visas",
+          "max_duration_notes": "1 year, renewable annually",
+          "effective_date": "2019-01-01",
+          "yoy_change_pct": null,
+          "notes": "Sponsored by an INGO (Social Welfare Council recommendation), international school, or Nepali company with Department of Labor work permit."
+        },
+        {
+          "visa_name": "Business (FDI) Visa",
+          "category": "investor",
+          "status": "Active",
+          "min_monthly_income_local": null,
+          "min_annual_income_local": null,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": "NPR",
+          "min_monthly_income_usd": null,
+          "min_annual_income_usd": null,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": "2026-12-20",
+          "dependent_addon_notes": "Immediate family members qualify for linked Business Visas",
+          "max_duration_notes": "1 to 5 years, renewable while investment is active",
+          "effective_date": "2019-03-27",
+          "yoy_change_pct": null,
+          "notes": "Backed by Foreign Direct Investment approved by the Department of Industry under FITTA (statutory NPR 20M floor for standard sectors; verify current IT thresholds)."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.immigration.gov.np/",
+          "authority": "Department of Immigration Nepal",
+          "title": "Official Visa Categories and 150-Day Rule",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://doind.gov.np/",
+          "authority": "Department of Industry Nepal",
+          "title": "Foreign Direct Investment Approvals",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "tax_treaty": {
+      "irs_income_tax_treaty": "No",
+      "treaty_in_force_date": null,
+      "saving_clause_notes": "No US-Nepal income tax treaty is in force. Spending 183+ days in a 365-day Nepali income year (mid-July to mid-July) establishes Nepali tax residency; US citizens use FEIE and Foreign Tax Credit on Form 1040.",
+      "ssa_totalization": "No",
+      "totalization_in_force_date": null,
+      "tax_system": "Worldwide",
+      "special_expat_regimes": [],
+      "roth_ira_treatment": "No treaty protection; worldwide income rules apply after 183 days in a Nepali income year",
+      "sources": [
+        {
+          "title": "United States Income Tax Treaties A to Z",
+          "authority": "IRS",
+          "url": "https://www.irs.gov/businesses/international-businesses/united-states-income-tax-treaties-a-to-z",
+          "verified_date": "2026-12-21"
+        },
+        {
+          "title": "Status of International Social Security Agreements",
+          "authority": "SSA",
+          "url": "https://www.ssa.gov/international/status.html",
+          "verified_date": "2026-12-21"
+        },
+        {
+          "title": "Inland Revenue Department Nepal",
+          "authority": "IRD Nepal",
+          "url": "https://ird.gov.np/",
+          "verified_date": "2026-12-21"
+        }
+      ]
+    },
+    "social_security": {
+      "ssa_year": 2027,
+      "ssa_cola_pct": 3.6,
+      "ssa_single_avg_usd": 2170,
+      "ssa_couple_avg_usd": 3355,
+      "benchmark_cities": "Kathmandu / Pokhara",
+      "solo_monthly_cost_usd": 616,
+      "couple_monthly_cost_usd": 1116,
+      "single_monthly_surplus_usd": 1554,
+      "single_pct_of_ssa_required": 28.4,
+      "single_ssa_covers_100pct": true,
+      "couple_monthly_surplus_usd": 2239,
+      "couple_pct_of_ssa_required": 33.3,
+      "couple_ssa_covers_100pct": true,
+      "retirement_visa_program": null,
+      "retirement_visa_floor_usd": null,
+      "retirement_visa_gap_usd": null,
+      "single_ssa_qualifies_retirement_visa": "No Visa Track",
+      "ssa_payments_abroad_allowed": true,
+      "ssa_idd_available": true,
+      "local_tax_category": "Taxable Locally (No Treaty / FTC)",
+      "local_tax_exempt": false,
+      "local_tax_notes": "No US-Nepal tax treaty; Nepali tax residents (183+ days in a mid-July fiscal year) are taxed on worldwide income while US Social Security remains reportable to the IRS.",
+      "sources": [
+        {
+          "url": "https://www.ssa.gov/cola/factsheets/2027.html",
+          "authority": "Social Security Administration (SSA)",
+          "title": "2027 Cost-of-Living Adjustment (COLA) Fact Sheet (3.6% COLA; $2,170 Single / $3,355 Couple)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ssa.gov/international/countrylist6.htm",
+          "authority": "Social Security Administration (SSA)",
+          "title": "Country List 6: International Direct Deposit (IDD) Eligible Countries",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ssa.gov/pubs/EN-05-10137.pdf",
+          "authority": "Social Security Administration (SSA)",
+          "title": "Your Payments While You Are Outside the United States (Pub. EN-05-10137)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "authority": "Past Customs Research",
+          "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (World Bank PPP + BLS + BEA)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "citizenship_clock": {
+      "years_to_permanent_residency": null,
+      "pr_notes": "Nepal issues renewable annual Non-Tourist, Business, Study, or Marriage visas; Residential Visas require strict high-threshold deposits/remittances.",
+      "years_to_citizenship": 15,
+      "citizenship_clock_notes": "15 yrs legal residence + Nepali language fluency and renunciation of prior citizenship (rarely granted to non-Nepali origin foreigners; foreign spouses of Nepali citizens have separate marital provisions).",
+      "physical_presence_days_per_year": 183,
+      "physical_presence_rule": "Continuous legal residence on valid long-term visas.",
+      "language_level_required": "Nepali",
+      "language_cefr_tier": "Fluent",
+      "dual_citizenship_allowed": "No",
+      "dual_citizenship_notes": "Nepal prohibits dual citizenship (Non-Resident Nepali NRN cards exist for diaspora, not general foreigners).",
+      "citizenship_by_descent": "Parent (Nepali citizen parent under Constitution of Nepal).",
+      "citizenship_test_required": "No",
+      "recent_law_change_2024_2026": null,
+      "sources": [
+        {
+          "title": "Department of Immigration Nepal",
+          "authority": "DOI Nepal",
+          "url": "https://www.immigration.gov.np/",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "healthcare": {
+      "public_healthcare_system": "CIWEC / Grande Kathmandu + Regional Evacuation",
+      "public_access_tier": "Private Required / Limited Public",
+      "public_eligibility_wait_label": "Immediate private access in Kathmandu; evacuation to Delhi/Bangkok for complex care",
+      "public_eligibility_wait_months": 0,
+      "public_eligibility_notes": "CIWEC Hospital and Grande International Hospital in Kathmandu serve diplomats and expats well for routine and altitude medicine; serious trauma or high-altitude rescues require evacuation insurance.",
+      "statutory_buy_in_type": "Private Insurance / Out-of-Pocket",
+      "statutory_buy_in_local": "International medical + high-altitude helicopter evacuation strongly recommended",
+      "statutory_buy_in_usd_monthly": 125,
+      "private_insurance_monthly_usd_age_40": [
+        95,
+        220
+      ],
+      "private_insurance_monthly_usd_age_60": [
+        220,
+        490
+      ],
+      "private_insurance_notes": "International expat plans (~$95-$220/mo age 40) should explicitly cover medical evacuation to New Delhi/Bangkok and helicopter rescue above 3,000m if trekking.",
+      "visa_private_insurance_mandate": "No",
+      "visa_insurance_notes": "Not universally required for visa stamping, though essential for safe living and trekking.",
+      "medicare_abroad_covered": false,
+      "sources": [
+        {
+          "title": "U.S. Embassy Nepal: Medical Assistance",
+          "authority": "U.S. Embassy Kathmandu",
+          "url": "https://np.usembassy.gov/u-s-citizen-services/doctors/",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "banking_fatca": {
+      "fatca_iga_model": "No IGA",
+      "fatca_iga_status": "No FATCA IGA (Direct FFI Reporting)",
+      "fatca_iga_date": null,
+      "fatca_iga_notes": "Nepal has no FATCA IGA; Standard Chartered Nepal and Nabil Bank report US citizens under direct FFI rules and collect Form W-9.",
+      "eu_basic_payment_account_right": true,
+      "local_tax_id_required": "Yes",
+      "local_tax_id_name": "Long-term Non-Tourist, Business, Study, or Marriage Visa + local address + PAN (if working)",
+      "residency_card_required": "Yes (Resident Only)",
+      "non_resident_account_possible": false,
+      "w9_or_fatca_self_cert_required": "Yes",
+      "fatca_friction_tier": "High",
+      "retail_checking_friction": "High",
+      "investment_brokerage_friction": "High",
+      "typical_days_to_open": "5-14 days",
+      "typical_days_to_open_min": 5,
+      "typical_days_to_open_max": 14,
+      "fbar_and_8938_applicable": true,
+      "us_citizen_friction_notes": "Standard Chartered Nepal and Nabil Bank open NPR/USD accounts for long-term visa holders, but Nepal Rastra Bank strictly restricts converting NPR back to USD without formal FDI or salary-repatriation clearance.",
+      "friction_score": 5,
+      "sources": [
+        {
+          "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
+          "authority": "U.S. Department of the Treasury",
+          "title": "Foreign Account Tax Compliance Act (FATCA) Intergovernmental Agreement (IGA) Archive",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://eur-lex.europa.eu/eli/dir/2014/92/oj",
+          "authority": "European Union (EUR-Lex)",
+          "title": "Directive 2014/92/EU on Payment Accounts (Basic Payment Account Right for Legal Residents)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.fincen.gov/report-foreign-bank-and-financial-accounts",
+          "authority": "Financial Crimes Enforcement Network (FinCEN)",
+          "title": "Report of Foreign Bank and Financial Accounts (FBAR, FinCEN Form 114 - $10,000 Aggregate Threshold)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.irs.gov/businesses/corporations/summary-of-fatca-reporting-for-us-taxpayers",
+          "authority": "Internal Revenue Service (IRS)",
+          "title": "Summary of FATCA Reporting for U.S. Taxpayers (Form 8938 Thresholds & Comparison to FBAR)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.nrb.org.np/",
+          "authority": "Nepal Rastra Bank",
+          "title": "Foreign Exchange Management Directives",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "paperwork_apostille": {
+      "hague_apostille_member": "No",
+      "hague_apostille_party": "No",
+      "hague_apostille_date": false,
+      "hague_status_note": "Not a Hague Apostille member; US civil/academic documents for FDI Business, Marriage, or Non-Tourist visas require US Dept of State authentication and Embassy of Nepal legalization.",
+      "fbi_background_check_required": "Yes",
+      "fbi_check_validity_days": 180,
+      "fbi_background_check_validity_days": 180,
+      "fbi_check_validity_note": "Police clearance generally not needed for tourist/study visas, sometimes requested for INGO/marriage/residential filings",
+      "fbi_federal_apostille_required": "Yes: FBI Identity History Summary is a federal document and needs a U.S. Department of State apostille (not a state apostille)",
+      "fbi_check_notes": "Check line-ministry checklist.",
+      "sworn_translation_required": "No",
+      "sworn_translator_term": "English accepted at DOI and ministries",
+      "translation_notes": "Official Department of Immigration and Department of Industry forms accept English.",
+      "consular_filing_required": "In-Country Allowed",
+      "consular_filing_notes": "Enter on Visa on Arrival and convert to Non-Tourist, Business, Study, or Marriage visa once line-ministry recommendation issues.",
+      "post_arrival_registration_days": 15,
+      "post_arrival_registration_note": "Submit line-ministry recommendation and biometrics at Department of Immigration in Kalikasthan, Kathmandu.",
+      "biometrics_card_wait_weeks": "Long-Term Visa Sticker",
+      "us_license_exchange": "Partial",
+      "us_license_exchange_notes": "Long-term visa holders can convert a valid US driver's license at Department of Transport Management (DOTM).",
+      "paperwork_friction_tier": "Moderate",
+      "paperwork_friction_score": 2.5,
+      "friction_score_breakdown": {
+        "fbi_background_check": 1.0,
+        "tight_validity_window": 0.0,
+        "sworn_translation": 0.0,
+        "consular_filing": 0.0,
+        "us_license_exchange": 0.5
+      },
+      "sources": [
+        {
+          "url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+          "authority": "HCCH (Hague Conference on Private International Law)",
+          "title": "Status Table: Convention of 5 October 1961 Abolishing the Requirement of Legalisation for Foreign Public Documents (Apostille Convention)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.fbi.gov/services/cjis/identity-history-summary-checks",
+          "authority": "FBI, Criminal Justice Information Services (CJIS)",
+          "title": "Identity History Summary Checks (FBI Background Check)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/office-of-authentications.html",
+          "authority": "U.S. Department of State, Office of Authentications",
+          "title": "Office of Authentications: Federal Apostilles for FBI and Other Federal Documents",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.immigration.gov.np/",
+          "authority": "Department of Immigration Nepal",
+          "title": "Visa Conversion & Renewal Rules",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "family_schools": {
+      "school_hub_city": "Kathmandu",
+      "intl_school_tuition_low_usd": 21000,
+      "intl_school_tuition_median_usd": 25000,
+      "intl_school_tuition_high_usd": 28500,
+      "intl_school_tuition_bands": {
+        "band_1": 21000,
+        "band_2": 25000,
+        "band_3": 28500
+      },
+      "benchmark_school_examples": [
+        "Lincoln School Kathmandu (US/AP Curriculum)"
+      ],
+      "tuition_school_year": "2026-2027",
+      "tuition_currency_original": "USD",
+      "public_school_access": "Private / International Standard",
+      "public_school_language": "Nepali / English",
+      "public_school_notes": "Expat and diplomatic families in Kathmandu use Lincoln School (US curriculum) or The British School Kathmandu (TBS).",
+      "childcare_monthly_usd": 236,
+      "childcare_monthly_usd_range": [
+        135,
+        371
+      ],
+      "childcare_subsidy_notes": "No national fee cap applied to the figure; reported private full-day preschool fees in the hub city.",
+      "family_4_baseline_source_usd": 1641,
+      "family_4_monthly_cost_no_school_usd": 1641,
+      "family_4_monthly_cost_with_2_intl_schools_usd": 5808,
+      "family_cost_formula": "family_comfortable_usd 1,641 (Past Customs 2027 Affordability Index) + 2 x median tuition 25,000 / 12 = 1,641 + 4,167 = 5,808",
+      "dependent_visa_addon_notes": "Spouse and minor children receive dependent Non-Tourist or Business Visas linked to the principal resident.",
+      "family_affordability_tier": "Moderate",
+      "fx_rate_date": "2026-12-20",
+      "verified_date": "2026-12-20",
+      "intl_school_annual_tuition_usd_range": [
+        21000,
+        28500
+      ],
+      "dependent_income_addon_notes": "Spouse and minor children receive dependent Non-Tourist or Business Visas linked to the principal resident.",
+      "sources": [
+        {
+          "url": "https://www.lsnepal.com/",
+          "authority": "Lincoln School Kathmandu",
+          "title": "Published Annual Tuition Schedule",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Kathmandu (Patan)",
+          "authority": "Numbeo Cost of Living (crowdsourced)",
+          "title": "Kathmandu (Patan): Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "authority": "Past Customs",
+          "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (family_comfortable_usd)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "pet_import": {
+      "iso_microchip_required": "Yes",
+      "microchip_notes": "ISO 15-digit microchip recommended prior to rabies vaccination.",
+      "rabies_vaccine_wait_days": 30,
+      "rabies_vaccine_notes": "Valid rabies vaccination at least 30 days and within 12 months before arrival.",
+      "rabies_titer_test_required": "No",
+      "rabies_titer_notes": "No rabies antibody titer test required from the US.",
+      "usda_aphis_endorsement_required": "Yes",
+      "usda_endorsement_notes": "USDA APHIS-endorsed International Health Certificate required.",
+      "usda_certificate_validity_days": 10,
+      "certificate_validity_notes": "Health certificate issued and endorsed within 10 days of arrival at KTM.",
+      "mandatory_quarantine": "No",
+      "quarantine_notes": "No quarantine for accompanied pets presenting valid rabies vaccine, USDA-endorsed certificate, and Animal Quarantine Office inspection at Tribhuvan Airport.",
+      "tapeworm_treatment_dogs": "No",
+      "import_permit_required": "Yes",
+      "extra_requirements": "Coordinate advance import clearance with the Animal Quarantine Office in Kathmandu before flying.",
+      "banned_or_restricted_breeds": "No national breed import ban published.",
+      "breed_import_ban": "No",
+      "regulatory_framework": "Department of Livestock Services (DLS Animal Quarantine Office Nepal)",
+      "pet_friction_score": 2.25,
+      "pet_friction_tier": "Moderate",
+      "friction_score_breakdown": {
+        "base": 1.0,
+        "microchip": 0.25,
+        "rabies_wait": 0.25,
+        "rabies_titer": 0.0,
+        "usda_endorsement": 0.25,
+        "short_certificate_window": 0.25,
+        "quarantine": 0.0,
+        "tapeworm": 0.0,
+        "breed_ban": 0.0,
+        "permit_or_consular": 0.25
+      },
+      "primary_source_url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-nepal",
+      "primary_source_title": "Pet Travel From the United States to Nepal",
+      "primary_source_authority": "USDA APHIS, Pet Travel",
+      "verified_date": "2026-12-20",
+      "sources": [
+        {
+          "url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-nepal",
+          "authority": "USDA APHIS, Pet Travel",
+          "title": "Pet Travel From the United States to Nepal",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.immigration.gov.np/",
+      "authority": "Department of Immigration Nepal",
+      "title": "Official Visa Categories and 150-Day Rule",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://doind.gov.np/",
+      "authority": "Department of Industry Nepal",
+      "title": "Foreign Direct Investment Approvals",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "title": "United States Income Tax Treaties A to Z",
+      "authority": "IRS",
+      "url": "https://www.irs.gov/businesses/international-businesses/united-states-income-tax-treaties-a-to-z",
+      "verified_date": "2026-12-21"
+    },
+    {
+      "title": "Status of International Social Security Agreements",
+      "authority": "SSA",
+      "url": "https://www.ssa.gov/international/status.html",
+      "verified_date": "2026-12-21"
+    },
+    {
+      "title": "Inland Revenue Department Nepal",
+      "authority": "IRD Nepal",
+      "url": "https://ird.gov.np/",
+      "verified_date": "2026-12-21"
+    },
+    {
+      "url": "https://www.ssa.gov/cola/factsheets/2027.html",
+      "authority": "Social Security Administration (SSA)",
+      "title": "2027 Cost-of-Living Adjustment (COLA) Fact Sheet (3.6% COLA; $2,170 Single / $3,355 Couple)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/international/countrylist6.htm",
+      "authority": "Social Security Administration (SSA)",
+      "title": "Country List 6: International Direct Deposit (IDD) Eligible Countries",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/pubs/EN-05-10137.pdf",
+      "authority": "Social Security Administration (SSA)",
+      "title": "Your Payments While You Are Outside the United States (Pub. EN-05-10137)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+      "authority": "Past Customs Research",
+      "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (World Bank PPP + BLS + BEA)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
+      "authority": "U.S. Department of the Treasury",
+      "title": "Foreign Account Tax Compliance Act (FATCA) Intergovernmental Agreement (IGA) Archive",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://eur-lex.europa.eu/eli/dir/2014/92/oj",
+      "authority": "European Union (EUR-Lex)",
+      "title": "Directive 2014/92/EU on Payment Accounts (Basic Payment Account Right for Legal Residents)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.fincen.gov/report-foreign-bank-and-financial-accounts",
+      "authority": "Financial Crimes Enforcement Network (FinCEN)",
+      "title": "Report of Foreign Bank and Financial Accounts (FBAR, FinCEN Form 114 - $10,000 Aggregate Threshold)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.irs.gov/businesses/corporations/summary-of-fatca-reporting-for-us-taxpayers",
+      "authority": "Internal Revenue Service (IRS)",
+      "title": "Summary of FATCA Reporting for U.S. Taxpayers (Form 8938 Thresholds & Comparison to FBAR)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.nrb.org.np/",
+      "authority": "Nepal Rastra Bank",
+      "title": "Foreign Exchange Management Directives",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+      "authority": "HCCH (Hague Conference on Private International Law)",
+      "title": "Status Table: Convention of 5 October 1961 Abolishing the Requirement of Legalisation for Foreign Public Documents (Apostille Convention)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.fbi.gov/services/cjis/identity-history-summary-checks",
+      "authority": "FBI, Criminal Justice Information Services (CJIS)",
+      "title": "Identity History Summary Checks (FBI Background Check)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/office-of-authentications.html",
+      "authority": "U.S. Department of State, Office of Authentications",
+      "title": "Office of Authentications: Federal Apostilles for FBI and Other Federal Documents",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.lsnepal.com/",
+      "authority": "Lincoln School Kathmandu",
+      "title": "Published Annual Tuition Schedule",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.numbeo.com/cost-of-living/in/Kathmandu (Patan)",
+      "authority": "Numbeo Cost of Living (crowdsourced)",
+      "title": "Kathmandu (Patan): Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-nepal",
+      "authority": "USDA APHIS, Pet Travel",
+      "title": "Pet Travel From the United States to Nepal",
+      "verified_date": "2026-12-20"
+    }
+  ]
+}
