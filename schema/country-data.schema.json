@@ -29,7 +29,11 @@
       "enum": [
         "South America",
         "Central America & Caribbean",
-        "Europe"
+        "Europe",
+        "North America",
+        "Oceania",
+        "Asia",
+        "Middle East"
       ]
     },
     "hub_url": {
@@ -75,6 +79,9 @@
         },
         "family_schools": {
           "$ref": "#/$defs/family_schools"
+        },
+        "pet_import": {
+          "$ref": "#/$defs/pet_import"
         }
       },
       "additionalProperties": false
@@ -405,28 +412,52 @@
           ]
         },
         "solo_monthly_cost_usd": {
-          "type": "number"
+          "type": [
+            "number",
+            "null"
+          ]
         },
         "couple_monthly_cost_usd": {
-          "type": "number"
+          "type": [
+            "number",
+            "null"
+          ]
         },
         "single_monthly_surplus_usd": {
-          "type": "number"
+          "type": [
+            "number",
+            "null"
+          ]
         },
         "single_pct_of_ssa_required": {
-          "type": "number"
+          "type": [
+            "number",
+            "null"
+          ]
         },
         "single_ssa_covers_100pct": {
-          "type": "boolean"
+          "type": [
+            "boolean",
+            "null"
+          ]
         },
         "couple_monthly_surplus_usd": {
-          "type": "number"
+          "type": [
+            "number",
+            "null"
+          ]
         },
         "couple_pct_of_ssa_required": {
-          "type": "number"
+          "type": [
+            "number",
+            "null"
+          ]
         },
         "couple_ssa_covers_100pct": {
-          "type": "boolean"
+          "type": [
+            "boolean",
+            "null"
+          ]
         },
         "retirement_visa_program": {
           "type": [
@@ -808,6 +839,7 @@
           "enum": [
             "Model 1 - In Force",
             "Model 1 - Agreement in Substance",
+            "Model 1 - Signed",
             "Model 2 - In Force",
             "Model 2 - Signed",
             "Model 2 - Agreement in Substance",
@@ -1393,6 +1425,225 @@
           }
         }
       }
+    },
+    "pet_import": {
+      "type": "object",
+      "description": "Dataset 9 (Card 10): 2027 US Pet Import & Quarantine Matrix. Non-commercial entry of pet dogs and cats from the United States: microchip, rabies vaccination wait, rabies titer, USDA APHIS endorsement and certificate validity, quarantine, dog tapeworm treatment, breed restrictions, permits, and pet friction tier/score.",
+      "properties": {
+        "iso_microchip_required": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "Yes",
+            "No",
+            null
+          ],
+          "description": "Yes if an ISO 11784/11785 microchip (or readable microchip) is required for entry"
+        },
+        "microchip_notes": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "rabies_vaccine_wait_days": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0,
+          "description": "Minimum days after primary rabies vaccination before entry; 0 if no rabies vaccination certificate is required for entry"
+        },
+        "rabies_vaccine_notes": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "rabies_titer_test_required": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "Yes",
+            "No",
+            null
+          ],
+          "description": "Yes if a rabies antibody titration test (FAVN/RNATT) is required for pets arriving from the US"
+        },
+        "rabies_titer_notes": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "usda_aphis_endorsement_required": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "Yes",
+            "No",
+            null
+          ],
+          "description": "Yes if the international health certificate must be endorsed by USDA APHIS"
+        },
+        "usda_endorsement_notes": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "usda_certificate_validity_days": {
+          "type": [
+            "integer",
+            "string",
+            "null"
+          ],
+          "description": "Validity or endorsement window of the health certificate in days"
+        },
+        "certificate_validity_notes": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "mandatory_quarantine": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "No",
+            "Conditional",
+            "Yes",
+            null
+          ]
+        },
+        "quarantine_notes": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "tapeworm_treatment_dogs": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "Yes",
+            "No",
+            null
+          ],
+          "description": "Yes if dogs need Echinococcus multilocularis treatment 24 to 120 hours before entry"
+        },
+        "import_permit_required": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "Yes",
+            "Conditional",
+            "No",
+            null
+          ]
+        },
+        "extra_requirements": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "banned_or_restricted_breeds": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "breed_import_ban": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "Yes",
+            "No",
+            null
+          ]
+        },
+        "regulatory_framework": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "pet_friction_score": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 1.0,
+          "maximum": 5.0
+        },
+        "pet_friction_tier": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "Low",
+            "Moderate",
+            "High",
+            null
+          ]
+        },
+        "friction_score_breakdown": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "number"
+          }
+        },
+        "primary_source_url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "primary_source_title": {
+          "type": "string"
+        },
+        "primary_source_authority": {
+          "type": "string"
+        },
+        "verified_date": {
+          "type": "string",
+          "format": "date"
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/source"
+          }
+        }
+      },
+      "required": [
+        "iso_microchip_required",
+        "rabies_vaccine_wait_days",
+        "rabies_titer_test_required",
+        "usda_aphis_endorsement_required",
+        "mandatory_quarantine",
+        "tapeworm_treatment_dogs",
+        "banned_or_restricted_breeds",
+        "pet_friction_tier",
+        "pet_friction_score",
+        "primary_source_url",
+        "primary_source_title",
+        "verified_date"
+      ]
     }
   }
 }

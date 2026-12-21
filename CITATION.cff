@@ -6,13 +6,13 @@ authors:
   - family-names: Bullard
     given-names: Vaughn
     affiliation: "Past Customs: The Professional Expat"
-abstract: "Decision-grade, primary-sourced datasets for Americans moving and living abroad, covering 37 Expat Abroad Country Guides destinations."
+abstract: "Decision-grade, primary-sourced datasets for Americans moving and living abroad, covering all 60 Expat Abroad Country Guides destinations."
 url: "https://zenodo.org/records/25455776"
 repository-artifact: "https://pastcustoms.com/research"
 doi: 10.5281/zenodo.25455776
 repository-code: "https://github.com/vaughnbullard/pastcustoms-open-data"
 license: CC-BY-4.0
-date-released: "2026-12-20"
+date-released: "2026-12-21"
 keywords:
   - expat
   - Americans abroad

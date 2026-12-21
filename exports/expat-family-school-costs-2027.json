@@ -8,7 +8,7 @@
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "version": "1.0",
   "verified_date": "2026-12-20",
-  "generated_date": "2026-12-20",
+  "generated_date": "2026-12-21",
   "sources": [
    {
     "url": "https://www.state.gov/wp-content/uploads/2026/08/Buenos-Aires-2026-Fact-Sheet-Argentina.pdf",
@@ -29,6 +29,18 @@
     "verified_date": "2026-12-20"
    },
    {
+    "url": "https://www.igssyd.nsw.edu.au/enrolments/fees/",
+    "authority": "International Grammar School Sydney",
+    "title": "Published 2026 Tuition Fee Schedule",
+    "verified_date": "2026-12-20"
+   },
+   {
+    "url": "https://www.numbeo.com/cost-of-living/in/Sydney",
+    "authority": "Numbeo Cost of Living (crowdsourced)",
+    "title": "Sydney: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+    "verified_date": "2026-12-20"
+   },
+   {
     "url": "https://www.state.gov/wp-content/uploads/2026/08/Vienna-2026-Fact-Sheet-Austria.pdf",
     "authority": "U.S. Department of State, Office of Overseas Schools",
     "title": "American International School Vienna: 2026 Fact Sheet tuition by division",
@@ -38,6 +50,18 @@
     "url": "https://www.numbeo.com/cost-of-living/in/Vienna",
     "authority": "Numbeo Cost of Living (crowdsourced)",
     "title": "Vienna: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+    "verified_date": "2026-12-20"
+   },
+   {
+    "url": "https://www.isb.be/admissions/tuition-and-fees",
+    "authority": "International School of Brussels",
+    "title": "ISB Tuition & Fees 2025-2026 / 2026-2027",
+    "verified_date": "2026-12-20"
+   },
+   {
+    "url": "https://www.numbeo.com/cost-of-living/in/Brussels",
+    "authority": "Numbeo Cost of Living (crowdsourced)",
+    "title": "Brussels: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
     "verified_date": "2026-12-20"
    },
    {
@@ -77,6 +101,30 @@
     "verified_date": "2026-12-20"
    },
    {
+    "url": "https://www.aas-sofia.org/admissions/tuition-and-fees",
+    "authority": "Anglo-American School of Sofia",
+    "title": "AAS Sofia Tuition & Fees Schedule",
+    "verified_date": "2026-12-20"
+   },
+   {
+    "url": "https://www.numbeo.com/cost-of-living/in/Sofia",
+    "authority": "Numbeo Cost of Living (crowdsourced)",
+    "title": "Sofia: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+    "verified_date": "2026-12-20"
+   },
+   {
+    "url": "https://www.branksome.on.ca/admissions/tuition-and-fees",
+    "authority": "Branksome Hall Toronto",
+    "title": "Published Tuition & Fees Schedule",
+    "verified_date": "2026-12-20"
+   },
+   {
+    "url": "https://www.numbeo.com/cost-of-living/in/Toronto",
+    "authority": "Numbeo Cost of Living (crowdsourced)",
+    "title": "Toronto: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+    "verified_date": "2026-12-20"
+   },
+   {
     "url": "https://www.state.gov/wp-content/uploads/2026/08/Santiago-2026-Fact-Sheet-Chile.pdf",
     "authority": "U.S. Department of State, Office of Overseas Schools",
     "title": "International School Nido de Aguilas, Santiago: 2026 Fact Sheet tuition by division",
@@ -110,6 +158,30 @@
     "url": "https://www.numbeo.com/cost-of-living/in/San-Jose",
     "authority": "Numbeo Cost of Living (crowdsourced)",
     "title": "San Jose: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+    "verified_date": "2026-12-20"
+   },
+   {
+    "url": "https://www.aisz.hr/admissions/tuition-and-fees",
+    "authority": "American International School of Zagreb",
+    "title": "AISZ Tuition & Fees Schedule",
+    "verified_date": "2026-12-20"
+   },
+   {
+    "url": "https://www.numbeo.com/cost-of-living/in/Zagreb",
+    "authority": "Numbeo Cost of Living (crowdsourced)",
+    "title": "Zagreb: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+    "verified_date": "2026-12-20"
+   },
+   {
+    "url": "https://www.aisc.ac.cy/admissions/tuition-and-fees/",
+    "authority": "American International School in Cyprus",
+    "title": "AISC Tuition & Fees Schedule",
+    "verified_date": "2026-12-20"
+   },
+   {
+    "url": "https://www.numbeo.com/cost-of-living/in/Nicosia",
+    "authority": "Numbeo Cost of Living (crowdsourced)",
+    "title": "Nicosia: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
     "verified_date": "2026-12-20"
    },
    {
@@ -209,6 +281,18 @@
     "verified_date": "2026-12-20"
    },
    {
+    "url": "https://tbilisi.qsi.org/admissions/tuition-and-fees",
+    "authority": "QSI International School of Tbilisi",
+    "title": "QSI Tbilisi Tuition Schedule",
+    "verified_date": "2026-12-20"
+   },
+   {
+    "url": "https://www.numbeo.com/cost-of-living/in/Tbilisi",
+    "authority": "Numbeo Cost of Living (crowdsourced)",
+    "title": "Tbilisi: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+    "verified_date": "2026-12-20"
+   },
+   {
     "url": "https://www.state.gov/wp-content/uploads/2026/08/Berlin-BBIS-2026-Fact-Sheet-Germany.pdf",
     "authority": "U.S. Department of State, Office of Overseas Schools",
     "title": "Berlin Brandenburg International School (BBIS): 2026 Fact Sheet tuition by division",
@@ -218,6 +302,18 @@
     "url": "https://www.numbeo.com/cost-of-living/in/Berlin",
     "authority": "Numbeo Cost of Living (crowdsourced)",
     "title": "Berlin: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+    "verified_date": "2026-12-20"
+   },
+   {
+    "url": "https://www.acs.gr/admissions/tuition-and-fees/",
+    "authority": "ACS Athens",
+    "title": "ACS Athens Tuition & Fees Schedule",
+    "verified_date": "2026-12-20"
+   },
+   {
+    "url": "https://www.numbeo.com/cost-of-living/in/Athens",
+    "authority": "Numbeo Cost of Living (crowdsourced)",
+    "title": "Athens: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
     "verified_date": "2026-12-20"
    },
    {
@@ -257,6 +353,18 @@
     "verified_date": "2026-12-20"
    },
    {
+    "url": "https://www.jisedu.or.id/admissions/tuition-and-fees",
+    "authority": "Jakarta Intercultural School",
+    "title": "JIS Tuition & Capital Levy Schedule",
+    "verified_date": "2026-12-20"
+   },
+   {
+    "url": "https://www.numbeo.com/cost-of-living/in/Jakarta",
+    "authority": "Numbeo Cost of Living (crowdsourced)",
+    "title": "Jakarta: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+    "verified_date": "2026-12-20"
+   },
+   {
     "url": "https://www.state.gov/wp-content/uploads/2026/08/Dublin-2026-Fact-Sheet-Ireland.pdf",
     "authority": "U.S. Department of State, Office of Overseas Schools",
     "title": "St. Andrew's College, Dublin: 2026 Fact Sheet tuition by division",
@@ -281,6 +389,18 @@
     "verified_date": "2026-12-20"
    },
    {
+    "url": "https://www.asij.ac.jp/admissions/tuition-and-fees",
+    "authority": "American School in Japan",
+    "title": "ASIJ Published Tuition Schedule",
+    "verified_date": "2026-12-20"
+   },
+   {
+    "url": "https://www.numbeo.com/cost-of-living/in/Tokyo",
+    "authority": "Numbeo Cost of Living (crowdsourced)",
+    "title": "Tokyo: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+    "verified_date": "2026-12-20"
+   },
+   {
     "url": "https://www.state.gov/wp-content/uploads/2026/10/Riga-2026-Fact-Sheet-Latvia-1.pdf",
     "authority": "U.S. Department of State, Office of Overseas Schools",
     "title": "International School of Latvia, Riga: 2026 Fact Sheet tuition by division",
@@ -302,6 +422,18 @@
     "url": "https://www.numbeo.com/cost-of-living/in/Vilnius",
     "authority": "Numbeo Cost of Living (crowdsourced)",
     "title": "Vilnius: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+    "verified_date": "2026-12-20"
+   },
+   {
+    "url": "https://www.iskl.edu.my/admissions/tuition-and-fees/",
+    "authority": "International School of Kuala Lumpur",
+    "title": "ISKL Tuition & Fees Schedule",
+    "verified_date": "2026-12-20"
+   },
+   {
+    "url": "https://www.numbeo.com/cost-of-living/in/Kuala-Lumpur",
+    "authority": "Numbeo Cost of Living (crowdsourced)",
+    "title": "Kuala Lumpur: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
     "verified_date": "2026-12-20"
    },
    {
@@ -338,6 +470,18 @@
     "url": "https://www.numbeo.com/cost-of-living/in/Amsterdam",
     "authority": "Numbeo Cost of Living (crowdsourced)",
     "title": "Amsterdam: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+    "verified_date": "2026-12-20"
+   },
+   {
+    "url": "https://parnellcollege.acgedu.com/admissions/fees",
+    "authority": "ACG Parnell College",
+    "title": "Published Domestic/Private Tuition Schedule",
+    "verified_date": "2026-12-20"
+   },
+   {
+    "url": "https://www.numbeo.com/cost-of-living/in/Auckland",
+    "authority": "Numbeo Cost of Living (crowdsourced)",
+    "title": "Auckland: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
     "verified_date": "2026-12-20"
    },
    {
@@ -389,6 +533,18 @@
     "verified_date": "2026-12-20"
    },
    {
+    "url": "https://www.ismanila.org/admissions/tuition-and-fees",
+    "authority": "International School Manila",
+    "title": "ISM Published Tuition Schedule",
+    "verified_date": "2026-12-20"
+   },
+   {
+    "url": "https://www.numbeo.com/cost-of-living/in/Manila",
+    "authority": "Numbeo Cost of Living (crowdsourced)",
+    "title": "Manila: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+    "verified_date": "2026-12-20"
+   },
+   {
     "url": "https://www.state.gov/wp-content/uploads/2026/08/Warsaw-2026-Fact-Sheet-Poland.pdf",
     "authority": "U.S. Department of State, Office of Overseas Schools",
     "title": "American School of Warsaw: 2026 Fact Sheet tuition by division",
@@ -410,6 +566,66 @@
     "url": "https://www.numbeo.com/cost-of-living/in/Lisbon",
     "authority": "Numbeo Cost of Living (crowdsourced)",
     "title": "Lisbon: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+    "verified_date": "2026-12-20"
+   },
+   {
+    "url": "https://www.aisb.ro/admissions/tuition-and-fees/",
+    "authority": "American International School of Bucharest",
+    "title": "AISB Published Tuition & Fees",
+    "verified_date": "2026-12-20"
+   },
+   {
+    "url": "https://www.numbeo.com/cost-of-living/in/Bucharest",
+    "authority": "Numbeo Cost of Living (crowdsourced)",
+    "title": "Bucharest: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+    "verified_date": "2026-12-20"
+   },
+   {
+    "url": "https://www.gwc.org.uk/admissions/fees",
+    "authority": "George Watson's College Edinburgh",
+    "title": "Published Day Pupil Fees Schedule (incl. 20% UK VAT from 2025)",
+    "verified_date": "2026-12-20"
+   },
+   {
+    "url": "https://www.numbeo.com/cost-of-living/in/Edinburgh",
+    "authority": "Numbeo Cost of Living (crowdsourced)",
+    "title": "Edinburgh: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+    "verified_date": "2026-12-20"
+   },
+   {
+    "url": "https://www.sas.edu.sg/admissions/tuition-and-fees",
+    "authority": "Singapore American School",
+    "title": "SAS Published Tuition & Facility Fees",
+    "verified_date": "2026-12-20"
+   },
+   {
+    "url": "https://www.numbeo.com/cost-of-living/in/Singapore",
+    "authority": "Numbeo Cost of Living (crowdsourced)",
+    "title": "Singapore: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+    "verified_date": "2026-12-20"
+   },
+   {
+    "url": "https://ljubljana.qsi.org/admissions/tuition-and-fees",
+    "authority": "QSI International School of Ljubljana",
+    "title": "QSI Ljubljana Published Tuition Schedule",
+    "verified_date": "2026-12-20"
+   },
+   {
+    "url": "https://www.numbeo.com/cost-of-living/in/Ljubljana",
+    "authority": "Numbeo Cost of Living (crowdsourced)",
+    "title": "Ljubljana: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+    "verified_date": "2026-12-20"
+   },
+   {
+    "url": "https://www.seoulforeign.org/admissions/tuition-and-fees",
+    "authority": "Seoul Foreign School",
+    "title": "SFS Published Tuition Schedule",
+    "verified_date": "2026-12-20"
+   },
+   {
+    "url": "https://www.numbeo.com/cost-of-living/in/Seoul",
+    "authority": "Numbeo Cost of Living (crowdsourced)",
+    "title": "Seoul: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
     "verified_date": "2026-12-20"
    },
    {
@@ -449,6 +665,54 @@
     "verified_date": "2026-12-20"
    },
    {
+    "url": "https://www.tas.edu.tw/admissions/tuition-and-fees",
+    "authority": "Taipei American School",
+    "title": "TAS Published Tuition Schedule",
+    "verified_date": "2026-12-20"
+   },
+   {
+    "url": "https://www.numbeo.com/cost-of-living/in/Taipei",
+    "authority": "Numbeo Cost of Living (crowdsourced)",
+    "title": "Taipei: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+    "verified_date": "2026-12-20"
+   },
+   {
+    "url": "https://www.isb.ac.th/admissions/tuition-and-fees",
+    "authority": "International School Bangkok",
+    "title": "ISB Published Tuition Schedule",
+    "verified_date": "2026-12-20"
+   },
+   {
+    "url": "https://www.numbeo.com/cost-of-living/in/Bangkok",
+    "authority": "Numbeo Cost of Living (crowdsourced)",
+    "title": "Bangkok: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+    "verified_date": "2026-12-20"
+   },
+   {
+    "url": "https://www.iics.k12.tr/admissions/tuition-and-fees",
+    "authority": "Istanbul International Community School",
+    "title": "IICS Published Tuition Schedule",
+    "verified_date": "2026-12-20"
+   },
+   {
+    "url": "https://www.numbeo.com/cost-of-living/in/Istanbul",
+    "authority": "Numbeo Cost of Living (crowdsourced)",
+    "title": "Istanbul: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+    "verified_date": "2026-12-20"
+   },
+   {
+    "url": "https://www.asdubai.org/admissions/tuition-and-fees",
+    "authority": "American School of Dubai",
+    "title": "ASD KHDA-Approved Tuition Schedule",
+    "verified_date": "2026-12-20"
+   },
+   {
+    "url": "https://www.numbeo.com/cost-of-living/in/Dubai",
+    "authority": "Numbeo Cost of Living (crowdsourced)",
+    "title": "Dubai: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+    "verified_date": "2026-12-20"
+   },
+   {
     "url": "https://www.state.gov/wp-content/uploads/2026/08/Montevideo-2026-Fact-Sheet-Uruguay.pdf",
     "authority": "U.S. Department of State, Office of Overseas Schools",
     "title": "Uruguayan American School, Montevideo: 2026 Fact Sheet tuition by division",
@@ -459,14 +723,26 @@
     "authority": "Numbeo Cost of Living (crowdsourced)",
     "title": "Montevideo: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
     "verified_date": "2026-12-20"
+   },
+   {
+    "url": "https://www.ssis.edu.vn/admissions/tuition-and-fees",
+    "authority": "Saigon South International School",
+    "title": "SSIS Published Tuition Schedule",
+    "verified_date": "2026-12-20"
+   },
+   {
+    "url": "https://www.numbeo.com/cost-of-living/in/Ho-Chi-Minh-City",
+    "authority": "Numbeo Cost of Living (crowdsourced)",
+    "title": "Ho Chi Minh City: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+    "verified_date": "2026-12-20"
    }
   ],
   "citation_apa": "Bullard, V. (2026). 2027 Expat Family & International School Cost Index. Past Customs: The Professional Expat™. https://pastcustoms.com/research/expat-family-school-costs-2027",
   "fx_rate_date": "2026-12-20",
   "year": 2026,
   "summary": {
-   "total_countries": 37,
-   "median_benchmark_tuition_usd": 22950,
+   "total_countries": 60,
+   "median_benchmark_tuition_usd": 25016,
    "lowest_median_tuition": {
     "country": "Paraguay",
     "usd": 10099
@@ -475,9 +751,9 @@
     "country": "England",
     "usd": 47887
    },
-   "median_private_preschool_monthly_usd": 518,
+   "median_private_preschool_monthly_usd": 486,
    "median_family_4_no_school_usd": 3727,
-   "median_family_4_with_2_schools_usd": 7863,
+   "median_family_4_with_2_schools_usd": 7825,
    "lowest_family_4_with_2_schools": {
     "country": "Paraguay",
     "usd": 3951
@@ -489,12 +765,12 @@
    "tier_counts": {
     "Budget-Friendly": 1,
     "Moderate": 6,
-    "Premium": 19,
-    "Ultra-Premium": 11
+    "Premium": 36,
+    "Ultra-Premium": 16
    },
-   "public_school_english_instruction": 3,
+   "public_school_english_instruction": 15,
    "countries_with_documented_childcare_subsidy": 10,
-   "countries_with_fixed_dependent_income_addon": 7
+   "countries_with_fixed_dependent_income_addon": 8
   }
  },
  "columns": [
@@ -809,6 +1085,33 @@
    "verified_date": "2026-12-20"
   },
   {
+   "slug": "bulgaria",
+   "country": "Bulgaria",
+   "iso2": "BG",
+   "region": "Europe",
+   "hub_url": "https://pastcustoms.com/expat/bulgaria",
+   "school_hub_city": "Sofia",
+   "benchmark_school_examples": "Anglo-American School of Sofia (AAS)",
+   "tuition_school_year": "2026-2027",
+   "intl_school_tuition_low_usd": 26614,
+   "intl_school_tuition_median_usd": 29072,
+   "intl_school_tuition_high_usd": 31424,
+   "public_school_access": "Free (Local Language)",
+   "public_school_language": "Bulgarian",
+   "childcare_monthly_usd": 449,
+   "childcare_monthly_low_usd": 267,
+   "childcare_monthly_high_usd": 695,
+   "childcare_subsidy_notes": "No national fee cap applied to the figure; reported private full-day preschool fees in the hub city.",
+   "family_4_monthly_cost_no_school_usd": 1348,
+   "intl_school_monthly_2_children_usd": 4845,
+   "family_4_monthly_cost_with_2_intl_schools_usd": 6193,
+   "family_cost_formula": "family_comfortable_usd 1,348 (Past Customs 2027 Affordability Index) + 2 x median tuition 29,072 / 12 = 1,348 + 4,845 = 6,193",
+   "dependent_visa_addon_notes": "Dependent family members apply for family reunification after principal receives residence card, proving housing and minimum wage means.",
+   "family_affordability_tier": "Premium",
+   "tuition_source_url": "https://www.aas-sofia.org/admissions/tuition-and-fees",
+   "verified_date": "2026-12-20"
+  },
+  {
    "slug": "costa-rica",
    "country": "Costa Rica",
    "iso2": "CR",
@@ -890,6 +1193,114 @@
    "verified_date": "2026-12-20"
   },
   {
+   "slug": "vietnam",
+   "country": "Vietnam",
+   "iso2": "VN",
+   "region": "Asia",
+   "hub_url": "https://pastcustoms.com/expat/vietnam",
+   "school_hub_city": "Ho Chi Minh City / Hanoi",
+   "benchmark_school_examples": "Saigon South International School (SSIS) / UNIS Hanoi",
+   "tuition_school_year": "2026-2027",
+   "intl_school_tuition_low_usd": 24945,
+   "intl_school_tuition_median_usd": 28399,
+   "intl_school_tuition_high_usd": 31470,
+   "public_school_access": "Limited",
+   "public_school_language": "Vietnamese",
+   "childcare_monthly_usd": 365,
+   "childcare_monthly_low_usd": 211,
+   "childcare_monthly_high_usd": 614,
+   "childcare_subsidy_notes": "No national fee cap applied to the figure; reported private full-day preschool fees in the hub city.",
+   "family_4_monthly_cost_no_school_usd": 1704,
+   "intl_school_monthly_2_children_usd": 4733,
+   "family_4_monthly_cost_with_2_intl_schools_usd": 6437,
+   "family_cost_formula": "family_comfortable_usd 1,704 (Past Customs 2027 Affordability Index) + 2 x median tuition 28,399 / 12 = 1,704 + 4,733 = 6,437",
+   "dependent_visa_addon_notes": "Work-permit/TRC holders sponsor spouse and children under 18 on TT Family Visit Visas / dependent TRCs.",
+   "family_affordability_tier": "Premium",
+   "tuition_source_url": "https://www.ssis.edu.vn/admissions/tuition-and-fees",
+   "verified_date": "2026-12-20"
+  },
+  {
+   "slug": "georgia",
+   "country": "Georgia",
+   "iso2": "GE",
+   "region": "Europe",
+   "hub_url": "https://pastcustoms.com/expat/georgia",
+   "school_hub_city": "Tbilisi",
+   "benchmark_school_examples": "QSI International School of Tbilisi",
+   "tuition_school_year": "2026-2027",
+   "intl_school_tuition_low_usd": 21400,
+   "intl_school_tuition_median_usd": 24800,
+   "intl_school_tuition_high_usd": 24800,
+   "public_school_access": "Free (Local Language)",
+   "public_school_language": "Georgian",
+   "childcare_monthly_usd": 328,
+   "childcare_monthly_low_usd": 193,
+   "childcare_monthly_high_usd": 541,
+   "childcare_subsidy_notes": "No national fee cap applied to the figure; reported private full-day preschool fees in the hub city.",
+   "family_4_monthly_cost_no_school_usd": 2336,
+   "intl_school_monthly_2_children_usd": 4133,
+   "family_4_monthly_cost_with_2_intl_schools_usd": 6469,
+   "family_cost_formula": "family_comfortable_usd 2,336 (Past Customs 2027 Affordability Index) + 2 x median tuition 24,800 / 12 = 2,336 + 4,133 = 6,469",
+   "dependent_visa_addon_notes": "US citizen children receive the same 365-day visa-free stay with no dependent income add-on.",
+   "family_affordability_tier": "Premium",
+   "tuition_source_url": "https://tbilisi.qsi.org/admissions/tuition-and-fees",
+   "verified_date": "2026-12-20"
+  },
+  {
+   "slug": "malaysia",
+   "country": "Malaysia",
+   "iso2": "MY",
+   "region": "Asia",
+   "hub_url": "https://pastcustoms.com/expat/malaysia",
+   "school_hub_city": "Kuala Lumpur / Penang",
+   "benchmark_school_examples": "International School of Kuala Lumpur (ISKL)",
+   "tuition_school_year": "2026-2027",
+   "intl_school_tuition_low_usd": 23412,
+   "intl_school_tuition_median_usd": 27234,
+   "intl_school_tuition_high_usd": 30101,
+   "public_school_access": "Limited",
+   "public_school_language": "Malay (Bahasa Melayu)",
+   "childcare_monthly_usd": 334,
+   "childcare_monthly_low_usd": 191,
+   "childcare_monthly_high_usd": 573,
+   "childcare_subsidy_notes": "No national fee cap applied to the figure; reported private full-day preschool fees in the hub city.",
+   "family_4_monthly_cost_no_school_usd": 1941,
+   "intl_school_monthly_2_children_usd": 4539,
+   "family_4_monthly_cost_with_2_intl_schools_usd": 6480,
+   "family_cost_formula": "family_comfortable_usd 1,941 (Past Customs 2027 Affordability Index) + 2 x median tuition 27,234 / 12 = 1,941 + 4,539 = 6,480",
+   "dependent_visa_addon_notes": "DE Rantau and MM2H include dependent passes for spouse and unmarried children.",
+   "family_affordability_tier": "Premium",
+   "tuition_source_url": "https://www.iskl.edu.my/admissions/tuition-and-fees/",
+   "verified_date": "2026-12-20"
+  },
+  {
+   "slug": "philippines",
+   "country": "Philippines",
+   "iso2": "PH",
+   "region": "Asia",
+   "hub_url": "https://pastcustoms.com/expat/philippines",
+   "school_hub_city": "Manila / Cebu",
+   "benchmark_school_examples": "International School Manila (ISM)",
+   "tuition_school_year": "2026-2027",
+   "intl_school_tuition_low_usd": 23500,
+   "intl_school_tuition_median_usd": 26500,
+   "intl_school_tuition_high_usd": 29500,
+   "public_school_access": "Limited",
+   "public_school_language": "English & Filipino",
+   "childcare_monthly_usd": 281,
+   "childcare_monthly_low_usd": 156,
+   "childcare_monthly_high_usd": 546,
+   "childcare_subsidy_notes": "No national fee cap applied to the figure; reported private full-day preschool fees in the hub city.",
+   "family_4_monthly_cost_no_school_usd": 2085,
+   "intl_school_monthly_2_children_usd": 4417,
+   "family_4_monthly_cost_with_2_intl_schools_usd": 6502,
+   "family_cost_formula": "family_comfortable_usd 2,085 (Past Customs 2027 Affordability Index) + 2 x median tuition 26,500 / 12 = 2,085 + 4,417 = 6,502",
+   "dependent_visa_addon_notes": "SRRV covers principal + 2 dependents (spouse + 1 child, or 2 children) with no extra deposit; +USD 15,000 deposit per additional dependent beyond 2.",
+   "family_affordability_tier": "Premium",
+   "tuition_source_url": "https://www.ismanila.org/admissions/tuition-and-fees",
+   "verified_date": "2026-12-20"
+  },
+  {
    "slug": "latvia",
    "country": "Latvia",
    "iso2": "LV",
@@ -914,6 +1325,33 @@
    "dependent_visa_addon_notes": "Remote work D-visa: principal applicant; family members need separate eligibility.",
    "family_affordability_tier": "Premium",
    "tuition_source_url": "https://www.state.gov/wp-content/uploads/2026/10/Riga-2026-Fact-Sheet-Latvia-1.pdf",
+   "verified_date": "2026-12-20"
+  },
+  {
+   "slug": "cyprus",
+   "country": "Cyprus",
+   "iso2": "CY",
+   "region": "Europe",
+   "hub_url": "https://pastcustoms.com/expat/cyprus",
+   "school_hub_city": "Nicosia / Limassol",
+   "benchmark_school_examples": "American International School in Cyprus (AISC, Nicosia)",
+   "tuition_school_year": "2026-2027",
+   "intl_school_tuition_low_usd": 13467,
+   "intl_school_tuition_median_usd": 15819,
+   "intl_school_tuition_high_usd": 19132,
+   "public_school_access": "Free (Local Language)",
+   "public_school_language": "Greek",
+   "childcare_monthly_usd": 481,
+   "childcare_monthly_low_usd": 321,
+   "childcare_monthly_high_usd": 695,
+   "childcare_subsidy_notes": "No national fee cap applied to the figure; reported private full-day preschool fees in the hub city.",
+   "family_4_monthly_cost_no_school_usd": 4037,
+   "intl_school_monthly_2_children_usd": 2636,
+   "family_4_monthly_cost_with_2_intl_schools_usd": 6673,
+   "family_cost_formula": "family_comfortable_usd 4,037 (Past Customs 2027 Affordability Index) + 2 x median tuition 15,819 / 12 = 4,037 + 2,636 = 6,673",
+   "dependent_visa_addon_notes": "Digital Nomad Visa adds +20% for spouse and +15% per child; Reg 6(2) adds +EUR 15,000/yr spouse and +EUR 10,000/yr per child.",
+   "family_affordability_tier": "Premium",
+   "tuition_source_url": "https://www.aisc.ac.cy/admissions/tuition-and-fees/",
    "verified_date": "2026-12-20"
   },
   {
@@ -971,6 +1409,33 @@
    "verified_date": "2026-12-20"
   },
   {
+   "slug": "greece",
+   "country": "Greece",
+   "iso2": "GR",
+   "region": "Europe",
+   "hub_url": "https://pastcustoms.com/expat/greece",
+   "school_hub_city": "Athens / Thessaloniki",
+   "benchmark_school_examples": "American Community Schools (ACS) Athens",
+   "tuition_school_year": "2026-2027",
+   "intl_school_tuition_low_usd": 15177,
+   "intl_school_tuition_median_usd": 16994,
+   "intl_school_tuition_high_usd": 18598,
+   "public_school_access": "Free (Local Language)",
+   "public_school_language": "Greek",
+   "childcare_monthly_usd": 513,
+   "childcare_monthly_low_usd": 321,
+   "childcare_monthly_high_usd": 802,
+   "childcare_subsidy_notes": "No national fee cap applied to the figure; reported private full-day preschool fees in the hub city.",
+   "family_4_monthly_cost_no_school_usd": 3950,
+   "intl_school_monthly_2_children_usd": 2832,
+   "family_4_monthly_cost_with_2_intl_schools_usd": 6782,
+   "family_cost_formula": "family_comfortable_usd 3,950 (Past Customs 2027 Affordability Index) + 2 x median tuition 16,994 / 12 = 3,950 + 2,832 = 6,782",
+   "dependent_visa_addon_notes": "FIP and Digital Nomad visas add +20% monthly net income for spouse and +15% per dependent child.",
+   "family_affordability_tier": "Premium",
+   "tuition_source_url": "https://www.acs.gr/admissions/tuition-and-fees/",
+   "verified_date": "2026-12-20"
+  },
+  {
    "slug": "malta",
    "country": "Malta",
    "iso2": "MT",
@@ -995,6 +1460,33 @@
    "dependent_visa_addon_notes": "Nomad Residence Permit and Global Residence Programme: spouse and dependent children may be included.",
    "family_affordability_tier": "Premium",
    "tuition_source_url": "https://www.state.gov/wp-content/uploads/2026/08/Valletta-2026-Fact-Sheet-Malta.pdf",
+   "verified_date": "2026-12-20"
+  },
+  {
+   "slug": "thailand",
+   "country": "Thailand",
+   "iso2": "TH",
+   "region": "Asia",
+   "hub_url": "https://pastcustoms.com/expat/thailand",
+   "school_hub_city": "Bangkok / Chiang Mai",
+   "benchmark_school_examples": "International School Bangkok (ISB)",
+   "tuition_school_year": "2026-2027",
+   "intl_school_tuition_low_usd": 27746,
+   "intl_school_tuition_median_usd": 30667,
+   "intl_school_tuition_high_usd": 33295,
+   "public_school_access": "Limited",
+   "public_school_language": "Thai",
+   "childcare_monthly_usd": 467,
+   "childcare_monthly_low_usd": 263,
+   "childcare_monthly_high_usd": 818,
+   "childcare_subsidy_notes": "No national fee cap applied to the figure; reported private full-day preschool fees in the hub city.",
+   "family_4_monthly_cost_no_school_usd": 1873,
+   "intl_school_monthly_2_children_usd": 5111,
+   "family_4_monthly_cost_with_2_intl_schools_usd": 6984,
+   "family_cost_formula": "family_comfortable_usd 1,873 (Past Customs 2027 Affordability Index) + 2 x median tuition 30,667 / 12 = 1,873 + 5,111 = 6,984",
+   "dependent_visa_addon_notes": "DTV and BOI LTR visas allow spouse and children under 20 as dependents.",
+   "family_affordability_tier": "Premium",
+   "tuition_source_url": "https://www.isb.ac.th/admissions/tuition-and-fees",
    "verified_date": "2026-12-20"
   },
   {
@@ -1052,6 +1544,114 @@
    "verified_date": "2026-12-20"
   },
   {
+   "slug": "indonesia",
+   "country": "Indonesia",
+   "iso2": "ID",
+   "region": "Asia",
+   "hub_url": "https://pastcustoms.com/expat/indonesia",
+   "school_hub_city": "Jakarta / Bali",
+   "benchmark_school_examples": "Jakarta Intercultural School (JIS) / Green School Bali",
+   "tuition_school_year": "2026-2027",
+   "intl_school_tuition_low_usd": 28500,
+   "intl_school_tuition_median_usd": 33000,
+   "intl_school_tuition_high_usd": 35500,
+   "public_school_access": "Limited",
+   "public_school_language": "Indonesian (Bahasa Indonesia)",
+   "childcare_monthly_usd": 298,
+   "childcare_monthly_low_usd": 163,
+   "childcare_monthly_high_usd": 516,
+   "childcare_subsidy_notes": "No national fee cap applied to the figure; reported private full-day preschool fees in the hub city.",
+   "family_4_monthly_cost_no_school_usd": 1773,
+   "intl_school_monthly_2_children_usd": 5500,
+   "family_4_monthly_cost_with_2_intl_schools_usd": 7273,
+   "family_cost_formula": "family_comfortable_usd 1,773 (Past Customs 2027 Affordability Index) + 2 x median tuition 33,000 / 12 = 1,773 + 5,500 = 7,273",
+   "dependent_visa_addon_notes": "Dependent KITAS permits cover spouse and minor children under the primary KITAS sponsor.",
+   "family_affordability_tier": "Premium",
+   "tuition_source_url": "https://www.jisedu.or.id/admissions/tuition-and-fees",
+   "verified_date": "2026-12-20"
+  },
+  {
+   "slug": "romania",
+   "country": "Romania",
+   "iso2": "RO",
+   "region": "Europe",
+   "hub_url": "https://pastcustoms.com/expat/romania",
+   "school_hub_city": "Bucharest",
+   "benchmark_school_examples": "American International School of Bucharest (AISB)",
+   "tuition_school_year": "2026-2027",
+   "intl_school_tuition_low_usd": 25224,
+   "intl_school_tuition_median_usd": 28217,
+   "intl_school_tuition_high_usd": 30568,
+   "public_school_access": "Free (Local Language)",
+   "public_school_language": "Romanian",
+   "childcare_monthly_usd": 480,
+   "childcare_monthly_low_usd": 300,
+   "childcare_monthly_high_usd": 760,
+   "childcare_subsidy_notes": "No national fee cap applied to the figure; reported private full-day preschool fees in the hub city.",
+   "family_4_monthly_cost_no_school_usd": 2906,
+   "intl_school_monthly_2_children_usd": 4703,
+   "family_4_monthly_cost_with_2_intl_schools_usd": 7609,
+   "family_cost_formula": "family_comfortable_usd 2,906 (Past Customs 2027 Affordability Index) + 2 x median tuition 28,217 / 12 = 2,906 + 4,703 = 7,609",
+   "dependent_visa_addon_notes": "Family reunification requires housing and proof of minimum net income per dependent.",
+   "family_affordability_tier": "Premium",
+   "tuition_source_url": "https://www.aisb.ro/admissions/tuition-and-fees/",
+   "verified_date": "2026-12-20"
+  },
+  {
+   "slug": "croatia",
+   "country": "Croatia",
+   "iso2": "HR",
+   "region": "Europe",
+   "hub_url": "https://pastcustoms.com/expat/croatia",
+   "school_hub_city": "Zagreb",
+   "benchmark_school_examples": "American International School of Zagreb (AISZ)",
+   "tuition_school_year": "2026-2027",
+   "intl_school_tuition_low_usd": 22980,
+   "intl_school_tuition_median_usd": 25117,
+   "intl_school_tuition_high_usd": 26934,
+   "public_school_access": "Free (Local Language)",
+   "public_school_language": "Croatian",
+   "childcare_monthly_usd": 374,
+   "childcare_monthly_low_usd": 214,
+   "childcare_monthly_high_usd": 588,
+   "childcare_subsidy_notes": "No national fee cap applied to the figure; reported private full-day preschool fees in the hub city.",
+   "family_4_monthly_cost_no_school_usd": 3530,
+   "intl_school_monthly_2_children_usd": 4186,
+   "family_4_monthly_cost_with_2_intl_schools_usd": 7716,
+   "family_cost_formula": "family_comfortable_usd 3,530 (Past Customs 2027 Affordability Index) + 2 x median tuition 25,117 / 12 = 3,530 + 4,186 = 7,716",
+   "dependent_visa_addon_notes": "Digital Nomad Temporary Stay adds +10% monthly income threshold per accompanying family member.",
+   "family_affordability_tier": "Premium",
+   "tuition_source_url": "https://www.aisz.hr/admissions/tuition-and-fees",
+   "verified_date": "2026-12-20"
+  },
+  {
+   "slug": "japan",
+   "country": "Japan",
+   "iso2": "JP",
+   "region": "Asia",
+   "hub_url": "https://pastcustoms.com/expat/japan",
+   "school_hub_city": "Tokyo / Osaka",
+   "benchmark_school_examples": "American School in Japan (ASIJ, Tokyo)",
+   "tuition_school_year": "2026-2027",
+   "intl_school_tuition_low_usd": 19796,
+   "intl_school_tuition_median_usd": 21343,
+   "intl_school_tuition_high_usd": 21961,
+   "public_school_access": "Free (Local Language)",
+   "public_school_language": "Japanese",
+   "childcare_monthly_usd": 402,
+   "childcare_monthly_low_usd": 217,
+   "childcare_monthly_high_usd": 804,
+   "childcare_subsidy_notes": "No national fee cap applied to the figure; reported private full-day preschool fees in the hub city.",
+   "family_4_monthly_cost_no_school_usd": 4168,
+   "intl_school_monthly_2_children_usd": 3557,
+   "family_4_monthly_cost_with_2_intl_schools_usd": 7725,
+   "family_cost_formula": "family_comfortable_usd 4,168 (Past Customs 2027 Affordability Index) + 2 x median tuition 21,343 / 12 = 4,168 + 3,557 = 7,725",
+   "dependent_visa_addon_notes": "Dependent Visa covers spouse and children of work-visa holders; Digital Nomad Visa includes accompanying spouse and children.",
+   "family_affordability_tier": "Premium",
+   "tuition_source_url": "https://www.asij.ac.jp/admissions/tuition-and-fees",
+   "verified_date": "2026-12-20"
+  },
+  {
    "slug": "lithuania",
    "country": "Lithuania",
    "iso2": "LT",
@@ -1106,6 +1706,33 @@
    "verified_date": "2026-12-20"
   },
   {
+   "slug": "new-zealand",
+   "country": "New Zealand",
+   "iso2": "NZ",
+   "region": "Oceania",
+   "hub_url": "https://pastcustoms.com/expat/new-zealand",
+   "school_hub_city": "Auckland / Wellington",
+   "benchmark_school_examples": "ACG Parnell College (private Cambridge benchmark; public K-12 is FREE in English for work/resident visa holders)",
+   "tuition_school_year": "2026",
+   "intl_school_tuition_low_usd": 13391,
+   "intl_school_tuition_median_usd": 14730,
+   "intl_school_tuition_high_usd": 15801,
+   "public_school_access": "Free for Legal Residents",
+   "public_school_language": "English",
+   "childcare_monthly_usd": 777,
+   "childcare_monthly_low_usd": 536,
+   "childcare_monthly_high_usd": 1071,
+   "childcare_subsidy_notes": "No national fee cap applied to the figure; reported private full-day preschool fees in the hub city.",
+   "family_4_monthly_cost_no_school_usd": 5413,
+   "intl_school_monthly_2_children_usd": 2455,
+   "family_4_monthly_cost_with_2_intl_schools_usd": 7868,
+   "family_cost_formula": "family_comfortable_usd 5,413 (Past Customs 2027 Affordability Index) + 2 x median tuition 14,730 / 12 = 5,413 + 2,455 = 7,868",
+   "dependent_visa_addon_notes": "Accredited Employer Work Visa (above median wage) and Residence Visas include dependent child student visas (domestic fee status).",
+   "family_affordability_tier": "Premium",
+   "tuition_source_url": "https://parnellcollege.acgedu.com/admissions/fees",
+   "verified_date": "2026-12-20"
+  },
+  {
    "slug": "argentina",
    "country": "Argentina",
    "iso2": "AR",
@@ -1130,6 +1757,114 @@
    "dependent_visa_addon_notes": "Rentista/Pensionado: household means assessed per family group; Digital Nomad covers the principal applicant only.",
    "family_affordability_tier": "Premium",
    "tuition_source_url": "https://www.state.gov/wp-content/uploads/2026/08/Buenos-Aires-2026-Fact-Sheet-Argentina.pdf",
+   "verified_date": "2026-12-20"
+  },
+  {
+   "slug": "turkey",
+   "country": "Turkey",
+   "iso2": "TR",
+   "region": "Europe",
+   "hub_url": "https://pastcustoms.com/expat/turkey",
+   "school_hub_city": "Istanbul / Izmir",
+   "benchmark_school_examples": "Istanbul International Community School (IICS)",
+   "tuition_school_year": "2026-2027",
+   "intl_school_tuition_low_usd": 28000,
+   "intl_school_tuition_median_usd": 32000,
+   "intl_school_tuition_high_usd": 35500,
+   "public_school_access": "Free (Local Language)",
+   "public_school_language": "Turkish",
+   "childcare_monthly_usd": 428,
+   "childcare_monthly_low_usd": 234,
+   "childcare_monthly_high_usd": 778,
+   "childcare_subsidy_notes": "No national fee cap applied to the figure; reported private full-day preschool fees in the hub city.",
+   "family_4_monthly_cost_no_school_usd": 2667,
+   "intl_school_monthly_2_children_usd": 5333,
+   "family_4_monthly_cost_with_2_intl_schools_usd": 8000,
+   "family_cost_formula": "family_comfortable_usd 2,667 (Past Customs 2027 Affordability Index) + 2 x median tuition 32,000 / 12 = 2,667 + 5,333 = 8,000",
+   "dependent_visa_addon_notes": "Family residence permits cover spouse and minor children of Ikamet/work-permit holders.",
+   "family_affordability_tier": "Premium",
+   "tuition_source_url": "https://www.iics.k12.tr/admissions/tuition-and-fees",
+   "verified_date": "2026-12-20"
+  },
+  {
+   "slug": "slovenia",
+   "country": "Slovenia",
+   "iso2": "SI",
+   "region": "Europe",
+   "hub_url": "https://pastcustoms.com/expat/slovenia",
+   "school_hub_city": "Ljubljana",
+   "benchmark_school_examples": "Quality Schools International (QSI) Ljubljana / Danila Kumar International School",
+   "tuition_school_year": "2026-2027",
+   "intl_school_tuition_low_usd": 20842,
+   "intl_school_tuition_median_usd": 24049,
+   "intl_school_tuition_high_usd": 25652,
+   "public_school_access": "Free (Local Language)",
+   "public_school_language": "Slovenian (public Danila Kumar IB program offers subsidized English track)",
+   "childcare_monthly_usd": 406,
+   "childcare_monthly_low_usd": 235,
+   "childcare_monthly_high_usd": 620,
+   "childcare_subsidy_notes": "No national fee cap applied to the figure; reported private full-day preschool fees in the hub city.",
+   "family_4_monthly_cost_no_school_usd": 4044,
+   "intl_school_monthly_2_children_usd": 4008,
+   "family_4_monthly_cost_with_2_intl_schools_usd": 8052,
+   "family_cost_formula": "family_comfortable_usd 4,044 (Past Customs 2027 Affordability Index) + 2 x median tuition 24,049 / 12 = 4,044 + 4,008 = 8,052",
+   "dependent_visa_addon_notes": "Digital Nomad Permit allows immediate family reunification; standard permits require proof of sufficient means per family member.",
+   "family_affordability_tier": "Premium",
+   "tuition_source_url": "https://ljubljana.qsi.org/admissions/tuition-and-fees",
+   "verified_date": "2026-12-20"
+  },
+  {
+   "slug": "united-arab-emirates",
+   "country": "United Arab Emirates",
+   "iso2": "AE",
+   "region": "Middle East",
+   "hub_url": "https://pastcustoms.com/expat/united-arab-emirates",
+   "school_hub_city": "Dubai / Abu Dhabi",
+   "benchmark_school_examples": "American School of Dubai (ASD)",
+   "tuition_school_year": "2026-2027",
+   "intl_school_tuition_low_usd": 21239,
+   "intl_school_tuition_median_usd": 23417,
+   "intl_school_tuition_high_usd": 25596,
+   "public_school_access": "Limited",
+   "public_school_language": "Arabic (UAE nationals)",
+   "childcare_monthly_usd": 1035,
+   "childcare_monthly_low_usd": 681,
+   "childcare_monthly_high_usd": 1498,
+   "childcare_subsidy_notes": "No national fee cap applied to the figure; reported private full-day preschool fees in the hub city.",
+   "family_4_monthly_cost_no_school_usd": 4156,
+   "intl_school_monthly_2_children_usd": 3903,
+   "family_4_monthly_cost_with_2_intl_schools_usd": 8059,
+   "family_cost_formula": "family_comfortable_usd 4,156 (Past Customs 2027 Affordability Index) + 2 x median tuition 23,417 / 12 = 4,156 + 3,903 = 8,059",
+   "dependent_visa_addon_notes": "Sponsoring family in UAE requires minimum AED 4,000/mo salary (or AED 3,000 + accommodation); Golden Visa sponsors spouse and children of any age.",
+   "family_affordability_tier": "Premium",
+   "tuition_source_url": "https://www.asdubai.org/admissions/tuition-and-fees",
+   "verified_date": "2026-12-20"
+  },
+  {
+   "slug": "australia",
+   "country": "Australia",
+   "iso2": "AU",
+   "region": "Oceania",
+   "hub_url": "https://pastcustoms.com/expat/australia",
+   "school_hub_city": "Sydney / Melbourne",
+   "benchmark_school_examples": "International Grammar School Sydney / Scotch College (private K-12 benchmark; public schools free for PR, AUD 6K-17K/yr for 482 temp visa)",
+   "tuition_school_year": "2026",
+   "intl_school_tuition_low_usd": 11959,
+   "intl_school_tuition_median_usd": 14221,
+   "intl_school_tuition_high_usd": 16484,
+   "public_school_access": "Tuition for Non-Citizens",
+   "public_school_language": "English",
+   "childcare_monthly_usd": 1551,
+   "childcare_monthly_low_usd": 1164,
+   "childcare_monthly_high_usd": 2069,
+   "childcare_subsidy_notes": "No national fee cap applied to the figure; reported private full-day preschool fees in the hub city.",
+   "family_4_monthly_cost_no_school_usd": 5757,
+   "intl_school_monthly_2_children_usd": 2370,
+   "family_4_monthly_cost_with_2_intl_schools_usd": 8127,
+   "family_cost_formula": "family_comfortable_usd 5,757 (Past Customs 2027 Affordability Index) + 2 x median tuition 14,221 / 12 = 5,757 + 2,370 = 8,127",
+   "dependent_visa_addon_notes": "Subclass 482 includes spouse and children on same sponsorship with no separate income multiplier beyond market salary.",
+   "family_affordability_tier": "Premium",
+   "tuition_source_url": "https://www.igssyd.nsw.edu.au/enrolments/fees/",
    "verified_date": "2026-12-20"
   },
   {
@@ -1403,6 +2138,114 @@
    "verified_date": "2026-12-20"
   },
   {
+   "slug": "scotland",
+   "country": "Scotland",
+   "iso2": "GB",
+   "region": "Europe",
+   "hub_url": "https://pastcustoms.com/expat/scotland",
+   "school_hub_city": "Edinburgh / Glasgow",
+   "benchmark_school_examples": "George Watson's College / Fettes College (independent benchmark; Scottish state K-12 is FREE in English)",
+   "tuition_school_year": "2026-2027",
+   "intl_school_tuition_low_usd": 21082,
+   "intl_school_tuition_median_usd": 24915,
+   "intl_school_tuition_high_usd": 27470,
+   "public_school_access": "Free for Legal Residents",
+   "public_school_language": "English",
+   "childcare_monthly_usd": 1469,
+   "childcare_monthly_low_usd": 1022,
+   "childcare_monthly_high_usd": 1980,
+   "childcare_subsidy_notes": "No national fee cap applied to the figure; reported private full-day preschool fees in the hub city.",
+   "family_4_monthly_cost_no_school_usd": 5632,
+   "intl_school_monthly_2_children_usd": 4152,
+   "family_4_monthly_cost_with_2_intl_schools_usd": 9784,
+   "family_cost_formula": "family_comfortable_usd 5,632 (Past Customs 2027 Affordability Index) + 2 x median tuition 24,915 / 12 = 5,632 + 4,152 = 9,784",
+   "dependent_visa_addon_notes": "UK Skilled Worker adds GBP 315 savings for 1st child, GBP 200 per extra child, plus GBP 776/yr IHS per child.",
+   "family_affordability_tier": "Ultra-Premium",
+   "tuition_source_url": "https://www.gwc.org.uk/admissions/fees",
+   "verified_date": "2026-12-20"
+  },
+  {
+   "slug": "south-korea",
+   "country": "South Korea",
+   "iso2": "KR",
+   "region": "Asia",
+   "hub_url": "https://pastcustoms.com/expat/south-korea",
+   "school_hub_city": "Seoul / Jeju",
+   "benchmark_school_examples": "Seoul Foreign School (SFS)",
+   "tuition_school_year": "2026-2027",
+   "intl_school_tuition_low_usd": 33000,
+   "intl_school_tuition_median_usd": 36500,
+   "intl_school_tuition_high_usd": 39500,
+   "public_school_access": "Free (Local Language)",
+   "public_school_language": "Korean",
+   "childcare_monthly_usd": 559,
+   "childcare_monthly_low_usd": 335,
+   "childcare_monthly_high_usd": 969,
+   "childcare_subsidy_notes": "No national fee cap applied to the figure; reported private full-day preschool fees in the hub city.",
+   "family_4_monthly_cost_no_school_usd": 3724,
+   "intl_school_monthly_2_children_usd": 6083,
+   "family_4_monthly_cost_with_2_intl_schools_usd": 9807,
+   "family_cost_formula": "family_comfortable_usd 3,724 (Past Customs 2027 Affordability Index) + 2 x median tuition 36,500 / 12 = 3,724 + 6,083 = 9,807",
+   "dependent_visa_addon_notes": "F-1-D Workation and E-7 visas allow accompanying spouse and minor children.",
+   "family_affordability_tier": "Ultra-Premium",
+   "tuition_source_url": "https://www.seoulforeign.org/admissions/tuition-and-fees",
+   "verified_date": "2026-12-20"
+  },
+  {
+   "slug": "singapore",
+   "country": "Singapore",
+   "iso2": "SG",
+   "region": "Asia",
+   "hub_url": "https://pastcustoms.com/expat/singapore",
+   "school_hub_city": "Singapore",
+   "benchmark_school_examples": "Singapore American School (SAS)",
+   "tuition_school_year": "2026-2027",
+   "intl_school_tuition_low_usd": 29566,
+   "intl_school_tuition_median_usd": 32254,
+   "intl_school_tuition_high_usd": 34174,
+   "public_school_access": "Tuition for Non-Citizens",
+   "public_school_language": "English",
+   "childcare_monthly_usd": 1229,
+   "childcare_monthly_low_usd": 768,
+   "childcare_monthly_high_usd": 1920,
+   "childcare_subsidy_notes": "No national fee cap applied to the figure; reported private full-day preschool fees in the hub city.",
+   "family_4_monthly_cost_no_school_usd": 4751,
+   "intl_school_monthly_2_children_usd": 5376,
+   "family_4_monthly_cost_with_2_intl_schools_usd": 10127,
+   "family_cost_formula": "family_comfortable_usd 4,751 (Past Customs 2027 Affordability Index) + 2 x median tuition 32,254 / 12 = 4,751 + 5,376 = 10,127",
+   "dependent_visa_addon_notes": "Employment Pass requires minimum SGD 6,000/mo salary to sponsor spouse and children on Dependant's Passes.",
+   "family_affordability_tier": "Ultra-Premium",
+   "tuition_source_url": "https://www.sas.edu.sg/admissions/tuition-and-fees",
+   "verified_date": "2026-12-20"
+  },
+  {
+   "slug": "canada",
+   "country": "Canada",
+   "iso2": "CA",
+   "region": "North America",
+   "hub_url": "https://pastcustoms.com/expat/canada",
+   "school_hub_city": "Toronto / Vancouver",
+   "benchmark_school_examples": "Branksome Hall / Upper Canada College (private IB benchmark; public K-12 is FREE in English/French for work permit & PR holders)",
+   "tuition_school_year": "2026-2027",
+   "intl_school_tuition_low_usd": 26359,
+   "intl_school_tuition_median_usd": 28787,
+   "intl_school_tuition_high_usd": 30868,
+   "public_school_access": "Free for Legal Residents",
+   "public_school_language": "English or French",
+   "childcare_monthly_usd": 451,
+   "childcare_monthly_low_usd": 277,
+   "childcare_monthly_high_usd": 971,
+   "childcare_subsidy_notes": "No national fee cap applied to the figure; reported private full-day preschool fees in the hub city.",
+   "family_4_monthly_cost_no_school_usd": 5495,
+   "intl_school_monthly_2_children_usd": 4798,
+   "family_4_monthly_cost_with_2_intl_schools_usd": 10293,
+   "family_cost_formula": "family_comfortable_usd 5,495 (Past Customs 2027 Affordability Index) + 2 x median tuition 28,787 / 12 = 5,495 + 4,798 = 10,293",
+   "dependent_visa_addon_notes": "Express Entry settlement funds add CAD 3,738 for 2nd member and ~CAD 4,300 per additional child (CAD 28,362 for family of 4).",
+   "family_affordability_tier": "Ultra-Premium",
+   "tuition_source_url": "https://www.branksome.on.ca/admissions/tuition-and-fees",
+   "verified_date": "2026-12-20"
+  },
+  {
    "slug": "austria",
    "country": "Austria",
    "iso2": "AT",
@@ -1538,6 +2381,33 @@
    "verified_date": "2026-12-20"
   },
   {
+   "slug": "belgium",
+   "country": "Belgium",
+   "iso2": "BE",
+   "region": "Europe",
+   "hub_url": "https://pastcustoms.com/expat/belgium",
+   "school_hub_city": "Brussels / Antwerp",
+   "benchmark_school_examples": "International School of Brussels (ISB)",
+   "tuition_school_year": "2026-2027",
+   "intl_school_tuition_low_usd": 40990,
+   "intl_school_tuition_median_usd": 45318,
+   "intl_school_tuition_high_usd": 48792,
+   "public_school_access": "Free (Local Language)",
+   "public_school_language": "French or Dutch (German in East Belgium)",
+   "childcare_monthly_usd": 834,
+   "childcare_monthly_low_usd": 481,
+   "childcare_monthly_high_usd": 1283,
+   "childcare_subsidy_notes": "No national fee cap applied to the figure; reported private full-day preschool fees in the hub city.",
+   "family_4_monthly_cost_no_school_usd": 5306,
+   "intl_school_monthly_2_children_usd": 7553,
+   "family_4_monthly_cost_with_2_intl_schools_usd": 12859,
+   "family_cost_formula": "family_comfortable_usd 5,306 (Past Customs 2027 Affordability Index) + 2 x median tuition 45,318 / 12 = 5,306 + 7,553 = 12,859",
+   "dependent_visa_addon_notes": "Family reunification requires stable income of at least 120% of the Belgian social integration rate (~EUR 2,131/mo net).",
+   "family_affordability_tier": "Ultra-Premium",
+   "tuition_source_url": "https://www.isb.be/admissions/tuition-and-fees",
+   "verified_date": "2026-12-20"
+  },
+  {
    "slug": "england",
    "country": "England",
    "iso2": "GB",
@@ -1589,6 +2459,33 @@
    "dependent_visa_addon_notes": "B permit without gainful employment: spouse included; sufficient means for the full household required.",
    "family_affordability_tier": "Ultra-Premium",
    "tuition_source_url": "https://resources.finalsite.net/images/v1772098692/zurich/caj56genonzbf5irtvnw/financial_regulations_prospective_families_2026_27.pdf",
+   "verified_date": "2026-12-20"
+  },
+  {
+   "slug": "taiwan",
+   "country": "Taiwan",
+   "iso2": "TW",
+   "region": "Asia",
+   "hub_url": "https://pastcustoms.com/expat/taiwan",
+   "school_hub_city": "Taipei",
+   "benchmark_school_examples": "Taipei American School (TAS)",
+   "tuition_school_year": "2026-2027",
+   "intl_school_tuition_low_usd": 26576,
+   "intl_school_tuition_median_usd": 28992,
+   "intl_school_tuition_high_usd": 30804,
+   "public_school_access": "Free (Local Language)",
+   "public_school_language": "Mandarin Chinese",
+   "childcare_monthly_usd": 544,
+   "childcare_monthly_low_usd": 362,
+   "childcare_monthly_high_usd": 846,
+   "childcare_subsidy_notes": "No national fee cap applied to the figure; reported private full-day preschool fees in the hub city.",
+   "family_4_monthly_cost_no_school_usd": null,
+   "intl_school_monthly_2_children_usd": 4832,
+   "family_4_monthly_cost_with_2_intl_schools_usd": null,
+   "family_cost_formula": "World Bank PLI not published for Taiwan; 2 x median intl school tuition = 4,832/mo",
+   "dependent_visa_addon_notes": "Employment Gold Card includes dependent ARC residency for spouse and minor children with no extra income add-on.",
+   "family_affordability_tier": null,
+   "tuition_source_url": "https://www.tas.edu.tw/admissions/tuition-and-fees",
    "verified_date": "2026-12-20"
   }
  ]
