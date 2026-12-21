@@ -1,0 +1,61 @@
+rank,country,slug,region,benchmark_cities,price_level_index_us_100,price_level_year,solo_modest_usd,couple_comfortable_usd,family_comfortable_usd,couple_pct_vs_us_baseline,primary_long_stay_visa_pathway,irs_income_tax_treaty,ssa_totalization,monthly_savings_vs_new_york_usd,monthly_savings_vs_san_francisco_usd,monthly_savings_vs_miami_usd,hub_url
+1,Bulgaria,bulgaria,Europe,Sofia / Plovdiv,23.9,2025,505,918,1348,-77.9,D-Type Long-Stay Visa (Retiree or TRO),Yes,No,4467,5432,4638,https://pastcustoms.com/expat/bulgaria
+2,Vietnam,vietnam,Asia,Ho Chi Minh City / Da Nang,29.6,2024,640,1160,1704,-72.1,Employer work permit or Vietnam e-visa (up to 90 days),No,No,4225,5190,4396,https://pastcustoms.com/expat/vietnam
+3,Indonesia,indonesia,Asia,Bali / Jakarta,30.7,2025,666,1206,1773,-71.0,E33G Remote Worker KITAS or B211A Visit Visa,Yes,No,4179,5144,4350,https://pastcustoms.com/expat/indonesia
+4,Thailand,thailand,Asia,Bangkok / Chiang Mai,32.3,2025,703,1273,1873,-69.4,"Destination Thailand Visa, O-A retirement visa, or LTR visa",Yes,No,4112,5077,4283,https://pastcustoms.com/expat/thailand
+5,Malaysia,malaysia,Asia,Kuala Lumpur / Penang,33.4,2025,730,1320,1941,-68.3,DE Rantau Nomad Pass or MM2H Residency,No,No,4065,5030,4236,https://pastcustoms.com/expat/malaysia
+6,Philippines,philippines,Asia,Manila / Cebu,35.7,2025,782,1418,2085,-65.9,SRRV retirement visa,Yes,No,3967,4932,4138,https://pastcustoms.com/expat/philippines
+7,Paraguay,paraguay,South America,Asuncion,38.1,2025,853,1538,2268,-63.1,Temporary Residency (2-year path to permanent),No,No,3847,4812,4018,https://pastcustoms.com/expat/paraguay
+8,Dominican Republic,dominican-republic,Central America & Caribbean,Santo Domingo / Punta Cana,38.4,2025,858,1549,2283,-62.8,Pensionado or Rentista residency,No,No,3836,4801,4007,https://pastcustoms.com/expat/dominican-republic
+9,Bolivia,bolivia,South America,La Paz / Santa Cruz,39.1,2025,872,1576,2321,-62.1,Temporary Residence (Object of Stay),No,No,3809,4774,3980,https://pastcustoms.com/expat/bolivia
+10,Georgia,georgia,Europe,Tbilisi / Batumi,39.7,2025,879,1586,2336,-61.9,365-Day Visa-Free Stay or Small Business (1% tax),Yes,No,3799,4764,3970,https://pastcustoms.com/expat/georgia
+11,Colombia,colombia,South America,Medellin / Bogota,41.1,2025,917,1657,2439,-60.2,V Digital Nomad or M Migrant visa,No,No,3728,4693,3899,https://pastcustoms.com/expat/colombia
+12,Ecuador,ecuador,South America,Quito / Cuenca,44.2,2025,984,1779,2619,-57.3,"Pensioner, Rentista, or Digital Nomad visa",No,No,3606,4571,3777,https://pastcustoms.com/expat/ecuador
+13,Guatemala,guatemala,Central America & Caribbean,Antigua / Guatemala City,44.7,2025,994,1795,2645,-56.9,Pensionado or Rentista temporary residency,No,No,3590,4555,3761,https://pastcustoms.com/expat/guatemala
+14,Turkey,turkey,Europe,Istanbul / Antalya,45.0,2025,1002,1811,2667,-56.5,Short-Term Residence Permit (Ikamet),Yes,No,3574,4539,3745,https://pastcustoms.com/expat/turkey
+15,Argentina,argentina,South America,Buenos Aires,45.3,2021,1021,1842,2713,-55.8,"Rentista, Pensionado, or Digital Nomad visa",No,No,3543,4508,3714,https://pastcustoms.com/expat/argentina
+16,Brazil,brazil,South America,Sao Paulo / Rio de Janeiro,46.2,2025,1036,1870,2752,-55.1,VITEM XIV Digital Nomad or Retirement visa,No,Yes,3515,4480,3686,https://pastcustoms.com/expat/brazil
+17,Honduras,honduras,Central America & Caribbean,Roatan / Tegucigalpa,48.6,2025,1080,1950,2869,-53.2,Pensionado or Rentista residency,No,No,3435,4400,3606,https://pastcustoms.com/expat/honduras
+18,Romania,romania,Europe,Bucharest / Cluj-Napoca,48.8,2025,1092,1971,2906,-52.7,Digital Nomad Visa or Long-Stay D Visa,Yes,Yes,3414,4379,3585,https://pastcustoms.com/expat/romania
+19,Panama,panama,Central America & Caribbean,Panama City / Boquete,49.7,2025,1119,2019,2975,-51.5,Friendly Nations or Pensionado visa,No,No,3366,4331,3537,https://pastcustoms.com/expat/panama
+20,Chile,chile,South America,Santiago,51.2,2025,1155,2084,3070,-49.9,Temporary Residence (Rentista or Remote),Yes,Yes,3301,4266,3472,https://pastcustoms.com/expat/chile
+21,Peru,peru,South America,Lima / Cusco,54.0,2025,1200,2169,3194,-47.9,Rentista or Independent Worker residency,No,No,3216,4181,3387,https://pastcustoms.com/expat/peru
+22,Belize,belize,Central America & Caribbean,Belize City / Ambergris Caye,54.4,2025,1208,2183,3213,-47.6,Qualified Retirement Program (QRP) or Long-Stay,No,No,3202,4167,3373,https://pastcustoms.com/expat/belize
+23,Poland,poland,Europe,Warsaw / Krakow,54.9,2025,1240,2236,3296,-46.3,Temporary Residence (work or business),Yes,Yes,3149,4114,3320,https://pastcustoms.com/expat/poland
+24,Hungary,hungary,Europe,Budapest,57.9,2025,1298,2345,3455,-43.7,White Card (Digital Nomad) or Guest Investor,No,Yes,3040,4005,3211,https://pastcustoms.com/expat/hungary
+25,Mexico,mexico,Central America & Caribbean,Mexico City / Merida,58.8,2025,1309,2367,3486,-43.1,Temporary Resident (economic solvency),Yes,No,3018,3983,3189,https://pastcustoms.com/expat/mexico
+26,Croatia,croatia,Europe,Zagreb / Split,58.8,2025,1327,2396,3530,-42.4,Digital Nomad Temporary Stay (up to 18 months),No,No,2989,3954,3160,https://pastcustoms.com/expat/croatia
+27,Costa Rica,costa-rica,Central America & Caribbean,San Jose / Guanacaste,62.5,2025,1397,2524,3718,-39.4,"Pensionado, Rentista, or Digital Nomad",No,No,2861,3826,3032,https://pastcustoms.com/expat/costa-rica
+28,South Korea,south-korea,Asia,Seoul / Busan,61.9,2025,1400,2527,3724,-39.3,F-1-D workation visa or employer work status,Yes,Yes,2858,3823,3029,https://pastcustoms.com/expat/south-korea
+29,Latvia,latvia,Europe,Riga,62.4,2025,1402,2528,3727,-39.3,Digital Nomad or EU Blue Card permit,Yes,No,2857,3822,3028,https://pastcustoms.com/expat/latvia
+30,Lithuania,lithuania,Europe,Vilnius,62.1,2025,1403,2529,3727,-39.3,Startup Visa or Highly Skilled permit,Yes,No,2856,3821,3027,https://pastcustoms.com/expat/lithuania
+31,Portugal,portugal,Europe,Lisbon / Porto,64.9,2025,1474,2657,3914,-36.2,D7 Passive Income or D8 Digital Nomad,Yes,Yes,2728,3693,2899,https://pastcustoms.com/expat/portugal
+32,Greece,greece,Europe,Athens / Crete,65.5,2025,1487,2681,3950,-35.6,Digital Nomad visa or Financially Independent Person residence,Yes,Yes,2704,3669,2875,https://pastcustoms.com/expat/greece
+33,Czech Republic,czech-republic,Europe,Prague,67.0,2025,1517,2735,4031,-34.3,Zivnostensky list (Trade License) or Employee Card,Yes,Yes,2650,3615,2821,https://pastcustoms.com/expat/czech-republic
+34,Cyprus,cyprus,Europe,Limassol / Paphos,66.9,2025,1519,2740,4037,-34.2,Digital Nomad Visa or Category F Residency,Yes,No,2645,3610,2816,https://pastcustoms.com/expat/cyprus
+35,Slovenia,slovenia,Europe,Ljubljana,67.0,2025,1522,2743,4044,-34.1,Digital Nomad Residence Permit or Work Permit,Yes,Yes,2642,3607,2813,https://pastcustoms.com/expat/slovenia
+36,Spain,spain,Europe,Madrid / Valencia,68.7,2025,1559,2812,4143,-32.5,Non-Lucrative (NLV) or Digital Nomad visa,Yes,Yes,2573,3538,2744,https://pastcustoms.com/expat/spain
+37,United Arab Emirates,united-arab-emirates,Middle East,Dubai / Abu Dhabi,68.8,2025,1564,2819,4156,-32.3,Virtual work residence or employer sponsored residence,No,No,2566,3531,2737,https://pastcustoms.com/expat/united-arab-emirates
+38,Japan,japan,Asia,Tokyo / Osaka,69.0,2025,1569,2828,4168,-32.1,Employer sponsored work status or Digital Nomad visa (Designated Activities),Yes,Yes,2557,3522,2728,https://pastcustoms.com/expat/japan
+39,Malta,malta,Europe,Valletta / Sliema,69.0,2025,1573,2833,4177,-31.9,Nomad Residence Permit or MPRP,Yes,No,2552,3517,2723,https://pastcustoms.com/expat/malta
+40,Uruguay,uruguay,South America,Montevideo / Punta del Este,72.5,2025,1631,2942,4335,-29.3,Legal Residency by Independent Income,No,Yes,2443,3408,2614,https://pastcustoms.com/expat/uruguay
+41,Italy,italy,Europe,Milan / Rome,72.9,2025,1655,2984,4401,-28.3,Elective Residence or Digital Nomad visa,Yes,Yes,2401,3366,2572,https://pastcustoms.com/expat/italy
+42,Estonia,estonia,Europe,Tallinn,75.9,2025,1711,3086,4546,-25.9,Digital Nomad Visa or Startup residence,Yes,No,2299,3264,2470,https://pastcustoms.com/expat/estonia
+43,Singapore,singapore,Asia,Singapore,78.3,2025,1789,3221,4751,-22.6,Employment Pass,No,No,2164,3129,2335,https://pastcustoms.com/expat/singapore
+44,Germany,germany,Europe,Berlin / Munich,81.2,2025,1883,3387,4999,-18.6,"EU Blue Card, Freelance, or Opportunity Card",Yes,Yes,1998,2963,2169,https://pastcustoms.com/expat/germany
+45,France,france,Europe,Paris / Lyon,82.8,2025,1899,3421,5044,-17.8,Long-Stay Visitor (VLS-TS) or Passeport Talent,Yes,Yes,1964,2929,2135,https://pastcustoms.com/expat/france
+46,Austria,austria,Europe,Vienna,84.8,2025,1963,3530,5206,-15.2,Red-White-Red Card or Settlement Permit,Yes,Yes,1855,2820,2026,https://pastcustoms.com/expat/austria
+47,Belgium,belgium,Europe,Brussels / Antwerp,87.2,2025,1999,3598,5306,-13.6,Professional Card (Self-Employed) or Single Permit,Yes,Yes,1787,2752,1958,https://pastcustoms.com/expat/belgium
+48,Netherlands,netherlands,Europe,Amsterdam / Utrecht,86.7,2025,2006,3609,5322,-13.3,DAFT (Dutch-American Friendship Treaty),Yes,Yes,1776,2741,1947,https://pastcustoms.com/expat/netherlands
+49,New Zealand,new-zealand,Oceania,Auckland / Wellington,88.9,2025,2039,3672,5413,-11.8,Accredited Employer Work Visa,Yes,No,1713,2678,1884,https://pastcustoms.com/expat/new-zealand
+50,Canada,canada,North America,Toronto / Vancouver,90.2,2025,2069,3725,5495,-10.5,Work permit or Express Entry permanent residence,Yes,Yes,1660,2625,1831,https://pastcustoms.com/expat/canada
+51,Finland,finland,Europe,Helsinki,90.6,2025,2074,3736,5509,-10.3,Specialist or Entrepreneur residence permit,Yes,Yes,1649,2614,1820,https://pastcustoms.com/expat/finland
+52,Sweden,sweden,Europe,Stockholm / Gothenburg,90.5,2025,2085,3753,5535,-9.8,Work Permit or Self-Employed residence,Yes,Yes,1632,2597,1803,https://pastcustoms.com/expat/sweden
+53,England,england,Europe,London / Manchester,92.4,2025,2118,3815,5626,-8.4,Skilled Worker or Global Talent visa,Yes,Yes,1570,2535,1741,https://pastcustoms.com/expat/england
+54,Scotland,scotland,Europe,Edinburgh / Glasgow,92.4,2025,2120,3818,5632,-8.3,UK Skilled Worker or Global Talent Visa,Yes,Yes,1567,2532,1738,https://pastcustoms.com/expat/scotland
+55,Australia,australia,Oceania,Sydney / Melbourne,94.4,2025,2168,3906,5757,-6.2,Employer sponsored work visa or Work and Holiday (subclass 462),Yes,Yes,1479,2444,1650,https://pastcustoms.com/expat/australia
+56,Norway,norway,Europe,Oslo / Bergen,96.2,2025,2233,4018,5927,-3.5,Skilled Worker or Self-Employed permit,Yes,Yes,1367,2332,1538,https://pastcustoms.com/expat/norway
+57,Ireland,ireland,Europe,Dublin / Cork,102.1,2025,2353,4234,6245,1.7,Critical Skills Permit or Stamp 0,Yes,Yes,1151,2116,1322,https://pastcustoms.com/expat/ireland
+58,Denmark,denmark,Europe,Copenhagen,104.5,2025,2397,4316,6367,3.7,Pay Limit Scheme or Positive List work permit,Yes,Yes,1069,2034,1240,https://pastcustoms.com/expat/denmark
+59,Switzerland,switzerland,Europe,Zurich / Geneva,128.2,2025,2956,5321,7849,27.8,B Permit (work) or Lump-Sum residency,Yes,Yes,64,1029,235,https://pastcustoms.com/expat/switzerland
+,Taiwan,taiwan,Asia,Taipei / Kaohsiung / Taichung,,,,,,,Employment Gold Card,No,No,,,,https://pastcustoms.com/expat/taiwan

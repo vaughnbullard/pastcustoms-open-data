@@ -2,27 +2,29 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25455776.svg)](https://doi.org/10.5281/zenodo.25455776)
 
-Decision-grade, primary-sourced datasets for Americans moving and living abroad, covering the 37 Expat Abroad Country Guides destinations on [pastcustoms.com](https://pastcustoms.com/expat).
+Decision-grade, primary-sourced datasets for Americans moving and living abroad, covering the 60 Expat Abroad Country Guides destinations (the 2027 Affordability Index; the other studies cover the original 37) on [pastcustoms.com](https://pastcustoms.com/expat).
 
 Canonical home: https://pastcustoms.com/research
 Author and creator: Vaughn Bullard, Past Customs: The Professional Expat.
-Last verified: December 20, 2026.
+Last verified: December 21, 2026.
 
 ## Datasets
 
-| Dataset | Study page | Files |
-|---|---|---|
-| 2027 US Expat Cost and Visa Affordability Index | https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index | `data/2027-us-expat-affordability-index.json` |
-| 2027 US Tax Treaties and Totalization Agreements | https://pastcustoms.com/research/us-tax-treaties-2027 | `exports/us-tax-treaties-2027.csv`, `.json` |
-| 2027 Visa Income Thresholds | https://pastcustoms.com/research/visa-income-thresholds-2027 | `exports/visa-income-thresholds-2027.csv`, `.json` |
-| 2027 Social Security Purchasing Power | https://pastcustoms.com/research/social-security-purchasing-power-2027 | `exports/social-security-purchasing-power-2027.csv`, `.json` |
-| 2027 Citizenship and Residency Clock | https://pastcustoms.com/research/citizenship-residency-clock-2027 | `exports/citizenship-residency-clock-2027.csv`, `.json` |
-| 2027 Expat Healthcare Benchmark | https://pastcustoms.com/research/expat-healthcare-benchmark-2027 | `exports/expat-healthcare-benchmark-2027.csv`, `.json` |
-| 2027 US Banking and FATCA Friction Index | https://pastcustoms.com/research/us-banking-fatca-friction-2027 | `exports/us-banking-fatca-friction-2027.csv`, `.json` |
-| 2027 Relocation Paperwork and Apostille Friction Index | https://pastcustoms.com/research/relocation-paperwork-apostille-2027 | `exports/relocation-paperwork-apostille-2027.csv`, `.json` |
-| 2027 Expat Family and International School Cost Index | https://pastcustoms.com/research/expat-family-school-costs-2027 | `exports/expat-family-school-costs-2027.csv`, `.json` |
+| Dataset | Study page | Coverage | Files |
+|---|---|---|---|
+| 2027 US Expat Cost and Visa Affordability Index | https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index | 60 countries (59 ranked) | `data/2027-us-expat-affordability-index.json`, `data/2027-us-expat-affordability-index.csv` |
+| 2027 US Tax Treaties and Totalization Agreements | https://pastcustoms.com/research/us-tax-treaties-2027 | 37 countries | `exports/us-tax-treaties-2027.csv`, `.json` |
+| 2027 Visa Income Thresholds | https://pastcustoms.com/research/visa-income-thresholds-2027 | 37 countries | `exports/visa-income-thresholds-2027.csv`, `.json` |
+| 2027 Social Security Purchasing Power | https://pastcustoms.com/research/social-security-purchasing-power-2027 | 37 countries | `exports/social-security-purchasing-power-2027.csv`, `.json` |
+| 2027 Citizenship and Residency Clock | https://pastcustoms.com/research/citizenship-residency-clock-2027 | 37 countries | `exports/citizenship-residency-clock-2027.csv`, `.json` |
+| 2027 Expat Healthcare Benchmark | https://pastcustoms.com/research/expat-healthcare-benchmark-2027 | 37 countries | `exports/expat-healthcare-benchmark-2027.csv`, `.json` |
+| 2027 US Banking and FATCA Friction Index | https://pastcustoms.com/research/us-banking-fatca-friction-2027 | 37 countries | `exports/us-banking-fatca-friction-2027.csv`, `.json` |
+| 2027 Relocation Paperwork and Apostille Friction Index | https://pastcustoms.com/research/relocation-paperwork-apostille-2027 | 37 countries | `exports/relocation-paperwork-apostille-2027.csv`, `.json` |
+| 2027 Expat Family and International School Cost Index | https://pastcustoms.com/research/expat-family-school-costs-2027 | 37 countries | `exports/expat-family-school-costs-2027.csv`, `.json` |
 
 `data/countries/<slug>.json` holds the combined per-country record across all datasets (one file per country, 37 files). `schema/country-data.schema.json` describes that record.
+
+Coverage note: the 2027 US Expat Cost and Visa Affordability Index covers all 60 live Expat Abroad Country Guides destinations (59 ranked; Taiwan not ranked because the World Bank publishes no household price level). The other study exports and `data/countries/*.json` still cover the original 37 destinations.
 
 ## Layout
 
@@ -32,7 +34,7 @@ LICENSE                      CC BY 4.0
 README.md
 schema/country-data.schema.json
 data/countries/*.json        Combined per-country records
-data/2027-us-expat-affordability-index.json
+data/2027-us-expat-affordability-index.json, .csv
 exports/*.csv, exports/*.json  Flat exports per study
 scripts/inject_country_factsheets_2027.py  Builds the country hub fact sheets from data/countries
 ```

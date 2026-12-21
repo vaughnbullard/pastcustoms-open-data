@@ -4,8 +4,18 @@
  "creator": "Vaughn Bullard",
  "canonical_url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
  "date_published": "2026-12-20",
+ "date_modified": "2026-12-21",
  "license_note": "Free to cite and reuse with attribution to Vaughn Bullard / Past Customs and a link to the canonical URL. Underlying World Bank data is CC BY 4.0; BLS and BEA data are US public domain.",
  "currency": "USD per month",
+ "country_count": 60,
+ "ranked_country_count": 59,
+ "unrated_countries": [
+  {
+   "country": "Taiwan",
+   "slug": "taiwan",
+   "reason": "No World Bank household price level (private consumption PPP price level index) is published for this country, so budgets are not modeled and cost fields are null."
+  }
+ ],
  "us_national_baseline_usd": {
   "solo_modest": 2313,
   "couple_comfortable": 4163,
@@ -39,11 +49,132 @@
   "US Bureau of Economic Analysis: Regional Price Parities by MSA, 2024",
   "IRS: United States Income Tax Treaties (A to Z)",
   "SSA: International Programs, Totalization Agreements status",
-  "Past Customs calculator-data.json version 2026-12-19"
+  "Past Customs calculator-data.json version 2026-12-19 (as of 2026-12-21)",
+  "Past Customs Expat Abroad Country Guides hub pages (visa routes, treaty and totalization status)"
  ],
  "countries": [
   {
    "rank": 1,
+   "country": "Bulgaria",
+   "slug": "bulgaria",
+   "region": "Europe",
+   "benchmark_cities": "Sofia / Plovdiv",
+   "price_level_index_us_100": 23.9,
+   "price_level_year": "2025",
+   "solo_modest_usd": 505,
+   "couple_comfortable_usd": 918,
+   "family_comfortable_usd": 1348,
+   "couple_pct_vs_us_baseline": -77.9,
+   "primary_long_stay_visa_pathway": "D-Type Long-Stay Visa (Retiree or TRO)",
+   "irs_income_tax_treaty": "Yes",
+   "ssa_totalization": "No",
+   "monthly_savings_vs_new_york_usd": 4467,
+   "monthly_savings_vs_san_francisco_usd": 5432,
+   "monthly_savings_vs_miami_usd": 4638,
+   "hub_url": "https://pastcustoms.com/expat/bulgaria"
+  },
+  {
+   "rank": 2,
+   "country": "Vietnam",
+   "slug": "vietnam",
+   "region": "Asia",
+   "benchmark_cities": "Ho Chi Minh City / Da Nang",
+   "price_level_index_us_100": 29.6,
+   "price_level_year": "2024",
+   "solo_modest_usd": 640,
+   "couple_comfortable_usd": 1160,
+   "family_comfortable_usd": 1704,
+   "couple_pct_vs_us_baseline": -72.1,
+   "primary_long_stay_visa_pathway": "Employer work permit or Vietnam e-visa (up to 90 days)",
+   "irs_income_tax_treaty": "No",
+   "ssa_totalization": "No",
+   "monthly_savings_vs_new_york_usd": 4225,
+   "monthly_savings_vs_san_francisco_usd": 5190,
+   "monthly_savings_vs_miami_usd": 4396,
+   "hub_url": "https://pastcustoms.com/expat/vietnam"
+  },
+  {
+   "rank": 3,
+   "country": "Indonesia",
+   "slug": "indonesia",
+   "region": "Asia",
+   "benchmark_cities": "Bali / Jakarta",
+   "price_level_index_us_100": 30.7,
+   "price_level_year": "2025",
+   "solo_modest_usd": 666,
+   "couple_comfortable_usd": 1206,
+   "family_comfortable_usd": 1773,
+   "couple_pct_vs_us_baseline": -71.0,
+   "primary_long_stay_visa_pathway": "E33G Remote Worker KITAS or B211A Visit Visa",
+   "irs_income_tax_treaty": "Yes",
+   "ssa_totalization": "No",
+   "monthly_savings_vs_new_york_usd": 4179,
+   "monthly_savings_vs_san_francisco_usd": 5144,
+   "monthly_savings_vs_miami_usd": 4350,
+   "hub_url": "https://pastcustoms.com/expat/indonesia"
+  },
+  {
+   "rank": 4,
+   "country": "Thailand",
+   "slug": "thailand",
+   "region": "Asia",
+   "benchmark_cities": "Bangkok / Chiang Mai",
+   "price_level_index_us_100": 32.3,
+   "price_level_year": "2025",
+   "solo_modest_usd": 703,
+   "couple_comfortable_usd": 1273,
+   "family_comfortable_usd": 1873,
+   "couple_pct_vs_us_baseline": -69.4,
+   "primary_long_stay_visa_pathway": "Destination Thailand Visa, O-A retirement visa, or LTR visa",
+   "irs_income_tax_treaty": "Yes",
+   "ssa_totalization": "No",
+   "monthly_savings_vs_new_york_usd": 4112,
+   "monthly_savings_vs_san_francisco_usd": 5077,
+   "monthly_savings_vs_miami_usd": 4283,
+   "hub_url": "https://pastcustoms.com/expat/thailand"
+  },
+  {
+   "rank": 5,
+   "country": "Malaysia",
+   "slug": "malaysia",
+   "region": "Asia",
+   "benchmark_cities": "Kuala Lumpur / Penang",
+   "price_level_index_us_100": 33.4,
+   "price_level_year": "2025",
+   "solo_modest_usd": 730,
+   "couple_comfortable_usd": 1320,
+   "family_comfortable_usd": 1941,
+   "couple_pct_vs_us_baseline": -68.3,
+   "primary_long_stay_visa_pathway": "DE Rantau Nomad Pass or MM2H Residency",
+   "irs_income_tax_treaty": "No",
+   "ssa_totalization": "No",
+   "monthly_savings_vs_new_york_usd": 4065,
+   "monthly_savings_vs_san_francisco_usd": 5030,
+   "monthly_savings_vs_miami_usd": 4236,
+   "hub_url": "https://pastcustoms.com/expat/malaysia"
+  },
+  {
+   "rank": 6,
+   "country": "Philippines",
+   "slug": "philippines",
+   "region": "Asia",
+   "benchmark_cities": "Manila / Cebu",
+   "price_level_index_us_100": 35.7,
+   "price_level_year": "2025",
+   "solo_modest_usd": 782,
+   "couple_comfortable_usd": 1418,
+   "family_comfortable_usd": 2085,
+   "couple_pct_vs_us_baseline": -65.9,
+   "primary_long_stay_visa_pathway": "SRRV retirement visa",
+   "irs_income_tax_treaty": "Yes",
+   "ssa_totalization": "No",
+   "monthly_savings_vs_new_york_usd": 3967,
+   "monthly_savings_vs_san_francisco_usd": 4932,
+   "monthly_savings_vs_miami_usd": 4138,
+   "hub_url": "https://pastcustoms.com/expat/philippines"
+  },
+  {
+   "rank": 7,
    "country": "Paraguay",
    "slug": "paraguay",
    "region": "South America",
@@ -63,7 +194,7 @@
    "hub_url": "https://pastcustoms.com/expat/paraguay"
   },
   {
-   "rank": 2,
+   "rank": 8,
    "country": "Dominican Republic",
    "slug": "dominican-republic",
    "region": "Central America & Caribbean",
@@ -83,7 +214,7 @@
    "hub_url": "https://pastcustoms.com/expat/dominican-republic"
   },
   {
-   "rank": 3,
+   "rank": 9,
    "country": "Bolivia",
    "slug": "bolivia",
    "region": "South America",
@@ -103,7 +234,27 @@
    "hub_url": "https://pastcustoms.com/expat/bolivia"
   },
   {
-   "rank": 4,
+   "rank": 10,
+   "country": "Georgia",
+   "slug": "georgia",
+   "region": "Europe",
+   "benchmark_cities": "Tbilisi / Batumi",
+   "price_level_index_us_100": 39.7,
+   "price_level_year": "2025",
+   "solo_modest_usd": 879,
+   "couple_comfortable_usd": 1586,
+   "family_comfortable_usd": 2336,
+   "couple_pct_vs_us_baseline": -61.9,
+   "primary_long_stay_visa_pathway": "365-Day Visa-Free Stay or Small Business (1% tax)",
+   "irs_income_tax_treaty": "Yes",
+   "ssa_totalization": "No",
+   "monthly_savings_vs_new_york_usd": 3799,
+   "monthly_savings_vs_san_francisco_usd": 4764,
+   "monthly_savings_vs_miami_usd": 3970,
+   "hub_url": "https://pastcustoms.com/expat/georgia"
+  },
+  {
+   "rank": 11,
    "country": "Colombia",
    "slug": "colombia",
    "region": "South America",
@@ -123,7 +274,7 @@
    "hub_url": "https://pastcustoms.com/expat/colombia"
   },
   {
-   "rank": 5,
+   "rank": 12,
    "country": "Ecuador",
    "slug": "ecuador",
    "region": "South America",
@@ -143,7 +294,7 @@
    "hub_url": "https://pastcustoms.com/expat/ecuador"
   },
   {
-   "rank": 6,
+   "rank": 13,
    "country": "Guatemala",
    "slug": "guatemala",
    "region": "Central America & Caribbean",
@@ -163,7 +314,27 @@
    "hub_url": "https://pastcustoms.com/expat/guatemala"
   },
   {
-   "rank": 7,
+   "rank": 14,
+   "country": "Turkey",
+   "slug": "turkey",
+   "region": "Europe",
+   "benchmark_cities": "Istanbul / Antalya",
+   "price_level_index_us_100": 45.0,
+   "price_level_year": "2025",
+   "solo_modest_usd": 1002,
+   "couple_comfortable_usd": 1811,
+   "family_comfortable_usd": 2667,
+   "couple_pct_vs_us_baseline": -56.5,
+   "primary_long_stay_visa_pathway": "Short-Term Residence Permit (Ikamet)",
+   "irs_income_tax_treaty": "Yes",
+   "ssa_totalization": "No",
+   "monthly_savings_vs_new_york_usd": 3574,
+   "monthly_savings_vs_san_francisco_usd": 4539,
+   "monthly_savings_vs_miami_usd": 3745,
+   "hub_url": "https://pastcustoms.com/expat/turkey"
+  },
+  {
+   "rank": 15,
    "country": "Argentina",
    "slug": "argentina",
    "region": "South America",
@@ -183,7 +354,7 @@
    "hub_url": "https://pastcustoms.com/expat/argentina"
   },
   {
-   "rank": 8,
+   "rank": 16,
    "country": "Brazil",
    "slug": "brazil",
    "region": "South America",
@@ -203,7 +374,7 @@
    "hub_url": "https://pastcustoms.com/expat/brazil"
   },
   {
-   "rank": 9,
+   "rank": 17,
    "country": "Honduras",
    "slug": "honduras",
    "region": "Central America & Caribbean",
@@ -223,7 +394,27 @@
    "hub_url": "https://pastcustoms.com/expat/honduras"
   },
   {
-   "rank": 10,
+   "rank": 18,
+   "country": "Romania",
+   "slug": "romania",
+   "region": "Europe",
+   "benchmark_cities": "Bucharest / Cluj-Napoca",
+   "price_level_index_us_100": 48.8,
+   "price_level_year": "2025",
+   "solo_modest_usd": 1092,
+   "couple_comfortable_usd": 1971,
+   "family_comfortable_usd": 2906,
+   "couple_pct_vs_us_baseline": -52.7,
+   "primary_long_stay_visa_pathway": "Digital Nomad Visa or Long-Stay D Visa",
+   "irs_income_tax_treaty": "Yes",
+   "ssa_totalization": "Yes",
+   "monthly_savings_vs_new_york_usd": 3414,
+   "monthly_savings_vs_san_francisco_usd": 4379,
+   "monthly_savings_vs_miami_usd": 3585,
+   "hub_url": "https://pastcustoms.com/expat/romania"
+  },
+  {
+   "rank": 19,
    "country": "Panama",
    "slug": "panama",
    "region": "Central America & Caribbean",
@@ -243,7 +434,7 @@
    "hub_url": "https://pastcustoms.com/expat/panama"
   },
   {
-   "rank": 11,
+   "rank": 20,
    "country": "Chile",
    "slug": "chile",
    "region": "South America",
@@ -263,7 +454,7 @@
    "hub_url": "https://pastcustoms.com/expat/chile"
   },
   {
-   "rank": 12,
+   "rank": 21,
    "country": "Peru",
    "slug": "peru",
    "region": "South America",
@@ -283,7 +474,7 @@
    "hub_url": "https://pastcustoms.com/expat/peru"
   },
   {
-   "rank": 13,
+   "rank": 22,
    "country": "Belize",
    "slug": "belize",
    "region": "Central America & Caribbean",
@@ -303,7 +494,7 @@
    "hub_url": "https://pastcustoms.com/expat/belize"
   },
   {
-   "rank": 14,
+   "rank": 23,
    "country": "Poland",
    "slug": "poland",
    "region": "Europe",
@@ -323,7 +514,7 @@
    "hub_url": "https://pastcustoms.com/expat/poland"
   },
   {
-   "rank": 15,
+   "rank": 24,
    "country": "Hungary",
    "slug": "hungary",
    "region": "Europe",
@@ -343,7 +534,7 @@
    "hub_url": "https://pastcustoms.com/expat/hungary"
   },
   {
-   "rank": 16,
+   "rank": 25,
    "country": "Mexico",
    "slug": "mexico",
    "region": "Central America & Caribbean",
@@ -363,7 +554,27 @@
    "hub_url": "https://pastcustoms.com/expat/mexico"
   },
   {
-   "rank": 17,
+   "rank": 26,
+   "country": "Croatia",
+   "slug": "croatia",
+   "region": "Europe",
+   "benchmark_cities": "Zagreb / Split",
+   "price_level_index_us_100": 58.8,
+   "price_level_year": "2025",
+   "solo_modest_usd": 1327,
+   "couple_comfortable_usd": 2396,
+   "family_comfortable_usd": 3530,
+   "couple_pct_vs_us_baseline": -42.4,
+   "primary_long_stay_visa_pathway": "Digital Nomad Temporary Stay (up to 18 months)",
+   "irs_income_tax_treaty": "No",
+   "ssa_totalization": "No",
+   "monthly_savings_vs_new_york_usd": 2989,
+   "monthly_savings_vs_san_francisco_usd": 3954,
+   "monthly_savings_vs_miami_usd": 3160,
+   "hub_url": "https://pastcustoms.com/expat/croatia"
+  },
+  {
+   "rank": 27,
    "country": "Costa Rica",
    "slug": "costa-rica",
    "region": "Central America & Caribbean",
@@ -383,7 +594,27 @@
    "hub_url": "https://pastcustoms.com/expat/costa-rica"
   },
   {
-   "rank": 18,
+   "rank": 28,
+   "country": "South Korea",
+   "slug": "south-korea",
+   "region": "Asia",
+   "benchmark_cities": "Seoul / Busan",
+   "price_level_index_us_100": 61.9,
+   "price_level_year": "2025",
+   "solo_modest_usd": 1400,
+   "couple_comfortable_usd": 2527,
+   "family_comfortable_usd": 3724,
+   "couple_pct_vs_us_baseline": -39.3,
+   "primary_long_stay_visa_pathway": "F-1-D workation visa or employer work status",
+   "irs_income_tax_treaty": "Yes",
+   "ssa_totalization": "Yes",
+   "monthly_savings_vs_new_york_usd": 2858,
+   "monthly_savings_vs_san_francisco_usd": 3823,
+   "monthly_savings_vs_miami_usd": 3029,
+   "hub_url": "https://pastcustoms.com/expat/south-korea"
+  },
+  {
+   "rank": 29,
    "country": "Latvia",
    "slug": "latvia",
    "region": "Europe",
@@ -403,7 +634,7 @@
    "hub_url": "https://pastcustoms.com/expat/latvia"
   },
   {
-   "rank": 19,
+   "rank": 30,
    "country": "Lithuania",
    "slug": "lithuania",
    "region": "Europe",
@@ -423,7 +654,7 @@
    "hub_url": "https://pastcustoms.com/expat/lithuania"
   },
   {
-   "rank": 20,
+   "rank": 31,
    "country": "Portugal",
    "slug": "portugal",
    "region": "Europe",
@@ -443,7 +674,27 @@
    "hub_url": "https://pastcustoms.com/expat/portugal"
   },
   {
-   "rank": 21,
+   "rank": 32,
+   "country": "Greece",
+   "slug": "greece",
+   "region": "Europe",
+   "benchmark_cities": "Athens / Crete",
+   "price_level_index_us_100": 65.5,
+   "price_level_year": "2025",
+   "solo_modest_usd": 1487,
+   "couple_comfortable_usd": 2681,
+   "family_comfortable_usd": 3950,
+   "couple_pct_vs_us_baseline": -35.6,
+   "primary_long_stay_visa_pathway": "Digital Nomad visa or Financially Independent Person residence",
+   "irs_income_tax_treaty": "Yes",
+   "ssa_totalization": "Yes",
+   "monthly_savings_vs_new_york_usd": 2704,
+   "monthly_savings_vs_san_francisco_usd": 3669,
+   "monthly_savings_vs_miami_usd": 2875,
+   "hub_url": "https://pastcustoms.com/expat/greece"
+  },
+  {
+   "rank": 33,
    "country": "Czech Republic",
    "slug": "czech-republic",
    "region": "Europe",
@@ -463,7 +714,47 @@
    "hub_url": "https://pastcustoms.com/expat/czech-republic"
   },
   {
-   "rank": 22,
+   "rank": 34,
+   "country": "Cyprus",
+   "slug": "cyprus",
+   "region": "Europe",
+   "benchmark_cities": "Limassol / Paphos",
+   "price_level_index_us_100": 66.9,
+   "price_level_year": "2025",
+   "solo_modest_usd": 1519,
+   "couple_comfortable_usd": 2740,
+   "family_comfortable_usd": 4037,
+   "couple_pct_vs_us_baseline": -34.2,
+   "primary_long_stay_visa_pathway": "Digital Nomad Visa or Category F Residency",
+   "irs_income_tax_treaty": "Yes",
+   "ssa_totalization": "No",
+   "monthly_savings_vs_new_york_usd": 2645,
+   "monthly_savings_vs_san_francisco_usd": 3610,
+   "monthly_savings_vs_miami_usd": 2816,
+   "hub_url": "https://pastcustoms.com/expat/cyprus"
+  },
+  {
+   "rank": 35,
+   "country": "Slovenia",
+   "slug": "slovenia",
+   "region": "Europe",
+   "benchmark_cities": "Ljubljana",
+   "price_level_index_us_100": 67.0,
+   "price_level_year": "2025",
+   "solo_modest_usd": 1522,
+   "couple_comfortable_usd": 2743,
+   "family_comfortable_usd": 4044,
+   "couple_pct_vs_us_baseline": -34.1,
+   "primary_long_stay_visa_pathway": "Digital Nomad Residence Permit or Work Permit",
+   "irs_income_tax_treaty": "Yes",
+   "ssa_totalization": "Yes",
+   "monthly_savings_vs_new_york_usd": 2642,
+   "monthly_savings_vs_san_francisco_usd": 3607,
+   "monthly_savings_vs_miami_usd": 2813,
+   "hub_url": "https://pastcustoms.com/expat/slovenia"
+  },
+  {
+   "rank": 36,
    "country": "Spain",
    "slug": "spain",
    "region": "Europe",
@@ -483,7 +774,47 @@
    "hub_url": "https://pastcustoms.com/expat/spain"
   },
   {
-   "rank": 23,
+   "rank": 37,
+   "country": "United Arab Emirates",
+   "slug": "united-arab-emirates",
+   "region": "Middle East",
+   "benchmark_cities": "Dubai / Abu Dhabi",
+   "price_level_index_us_100": 68.8,
+   "price_level_year": "2025",
+   "solo_modest_usd": 1564,
+   "couple_comfortable_usd": 2819,
+   "family_comfortable_usd": 4156,
+   "couple_pct_vs_us_baseline": -32.3,
+   "primary_long_stay_visa_pathway": "Virtual work residence or employer sponsored residence",
+   "irs_income_tax_treaty": "No",
+   "ssa_totalization": "No",
+   "monthly_savings_vs_new_york_usd": 2566,
+   "monthly_savings_vs_san_francisco_usd": 3531,
+   "monthly_savings_vs_miami_usd": 2737,
+   "hub_url": "https://pastcustoms.com/expat/united-arab-emirates"
+  },
+  {
+   "rank": 38,
+   "country": "Japan",
+   "slug": "japan",
+   "region": "Asia",
+   "benchmark_cities": "Tokyo / Osaka",
+   "price_level_index_us_100": 69.0,
+   "price_level_year": "2025",
+   "solo_modest_usd": 1569,
+   "couple_comfortable_usd": 2828,
+   "family_comfortable_usd": 4168,
+   "couple_pct_vs_us_baseline": -32.1,
+   "primary_long_stay_visa_pathway": "Employer sponsored work status or Digital Nomad visa (Designated Activities)",
+   "irs_income_tax_treaty": "Yes",
+   "ssa_totalization": "Yes",
+   "monthly_savings_vs_new_york_usd": 2557,
+   "monthly_savings_vs_san_francisco_usd": 3522,
+   "monthly_savings_vs_miami_usd": 2728,
+   "hub_url": "https://pastcustoms.com/expat/japan"
+  },
+  {
+   "rank": 39,
    "country": "Malta",
    "slug": "malta",
    "region": "Europe",
@@ -503,7 +834,7 @@
    "hub_url": "https://pastcustoms.com/expat/malta"
   },
   {
-   "rank": 24,
+   "rank": 40,
    "country": "Uruguay",
    "slug": "uruguay",
    "region": "South America",
@@ -523,7 +854,7 @@
    "hub_url": "https://pastcustoms.com/expat/uruguay"
   },
   {
-   "rank": 25,
+   "rank": 41,
    "country": "Italy",
    "slug": "italy",
    "region": "Europe",
@@ -543,7 +874,7 @@
    "hub_url": "https://pastcustoms.com/expat/italy"
   },
   {
-   "rank": 26,
+   "rank": 42,
    "country": "Estonia",
    "slug": "estonia",
    "region": "Europe",
@@ -563,7 +894,27 @@
    "hub_url": "https://pastcustoms.com/expat/estonia"
   },
   {
-   "rank": 27,
+   "rank": 43,
+   "country": "Singapore",
+   "slug": "singapore",
+   "region": "Asia",
+   "benchmark_cities": "Singapore",
+   "price_level_index_us_100": 78.3,
+   "price_level_year": "2025",
+   "solo_modest_usd": 1789,
+   "couple_comfortable_usd": 3221,
+   "family_comfortable_usd": 4751,
+   "couple_pct_vs_us_baseline": -22.6,
+   "primary_long_stay_visa_pathway": "Employment Pass",
+   "irs_income_tax_treaty": "No",
+   "ssa_totalization": "No",
+   "monthly_savings_vs_new_york_usd": 2164,
+   "monthly_savings_vs_san_francisco_usd": 3129,
+   "monthly_savings_vs_miami_usd": 2335,
+   "hub_url": "https://pastcustoms.com/expat/singapore"
+  },
+  {
+   "rank": 44,
    "country": "Germany",
    "slug": "germany",
    "region": "Europe",
@@ -583,7 +934,7 @@
    "hub_url": "https://pastcustoms.com/expat/germany"
   },
   {
-   "rank": 28,
+   "rank": 45,
    "country": "France",
    "slug": "france",
    "region": "Europe",
@@ -603,7 +954,7 @@
    "hub_url": "https://pastcustoms.com/expat/france"
   },
   {
-   "rank": 29,
+   "rank": 46,
    "country": "Austria",
    "slug": "austria",
    "region": "Europe",
@@ -623,7 +974,27 @@
    "hub_url": "https://pastcustoms.com/expat/austria"
   },
   {
-   "rank": 30,
+   "rank": 47,
+   "country": "Belgium",
+   "slug": "belgium",
+   "region": "Europe",
+   "benchmark_cities": "Brussels / Antwerp",
+   "price_level_index_us_100": 87.2,
+   "price_level_year": "2025",
+   "solo_modest_usd": 1999,
+   "couple_comfortable_usd": 3598,
+   "family_comfortable_usd": 5306,
+   "couple_pct_vs_us_baseline": -13.6,
+   "primary_long_stay_visa_pathway": "Professional Card (Self-Employed) or Single Permit",
+   "irs_income_tax_treaty": "Yes",
+   "ssa_totalization": "Yes",
+   "monthly_savings_vs_new_york_usd": 1787,
+   "monthly_savings_vs_san_francisco_usd": 2752,
+   "monthly_savings_vs_miami_usd": 1958,
+   "hub_url": "https://pastcustoms.com/expat/belgium"
+  },
+  {
+   "rank": 48,
    "country": "Netherlands",
    "slug": "netherlands",
    "region": "Europe",
@@ -643,7 +1014,47 @@
    "hub_url": "https://pastcustoms.com/expat/netherlands"
   },
   {
-   "rank": 31,
+   "rank": 49,
+   "country": "New Zealand",
+   "slug": "new-zealand",
+   "region": "Oceania",
+   "benchmark_cities": "Auckland / Wellington",
+   "price_level_index_us_100": 88.9,
+   "price_level_year": "2025",
+   "solo_modest_usd": 2039,
+   "couple_comfortable_usd": 3672,
+   "family_comfortable_usd": 5413,
+   "couple_pct_vs_us_baseline": -11.8,
+   "primary_long_stay_visa_pathway": "Accredited Employer Work Visa",
+   "irs_income_tax_treaty": "Yes",
+   "ssa_totalization": "No",
+   "monthly_savings_vs_new_york_usd": 1713,
+   "monthly_savings_vs_san_francisco_usd": 2678,
+   "monthly_savings_vs_miami_usd": 1884,
+   "hub_url": "https://pastcustoms.com/expat/new-zealand"
+  },
+  {
+   "rank": 50,
+   "country": "Canada",
+   "slug": "canada",
+   "region": "North America",
+   "benchmark_cities": "Toronto / Vancouver",
+   "price_level_index_us_100": 90.2,
+   "price_level_year": "2025",
+   "solo_modest_usd": 2069,
+   "couple_comfortable_usd": 3725,
+   "family_comfortable_usd": 5495,
+   "couple_pct_vs_us_baseline": -10.5,
+   "primary_long_stay_visa_pathway": "Work permit or Express Entry permanent residence",
+   "irs_income_tax_treaty": "Yes",
+   "ssa_totalization": "Yes",
+   "monthly_savings_vs_new_york_usd": 1660,
+   "monthly_savings_vs_san_francisco_usd": 2625,
+   "monthly_savings_vs_miami_usd": 1831,
+   "hub_url": "https://pastcustoms.com/expat/canada"
+  },
+  {
+   "rank": 51,
    "country": "Finland",
    "slug": "finland",
    "region": "Europe",
@@ -663,7 +1074,7 @@
    "hub_url": "https://pastcustoms.com/expat/finland"
   },
   {
-   "rank": 32,
+   "rank": 52,
    "country": "Sweden",
    "slug": "sweden",
    "region": "Europe",
@@ -683,7 +1094,7 @@
    "hub_url": "https://pastcustoms.com/expat/sweden"
   },
   {
-   "rank": 33,
+   "rank": 53,
    "country": "England",
    "slug": "england",
    "region": "Europe",
@@ -703,7 +1114,47 @@
    "hub_url": "https://pastcustoms.com/expat/england"
   },
   {
-   "rank": 34,
+   "rank": 54,
+   "country": "Scotland",
+   "slug": "scotland",
+   "region": "Europe",
+   "benchmark_cities": "Edinburgh / Glasgow",
+   "price_level_index_us_100": 92.4,
+   "price_level_year": "2025",
+   "solo_modest_usd": 2120,
+   "couple_comfortable_usd": 3818,
+   "family_comfortable_usd": 5632,
+   "couple_pct_vs_us_baseline": -8.3,
+   "primary_long_stay_visa_pathway": "UK Skilled Worker or Global Talent Visa",
+   "irs_income_tax_treaty": "Yes",
+   "ssa_totalization": "Yes",
+   "monthly_savings_vs_new_york_usd": 1567,
+   "monthly_savings_vs_san_francisco_usd": 2532,
+   "monthly_savings_vs_miami_usd": 1738,
+   "hub_url": "https://pastcustoms.com/expat/scotland"
+  },
+  {
+   "rank": 55,
+   "country": "Australia",
+   "slug": "australia",
+   "region": "Oceania",
+   "benchmark_cities": "Sydney / Melbourne",
+   "price_level_index_us_100": 94.4,
+   "price_level_year": "2025",
+   "solo_modest_usd": 2168,
+   "couple_comfortable_usd": 3906,
+   "family_comfortable_usd": 5757,
+   "couple_pct_vs_us_baseline": -6.2,
+   "primary_long_stay_visa_pathway": "Employer sponsored work visa or Work and Holiday (subclass 462)",
+   "irs_income_tax_treaty": "Yes",
+   "ssa_totalization": "Yes",
+   "monthly_savings_vs_new_york_usd": 1479,
+   "monthly_savings_vs_san_francisco_usd": 2444,
+   "monthly_savings_vs_miami_usd": 1650,
+   "hub_url": "https://pastcustoms.com/expat/australia"
+  },
+  {
+   "rank": 56,
    "country": "Norway",
    "slug": "norway",
    "region": "Europe",
@@ -723,7 +1174,7 @@
    "hub_url": "https://pastcustoms.com/expat/norway"
   },
   {
-   "rank": 35,
+   "rank": 57,
    "country": "Ireland",
    "slug": "ireland",
    "region": "Europe",
@@ -743,7 +1194,7 @@
    "hub_url": "https://pastcustoms.com/expat/ireland"
   },
   {
-   "rank": 36,
+   "rank": 58,
    "country": "Denmark",
    "slug": "denmark",
    "region": "Europe",
@@ -763,7 +1214,7 @@
    "hub_url": "https://pastcustoms.com/expat/denmark"
   },
   {
-   "rank": 37,
+   "rank": 59,
    "country": "Switzerland",
    "slug": "switzerland",
    "region": "Europe",
@@ -781,6 +1232,26 @@
    "monthly_savings_vs_san_francisco_usd": 1029,
    "monthly_savings_vs_miami_usd": 235,
    "hub_url": "https://pastcustoms.com/expat/switzerland"
+  },
+  {
+   "rank": null,
+   "country": "Taiwan",
+   "slug": "taiwan",
+   "region": "Asia",
+   "benchmark_cities": "Taipei / Kaohsiung / Taichung",
+   "price_level_index_us_100": null,
+   "price_level_year": "",
+   "solo_modest_usd": null,
+   "couple_comfortable_usd": null,
+   "family_comfortable_usd": null,
+   "couple_pct_vs_us_baseline": null,
+   "primary_long_stay_visa_pathway": "Employment Gold Card",
+   "irs_income_tax_treaty": "No",
+   "ssa_totalization": "No",
+   "monthly_savings_vs_new_york_usd": null,
+   "monthly_savings_vs_san_francisco_usd": null,
+   "monthly_savings_vs_miami_usd": null,
+   "hub_url": "https://pastcustoms.com/expat/taiwan"
   }
  ]
 }
