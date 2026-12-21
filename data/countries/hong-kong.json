@@ -1,0 +1,556 @@
+{
+  "slug": "hong-kong",
+  "name": "Hong Kong",
+  "iso2": "HK",
+  "region": "Asia",
+  "hub_url": "https://pastcustoms.com/expat/hong-kong",
+  "last_verified": "2026-12-20",
+  "datasets": {
+    "tax_treaty": {
+      "irs_income_tax_treaty": "No",
+      "treaty_in_force_date": null,
+      "saving_clause_notes": "No US-Hong Kong income tax treaty is in force. Hong Kong uses a territorial tax system (salaries tax capped at 15% up to HK$5M and 16% above, 0% capital gains); US citizens pair FEIE/Housing Exclusion and Foreign Tax Credits.",
+      "ssa_totalization": "No",
+      "totalization_in_force_date": null,
+      "tax_system": "Territorial",
+      "special_expat_regimes": [
+        {
+          "name": "Territorial Salaries Tax (15%-16% Standard Cap)",
+          "summary": "Only Hong Kong-sourced income is taxed locally (0% tax on foreign-sourced passive income, capital gains, and dividends); US citizens still report worldwide income to the IRS."
+        }
+      ],
+      "roth_ira_treatment": "0% Hong Kong tax on foreign-sourced Roth IRA distributions under territorial system",
+      "sources": [
+        {
+          "title": "United States Income Tax Treaties A to Z",
+          "authority": "IRS",
+          "url": "https://www.irs.gov/businesses/international-businesses/united-states-income-tax-treaties-a-to-z",
+          "verified_date": "2026-12-21"
+        },
+        {
+          "title": "Hong Kong Salaries Tax Rates",
+          "authority": "Hong Kong IRD",
+          "url": "https://www.ird.gov.hk/eng/tax/ind_tr.htm",
+          "verified_date": "2026-12-21"
+        },
+        {
+          "title": "Status of International Social Security Agreements",
+          "authority": "SSA",
+          "url": "https://www.ssa.gov/international/status.html",
+          "verified_date": "2026-12-21"
+        }
+      ]
+    },
+    "visa_thresholds": {
+      "fx_rate_date": "2026-12-20",
+      "has_digital_nomad_visa": false,
+      "has_passive_retirement_visa": false,
+      "has_active_investor_visa": false,
+      "lowest_monthly_income_usd": null,
+      "yoy_change_note": "Hong Kong Top Talent Pass Scheme (TTPS) Category A now grants 36 months (HK$2.5M+ prior-year income) with no job offer required; Categories B & C grant 24 months.",
+      "pathways": [
+        {
+          "visa_name": "None (TTPS / QMAS Provide Independent Talent Entry)",
+          "category": "digital_nomad",
+          "status": "None",
+          "min_monthly_income_local": null,
+          "min_annual_income_local": null,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": null,
+          "min_monthly_income_usd": null,
+          "min_annual_income_usd": null,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": null,
+          "dependent_addon_notes": null,
+          "max_duration_notes": null,
+          "effective_date": null,
+          "yoy_change_pct": null,
+          "notes": "Hong Kong has no Digital Nomad Visa; high earners and top-university graduates use the Top Talent Pass Scheme (TTPS) instead."
+        },
+        {
+          "visa_name": "None (New Capital Investment Entrant Scheme HK$30M)",
+          "category": "retirement_passive",
+          "status": "None",
+          "min_monthly_income_local": null,
+          "min_annual_income_local": null,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": null,
+          "min_monthly_income_usd": null,
+          "min_annual_income_usd": null,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": null,
+          "dependent_addon_notes": null,
+          "max_duration_notes": null,
+          "effective_date": null,
+          "yoy_change_pct": null,
+          "notes": "Hong Kong has no standard retirement visa; high-net-worth investors use the New CIES (HK$30M investment)."
+        },
+        {
+          "visa_name": "Top Talent Pass Scheme (TTPS) / General Employment Policy (GEP)",
+          "category": "work",
+          "status": "Active",
+          "min_monthly_income_local": 208333,
+          "min_annual_income_local": 2499996,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": "HKD",
+          "min_monthly_income_usd": 26589,
+          "min_annual_income_usd": 319068,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": "2026-12-20",
+          "dependent_addon_notes": "Dependant visas for spouse & children under 18 include full work rights",
+          "max_duration_notes": "24-36 months initial (TTPS), renewable 3-3 yrs toward 7-year Right of Abode",
+          "effective_date": "2024-11-01",
+          "yoy_change_pct": null,
+          "notes": "TTPS Cat A requires HK$2.5M/yr (HK$208,333/mo) taxable income with no job offer (36 months); Cat B/C cover top global university grads (24 months); GEP covers sponsored roles with no salary floor."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.immd.gov.hk/eng/services/visas/TTPS.html",
+          "authority": "Hong Kong ImmD",
+          "title": "Top Talent Pass Scheme (TTPS) Eligibility",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.immd.gov.hk/eng/services/visas/GEP.html",
+          "authority": "Hong Kong ImmD",
+          "title": "General Employment Policy (GEP)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "social_security": {
+      "ssa_year": 2027,
+      "ssa_cola_pct": 3.6,
+      "ssa_single_avg_usd": 2170,
+      "ssa_couple_avg_usd": 3355,
+      "benchmark_cities": "Hong Kong",
+      "solo_monthly_cost_usd": 1687,
+      "couple_monthly_cost_usd": 3039,
+      "single_monthly_surplus_usd": 483,
+      "single_pct_of_ssa_required": 77.7,
+      "single_ssa_covers_100pct": true,
+      "couple_monthly_surplus_usd": 316,
+      "couple_pct_of_ssa_required": 90.6,
+      "couple_ssa_covers_100pct": true,
+      "retirement_visa_program": null,
+      "retirement_visa_floor_usd": null,
+      "retirement_visa_gap_usd": null,
+      "single_ssa_qualifies_retirement_visa": "No Visa Track",
+      "ssa_payments_abroad_allowed": true,
+      "ssa_idd_available": true,
+      "local_tax_category": "Exempt Locally (Territorial Tax)",
+      "local_tax_exempt": true,
+      "local_tax_notes": "Hong Kong's territorial tax system does not tax foreign-sourced US Social Security benefits; US federal tax rules continue to apply.",
+      "sources": [
+        {
+          "url": "https://www.ssa.gov/cola/factsheets/2027.html",
+          "authority": "Social Security Administration (SSA)",
+          "title": "2027 Cost-of-Living Adjustment (COLA) Fact Sheet (3.6% COLA; $2,170 Single / $3,355 Couple)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ssa.gov/international/countrylist6.htm",
+          "authority": "Social Security Administration (SSA)",
+          "title": "Country List 6: International Direct Deposit (IDD) Eligible Countries",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ssa.gov/pubs/EN-05-10137.pdf",
+          "authority": "Social Security Administration (SSA)",
+          "title": "Your Payments While You Are Outside the United States (Pub. EN-05-10137)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "authority": "Past Customs Research",
+          "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (World Bank PPP + BLS + BEA)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "citizenship_clock": {
+      "years_to_permanent_residency": 7,
+      "pr_notes": "7 yrs continuous ordinary residence in Hong Kong for Permanent Resident status (Right of Abode, no nationality change required).",
+      "years_to_citizenship": 7,
+      "citizenship_clock_notes": "7 yrs continuous ordinary residence grants Right of Abode (Permanent ID); Chinese/HKSAR passport naturalization is rare and requires renouncing US citizenship.",
+      "physical_presence_days_per_year": 183,
+      "physical_presence_rule": "Must remain ordinarily resident in Hong Kong for 7 continuous years without breaking ties.",
+      "language_level_required": "None for 7-year Permanent Resident Right of Abode",
+      "language_cefr_tier": "None",
+      "dual_citizenship_allowed": "No (for HKSAR Passport; Yes for PR Right of Abode)",
+      "dual_citizenship_notes": "US citizens keep full US citizenship as Hong Kong Permanent Residents (Right of Abode); naturalizing as a Chinese citizen for an HKSAR passport requires renunciation.",
+      "citizenship_by_descent": "Chinese nationality by descent (not applicable to non-Chinese US citizens).",
+      "citizenship_test_required": "No",
+      "recent_law_change_2024_2026": null,
+      "sources": [
+        {
+          "title": "Hong Kong ImmD: Right of Abode (7 Years)",
+          "authority": "Hong Kong ImmD",
+          "url": "https://www.immd.gov.hk/eng/services/roa/eligible.html",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "healthcare": {
+      "public_healthcare_system": "Hospital Authority (Public Hospitals via HKID)",
+      "public_access_tier": "Universal on Residency",
+      "public_eligibility_wait_label": "Immediate upon receiving Hong Kong Identity Card (within 30 days of arrival)",
+      "public_eligibility_wait_months": 0,
+      "public_eligibility_notes": "All HKID holders (including TTPS, GEP, and dependant visa holders) access heavily subsidized Hospital Authority public hospitals at nominal eligible-person fees.",
+      "statutory_buy_in_type": "Tax-Funded (HKID) + Optional Private",
+      "statutory_buy_in_local": "No mandatory public health surcharge; public ER/inpatient fees are nominal with HKID",
+      "statutory_buy_in_usd_monthly": 0,
+      "private_insurance_monthly_usd_age_40": [
+        220,
+        450
+      ],
+      "private_insurance_monthly_usd_age_60": [
+        480,
+        1050
+      ],
+      "private_insurance_notes": "HKID public hospital care is world-class for emergencies at minimal cost, while most US expats add private insurance (~$220-$450/mo age 40) for fast specialist care at Matilda, HKSH, or Gleneagles.",
+      "visa_private_insurance_mandate": "No",
+      "visa_insurance_notes": "Private health insurance is not legally required for TTPS or GEP visas, though widely provided by Hong Kong employers.",
+      "medicare_abroad_covered": false,
+      "sources": [
+        {
+          "title": "Hong Kong Hospital Authority: Fees and Charges",
+          "authority": "Hospital Authority HK",
+          "url": "https://www.ha.org.hk/visitor/ha_visitor_index.asp?Content_ID=10045&Lang=ENG",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "banking_fatca": {
+      "fatca_iga_model": "Model 2",
+      "fatca_iga_status": "Model 2 - In Force",
+      "fatca_iga_date": "2016-07-06",
+      "fatca_iga_notes": "US-Hong Kong Model 2 FATCA IGA entered into force July 6, 2016.",
+      "eu_basic_payment_account_right": false,
+      "local_tax_id_required": "No",
+      "local_tax_id_name": "Hong Kong Identity Card (HKID) + Proof of Address + Visa",
+      "residency_card_required": "Resident Strongly Preferred",
+      "non_resident_account_possible": true,
+      "w9_or_fatca_self_cert_required": "Yes",
+      "fatca_friction_tier": "Low",
+      "retail_checking_friction": "Low",
+      "investment_brokerage_friction": "Moderate",
+      "typical_days_to_open": "1-7 days",
+      "typical_days_to_open_min": 1,
+      "typical_days_to_open_max": 7,
+      "fbar_and_8938_applicable": true,
+      "us_citizen_friction_notes": "HSBC, Standard Chartered, Citibank HK, and BOCHK open multi-currency HKD/USD accounts smoothly for US citizens with HKID, visa slip, and Form W-9; retail US-stock brokerage access varies.",
+      "friction_score": 2,
+      "sources": [
+        {
+          "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
+          "authority": "U.S. Department of the Treasury",
+          "title": "Foreign Account Tax Compliance Act (FATCA) Intergovernmental Agreement (IGA) Archive",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.fincen.gov/report-foreign-bank-and-financial-accounts",
+          "authority": "Financial Crimes Enforcement Network (FinCEN)",
+          "title": "Report of Foreign Bank and Financial Accounts (FBAR, FinCEN Form 114 - $10,000 Aggregate Threshold)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.irs.gov/businesses/corporations/summary-of-fatca-reporting-for-us-taxpayers",
+          "authority": "Internal Revenue Service (IRS)",
+          "title": "Summary of FATCA Reporting for U.S. Taxpayers (Form 8938 Thresholds & Comparison to FBAR)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
+          "authority": "U.S. Treasury",
+          "title": "Hong Kong FATCA Model 2 IGA (In Force 2016-07-06)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "paperwork_apostille": {
+      "hague_apostille_member": "Yes",
+      "hague_apostille_party": "Yes",
+      "hague_apostille_date": true,
+      "hague_status_note": "Hague Apostille Convention jurisdiction (HKSAR High Court); English US documents generally accepted without translation.",
+      "fbi_background_check_required": "No",
+      "fbi_check_validity_days": null,
+      "fbi_background_check_validity_days": null,
+      "fbi_check_validity_note": "Hong Kong ImmD does NOT require an FBI check for standard TTPS, GEP, or QMAS visas",
+      "fbi_federal_apostille_required": "Not applicable: no FBI certificate required for the standard long-stay route",
+      "fbi_check_notes": "Criminal history is declared on the online e-Visa form; no apostilled FBI check required.",
+      "sworn_translation_required": "No",
+      "sworn_translator_term": "English is an official language of Hong Kong",
+      "translation_notes": "English-language US documents require no translation.",
+      "consular_filing_required": "Consular Required",
+      "consular_filing_notes": "TTPS, GEP, and QMAS are filed 100% online via ImmD e-Services and activated upon arrival in Hong Kong.",
+      "post_arrival_registration_days": 30,
+      "post_arrival_registration_note": "Mandatory Hong Kong Identity Card (HKID) registration within 30 days of arrival for stays over 180 days.",
+      "biometrics_card_wait_weeks": "Hong Kong Identity Card (HKID)",
+      "us_license_exchange": "Full Reciprocity",
+      "us_license_exchange_notes": "Full US driver licenses held for 1+ year are directly exchangeable for a Hong Kong full driving license at the Transport Department without a test.",
+      "paperwork_friction_tier": "Low",
+      "paperwork_friction_score": 1.5,
+      "friction_score_breakdown": {
+        "fbi_background_check": 0.0,
+        "tight_validity_window": 0.0,
+        "sworn_translation": 0.0,
+        "consular_filing": 0.5,
+        "us_license_exchange": 0.0
+      },
+      "sources": [
+        {
+          "url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+          "authority": "HCCH (Hague Conference on Private International Law)",
+          "title": "Status Table: Convention of 5 October 1961 Abolishing the Requirement of Legalisation for Foreign Public Documents (Apostille Convention)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.fbi.gov/services/cjis/identity-history-summary-checks",
+          "authority": "FBI, Criminal Justice Information Services (CJIS)",
+          "title": "Identity History Summary Checks (FBI Background Check)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/office-of-authentications.html",
+          "authority": "U.S. Department of State, Office of Authentications",
+          "title": "Office of Authentications: Federal Apostilles for FBI and Other Federal Documents",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.immd.gov.hk/eng/services/visas/TTPS.html",
+          "authority": "Hong Kong ImmD",
+          "title": "TTPS Online e-Visa & HKID Rules",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "family_schools": {
+      "school_hub_city": "Hong Kong",
+      "intl_school_tuition_low_usd": 22000,
+      "intl_school_tuition_median_usd": 28500,
+      "intl_school_tuition_high_usd": 34000,
+      "intl_school_tuition_bands": {
+        "band_1": 22000,
+        "band_2": 28500,
+        "band_3": 34000
+      },
+      "benchmark_school_examples": [
+        "Hong Kong International School (HKIS) / English Schools Foundation (ESF)"
+      ],
+      "tuition_school_year": "2026-2027",
+      "tuition_currency_original": "USD",
+      "public_school_access": "Free for Legal Residents (Local) / Subsidized ESF",
+      "public_school_language": "Cantonese & English",
+      "public_school_notes": "Hong Kong public schools are free (mostly Cantonese-medium); English Schools Foundation (ESF) offers widely used English-medium IB schools alongside US/UK international schools.",
+      "childcare_monthly_usd": 1212,
+      "childcare_monthly_usd_range": [
+        830,
+        1851
+      ],
+      "childcare_subsidy_notes": "No national fee cap applied to the figure; reported private full-day preschool fees in the hub city.",
+      "family_4_baseline_source_usd": 4481,
+      "family_4_monthly_cost_no_school_usd": 4481,
+      "family_4_monthly_cost_with_2_intl_schools_usd": 9231,
+      "family_cost_formula": "family_comfortable_usd 4,481 (Past Customs 2027 Affordability Index) + 2 x median tuition 28,500 / 12 = 4,481 + 4,750 = 9,231",
+      "dependent_visa_addon_notes": "TTPS and GEP dependant visas cover spouse and unmarried children under 18, and spouses receive unrestricted work rights.",
+      "family_affordability_tier": "Ultra-Premium",
+      "fx_rate_date": "2026-12-20",
+      "verified_date": "2026-12-20",
+      "intl_school_annual_tuition_usd_range": [
+        22000,
+        34000
+      ],
+      "dependent_income_addon_notes": "TTPS and GEP dependant visas cover spouse and unmarried children under 18, and spouses receive unrestricted work rights.",
+      "sources": [
+        {
+          "url": "https://www.esf.edu.hk/",
+          "authority": "English Schools Foundation (ESF) & HKIS",
+          "title": "Published Annual Tuition & Capital Levy Benchmark",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Hong Kong",
+          "authority": "Numbeo Cost of Living (crowdsourced)",
+          "title": "Hong Kong: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "authority": "Past Customs",
+          "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (family_comfortable_usd)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "pet_import": {
+      "iso_microchip_required": "Yes",
+      "microchip_notes": "ISO 11784/11785 or AVID microchip required prior to vaccinations and listed on AFCD permit.",
+      "rabies_vaccine_wait_days": 30,
+      "rabies_vaccine_notes": "Rabies vaccination at least 30 days and not more than 1 year before arrival (plus core distemper/parvo/hepatitis for dogs, panleukopenia/respiratory for cats).",
+      "rabies_titer_test_required": "No",
+      "rabies_titer_notes": "No rabies antibody titer test required when importing directly from the US (AFCD Group II).",
+      "usda_aphis_endorsement_required": "Yes",
+      "usda_endorsement_notes": "USDA APHIS-endorsed Animal Health Certificate (Form VC-DC2) + Airline Captain's Affidavit (PC101) required.",
+      "usda_certificate_validity_days": 14,
+      "certificate_validity_notes": "Health certificate issued and USDA-endorsed within 14 days of departure; Special Permit must be obtained in advance.",
+      "mandatory_quarantine": "No",
+      "quarantine_notes": "No quarantine for Group II (US) pets meeting all AFCD Special Permit, vaccination, and manifest cargo requirements.",
+      "tapeworm_treatment_dogs": "No",
+      "import_permit_required": "Yes",
+      "extra_requirements": "Advance AFCD Special Permit (Form AF240) required (apply 2-4 weeks ahead); pets from the US must enter Hong Kong as manifested cargo (not in-cabin).",
+      "banned_or_restricted_breeds": "Pit Bull Terrier, Japanese Tosa, Dogo Argentino, Fila Brasileiro, and their crosses are banned from import into Hong Kong.",
+      "breed_import_ban": "Yes",
+      "regulatory_framework": "Hong Kong AFCD Group II Import Rules (United States is Group II - No Quarantine)",
+      "pet_friction_score": 2.5,
+      "pet_friction_tier": "Moderate",
+      "friction_score_breakdown": {
+        "base": 1.0,
+        "microchip": 0.25,
+        "rabies_wait": 0.25,
+        "rabies_titer": 0.0,
+        "usda_endorsement": 0.25,
+        "short_certificate_window": 0.0,
+        "quarantine": 0.0,
+        "tapeworm": 0.0,
+        "breed_ban": 0.5,
+        "permit_or_consular": 0.25
+      },
+      "primary_source_url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-hong-kong",
+      "primary_source_title": "Pet Travel From the United States to Hong Kong",
+      "primary_source_authority": "USDA APHIS, Pet Travel",
+      "verified_date": "2026-12-20",
+      "sources": [
+        {
+          "url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-hong-kong",
+          "authority": "USDA APHIS, Pet Travel",
+          "title": "Pet Travel From the United States to Hong Kong",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    }
+  },
+  "sources": [
+    {
+      "title": "United States Income Tax Treaties A to Z",
+      "authority": "IRS",
+      "url": "https://www.irs.gov/businesses/international-businesses/united-states-income-tax-treaties-a-to-z",
+      "verified_date": "2026-12-21"
+    },
+    {
+      "title": "Hong Kong Salaries Tax Rates",
+      "authority": "Hong Kong IRD",
+      "url": "https://www.ird.gov.hk/eng/tax/ind_tr.htm",
+      "verified_date": "2026-12-21"
+    },
+    {
+      "title": "Status of International Social Security Agreements",
+      "authority": "SSA",
+      "url": "https://www.ssa.gov/international/status.html",
+      "verified_date": "2026-12-21"
+    },
+    {
+      "url": "https://www.immd.gov.hk/eng/services/visas/TTPS.html",
+      "authority": "Hong Kong ImmD",
+      "title": "Top Talent Pass Scheme (TTPS) Eligibility",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.immd.gov.hk/eng/services/visas/GEP.html",
+      "authority": "Hong Kong ImmD",
+      "title": "General Employment Policy (GEP)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/cola/factsheets/2027.html",
+      "authority": "Social Security Administration (SSA)",
+      "title": "2027 Cost-of-Living Adjustment (COLA) Fact Sheet (3.6% COLA; $2,170 Single / $3,355 Couple)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/international/countrylist6.htm",
+      "authority": "Social Security Administration (SSA)",
+      "title": "Country List 6: International Direct Deposit (IDD) Eligible Countries",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/pubs/EN-05-10137.pdf",
+      "authority": "Social Security Administration (SSA)",
+      "title": "Your Payments While You Are Outside the United States (Pub. EN-05-10137)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+      "authority": "Past Customs Research",
+      "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (World Bank PPP + BLS + BEA)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "title": "Hong Kong ImmD: Right of Abode (7 Years)",
+      "authority": "Hong Kong ImmD",
+      "url": "https://www.immd.gov.hk/eng/services/roa/eligible.html",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
+      "authority": "U.S. Department of the Treasury",
+      "title": "Foreign Account Tax Compliance Act (FATCA) Intergovernmental Agreement (IGA) Archive",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.fincen.gov/report-foreign-bank-and-financial-accounts",
+      "authority": "Financial Crimes Enforcement Network (FinCEN)",
+      "title": "Report of Foreign Bank and Financial Accounts (FBAR, FinCEN Form 114 - $10,000 Aggregate Threshold)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.irs.gov/businesses/corporations/summary-of-fatca-reporting-for-us-taxpayers",
+      "authority": "Internal Revenue Service (IRS)",
+      "title": "Summary of FATCA Reporting for U.S. Taxpayers (Form 8938 Thresholds & Comparison to FBAR)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+      "authority": "HCCH (Hague Conference on Private International Law)",
+      "title": "Status Table: Convention of 5 October 1961 Abolishing the Requirement of Legalisation for Foreign Public Documents (Apostille Convention)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.fbi.gov/services/cjis/identity-history-summary-checks",
+      "authority": "FBI, Criminal Justice Information Services (CJIS)",
+      "title": "Identity History Summary Checks (FBI Background Check)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/office-of-authentications.html",
+      "authority": "U.S. Department of State, Office of Authentications",
+      "title": "Office of Authentications: Federal Apostilles for FBI and Other Federal Documents",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.esf.edu.hk/",
+      "authority": "English Schools Foundation (ESF) & HKIS",
+      "title": "Published Annual Tuition & Capital Levy Benchmark",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.numbeo.com/cost-of-living/in/Hong Kong",
+      "authority": "Numbeo Cost of Living (crowdsourced)",
+      "title": "Hong Kong: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-hong-kong",
+      "authority": "USDA APHIS, Pet Travel",
+      "title": "Pet Travel From the United States to Hong Kong",
+      "verified_date": "2026-12-20"
+    }
+  ]
+}

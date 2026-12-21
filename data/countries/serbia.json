@@ -1,0 +1,544 @@
+{
+  "slug": "serbia",
+  "name": "Serbia",
+  "iso2": "RS",
+  "region": "Europe",
+  "hub_url": "https://pastcustoms.com/expat/serbia",
+  "last_verified": "2026-12-20",
+  "datasets": {
+    "tax_treaty": {
+      "irs_income_tax_treaty": "No",
+      "treaty_in_force_date": null,
+      "saving_clause_notes": "No US-Serbia income tax treaty is in force. Serbian tax residents (183+ days/year) are taxed on worldwide income under Serbian law, while US citizens rely on FEIE and Foreign Tax Credit on Form 1040.",
+      "ssa_totalization": "No",
+      "totalization_in_force_date": null,
+      "tax_system": "Worldwide",
+      "special_expat_regimes": [
+        {
+          "name": "Newly Settled Taxpayer 70% Base Reduction",
+          "summary": "Serbia offers a 70% reduction in salary tax and social contribution base for qualifying newly settled high-earning specialists hired by Serbian employers under statutory salary thresholds."
+        }
+      ],
+      "roth_ira_treatment": "No treaty protection; Serbia taxes worldwide capital and pension income of residents under domestic rules",
+      "sources": [
+        {
+          "title": "United States Income Tax Treaties A to Z",
+          "authority": "IRS",
+          "url": "https://www.irs.gov/businesses/international-businesses/united-states-income-tax-treaties-a-to-z",
+          "verified_date": "2026-12-21"
+        },
+        {
+          "title": "Status of International Social Security Agreements",
+          "authority": "SSA",
+          "url": "https://www.ssa.gov/international/status.html",
+          "verified_date": "2026-12-21"
+        },
+        {
+          "title": "Welcome to Serbia Official Portal",
+          "authority": "Government of Serbia",
+          "url": "https://welcometoserbia.gov.rs/",
+          "verified_date": "2026-12-21"
+        }
+      ]
+    },
+    "visa_thresholds": {
+      "fx_rate_date": "2026-12-20",
+      "has_digital_nomad_visa": false,
+      "has_passive_retirement_visa": false,
+      "has_active_investor_visa": false,
+      "lowest_monthly_income_usd": null,
+      "yoy_change_note": "Serbia's Unified Permit (launched Feb 2024) combines residence and work for up to 3 years and shortened permanent residency to 3 years; no standalone nomad visa.",
+      "pathways": [
+        {
+          "visa_name": "None",
+          "category": "digital_nomad",
+          "status": "None",
+          "min_monthly_income_local": null,
+          "min_annual_income_local": null,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": null,
+          "min_monthly_income_usd": null,
+          "min_annual_income_usd": null,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": null,
+          "dependent_addon_notes": null,
+          "max_duration_notes": null,
+          "effective_date": null,
+          "yoy_change_pct": null,
+          "notes": "Serbia has no standalone foreign-employer Digital Nomad Visa; remote founders typically register a Serbian preduzetnik or d.o.o. for a Unified Permit."
+        },
+        {
+          "visa_name": "None (Property Ownership Residence Available)",
+          "category": "retirement_passive",
+          "status": "None",
+          "min_monthly_income_local": null,
+          "min_annual_income_local": null,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": null,
+          "min_monthly_income_usd": null,
+          "min_annual_income_usd": null,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": null,
+          "dependent_addon_notes": null,
+          "max_duration_notes": null,
+          "effective_date": null,
+          "yoy_change_pct": null,
+          "notes": "Serbia has no pure passive-income retirement visa, though owning residential real estate in Serbia qualifies for temporary residence."
+        },
+        {
+          "visa_name": "Unified Permit (Employment / Company Founder)",
+          "category": "work",
+          "status": "Active",
+          "min_monthly_income_local": null,
+          "min_annual_income_local": null,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": "RSD",
+          "min_monthly_income_usd": null,
+          "min_annual_income_usd": null,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": "2026-12-20",
+          "dependent_addon_notes": "Family reunification available for spouse and minor children",
+          "max_duration_notes": "Up to 3 years per approval; permanent residence after 3 years",
+          "effective_date": "2024-02-01",
+          "yoy_change_pct": null,
+          "notes": "Single electronic application on welcometoserbia.gov.rs combining temporary residence and work authorization for employees or APR-registered business founders."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://welcometoserbia.gov.rs/",
+          "authority": "Government of Serbia",
+          "title": "Welcome to Serbia Official Unified Permit Portal",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://mfa.gov.rs/en/citizens/travel-serbia/visa-regime/sjedinjene-americke-drzave",
+          "authority": "MFA Serbia",
+          "title": "US Visa Regime (90 Days in 6 Months)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "social_security": {
+      "ssa_year": 2027,
+      "ssa_cola_pct": 3.6,
+      "ssa_single_avg_usd": 2170,
+      "ssa_couple_avg_usd": 3355,
+      "benchmark_cities": "Belgrade / Novi Sad",
+      "solo_monthly_cost_usd": 1142,
+      "couple_monthly_cost_usd": 2061,
+      "single_monthly_surplus_usd": 1028,
+      "single_pct_of_ssa_required": 52.6,
+      "single_ssa_covers_100pct": true,
+      "couple_monthly_surplus_usd": 1294,
+      "couple_pct_of_ssa_required": 61.4,
+      "couple_ssa_covers_100pct": true,
+      "retirement_visa_program": null,
+      "retirement_visa_floor_usd": null,
+      "retirement_visa_gap_usd": null,
+      "single_ssa_qualifies_retirement_visa": "No Visa Track",
+      "ssa_payments_abroad_allowed": true,
+      "ssa_idd_available": true,
+      "local_tax_category": "Taxable Locally (No Treaty / FTC)",
+      "local_tax_exempt": false,
+      "local_tax_notes": "No US-Serbia tax treaty; Serbian tax residents are taxed on worldwide income under domestic law while US Social Security remains reportable to the IRS.",
+      "sources": [
+        {
+          "url": "https://www.ssa.gov/cola/factsheets/2027.html",
+          "authority": "Social Security Administration (SSA)",
+          "title": "2027 Cost-of-Living Adjustment (COLA) Fact Sheet (3.6% COLA; $2,170 Single / $3,355 Couple)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ssa.gov/international/countrylist6.htm",
+          "authority": "Social Security Administration (SSA)",
+          "title": "Country List 6: International Direct Deposit (IDD) Eligible Countries",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ssa.gov/pubs/EN-05-10137.pdf",
+          "authority": "Social Security Administration (SSA)",
+          "title": "Your Payments While You Are Outside the United States (Pub. EN-05-10137)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "authority": "Past Customs Research",
+          "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (World Bank PPP + BLS + BEA)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "citizenship_clock": {
+      "years_to_permanent_residency": 3,
+      "pr_notes": "3 yrs continuous temporary residence (shortened from 5 yrs under 2023 Law on Foreigners amendments) for Permanent Residence.",
+      "years_to_citizenship": 6,
+      "citizenship_clock_notes": "3 yrs to Permanent Residence + 3 yrs continuous registered permanent residence (6 yrs total; faster for spouses of Serbian citizens).",
+      "physical_presence_days_per_year": 183,
+      "physical_presence_rule": "Max 10 months total absence (and no single absence over 6 months) during the 3-year temporary residence period.",
+      "language_level_required": "Written statement accepting Serbia (no formal language exam under standard adult route)",
+      "language_cefr_tier": "None",
+      "dual_citizenship_allowed": "No (Renunciation Generally Required)",
+      "dual_citizenship_notes": "Standard naturalization in Serbia generally requires release from prior citizenship (with narrow exceptions for Serbian descent or national interest).",
+      "citizenship_by_descent": "Parent / Ethnic Serb descent (citizenship by descent allowed without renunciation).",
+      "citizenship_test_required": "Yes",
+      "recent_law_change_2024_2026": null,
+      "sources": [
+        {
+          "title": "Welcome to Serbia: Permanent Residence",
+          "authority": "Government of Serbia",
+          "url": "https://welcometoserbia.gov.rs/",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "healthcare": {
+      "public_healthcare_system": "Republic Health Insurance Fund (RFZO)",
+      "public_access_tier": "Contributory / Buy-In",
+      "public_eligibility_wait_label": "Immediate upon Unified Permit payroll/business social contributions",
+      "public_eligibility_wait_months": 0,
+      "public_eligibility_notes": "Foreign residents paying Serbian social contributions via employment or a Serbian business receive an RFZO health card for public clinics and hospitals.",
+      "statutory_buy_in_type": "Payroll / Business Social Contributions",
+      "statutory_buy_in_local": "Included in Serbian mandatory social security contributions (or private policy for property/non-working residents)",
+      "statutory_buy_in_usd_monthly": 140,
+      "private_insurance_monthly_usd_age_40": [
+        80,
+        175
+      ],
+      "private_insurance_monthly_usd_age_60": [
+        190,
+        410
+      ],
+      "private_insurance_notes": "Public RFZO care is backed by affordable private clinic networks in Belgrade and Novi Sad (MediGroup, Bel Medic); private expat insurance runs ~$80-$175/mo at age 40.",
+      "visa_private_insurance_mandate": "Yes",
+      "visa_insurance_notes": "Proof of health insurance is mandatory for initial temporary residence until enrolled in RFZO.",
+      "medicare_abroad_covered": false,
+      "sources": [
+        {
+          "title": "Welcome to Serbia: Healthcare and Health Insurance",
+          "authority": "Government of Serbia",
+          "url": "https://welcometoserbia.gov.rs/healthcare-and-health-insurance",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "banking_fatca": {
+      "fatca_iga_model": "Model 1",
+      "fatca_iga_status": "Model 1 - In Force",
+      "fatca_iga_date": "2020-01-08",
+      "fatca_iga_notes": "US-Serbia Model 1 FATCA IGA entered into force January 8, 2020.",
+      "eu_basic_payment_account_right": false,
+      "local_tax_id_required": "No",
+      "local_tax_id_name": "EBS (Foreigner Registration Number) / Passport + Beli Karton",
+      "residency_card_required": "Resident Strongly Preferred",
+      "non_resident_account_possible": false,
+      "w9_or_fatca_self_cert_required": "Yes",
+      "fatca_friction_tier": "Moderate",
+      "retail_checking_friction": "Low",
+      "investment_brokerage_friction": "High",
+      "typical_days_to_open": "3-14 days",
+      "typical_days_to_open_min": 3,
+      "typical_days_to_open_max": 14,
+      "fbar_and_8938_applicable": true,
+      "us_citizen_friction_notes": "Raiffeisen Banka, Banca Intesa, UniCredit, and OTP Serbia onboard US residents with a Unified Permit or Serbian company registration plus W-9; non-resident personal accounts are tight.",
+      "friction_score": 4,
+      "sources": [
+        {
+          "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
+          "authority": "U.S. Department of the Treasury",
+          "title": "Foreign Account Tax Compliance Act (FATCA) Intergovernmental Agreement (IGA) Archive",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.fincen.gov/report-foreign-bank-and-financial-accounts",
+          "authority": "Financial Crimes Enforcement Network (FinCEN)",
+          "title": "Report of Foreign Bank and Financial Accounts (FBAR, FinCEN Form 114 - $10,000 Aggregate Threshold)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.irs.gov/businesses/corporations/summary-of-fatca-reporting-for-us-taxpayers",
+          "authority": "Internal Revenue Service (IRS)",
+          "title": "Summary of FATCA Reporting for U.S. Taxpayers (Form 8938 Thresholds & Comparison to FBAR)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
+          "authority": "U.S. Treasury",
+          "title": "Serbia FATCA Model 1 IGA (In Force 2020-01-08)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "paperwork_apostille": {
+      "hague_apostille_member": "Yes",
+      "hague_apostille_party": "Yes",
+      "hague_apostille_date": true,
+      "hague_status_note": "Hague Apostille Convention member; US apostille + Serbian court-certified translation (sudski tumac) required.",
+      "fbi_background_check_required": "Conditional",
+      "fbi_check_validity_days": 180,
+      "fbi_background_check_validity_days": 180,
+      "fbi_check_validity_note": "Generally not required for standard initial Unified Permit (varies by nationality/category); bring apostilled civil & diploma records",
+      "fbi_federal_apostille_required": "Yes: FBI Identity History Summary is a federal document and needs a U.S. Department of State apostille (not a state apostille)",
+      "fbi_check_notes": "Serbia relies on MUP security screening, though apostilled diplomas/marriage certificates are required.",
+      "sworn_translation_required": "Yes",
+      "sworn_translator_term": "Serbian court-certified translator (sudski tumac)",
+      "translation_notes": "Foreign civil documents and diplomas must be translated into Serbian by a court-certified translator.",
+      "consular_filing_required": "In-Country Allowed",
+      "consular_filing_notes": "US citizens enter visa-free for 90 days and can file Unified Permit / temporary residence online on welcometoserbia.gov.rs.",
+      "post_arrival_registration_days": 1,
+      "post_arrival_registration_note": "Mandatory 24-hour police address registration (beli karton) upon every arrival in Serbia.",
+      "biometrics_card_wait_weeks": "Beli Karton (24h) + Unified Permit Card",
+      "us_license_exchange": "Full Reciprocity",
+      "us_license_exchange_notes": "US license valid during short stays; legal residents in Serbia can exchange a valid US license for a Serbian license without full road retaking upon medical exam and translation.",
+      "paperwork_friction_tier": "Moderate",
+      "paperwork_friction_score": 2.5,
+      "friction_score_breakdown": {
+        "fbi_background_check": 0.5,
+        "tight_validity_window": 0.0,
+        "sworn_translation": 1.0,
+        "consular_filing": 0.0,
+        "us_license_exchange": 0.0
+      },
+      "sources": [
+        {
+          "url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+          "authority": "HCCH (Hague Conference on Private International Law)",
+          "title": "Status Table: Convention of 5 October 1961 Abolishing the Requirement of Legalisation for Foreign Public Documents (Apostille Convention)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.fbi.gov/services/cjis/identity-history-summary-checks",
+          "authority": "FBI, Criminal Justice Information Services (CJIS)",
+          "title": "Identity History Summary Checks (FBI Background Check)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/office-of-authentications.html",
+          "authority": "U.S. Department of State, Office of Authentications",
+          "title": "Office of Authentications: Federal Apostilles for FBI and Other Federal Documents",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://welcometoserbia.gov.rs/",
+          "authority": "Government of Serbia",
+          "title": "Unified Permit & Beli Karton Registration",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "family_schools": {
+      "school_hub_city": "Belgrade / Novi Sad",
+      "intl_school_tuition_low_usd": 15000,
+      "intl_school_tuition_median_usd": 20000,
+      "intl_school_tuition_high_usd": 25500,
+      "intl_school_tuition_bands": {
+        "band_1": 15000,
+        "band_2": 20000,
+        "band_3": 25500
+      },
+      "benchmark_school_examples": [
+        "International School of Belgrade (ISB) / British International School Belgrade"
+      ],
+      "tuition_school_year": "2026-2027",
+      "tuition_currency_original": "USD",
+      "public_school_access": "Free for Legal Residents",
+      "public_school_language": "Serbian",
+      "public_school_notes": "Serbian public schools are free in Serbian; Belgrade offers multiple accredited IB, US, and British international schools.",
+      "childcare_monthly_usd": 436,
+      "childcare_monthly_usd_range": [
+        318,
+        618
+      ],
+      "childcare_subsidy_notes": "No national fee cap applied to the figure; reported private full-day preschool fees in the hub city.",
+      "family_4_baseline_source_usd": 3036,
+      "family_4_monthly_cost_no_school_usd": 3036,
+      "family_4_monthly_cost_with_2_intl_schools_usd": 6369,
+      "family_cost_formula": "family_comfortable_usd 3,036 (Past Customs 2027 Affordability Index) + 2 x median tuition 20,000 / 12 = 3,036 + 3,333 = 6,369",
+      "dependent_visa_addon_notes": "Unified Permit holders sponsor spouse and minor children under family reunification for matching up to 3-year cards.",
+      "family_affordability_tier": "Premium",
+      "fx_rate_date": "2026-12-20",
+      "verified_date": "2026-12-20",
+      "intl_school_annual_tuition_usd_range": [
+        15000,
+        25500
+      ],
+      "dependent_income_addon_notes": "Unified Permit holders sponsor spouse and minor children under family reunification for matching up to 3-year cards.",
+      "sources": [
+        {
+          "url": "https://www.isb.rs/",
+          "authority": "International School of Belgrade (ISB)",
+          "title": "Published Annual Tuition Schedule",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Belgrade",
+          "authority": "Numbeo Cost of Living (crowdsourced)",
+          "title": "Belgrade: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "authority": "Past Customs",
+          "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (family_comfortable_usd)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "pet_import": {
+      "iso_microchip_required": "Yes",
+      "microchip_notes": "ISO 11784/11785 15-digit microchip mandatory prior to rabies vaccination.",
+      "rabies_vaccine_wait_days": 21,
+      "rabies_vaccine_notes": "Valid rabies vaccination administered at least 21 days before departure.",
+      "rabies_titer_test_required": "No",
+      "rabies_titer_notes": "No rabies antibody titer test required when entering Serbia directly from the US (listed low-risk country).",
+      "usda_aphis_endorsement_required": "Yes",
+      "usda_endorsement_notes": "USDA APHIS-endorsed Veterinary Health Certificate for Serbia required within 10 days of travel.",
+      "usda_certificate_validity_days": 10,
+      "certificate_validity_notes": "Health certificate must be endorsed by USDA APHIS within 10 days prior to arrival.",
+      "mandatory_quarantine": "No",
+      "quarantine_notes": "No quarantine for compliant dogs and cats arriving from the US.",
+      "tapeworm_treatment_dogs": "No",
+      "import_permit_required": "No",
+      "extra_requirements": "Non-commercial limit is 5 pets per traveler; verify EU titer requirements if traveling onward from Serbia into the EU.",
+      "banned_or_restricted_breeds": "Pit Bull Terrier and similar fighting-type breeds face municipal restrictions/muzzle rules in Serbia; check local Belgrade regulations.",
+      "breed_import_ban": "Conditional",
+      "regulatory_framework": "Serbia Veterinary Directorate (Ministry of Agriculture)",
+      "pet_friction_score": 1.75,
+      "pet_friction_tier": "Low",
+      "friction_score_breakdown": {
+        "base": 1.0,
+        "microchip": 0.25,
+        "rabies_wait": 0.0,
+        "rabies_titer": 0.0,
+        "usda_endorsement": 0.25,
+        "short_certificate_window": 0.25,
+        "quarantine": 0.0,
+        "tapeworm": 0.0,
+        "breed_ban": 0.0,
+        "permit_or_consular": 0.0
+      },
+      "primary_source_url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-serbia",
+      "primary_source_title": "Pet Travel From the United States to Serbia",
+      "primary_source_authority": "USDA APHIS, Pet Travel",
+      "verified_date": "2026-12-20",
+      "sources": [
+        {
+          "url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-serbia",
+          "authority": "USDA APHIS, Pet Travel",
+          "title": "Pet Travel From the United States to Serbia",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    }
+  },
+  "sources": [
+    {
+      "title": "United States Income Tax Treaties A to Z",
+      "authority": "IRS",
+      "url": "https://www.irs.gov/businesses/international-businesses/united-states-income-tax-treaties-a-to-z",
+      "verified_date": "2026-12-21"
+    },
+    {
+      "title": "Status of International Social Security Agreements",
+      "authority": "SSA",
+      "url": "https://www.ssa.gov/international/status.html",
+      "verified_date": "2026-12-21"
+    },
+    {
+      "title": "Welcome to Serbia Official Portal",
+      "authority": "Government of Serbia",
+      "url": "https://welcometoserbia.gov.rs/",
+      "verified_date": "2026-12-21"
+    },
+    {
+      "url": "https://mfa.gov.rs/en/citizens/travel-serbia/visa-regime/sjedinjene-americke-drzave",
+      "authority": "MFA Serbia",
+      "title": "US Visa Regime (90 Days in 6 Months)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/cola/factsheets/2027.html",
+      "authority": "Social Security Administration (SSA)",
+      "title": "2027 Cost-of-Living Adjustment (COLA) Fact Sheet (3.6% COLA; $2,170 Single / $3,355 Couple)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/international/countrylist6.htm",
+      "authority": "Social Security Administration (SSA)",
+      "title": "Country List 6: International Direct Deposit (IDD) Eligible Countries",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/pubs/EN-05-10137.pdf",
+      "authority": "Social Security Administration (SSA)",
+      "title": "Your Payments While You Are Outside the United States (Pub. EN-05-10137)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+      "authority": "Past Customs Research",
+      "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (World Bank PPP + BLS + BEA)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
+      "authority": "U.S. Department of the Treasury",
+      "title": "Foreign Account Tax Compliance Act (FATCA) Intergovernmental Agreement (IGA) Archive",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.fincen.gov/report-foreign-bank-and-financial-accounts",
+      "authority": "Financial Crimes Enforcement Network (FinCEN)",
+      "title": "Report of Foreign Bank and Financial Accounts (FBAR, FinCEN Form 114 - $10,000 Aggregate Threshold)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.irs.gov/businesses/corporations/summary-of-fatca-reporting-for-us-taxpayers",
+      "authority": "Internal Revenue Service (IRS)",
+      "title": "Summary of FATCA Reporting for U.S. Taxpayers (Form 8938 Thresholds & Comparison to FBAR)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+      "authority": "HCCH (Hague Conference on Private International Law)",
+      "title": "Status Table: Convention of 5 October 1961 Abolishing the Requirement of Legalisation for Foreign Public Documents (Apostille Convention)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.fbi.gov/services/cjis/identity-history-summary-checks",
+      "authority": "FBI, Criminal Justice Information Services (CJIS)",
+      "title": "Identity History Summary Checks (FBI Background Check)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/office-of-authentications.html",
+      "authority": "U.S. Department of State, Office of Authentications",
+      "title": "Office of Authentications: Federal Apostilles for FBI and Other Federal Documents",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.isb.rs/",
+      "authority": "International School of Belgrade (ISB)",
+      "title": "Published Annual Tuition Schedule",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.numbeo.com/cost-of-living/in/Belgrade",
+      "authority": "Numbeo Cost of Living (crowdsourced)",
+      "title": "Belgrade: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-serbia",
+      "authority": "USDA APHIS, Pet Travel",
+      "title": "Pet Travel From the United States to Serbia",
+      "verified_date": "2026-12-20"
+    }
+  ]
+}

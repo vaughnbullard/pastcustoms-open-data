@@ -1,0 +1,562 @@
+{
+  "slug": "monaco",
+  "name": "Monaco",
+  "iso2": "MC",
+  "region": "Europe",
+  "hub_url": "https://pastcustoms.com/expat/monaco",
+  "last_verified": "2026-12-20",
+  "datasets": {
+    "tax_treaty": {
+      "irs_income_tax_treaty": "No",
+      "treaty_in_force_date": null,
+      "saving_clause_notes": "No US-Monaco income tax treaty is in force. Monaco levies 0% personal income tax on US citizens, but US citizens still owe US federal income tax on worldwide income, dividends, and capital gains.",
+      "ssa_totalization": "No",
+      "totalization_in_force_date": null,
+      "tax_system": "Territorial",
+      "special_expat_regimes": [
+        {
+          "name": "0% Local Personal Income Tax (Non-French Residents)",
+          "summary": "Monaco levies 0% personal income tax, 0% capital gains tax, and 0% wealth tax on non-French residents; US citizens remain subject to US citizenship-based taxation on worldwide income."
+        }
+      ],
+      "roth_ira_treatment": "0% local Monaco tax on Roth IRA distributions; US federal rules apply",
+      "sources": [
+        {
+          "title": "United States Income Tax Treaties A to Z",
+          "authority": "IRS",
+          "url": "https://www.irs.gov/businesses/international-businesses/united-states-income-tax-treaties-a-to-z",
+          "verified_date": "2026-12-21"
+        },
+        {
+          "title": "Status of International Social Security Agreements",
+          "authority": "SSA",
+          "url": "https://www.ssa.gov/international/status.html",
+          "verified_date": "2026-12-21"
+        },
+        {
+          "title": "MonServicePublic: Residency in Monaco",
+          "authority": "Government of Monaco",
+          "url": "https://monservicepublic.gouv.mc/en/themes/nationality-and-residency/residency/new-entrants/how-to-apply-for-a-residence-permit",
+          "verified_date": "2026-12-21"
+        }
+      ]
+    },
+    "visa_thresholds": {
+      "fx_rate_date": "2026-12-20",
+      "has_digital_nomad_visa": false,
+      "has_passive_retirement_visa": true,
+      "has_active_investor_visa": false,
+      "lowest_monthly_income_usd": null,
+      "yoy_change_note": "Non-EEA citizens including Americans must first secure a French Type D long-stay visa for Monaco before applying for a 1-year temporary carte de sejour (EUR 80 fee).",
+      "pathways": [
+        {
+          "visa_name": "None",
+          "category": "digital_nomad",
+          "status": "None",
+          "min_monthly_income_local": null,
+          "min_annual_income_local": null,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": null,
+          "min_monthly_income_usd": null,
+          "min_annual_income_usd": null,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": null,
+          "dependent_addon_notes": null,
+          "max_duration_notes": null,
+          "effective_date": null,
+          "yoy_change_pct": null,
+          "notes": "Monaco has no Digital Nomad Visa."
+        },
+        {
+          "visa_name": "Carte de Sejour (Financially Self-Sufficient)",
+          "category": "retirement_passive",
+          "status": "Active",
+          "min_monthly_income_local": null,
+          "min_annual_income_local": null,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": "EUR",
+          "min_monthly_income_usd": null,
+          "min_annual_income_usd": null,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": "2026-12-20",
+          "dependent_addon_notes": "Larger Monaco apartment and higher bank liquidity attestation required for families",
+          "max_duration_notes": "1-year Temporary (x3) -> 3-year Ordinary (x2) -> 10-year Privileged card",
+          "effective_date": "2026-09-25",
+          "yoy_change_pct": null,
+          "notes": "Requires French Type D visa for Monaco, registered Monaco lease/deed, clean 5-year police record, private health insurance, and Monaco bank attestation (typically EUR 500,000+ on deposit)."
+        },
+        {
+          "visa_name": "Carte de Sejour (Monaco Employment / Company)",
+          "category": "work",
+          "status": "Active",
+          "min_monthly_income_local": null,
+          "min_annual_income_local": null,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": "EUR",
+          "min_monthly_income_usd": null,
+          "min_annual_income_usd": null,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": "2026-12-20",
+          "dependent_addon_notes": "Spouse and minor children eligible with adequate Monaco housing",
+          "max_duration_notes": "1-year Temporary -> 3-year Ordinary -> 10-year Privileged card",
+          "effective_date": "2026-09-25",
+          "yoy_change_pct": null,
+          "notes": "Requires Employment Office-approved Monaco work contract or government-authorized Monaco company plus French Type D visa."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://monservicepublic.gouv.mc/en/themes/nationality-and-residency/residency/new-entrants/how-to-apply-for-a-residence-permit",
+          "authority": "MonServicePublic Monaco",
+          "title": "How to Apply for a Residence Permit (Updated Sep 2026)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://france-visas.gouv.fr/",
+          "authority": "France-Visas",
+          "title": "Long-Stay Visa Prerequisite for Monaco",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "social_security": {
+      "ssa_year": 2027,
+      "ssa_cola_pct": 3.6,
+      "ssa_single_avg_usd": 2170,
+      "ssa_couple_avg_usd": 3355,
+      "benchmark_cities": "Monaco / Monte Carlo",
+      "solo_monthly_cost_usd": null,
+      "couple_monthly_cost_usd": null,
+      "single_monthly_surplus_usd": null,
+      "single_pct_of_ssa_required": null,
+      "single_ssa_covers_100pct": null,
+      "couple_monthly_surplus_usd": null,
+      "couple_pct_of_ssa_required": null,
+      "couple_ssa_covers_100pct": null,
+      "retirement_visa_program": "Carte de Sejour (Financially Self-Sufficient)",
+      "retirement_visa_floor_usd": null,
+      "retirement_visa_gap_usd": null,
+      "single_ssa_qualifies_retirement_visa": "Case-by-Case",
+      "ssa_payments_abroad_allowed": true,
+      "ssa_idd_available": true,
+      "local_tax_category": "Exempt Locally (0% Local Income Tax)",
+      "local_tax_exempt": true,
+      "local_tax_notes": "Monaco levies 0% local personal income tax on non-French residents, so US Social Security is not taxed by Monaco (remains subject to US federal rules).",
+      "sources": [
+        {
+          "url": "https://www.ssa.gov/cola/factsheets/2027.html",
+          "authority": "Social Security Administration (SSA)",
+          "title": "2027 Cost-of-Living Adjustment (COLA) Fact Sheet (3.6% COLA; $2,170 Single / $3,355 Couple)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ssa.gov/international/countrylist6.htm",
+          "authority": "Social Security Administration (SSA)",
+          "title": "Country List 6: International Direct Deposit (IDD) Eligible Countries",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ssa.gov/pubs/EN-05-10137.pdf",
+          "authority": "Social Security Administration (SSA)",
+          "title": "Your Payments While You Are Outside the United States (Pub. EN-05-10137)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "authority": "Past Customs Research",
+          "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (World Bank PPP + BLS + BEA)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "citizenship_clock": {
+      "years_to_permanent_residency": 10,
+      "pr_notes": "10 yrs continuous residence (three 1-yr Temporary + two 3-yr Ordinary cards) for the 10-year Privileged Residence Card.",
+      "years_to_citizenship": 10,
+      "citizenship_clock_notes": "10 yrs continuous residence in Monaco after age 18 + sovereign discretion by Ordinance of the Prince of Monaco.",
+      "physical_presence_days_per_year": 183,
+      "physical_presence_rule": "Continuous effective residence in Monaco (183+ days/yr for tax residency; 3+ months/yr for card renewal).",
+      "language_level_required": "French (practical integration verified)",
+      "language_cefr_tier": "B1-B2",
+      "dual_citizenship_allowed": "No",
+      "dual_citizenship_notes": "Monaco prohibits dual citizenship for naturalized citizens; applicants must renounce prior nationality.",
+      "citizenship_by_descent": "Parent (Monegasque father or qualifying Monegasque mother).",
+      "citizenship_test_required": "No",
+      "recent_law_change_2024_2026": null,
+      "sources": [
+        {
+          "title": "MonServicePublic: Nationality and Residency",
+          "authority": "Government of Monaco",
+          "url": "https://monservicepublic.gouv.mc/en/themes/nationality-and-residency/residency/new-entrants/how-to-apply-for-a-residence-permit",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "healthcare": {
+      "public_healthcare_system": "Caisses Sociales de Monaco (CCSS)",
+      "public_access_tier": "Contributory / Buy-In",
+      "public_eligibility_wait_label": "Upon Monaco salaried employment registration with CCSS",
+      "public_eligibility_wait_months": 0,
+      "public_eligibility_notes": "Salaried workers in Monaco enroll in CCSS with strong reimbursement at Centre Hospitalier Princesse Grace; financially independent residents must hold comprehensive private international insurance.",
+      "statutory_buy_in_type": "CCSS Payroll (Employed) / Private Insurance (Self-Sufficient)",
+      "statutory_buy_in_local": "Mandatory private international medical insurance for non-employed carte de sejour holders",
+      "statutory_buy_in_usd_monthly": 320,
+      "private_insurance_monthly_usd_age_40": [
+        240,
+        480
+      ],
+      "private_insurance_monthly_usd_age_60": [
+        520,
+        1150
+      ],
+      "private_insurance_notes": "Centre Hospitalier Princesse Grace offers premier care; financially independent US residents carry top-tier international policies (~$240-$480/mo age 40, higher at 60+).",
+      "visa_private_insurance_mandate": "Yes",
+      "visa_insurance_notes": "Proof of comprehensive health insurance is mandatory for non-employed Monaco carte de sejour applicants.",
+      "medicare_abroad_covered": false,
+      "sources": [
+        {
+          "title": "Caisses Sociales de Monaco (CCSS)",
+          "authority": "CCSS Monaco",
+          "url": "https://www.caisses-sociales.mc/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "title": "MonServicePublic: Residency",
+          "authority": "Government of Monaco",
+          "url": "https://monservicepublic.gouv.mc/en/themes/nationality-and-residency/residency/new-entrants/how-to-apply-for-a-residence-permit",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "banking_fatca": {
+      "fatca_iga_model": "No IGA",
+      "fatca_iga_status": "No FATCA IGA (Direct FFI Reporting)",
+      "fatca_iga_date": null,
+      "fatca_iga_notes": "Monaco has no FATCA IGA with the US; Monegasque banks report directly to the IRS under FFI agreements and many decline US retail clients.",
+      "eu_basic_payment_account_right": true,
+      "local_tax_id_required": "Yes",
+      "local_tax_id_name": "Monaco Bank Compliance Package + Proof of Source of Wealth",
+      "residency_card_required": "Yes (Resident Only)",
+      "non_resident_account_possible": false,
+      "w9_or_fatca_self_cert_required": "Yes",
+      "fatca_friction_tier": "High",
+      "retail_checking_friction": "High",
+      "investment_brokerage_friction": "High",
+      "typical_days_to_open": "30-90 days",
+      "typical_days_to_open_min": 30,
+      "typical_days_to_open_max": 90,
+      "fbar_and_8938_applicable": true,
+      "us_citizen_friction_notes": "Opening a Monaco bank account as a US citizen typically requires EUR 500,000 to EUR 1,000,000+ on deposit, full W-9/FATCA waiver, and selection of a bank licensed for US-person custody.",
+      "friction_score": 5,
+      "sources": [
+        {
+          "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
+          "authority": "U.S. Department of the Treasury",
+          "title": "Foreign Account Tax Compliance Act (FATCA) Intergovernmental Agreement (IGA) Archive",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://eur-lex.europa.eu/eli/dir/2014/92/oj",
+          "authority": "European Union (EUR-Lex)",
+          "title": "Directive 2014/92/EU on Payment Accounts (Basic Payment Account Right for Legal Residents)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.fincen.gov/report-foreign-bank-and-financial-accounts",
+          "authority": "Financial Crimes Enforcement Network (FinCEN)",
+          "title": "Report of Foreign Bank and Financial Accounts (FBAR, FinCEN Form 114 - $10,000 Aggregate Threshold)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.irs.gov/businesses/corporations/summary-of-fatca-reporting-for-us-taxpayers",
+          "authority": "Internal Revenue Service (IRS)",
+          "title": "Summary of FATCA Reporting for U.S. Taxpayers (Form 8938 Thresholds & Comparison to FBAR)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://monservicepublic.gouv.mc/en/themes/nationality-and-residency/residency/new-entrants/how-to-apply-for-a-residence-permit",
+          "authority": "MonServicePublic Monaco",
+          "title": "Bank Attestation Requirement for Residency",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "paperwork_apostille": {
+      "hague_apostille_member": "Yes",
+      "hague_apostille_party": "Yes",
+      "hague_apostille_date": true,
+      "hague_status_note": "Hague Apostille Convention member; US federal apostille on FBI check & civil records + certified French translation required.",
+      "fbi_background_check_required": "Yes",
+      "fbi_check_validity_days": 90,
+      "fbi_background_check_validity_days": 90,
+      "fbi_check_validity_note": "FBI Identity History Summary with federal Hague Apostille (+ police checks from all countries resided in past 5 years)",
+      "fbi_federal_apostille_required": "Yes: FBI Identity History Summary is a federal document and needs a U.S. Department of State apostille (not a state apostille)",
+      "fbi_check_notes": "Required for both the French Type D consular visa and Monaco Residents Section interview.",
+      "sworn_translation_required": "Yes",
+      "sworn_translator_term": "Certified French translation",
+      "translation_notes": "All US civil and criminal records must be accompanied by certified French translations.",
+      "consular_filing_required": "Consular Required",
+      "consular_filing_notes": "Non-EEA citizens including Americans must obtain a French Type D long-stay visa for Monaco before applying locally.",
+      "post_arrival_registration_days": 8,
+      "post_arrival_registration_note": "Attend in-person interview at Residents Section (9 Rue Suffren Reymond) after arriving on Type D visa (EUR 80 fee).",
+      "biometrics_card_wait_weeks": "Carte de Sejour",
+      "us_license_exchange": "Partial",
+      "us_license_exchange_notes": "Only select US states exchange directly via France/Monaco conventions; others take Monaco/French driving tests.",
+      "paperwork_friction_tier": "High",
+      "paperwork_friction_score": 4.5,
+      "friction_score_breakdown": {
+        "fbi_background_check": 1.0,
+        "tight_validity_window": 0.5,
+        "sworn_translation": 1.0,
+        "consular_filing": 0.5,
+        "us_license_exchange": 0.5
+      },
+      "sources": [
+        {
+          "url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+          "authority": "HCCH (Hague Conference on Private International Law)",
+          "title": "Status Table: Convention of 5 October 1961 Abolishing the Requirement of Legalisation for Foreign Public Documents (Apostille Convention)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.fbi.gov/services/cjis/identity-history-summary-checks",
+          "authority": "FBI, Criminal Justice Information Services (CJIS)",
+          "title": "Identity History Summary Checks (FBI Background Check)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/office-of-authentications.html",
+          "authority": "U.S. Department of State, Office of Authentications",
+          "title": "Office of Authentications: Federal Apostilles for FBI and Other Federal Documents",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://monservicepublic.gouv.mc/en/themes/nationality-and-residency/residency/new-entrants/how-to-apply-for-a-residence-permit",
+          "authority": "MonServicePublic Monaco",
+          "title": "Carte de Sejour Application Procedure",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "family_schools": {
+      "school_hub_city": "Monaco / Monte Carlo",
+      "intl_school_tuition_low_usd": 29911,
+      "intl_school_tuition_median_usd": 36321,
+      "intl_school_tuition_high_usd": 42196,
+      "intl_school_tuition_bands": {
+        "band_1": 29911,
+        "band_2": 36321,
+        "band_3": 42196
+      },
+      "benchmark_school_examples": [
+        "International School of Monaco (ISM, bilingual English/French IB)"
+      ],
+      "tuition_school_year": "2026-2027",
+      "tuition_currency_original": "EUR",
+      "public_school_access": "Free for Legal Residents",
+      "public_school_language": "French (strong English track)",
+      "public_school_notes": "Monaco's public French-curriculum schools are free and high-performing for residents; English-medium IB families use the International School of Monaco.",
+      "childcare_monthly_usd": 1549,
+      "childcare_monthly_usd_range": [
+        1015,
+        2243
+      ],
+      "childcare_subsidy_notes": "No national fee cap applied to the figure; reported private full-day preschool fees in the hub city.",
+      "family_4_baseline_source_usd": null,
+      "family_4_monthly_cost_no_school_usd": null,
+      "family_4_monthly_cost_with_2_intl_schools_usd": null,
+      "family_cost_formula": "World Bank PLI not published for Monaco; 2 x median intl school tuition = 6,054/mo",
+      "dependent_visa_addon_notes": "Families must lease/own a Monaco apartment sized for their household; minors under 16 receive a Travel Document for a Foreign Minor.",
+      "family_affordability_tier": null,
+      "fx_rate_date": "2026-12-20",
+      "verified_date": "2026-12-20",
+      "intl_school_annual_tuition_usd_range": [
+        29911,
+        42196
+      ],
+      "dependent_income_addon_notes": "Families must lease/own a Monaco apartment sized for their household; minors under 16 receive a Travel Document for a Foreign Minor.",
+      "sources": [
+        {
+          "url": "https://www.ismonaco.org/",
+          "authority": "International School of Monaco (ISM)",
+          "title": "Published Annual Tuition Schedule",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Monaco",
+          "authority": "Numbeo Cost of Living (crowdsourced)",
+          "title": "Monaco: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "authority": "Past Customs",
+          "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (family_comfortable_usd)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "pet_import": {
+      "iso_microchip_required": "Yes",
+      "microchip_notes": "ISO 11784/11785 15-digit microchip mandatory prior to rabies vaccination.",
+      "rabies_vaccine_wait_days": 21,
+      "rabies_vaccine_notes": "Valid rabies vaccination administered at least 21 days before arrival in Nice, France.",
+      "rabies_titer_test_required": "No",
+      "rabies_titer_notes": "No rabies antibody titer test required from the US (EU Part 2 listed country).",
+      "usda_aphis_endorsement_required": "Yes",
+      "usda_endorsement_notes": "USDA APHIS-endorsed EU Non-Commercial Health Certificate (French/English) within 10 days of arrival at Nice.",
+      "usda_certificate_validity_days": 10,
+      "certificate_validity_notes": "Health certificate must be endorsed by USDA APHIS within 10 days of EU entry.",
+      "mandatory_quarantine": "No",
+      "quarantine_notes": "No quarantine for compliant dogs and cats arriving from the US.",
+      "tapeworm_treatment_dogs": "No",
+      "import_permit_required": "No",
+      "extra_requirements": "Pets enter through Nice Cote d'Azur Airport (France) under French/EU Category 1 & 2 dog rules.",
+      "banned_or_restricted_breeds": "French Category 1 attack dogs (unpedigreed Pit Bull/Boerboel/Tosa types) are banned from import; Category 2 guard dogs face strict registration and muzzle rules.",
+      "breed_import_ban": "Yes",
+      "regulatory_framework": "Monaco / French Customs Union aligned with EU Regulation 576/2013 (Arrival via Nice, France)",
+      "pet_friction_score": 2.25,
+      "pet_friction_tier": "Moderate",
+      "friction_score_breakdown": {
+        "base": 1.0,
+        "microchip": 0.25,
+        "rabies_wait": 0.0,
+        "rabies_titer": 0.0,
+        "usda_endorsement": 0.25,
+        "short_certificate_window": 0.25,
+        "quarantine": 0.0,
+        "tapeworm": 0.0,
+        "breed_ban": 0.5,
+        "permit_or_consular": 0.0
+      },
+      "primary_source_url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-monaco",
+      "primary_source_title": "Pet Travel From the United States to Monaco",
+      "primary_source_authority": "USDA APHIS, Pet Travel",
+      "verified_date": "2026-12-20",
+      "sources": [
+        {
+          "url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-monaco",
+          "authority": "USDA APHIS, Pet Travel",
+          "title": "Pet Travel From the United States to Monaco",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    }
+  },
+  "sources": [
+    {
+      "title": "United States Income Tax Treaties A to Z",
+      "authority": "IRS",
+      "url": "https://www.irs.gov/businesses/international-businesses/united-states-income-tax-treaties-a-to-z",
+      "verified_date": "2026-12-21"
+    },
+    {
+      "title": "Status of International Social Security Agreements",
+      "authority": "SSA",
+      "url": "https://www.ssa.gov/international/status.html",
+      "verified_date": "2026-12-21"
+    },
+    {
+      "title": "MonServicePublic: Residency in Monaco",
+      "authority": "Government of Monaco",
+      "url": "https://monservicepublic.gouv.mc/en/themes/nationality-and-residency/residency/new-entrants/how-to-apply-for-a-residence-permit",
+      "verified_date": "2026-12-21"
+    },
+    {
+      "url": "https://france-visas.gouv.fr/",
+      "authority": "France-Visas",
+      "title": "Long-Stay Visa Prerequisite for Monaco",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/cola/factsheets/2027.html",
+      "authority": "Social Security Administration (SSA)",
+      "title": "2027 Cost-of-Living Adjustment (COLA) Fact Sheet (3.6% COLA; $2,170 Single / $3,355 Couple)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/international/countrylist6.htm",
+      "authority": "Social Security Administration (SSA)",
+      "title": "Country List 6: International Direct Deposit (IDD) Eligible Countries",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/pubs/EN-05-10137.pdf",
+      "authority": "Social Security Administration (SSA)",
+      "title": "Your Payments While You Are Outside the United States (Pub. EN-05-10137)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+      "authority": "Past Customs Research",
+      "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (World Bank PPP + BLS + BEA)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
+      "authority": "U.S. Department of the Treasury",
+      "title": "Foreign Account Tax Compliance Act (FATCA) Intergovernmental Agreement (IGA) Archive",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://eur-lex.europa.eu/eli/dir/2014/92/oj",
+      "authority": "European Union (EUR-Lex)",
+      "title": "Directive 2014/92/EU on Payment Accounts (Basic Payment Account Right for Legal Residents)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.fincen.gov/report-foreign-bank-and-financial-accounts",
+      "authority": "Financial Crimes Enforcement Network (FinCEN)",
+      "title": "Report of Foreign Bank and Financial Accounts (FBAR, FinCEN Form 114 - $10,000 Aggregate Threshold)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.irs.gov/businesses/corporations/summary-of-fatca-reporting-for-us-taxpayers",
+      "authority": "Internal Revenue Service (IRS)",
+      "title": "Summary of FATCA Reporting for U.S. Taxpayers (Form 8938 Thresholds & Comparison to FBAR)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+      "authority": "HCCH (Hague Conference on Private International Law)",
+      "title": "Status Table: Convention of 5 October 1961 Abolishing the Requirement of Legalisation for Foreign Public Documents (Apostille Convention)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.fbi.gov/services/cjis/identity-history-summary-checks",
+      "authority": "FBI, Criminal Justice Information Services (CJIS)",
+      "title": "Identity History Summary Checks (FBI Background Check)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/office-of-authentications.html",
+      "authority": "U.S. Department of State, Office of Authentications",
+      "title": "Office of Authentications: Federal Apostilles for FBI and Other Federal Documents",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ismonaco.org/",
+      "authority": "International School of Monaco (ISM)",
+      "title": "Published Annual Tuition Schedule",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.numbeo.com/cost-of-living/in/Monaco",
+      "authority": "Numbeo Cost of Living (crowdsourced)",
+      "title": "Monaco: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-monaco",
+      "authority": "USDA APHIS, Pet Travel",
+      "title": "Pet Travel From the United States to Monaco",
+      "verified_date": "2026-12-20"
+    }
+  ]
+}
