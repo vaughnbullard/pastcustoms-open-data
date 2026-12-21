@@ -81,10 +81,10 @@
   "year": 2026,
   "summary_counts": {
    "total_countries": 60,
-   "us_income_tax_treaties": 39,
-   "ssa_totalization_agreements": 29,
-   "both_treaty_and_totalization": 26,
-   "special_expat_or_territorial_regimes": 45,
+   "us_income_tax_treaties": 44,
+   "ssa_totalization_agreements": 34,
+   "both_treaty_and_totalization": 31,
+   "special_expat_or_territorial_regimes": 50,
    "roth_ira_treaty_protected": 6
   }
  },
@@ -720,6 +720,26 @@
    "verified_date": "2026-12-20"
   },
   {
+   "slug": "iceland",
+   "country": "Iceland",
+   "iso2": "IS",
+   "region": "Europe",
+   "hub_url": "https://pastcustoms.com/expat/iceland",
+   "us_income_tax_treaty": "Yes",
+   "treaty_in_force": "2007 Treaty (in force Dec 15, 2008; effective Jan 1, 2009)",
+   "ssa_totalization": "Yes",
+   "totalization_in_force": "2019-03-01",
+   "has_both": "Yes",
+   "tax_system": "Worldwide",
+   "has_special_or_territorial": "Yes",
+   "special_expat_regime": "Iceland 25% Foreign Expert Income Tax Deduction",
+   "special_regime_summary": "Iceland 25% Foreign Expert Income Tax Deduction: Qualifying foreign specialists recruited to Iceland with expertise not readily available locally may deduct 25% of employment income from Icelandic taxable income for their first 3 years of residence (requires committee approval).",
+   "saving_clause_notes": "Art. 1(4) saving clause preserves US taxation of US citizens; Art. 17(2) allows the United States to tax US Social Security paid to Iceland residents (with Iceland granting relief/credit where applicable).",
+   "roth_ira_treatment": "Not explicitly exempted by treaty; distributions may face Icelandic capital/pension tax scrutiny",
+   "primary_source_url": "https://www.skatturinn.is/english/individuals/foreign-specialists/",
+   "verified_date": "2026-12-20"
+  },
+  {
    "slug": "indonesia",
    "country": "Indonesia",
    "iso2": "ID",
@@ -840,6 +860,26 @@
    "verified_date": "2026-12-20"
   },
   {
+   "slug": "luxembourg",
+   "country": "Luxembourg",
+   "iso2": "LU",
+   "region": "Europe",
+   "hub_url": "https://pastcustoms.com/expat/luxembourg",
+   "us_income_tax_treaty": "Yes",
+   "treaty_in_force": "1996 Treaty (in force Dec 20, 2000; effective Jan 1, 2001)",
+   "ssa_totalization": "Yes",
+   "totalization_in_force": "1993-11-01",
+   "has_both": "Yes",
+   "tax_system": "Worldwide",
+   "has_special_or_territorial": "Yes",
+   "special_expat_regime": "Luxembourg Impatriate Tax Regime",
+   "special_regime_summary": "Luxembourg Impatriate Tax Regime: Highly skilled professionals recruited from abroad by a Luxembourg company (minimum EUR 75,000 base salary) can receive tax-exempt relocation cost reimbursements and a 50% exemption on qualifying impatriate premiums for up to 8 years.",
+   "saving_clause_notes": "Standard Art. 1(3) saving clause preserves US taxation of US citizens; Art. 19(1)(b) gives the United States exclusive taxing rights over US Social Security benefits paid to residents of Luxembourg.",
+   "roth_ira_treatment": "Not explicitly protected by treaty; consult cross-border CPA on Luxembourg income tax treatment",
+   "primary_source_url": "https://guichet.public.lu/en/entreprises/ressources-humaines/recrutement/ressortissant-tiers/hautement-qualifie/regime-impatries.html",
+   "verified_date": "2026-12-20"
+  },
+  {
    "slug": "malaysia",
    "country": "Malaysia",
    "iso2": "MY",
@@ -900,6 +940,26 @@
    "verified_date": "2026-12-20"
   },
   {
+   "slug": "montenegro",
+   "country": "Montenegro",
+   "iso2": "ME",
+   "region": "Europe",
+   "hub_url": "https://pastcustoms.com/expat/montenegro",
+   "us_income_tax_treaty": "No",
+   "treaty_in_force": "None",
+   "ssa_totalization": "No",
+   "totalization_in_force": "None",
+   "has_both": "No",
+   "tax_system": "Worldwide",
+   "has_special_or_territorial": "Yes",
+   "special_expat_regime": "Montenegro Digital Nomad Foreign-Income Tax Exemption",
+   "special_regime_summary": "Montenegro Digital Nomad Foreign-Income Tax Exemption: Holders of Montenegro's 2-year Digital Nomad temporary residence permit are exempt from Montenegrin personal income tax on remote income earned from foreign employers or foreign clients.",
+   "saving_clause_notes": "No bilateral US-Montenegro income tax treaty exists; US citizens rely on the Foreign Earned Income Exclusion (Form 2555) and Foreign Tax Credit (Form 1116) to avoid double taxation.",
+   "roth_ira_treatment": "No bilateral treaty protection; verify local treatment if Montenegrin tax resident",
+   "primary_source_url": "https://digitalnomads.gov.me/article/legal-status-for-nomads",
+   "verified_date": "2026-12-20"
+  },
+  {
    "slug": "netherlands",
    "country": "Netherlands",
    "iso2": "NL",
@@ -937,6 +997,26 @@
    "saving_clause_notes": "Standard US saving clause (Art. 1(3)); Art. 18(1)(b) allocates Social Security to the payer state (US) unless the recipient is a resident and citizen of New Zealand.",
    "roth_ira_treatment": "Exempt during the 4-year Transitional Tax Resident window; after 4 years, no explicit treaty exemption exists and IRD Foreign Investment Fund (FIF) / foreign superannuation rules may apply.",
    "primary_source_url": "https://www.ird.govt.nz/roles/nz-tax-residents/exemption",
+   "verified_date": "2026-12-20"
+  },
+  {
+   "slug": "northern-ireland",
+   "country": "Northern Ireland",
+   "iso2": "GB",
+   "region": "Europe",
+   "hub_url": "https://pastcustoms.com/expat/northern-ireland",
+   "us_income_tax_treaty": "Yes",
+   "treaty_in_force": "2001 UK Treaty (in force Mar 31, 2003)",
+   "ssa_totalization": "Yes",
+   "totalization_in_force": "1985-01-01",
+   "has_both": "Yes",
+   "tax_system": "Worldwide",
+   "has_special_or_territorial": "Yes",
+   "special_expat_regime": "UK 4-Year Foreign Income & Gains (FIG) Regime",
+   "special_regime_summary": "UK 4-Year Foreign Income & Gains (FIG) Regime: Replaced UK Non-Dom remittance basis from April 6, 2025: new arrivals who were non-UK tax resident for the prior 10 consecutive tax years pay 0% UK tax on qualifying foreign income and gains for their first 4 tax years.",
+   "saving_clause_notes": "Covered by the 2001 US-UK Treaty (Art. 1(4) saving clause) with strong exceptions: Art. 17(1)(b) explicitly protects tax-free Roth IRA distributions and Art. 17(3) allocates US Social Security to the residence state (UK). Northern Ireland follows standard UK HMRC income tax bands.",
+   "roth_ira_treatment": "Tax-free under US-UK Treaty Art. 17(1)(b)",
+   "primary_source_url": "https://www.gov.uk/income-tax-rates",
    "verified_date": "2026-12-20"
   },
   {
@@ -1137,6 +1217,26 @@
    "saving_clause_notes": "No US-Singapore income tax treaty in force. US citizens use FEIE and Foreign Tax Credit; Singapore's territorial system and 0% capital gains tax minimize local overlap.",
    "roth_ira_treatment": "Exempt from Singapore income tax because foreign-source retirement and investment income received by individuals is tax-exempt under IRAS territorial rules.",
    "primary_source_url": "https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/what-is-taxable-what-is-not/income-received-from-overseas",
+   "verified_date": "2026-12-20"
+  },
+  {
+   "slug": "slovakia",
+   "country": "Slovakia",
+   "iso2": "SK",
+   "region": "Europe",
+   "hub_url": "https://pastcustoms.com/expat/slovakia",
+   "us_income_tax_treaty": "Yes",
+   "treaty_in_force": "1993 Treaty (in force Dec 30, 1993)",
+   "ssa_totalization": "Yes",
+   "totalization_in_force": "2014-05-01",
+   "has_both": "Yes",
+   "tax_system": "Worldwide",
+   "has_special_or_territorial": "No",
+   "special_expat_regime": "None",
+   "special_regime_summary": "Standard worldwide personal income tax rates apply.",
+   "saving_clause_notes": "Art. 1(3) saving clause preserves US taxation of US citizens; Art. 19(1)(b) allocates taxing rights on US Social Security benefits to the paying state (United States).",
+   "roth_ira_treatment": "Not explicitly exempted by treaty; consult Slovak/US cross-border tax advisor",
+   "primary_source_url": "https://www.ssa.gov/international/status.html",
    "verified_date": "2026-12-20"
   },
   {
@@ -1357,6 +1457,26 @@
    "saving_clause_notes": "US-Vietnam income tax treaty was signed July 7, 2015, but has not entered into force (pending US Senate ratification). US citizens rely on FEIE and Foreign Tax Credit.",
    "roth_ira_treatment": "No treaty in force; Vietnamese tax residents (183+ days) are taxed on worldwide income, though statutory social-insurance pension payouts are exempt under domestic PIT law.",
    "primary_source_url": "https://www.gdt.gov.vn/",
+   "verified_date": "2026-12-20"
+  },
+  {
+   "slug": "wales",
+   "country": "Wales",
+   "iso2": "GB",
+   "region": "Europe",
+   "hub_url": "https://pastcustoms.com/expat/wales",
+   "us_income_tax_treaty": "Yes",
+   "treaty_in_force": "2001 UK Treaty (in force Mar 31, 2003)",
+   "ssa_totalization": "Yes",
+   "totalization_in_force": "1985-01-01",
+   "has_both": "Yes",
+   "tax_system": "Worldwide",
+   "has_special_or_territorial": "Yes",
+   "special_expat_regime": "UK 4-Year Foreign Income & Gains (FIG) Regime",
+   "special_regime_summary": "UK 4-Year Foreign Income & Gains (FIG) Regime: Replaced UK Non-Dom remittance basis from April 6, 2025: new arrivals who were non-UK tax resident for the prior 10 consecutive tax years pay 0% UK tax on qualifying foreign income and gains for their first 4 tax years.",
+   "saving_clause_notes": "Covered by the 2001 US-UK Treaty (Art. 1(4) saving clause) with strong exceptions: Art. 17(1)(b) explicitly protects tax-free Roth IRA distributions and Art. 17(3) allocates US Social Security to the residence state (UK). Wales uses UK HMRC income tax bands (Welsh Rates of Income Tax currently match England/NI).",
+   "roth_ira_treatment": "Tax-free under US-UK Treaty Art. 17(1)(b)",
+   "primary_source_url": "https://www.gov.uk/welsh-income-tax",
    "verified_date": "2026-12-20"
   }
  ]

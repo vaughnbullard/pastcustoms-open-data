@@ -25,7 +25,7 @@ Last verified: December 21, 2026.
 
 `data/countries/<slug>.json` holds the combined per-country record across all datasets (one file per country, 60 files). `schema/country-data.schema.json` describes that record.
 
-**Coverage footnote:** World Bank WDI does not publish a Price Level Index (PLI) for Taiwan. Taiwan is included in all 60-country datasets with verified statutory tax, visa, citizenship, healthcare, FATCA, apostille, school tuition, and pet-import data, while World Bank PLI-derived living cost fields (Affordability Index rank, Social Security surplus, and Family-of-4 baseline) are explicitly marked `null` / Unranked.
+**Coverage footnote:** World Bank WDI does not publish a Price Level Index (PLI) for Taiwan. Taiwan is included in all 66-country datasets with verified statutory tax, visa, citizenship, healthcare, FATCA, apostille, school tuition, and pet-import data, while World Bank PLI-derived living cost fields (Affordability Index rank, Social Security surplus, and Family-of-4 baseline) are explicitly marked `null` / Unranked.
 
 ## Layout
 
@@ -34,9 +34,9 @@ CITATION.cff                 Citation metadata (GitHub and Zenodo read this)
 LICENSE                      CC BY 4.0
 README.md
 schema/country-data.schema.json
-data/countries/*.json        Combined per-country records (60 countries)
+data/countries/*.json        Combined per-country records (66 countries)
 data/2027-us-expat-affordability-index.csv, .json
-exports/*.csv, exports/*.json  Flat exports per study (60 countries each)
+exports/*.csv, exports/*.json  Flat exports per study (66 countries each)
 scripts/inject_country_factsheets_2027.py  Builds the country hub fact sheets from data/countries
 ```
 

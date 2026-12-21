@@ -203,6 +203,12 @@
     "verified_date": "2026-12-20"
    },
    {
+    "url": "https://www.cb.is/",
+    "authority": "Central Bank of Iceland",
+    "title": "Financial Supervision & Banking Rules",
+    "verified_date": "2026-12-20"
+   },
+   {
     "url": "https://www.ojk.go.id/en/",
     "authority": "OJK (Indonesia)",
     "title": "Financial Services Authority (OJK) Banking & FATCA Rules",
@@ -239,6 +245,12 @@
     "verified_date": "2026-12-20"
    },
    {
+    "url": "https://www.cssf.lu/en/",
+    "authority": "CSSF Luxembourg",
+    "title": "Commission de Surveillance du Secteur Financier",
+    "verified_date": "2026-12-20"
+   },
+   {
     "url": "https://www.bnm.gov.my/",
     "authority": "Bank Negara Malaysia (BNM)",
     "title": "BNM Banking Regulations & Foreign Resident Accounts",
@@ -257,6 +269,12 @@
     "verified_date": "2026-12-20"
    },
    {
+    "url": "https://www.cbcg.me/en",
+    "authority": "Central Bank of Montenegro",
+    "title": "Banking Regulation & Supervision",
+    "verified_date": "2026-12-20"
+   },
+   {
     "url": "https://www.basisbankrekening.nl/",
     "authority": "Dutch Banking Association (NVB)",
     "title": "Basic Payment Account (Basisbetaalrekening) Rules",
@@ -266,6 +284,12 @@
     "url": "https://www.ird.govt.nz/international-tax/exchange-of-information/fatca",
     "authority": "Inland Revenue (New Zealand)",
     "title": "IRD FATCA Reporting & Guidance",
+    "verified_date": "2026-12-20"
+   },
+   {
+    "url": "https://www.fca.org.uk/",
+    "authority": "Financial Conduct Authority (UK)",
+    "title": "FCA Banking & Consumer Protection (Applies in Northern Ireland)",
     "verified_date": "2026-12-20"
    },
    {
@@ -317,15 +341,15 @@
     "verified_date": "2026-12-20"
    },
    {
-    "url": "https://www.fca.org.uk/",
-    "authority": "Financial Conduct Authority (UK)",
-    "title": "FCA Banking & Consumer Protection (Applies in Scotland)",
-    "verified_date": "2026-12-20"
-   },
-   {
     "url": "https://www.iras.gov.sg/taxes/international-tax/foreign-account-tax-compliance-act-(fatca)",
     "authority": "IRAS (Singapore)",
     "title": "IRAS FATCA Regulations & Reciprocal Model 1 IGA",
+    "verified_date": "2026-12-20"
+   },
+   {
+    "url": "https://nbs.sk/en/",
+    "authority": "National Bank of Slovakia",
+    "title": "Financial Market Supervision",
     "verified_date": "2026-12-20"
    },
    {
@@ -398,19 +422,19 @@
   "citation_apa": "Bullard, V. (2026). 2027 US Citizen Banking & FATCA Friction Index. Past Customs: The Professional Expat™. https://pastcustoms.com/research/us-banking-fatca-friction-2027",
   "year": 2026,
   "summary": {
-   "total_countries": 60,
-   "fatca_iga_model_1": 49,
-   "fatca_iga_model_1_in_force": 46,
+   "total_countries": 66,
+   "fatca_iga_model_1": 55,
+   "fatca_iga_model_1_in_force": 52,
    "fatca_iga_model_2": 6,
    "fatca_no_iga": 5,
-   "eu_basic_payment_account_right_2014_92_eu": 25,
-   "non_resident_account_possible": 21,
-   "local_tax_id_mandatory": 29,
+   "eu_basic_payment_account_right_2014_92_eu": 26,
+   "non_resident_account_possible": 26,
+   "local_tax_id_mandatory": 30,
    "friction_tier_low": 7,
-   "friction_tier_moderate": 35,
-   "friction_tier_high": 18,
-   "w9_required_countries": 60,
-   "fbar_and_8938_applicable_countries": 60
+   "friction_tier_moderate": 40,
+   "friction_tier_high": 19,
+   "w9_required_countries": 66,
+   "fbar_and_8938_applicable_countries": 66
   }
  },
  "columns": [
@@ -1289,6 +1313,34 @@
    "verified_date": "2026-12-20"
   },
   {
+   "slug": "luxembourg",
+   "country": "Luxembourg",
+   "iso2": "LU",
+   "region": "Europe",
+   "hub_url": "https://pastcustoms.comhttps://pastcustoms.com/expat/luxembourg",
+   "fatca_iga_model": "Model 1",
+   "fatca_iga_status": "Model 1 - In Force",
+   "fatca_iga_date": "2015-07-29",
+   "fatca_iga_notes": "US-Luxembourg Reciprocal Model 1 IGA in force July 29, 2015.",
+   "eu_basic_payment_account_right": "No",
+   "local_tax_id_required": "No",
+   "local_tax_id_name": "Luxembourg Matricule (National ID / Social Security number) & Commune Registration",
+   "residency_card_required": "Yes (Resident Only)",
+   "non_resident_account_possible": "Yes",
+   "w9_or_fatca_self_cert_required": "Yes",
+   "fatca_friction_tier": "Moderate",
+   "retail_checking_friction": "Moderate",
+   "investment_brokerage_friction": "High",
+   "typical_days_to_open": "5-14 days",
+   "typical_days_to_open_min": 5,
+   "typical_days_to_open_max": 14,
+   "friction_score": 3,
+   "fbar_and_8938_applicable": "Yes ($10,000 FBAR / Form 8938)",
+   "us_citizen_friction_notes": "Retail euro accounts (Spuerkeess, BGL BNP Paribas, BIL, ING Luxembourg) are accessible to US salaried residents after commune registration and Form W-9, though retail brokerage/investment accounts often restrict US persons.",
+   "primary_source_url": "https://www.cssf.lu/en/",
+   "verified_date": "2026-12-20"
+  },
+  {
    "slug": "malaysia",
    "country": "Malaysia",
    "iso2": "MY",
@@ -1314,6 +1366,34 @@
    "fbar_and_8938_applicable": "Yes ($10,000 FBAR / Form 8938)",
    "us_citizen_friction_notes": "Requires Employment Pass, DE Rantau pass, or MM2H approval letter (HSBC, Maybank, CIMB, Standard Chartered) plus W-9; local checking works smoothly once pass is issued.",
    "primary_source_url": "https://www.bnm.gov.my/",
+   "verified_date": "2026-12-20"
+  },
+  {
+   "slug": "northern-ireland",
+   "country": "Northern Ireland",
+   "iso2": "GB",
+   "region": "Europe",
+   "hub_url": "https://pastcustoms.comhttps://pastcustoms.com/expat/northern-ireland",
+   "fatca_iga_model": "Model 1",
+   "fatca_iga_status": "Model 1 - In Force",
+   "fatca_iga_date": "2014-08-11",
+   "fatca_iga_notes": "Covered by the UK Reciprocal Model 1 IGA in force Aug 11, 2014.",
+   "eu_basic_payment_account_right": "No",
+   "local_tax_id_required": "No",
+   "local_tax_id_name": "National Insurance Number (for employment, not mandatory to open retail account)",
+   "residency_card_required": "Resident Strongly Preferred",
+   "non_resident_account_possible": "Yes",
+   "w9_or_fatca_self_cert_required": "Yes",
+   "fatca_friction_tier": "Moderate",
+   "retail_checking_friction": "Low",
+   "investment_brokerage_friction": "High",
+   "typical_days_to_open": "1-7 days",
+   "typical_days_to_open_min": 1,
+   "typical_days_to_open_max": 7,
+   "friction_score": 3,
+   "fbar_and_8938_applicable": "Yes ($10,000 FBAR / Form 8938)",
+   "us_citizen_friction_notes": "UK app-based banks (Monzo, Starling) and Northern Ireland branch banks (Bank of Ireland UK, Danske Bank UK, Ulster Bank) onboard US residents with eVisa share codes; UK investment platforms commonly exclude US citizens due to FATCA/PFIC.",
+   "primary_source_url": "https://www.fca.org.uk/",
    "verified_date": "2026-12-20"
   },
   {
@@ -1482,6 +1562,34 @@
    "fbar_and_8938_applicable": "Yes ($10,000 FBAR / Form 8938)",
    "us_citizen_friction_notes": "UK/Scottish retail checking (Monzo, Starling, HSBC, Royal Bank of Scotland, Bank of Scotland) is fast for visa holders with UK address; however, UK Stocks & Shares ISAs and retail brokerages frequently reject US citizens due to FATCA/PFIC and UK PRIIPs rules.",
    "primary_source_url": "https://www.fca.org.uk/",
+   "verified_date": "2026-12-20"
+  },
+  {
+   "slug": "slovakia",
+   "country": "Slovakia",
+   "iso2": "SK",
+   "region": "Europe",
+   "hub_url": "https://pastcustoms.comhttps://pastcustoms.com/expat/slovakia",
+   "fatca_iga_model": "Model 1",
+   "fatca_iga_status": "Model 1 - In Force",
+   "fatca_iga_date": "2015-11-09",
+   "fatca_iga_notes": "US-Slovak Republic Reciprocal Model 1 IGA in force Nov 9, 2015.",
+   "eu_basic_payment_account_right": "No",
+   "local_tax_id_required": "No",
+   "local_tax_id_name": "Slovak Temporary Residence Card (or Foreign Police filing receipt) + Rodne cislo",
+   "residency_card_required": "Resident Strongly Preferred",
+   "non_resident_account_possible": "Yes",
+   "w9_or_fatca_self_cert_required": "Yes",
+   "fatca_friction_tier": "Moderate",
+   "retail_checking_friction": "Moderate",
+   "investment_brokerage_friction": "High",
+   "typical_days_to_open": "3-10 days",
+   "typical_days_to_open_min": 3,
+   "typical_days_to_open_max": 10,
+   "friction_score": 3,
+   "fbar_and_8938_applicable": "Yes ($10,000 FBAR / Form 8938)",
+   "us_citizen_friction_notes": "Major Slovak retail banks (Tatra banka, Slovenska sporitelna, VUB, CSOB) open euro checking accounts for US residents with residence cards and W-9; local brokerage access is limited for US citizens due to FATCA/PRIIPs.",
+   "primary_source_url": "https://nbs.sk/en/",
    "verified_date": "2026-12-20"
   },
   {
@@ -1678,6 +1786,34 @@
    "fbar_and_8938_applicable": "Yes ($10,000 FBAR / Form 8938)",
    "us_citizen_friction_notes": "USD and UYU accounts are available to residents and select non-residents at BROU, Itau, and Santander Uruguay with passport, W-9, US tax returns, and notarized proof of source of funds; no FATCA IGA increases compliance review times.",
    "primary_source_url": "https://www.bcu.gub.uy/",
+   "verified_date": "2026-12-20"
+  },
+  {
+   "slug": "wales",
+   "country": "Wales",
+   "iso2": "GB",
+   "region": "Europe",
+   "hub_url": "https://pastcustoms.comhttps://pastcustoms.com/expat/wales",
+   "fatca_iga_model": "Model 1",
+   "fatca_iga_status": "Model 1 - In Force",
+   "fatca_iga_date": "2014-08-11",
+   "fatca_iga_notes": "Covered by the UK Reciprocal Model 1 IGA in force Aug 11, 2014.",
+   "eu_basic_payment_account_right": "No",
+   "local_tax_id_required": "No",
+   "local_tax_id_name": "National Insurance Number (for employment, not mandatory to open retail account)",
+   "residency_card_required": "Resident Strongly Preferred",
+   "non_resident_account_possible": "Yes",
+   "w9_or_fatca_self_cert_required": "Yes",
+   "fatca_friction_tier": "Moderate",
+   "retail_checking_friction": "Low",
+   "investment_brokerage_friction": "High",
+   "typical_days_to_open": "1-7 days",
+   "typical_days_to_open_min": 1,
+   "typical_days_to_open_max": 7,
+   "friction_score": 3,
+   "fbar_and_8938_applicable": "Yes ($10,000 FBAR / Form 8938)",
+   "us_citizen_friction_notes": "UK retail checking (Monzo, Starling, HSBC, Lloyds, Barclays) opens fast for visa holders with a Welsh address; UK Stocks & Shares ISAs and retail brokerages frequently reject US citizens due to FATCA/PFIC rules.",
+   "primary_source_url": "https://www.fca.org.uk/",
    "verified_date": "2026-12-20"
   },
   {
@@ -1933,6 +2069,34 @@
    "verified_date": "2026-12-20"
   },
   {
+   "slug": "iceland",
+   "country": "Iceland",
+   "iso2": "IS",
+   "region": "Europe",
+   "hub_url": "https://pastcustoms.comhttps://pastcustoms.com/expat/iceland",
+   "fatca_iga_model": "Model 1",
+   "fatca_iga_status": "Model 1 - In Force",
+   "fatca_iga_date": "2015-09-22",
+   "fatca_iga_notes": "US-Iceland Reciprocal Model 1 IGA in force Sept 22, 2015.",
+   "eu_basic_payment_account_right": "Yes",
+   "local_tax_id_required": "Yes",
+   "local_tax_id_name": "Kennitala (10-digit Icelandic national ID number) required for retail banking",
+   "residency_card_required": "Yes (Resident Only)",
+   "non_resident_account_possible": "Yes",
+   "w9_or_fatca_self_cert_required": "Yes",
+   "fatca_friction_tier": "Moderate",
+   "retail_checking_friction": "Moderate",
+   "investment_brokerage_friction": "High",
+   "typical_days_to_open": "5-14 days",
+   "typical_days_to_open_min": 5,
+   "typical_days_to_open_max": 14,
+   "friction_score": 4,
+   "fbar_and_8938_applicable": "Yes ($10,000 FBAR / Form 8938)",
+   "us_citizen_friction_notes": "Full residents with a kennitala can open accounts at Landsbankinn, Islandsbanki, or Arion Bank with W-9; 180-day remote work visa holders do not get a permanent kennitala and rely on US no-FX cards in Iceland's cashless economy.",
+   "primary_source_url": "https://www.cb.is/",
+   "verified_date": "2026-12-20"
+  },
+  {
    "slug": "japan",
    "country": "Japan",
    "iso2": "JP",
@@ -2042,6 +2206,34 @@
    "fbar_and_8938_applicable": "Yes ($10,000 FBAR / Form 8938)",
    "us_citizen_friction_notes": "EU Directive 2014/92/EU basic account right applies to legal residents, but Maltese retail banks (BOV, HSBC Malta, APS) conduct intensive AML/KYC onboarding that often takes 2-4 weeks for US citizens, with strict brokerage limits.",
    "primary_source_url": "https://www.mfsa.mt/",
+   "verified_date": "2026-12-20"
+  },
+  {
+   "slug": "montenegro",
+   "country": "Montenegro",
+   "iso2": "ME",
+   "region": "Europe",
+   "hub_url": "https://pastcustoms.comhttps://pastcustoms.com/expat/montenegro",
+   "fatca_iga_model": "Model 1",
+   "fatca_iga_status": "Model 1 - In Force",
+   "fatca_iga_date": "2017-06-01",
+   "fatca_iga_notes": "US-Montenegro Model 1 IGA signed June 1, 2017 (FATCA reporting active via Montenegrin banks).",
+   "eu_basic_payment_account_right": "No",
+   "local_tax_id_required": "No",
+   "local_tax_id_name": "Montenegro Biometric Residence Card (or d.o.o. registration) + Local Address",
+   "residency_card_required": "Resident Strongly Preferred",
+   "non_resident_account_possible": "No",
+   "w9_or_fatca_self_cert_required": "No",
+   "fatca_friction_tier": "High",
+   "retail_checking_friction": "Moderate",
+   "investment_brokerage_friction": "High",
+   "typical_days_to_open": "5-15 days",
+   "typical_days_to_open_min": 5,
+   "typical_days_to_open_max": 15,
+   "friction_score": 4,
+   "fbar_and_8938_applicable": "Yes ($10,000 FBAR / Form 8938)",
+   "us_citizen_friction_notes": "Local euro accounts (CKB, Erste Bank Montenegro, Hipotekarna Banka, NLB) are openable in person with a residence card, lease, and W-9, but compliance reviews for US citizens can take 1-2 weeks and wire fees are higher than EU SEPA.",
+   "primary_source_url": "https://www.cbcg.me/en",
    "verified_date": "2026-12-20"
   },
   {
