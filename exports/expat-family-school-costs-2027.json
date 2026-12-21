@@ -11,6 +11,36 @@
   "generated_date": "2026-12-21",
   "sources": [
    {
+    "url": "https://tirana.qsi.org/",
+    "authority": "Tirana International School (QSI)",
+    "title": "Published Annual Tuition Schedule",
+    "verified_date": "2026-12-20"
+   },
+   {
+    "url": "https://www.numbeo.com/cost-of-living/in/Tirana",
+    "authority": "Numbeo Cost of Living (crowdsourced)",
+    "title": "Tirana: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+    "verified_date": "2026-12-20"
+   },
+   {
+    "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+    "authority": "Past Customs",
+    "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (family_comfortable_usd)",
+    "verified_date": "2026-12-20"
+   },
+   {
+    "url": "https://www.britishcollegeandorra.com/",
+    "authority": "British College of Andorra",
+    "title": "Published Annual Tuition Fees",
+    "verified_date": "2026-12-20"
+   },
+   {
+    "url": "https://www.numbeo.com/cost-of-living/in/Andorra la Vella",
+    "authority": "Numbeo Cost of Living (crowdsourced)",
+    "title": "Andorra la Vella: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+    "verified_date": "2026-12-20"
+   },
+   {
     "url": "https://www.state.gov/wp-content/uploads/2026/08/Buenos-Aires-2026-Fact-Sheet-Argentina.pdf",
     "authority": "U.S. Department of State, Office of Overseas Schools",
     "title": "Lincoln School (Asociacion Escuelas Lincoln), Buenos Aires: 2026 Fact Sheet tuition by division",
@@ -23,9 +53,15 @@
     "verified_date": "2026-12-20"
    },
    {
-    "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
-    "authority": "Past Customs",
-    "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (family_comfortable_usd)",
+    "url": "https://yerevan.qsi.org/",
+    "authority": "QSI International School of Yerevan",
+    "title": "Published Annual Tuition Schedule",
+    "verified_date": "2026-12-20"
+   },
+   {
+    "url": "https://www.numbeo.com/cost-of-living/in/Yerevan",
+    "authority": "Numbeo Cost of Living (crowdsourced)",
+    "title": "Yerevan: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
     "verified_date": "2026-12-20"
    },
    {
@@ -341,6 +377,18 @@
     "verified_date": "2026-12-20"
    },
    {
+    "url": "https://www.esf.edu.hk/",
+    "authority": "English Schools Foundation (ESF) & HKIS",
+    "title": "Published Annual Tuition & Capital Levy Benchmark",
+    "verified_date": "2026-12-20"
+   },
+   {
+    "url": "https://www.numbeo.com/cost-of-living/in/Hong Kong",
+    "authority": "Numbeo Cost of Living (crowdsourced)",
+    "title": "Hong Kong: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+    "verified_date": "2026-12-20"
+   },
+   {
     "url": "https://www.state.gov/wp-content/uploads/2026/08/Budapest-2026-Fact-Sheet-Hungary.pdf",
     "authority": "U.S. Department of State, Office of Overseas Schools",
     "title": "American International School of Budapest: 2026 Fact Sheet tuition by division",
@@ -482,6 +530,18 @@
     "url": "https://www.numbeo.com/cost-of-living/in/Mexico-City",
     "authority": "Numbeo Cost of Living (crowdsourced)",
     "title": "Mexico City: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+    "verified_date": "2026-12-20"
+   },
+   {
+    "url": "https://www.ismonaco.org/",
+    "authority": "International School of Monaco (ISM)",
+    "title": "Published Annual Tuition Schedule",
+    "verified_date": "2026-12-20"
+   },
+   {
+    "url": "https://www.numbeo.com/cost-of-living/in/Monaco",
+    "authority": "Numbeo Cost of Living (crowdsourced)",
+    "title": "Monaco: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
     "verified_date": "2026-12-20"
    },
    {
@@ -638,6 +698,18 @@
     "url": "https://www.numbeo.com/cost-of-living/in/Edinburgh",
     "authority": "Numbeo Cost of Living (crowdsourced)",
     "title": "Edinburgh: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+    "verified_date": "2026-12-20"
+   },
+   {
+    "url": "https://www.isb.rs/",
+    "authority": "International School of Belgrade (ISB)",
+    "title": "Published Annual Tuition Schedule",
+    "verified_date": "2026-12-20"
+   },
+   {
+    "url": "https://www.numbeo.com/cost-of-living/in/Belgrade",
+    "authority": "Numbeo Cost of Living (crowdsourced)",
+    "title": "Belgrade: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
     "verified_date": "2026-12-20"
    },
    {
@@ -813,8 +885,8 @@
   "fx_rate_date": "2026-12-20",
   "year": 2026,
   "summary": {
-   "total_countries": 66,
-   "median_benchmark_tuition_usd": 24370,
+   "total_countries": 72,
+   "median_benchmark_tuition_usd": 24093,
    "lowest_median_tuition": {
     "country": "Paraguay",
     "usd": 10099
@@ -824,8 +896,8 @@
     "usd": 47887
    },
    "median_private_preschool_monthly_usd": 502,
-   "median_family_4_no_school_usd": 3914,
-   "median_family_4_with_2_schools_usd": 7863,
+   "median_family_4_no_school_usd": 3882,
+   "median_family_4_with_2_schools_usd": 7775,
    "lowest_family_4_with_2_schools": {
     "country": "Paraguay",
     "usd": 3951
@@ -836,9 +908,9 @@
    },
    "tier_counts": {
     "Budget-Friendly": 1,
-    "Moderate": 7,
-    "Premium": 38,
-    "Ultra-Premium": 19
+    "Moderate": 9,
+    "Premium": 40,
+    "Ultra-Premium": 20
    },
    "public_school_english_instruction": 15,
    "countries_with_documented_childcare_subsidy": 10,
@@ -1049,6 +1121,33 @@
    "verified_date": "2026-12-20"
   },
   {
+   "slug": "armenia",
+   "country": "Armenia",
+   "iso2": "AM",
+   "region": "Europe",
+   "hub_url": "https://pastcustoms.com/expat/armenia",
+   "school_hub_city": "Yerevan",
+   "benchmark_school_examples": "QSI International School of Yerevan / CIS Armenia International School",
+   "tuition_school_year": "2026-2027",
+   "intl_school_tuition_low_usd": 11000,
+   "intl_school_tuition_median_usd": 16500,
+   "intl_school_tuition_high_usd": 22000,
+   "public_school_access": "Free for Legal Residents",
+   "public_school_language": "Armenian",
+   "childcare_monthly_usd": 405,
+   "childcare_monthly_low_usd": 279,
+   "childcare_monthly_high_usd": 614,
+   "childcare_subsidy_notes": "No national fee cap applied to the figure; reported private full-day preschool fees in the hub city.",
+   "family_4_monthly_cost_no_school_usd": 2417,
+   "intl_school_monthly_2_children_usd": 2750,
+   "family_4_monthly_cost_with_2_intl_schools_usd": 5167,
+   "family_cost_formula": "family_comfortable_usd 2,417 (Past Customs 2027 Affordability Index) + 2 x median tuition 16,500 / 12 = 2,417 + 2,750 = 5,167",
+   "dependent_visa_addon_notes": "Spouses and children of temporary residence holders qualify for 1-year temporary residence cards (105,000 AMD per adult).",
+   "family_affordability_tier": "Moderate",
+   "tuition_source_url": "https://yerevan.qsi.org/",
+   "verified_date": "2026-12-20"
+  },
+  {
    "slug": "montenegro",
    "country": "Montenegro",
    "iso2": "ME",
@@ -1100,6 +1199,33 @@
    "dependent_visa_addon_notes": "QRP: spouse and dependents covered under the principal $2,000/mo requirement. Work Where You Vacation: $100,000/yr with spouse/dependents.",
    "family_affordability_tier": "Moderate",
    "tuition_source_url": "https://resources.finalsite.net/images/v1749560085/qsiorg/utjvkxdznjoiv3g1gpop/BZEInfoPacket2025-26.pdf",
+   "verified_date": "2026-12-20"
+  },
+  {
+   "slug": "albania",
+   "country": "Albania",
+   "iso2": "AL",
+   "region": "Europe",
+   "hub_url": "https://pastcustoms.com/expat/albania",
+   "school_hub_city": "Tirana",
+   "benchmark_school_examples": "Tirana International School (QSI) / World Academy of Tirana (IB/US curriculum)",
+   "tuition_school_year": "2026-2027",
+   "intl_school_tuition_low_usd": 9500,
+   "intl_school_tuition_median_usd": 14500,
+   "intl_school_tuition_high_usd": 18500,
+   "public_school_access": "Free for Legal Residents",
+   "public_school_language": "Albanian",
+   "childcare_monthly_usd": 342,
+   "childcare_monthly_low_usd": 235,
+   "childcare_monthly_high_usd": 513,
+   "childcare_subsidy_notes": "No national fee cap applied to the figure; reported private full-day preschool fees in the hub city.",
+   "family_4_monthly_cost_no_school_usd": 3249,
+   "intl_school_monthly_2_children_usd": 2417,
+   "family_4_monthly_cost_with_2_intl_schools_usd": 5666,
+   "family_cost_formula": "family_comfortable_usd 3,249 (Past Customs 2027 Affordability Index) + 2 x median tuition 14,500 / 12 = 3,249 + 2,417 = 5,666",
+   "dependent_visa_addon_notes": "Spouse and minor children qualify via family reunification with apostilled marriage/birth certificates and private health insurance.",
+   "family_affordability_tier": "Moderate",
+   "tuition_source_url": "https://tirana.qsi.org/",
    "verified_date": "2026-12-20"
   },
   {
@@ -1289,6 +1415,33 @@
    "dependent_visa_addon_notes": "Rentista residency: +$500/mo per dependent.",
    "family_affordability_tier": "Premium",
    "tuition_source_url": "https://www.state.gov/wp-content/uploads/2026/08/Lima-2026-Fact-Sheet-Peru.pdf",
+   "verified_date": "2026-12-20"
+  },
+  {
+   "slug": "serbia",
+   "country": "Serbia",
+   "iso2": "RS",
+   "region": "Europe",
+   "hub_url": "https://pastcustoms.com/expat/serbia",
+   "school_hub_city": "Belgrade / Novi Sad",
+   "benchmark_school_examples": "International School of Belgrade (ISB) / British International School Belgrade",
+   "tuition_school_year": "2026-2027",
+   "intl_school_tuition_low_usd": 15000,
+   "intl_school_tuition_median_usd": 20000,
+   "intl_school_tuition_high_usd": 25500,
+   "public_school_access": "Free for Legal Residents",
+   "public_school_language": "Serbian",
+   "childcare_monthly_usd": 436,
+   "childcare_monthly_low_usd": 318,
+   "childcare_monthly_high_usd": 618,
+   "childcare_subsidy_notes": "No national fee cap applied to the figure; reported private full-day preschool fees in the hub city.",
+   "family_4_monthly_cost_no_school_usd": 3036,
+   "intl_school_monthly_2_children_usd": 3333,
+   "family_4_monthly_cost_with_2_intl_schools_usd": 6369,
+   "family_cost_formula": "family_comfortable_usd 3,036 (Past Customs 2027 Affordability Index) + 2 x median tuition 20,000 / 12 = 3,036 + 3,333 = 6,369",
+   "dependent_visa_addon_notes": "Unified Permit holders sponsor spouse and minor children under family reunification for matching up to 3-year cards.",
+   "family_affordability_tier": "Premium",
+   "tuition_source_url": "https://www.isb.rs/",
    "verified_date": "2026-12-20"
   },
   {
@@ -1559,6 +1712,33 @@
    "dependent_visa_addon_notes": "Family reunification temporary residence requires proof of subsistence minimum support per dependant.",
    "family_affordability_tier": "Premium",
    "tuition_source_url": "https://www.nordangliaeducation.com/bisb-bratislava/admissions/tuition-fees",
+   "verified_date": "2026-12-20"
+  },
+  {
+   "slug": "andorra",
+   "country": "Andorra",
+   "iso2": "AD",
+   "region": "Europe",
+   "hub_url": "https://pastcustoms.com/expat/andorra",
+   "school_hub_city": "Andorra la Vella / La Massana",
+   "benchmark_school_examples": "Agora Andorra International School / British College of Andorra",
+   "tuition_school_year": "2026-2027",
+   "intl_school_tuition_low_usd": 10148,
+   "intl_school_tuition_median_usd": 13353,
+   "intl_school_tuition_high_usd": 16558,
+   "public_school_access": "Free for Legal Residents",
+   "public_school_language": "Catalan, Spanish, or French (3 free public systems)",
+   "childcare_monthly_usd": 694,
+   "childcare_monthly_low_usd": 513,
+   "childcare_monthly_high_usd": 961,
+   "childcare_subsidy_notes": "No national fee cap applied to the figure; reported private full-day preschool fees in the hub city.",
+   "family_4_monthly_cost_no_school_usd": 4581,
+   "intl_school_monthly_2_children_usd": 2226,
+   "family_4_monthly_cost_with_2_intl_schools_usd": 6807,
+   "family_cost_formula": "family_comfortable_usd 4,581 (Past Customs 2027 Affordability Index) + 2 x median tuition 13,353 / 12 = 4,581 + 2,226 = 6,807",
+   "dependent_visa_addon_notes": "Passive residency adds +100% minimum wage income proof and EUR 9,500-10,000 refundable AFA deposit per dependent.",
+   "family_affordability_tier": "Premium",
+   "tuition_source_url": "https://www.britishcollegeandorra.com/",
    "verified_date": "2026-12-20"
   },
   {
@@ -2210,6 +2390,33 @@
    "verified_date": "2026-12-20"
   },
   {
+   "slug": "hong-kong",
+   "country": "Hong Kong",
+   "iso2": "HK",
+   "region": "Asia",
+   "hub_url": "https://pastcustoms.com/expat/hong-kong",
+   "school_hub_city": "Hong Kong",
+   "benchmark_school_examples": "Hong Kong International School (HKIS) / English Schools Foundation (ESF)",
+   "tuition_school_year": "2026-2027",
+   "intl_school_tuition_low_usd": 22000,
+   "intl_school_tuition_median_usd": 28500,
+   "intl_school_tuition_high_usd": 34000,
+   "public_school_access": "Free for Legal Residents (Local) / Subsidized ESF",
+   "public_school_language": "Cantonese & English",
+   "childcare_monthly_usd": 1212,
+   "childcare_monthly_low_usd": 830,
+   "childcare_monthly_high_usd": 1851,
+   "childcare_subsidy_notes": "No national fee cap applied to the figure; reported private full-day preschool fees in the hub city.",
+   "family_4_monthly_cost_no_school_usd": 4481,
+   "intl_school_monthly_2_children_usd": 4750,
+   "family_4_monthly_cost_with_2_intl_schools_usd": 9231,
+   "family_cost_formula": "family_comfortable_usd 4,481 (Past Customs 2027 Affordability Index) + 2 x median tuition 28,500 / 12 = 4,481 + 4,750 = 9,231",
+   "dependent_visa_addon_notes": "TTPS and GEP dependant visas cover spouse and unmarried children under 18, and spouses receive unrestricted work rights.",
+   "family_affordability_tier": "Ultra-Premium",
+   "tuition_source_url": "https://www.esf.edu.hk/",
+   "verified_date": "2026-12-20"
+  },
+  {
    "slug": "germany",
    "country": "Germany",
    "iso2": "DE",
@@ -2693,6 +2900,33 @@
    "dependent_visa_addon_notes": "B permit without gainful employment: spouse included; sufficient means for the full household required.",
    "family_affordability_tier": "Ultra-Premium",
    "tuition_source_url": "https://resources.finalsite.net/images/v1772098692/zurich/caj56genonzbf5irtvnw/financial_regulations_prospective_families_2026_27.pdf",
+   "verified_date": "2026-12-20"
+  },
+  {
+   "slug": "monaco",
+   "country": "Monaco",
+   "iso2": "MC",
+   "region": "Europe",
+   "hub_url": "https://pastcustoms.com/expat/monaco",
+   "school_hub_city": "Monaco / Monte Carlo",
+   "benchmark_school_examples": "International School of Monaco (ISM, bilingual English/French IB)",
+   "tuition_school_year": "2026-2027",
+   "intl_school_tuition_low_usd": 29911,
+   "intl_school_tuition_median_usd": 36321,
+   "intl_school_tuition_high_usd": 42196,
+   "public_school_access": "Free for Legal Residents",
+   "public_school_language": "French (strong English track)",
+   "childcare_monthly_usd": 1549,
+   "childcare_monthly_low_usd": 1015,
+   "childcare_monthly_high_usd": 2243,
+   "childcare_subsidy_notes": "No national fee cap applied to the figure; reported private full-day preschool fees in the hub city.",
+   "family_4_monthly_cost_no_school_usd": null,
+   "intl_school_monthly_2_children_usd": 6054,
+   "family_4_monthly_cost_with_2_intl_schools_usd": null,
+   "family_cost_formula": "World Bank PLI not published for Monaco; 2 x median intl school tuition = 6,054/mo",
+   "dependent_visa_addon_notes": "Families must lease/own a Monaco apartment sized for their household; minors under 16 receive a Travel Document for a Foreign Minor.",
+   "family_affordability_tier": null,
+   "tuition_source_url": "https://www.ismonaco.org/",
    "verified_date": "2026-12-20"
   },
   {
