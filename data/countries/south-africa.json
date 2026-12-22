@@ -4,64 +4,209 @@
   "iso2": "ZA",
   "region": "Africa",
   "hub_url": "https://pastcustoms.com/expat/south-africa",
-  "last_verified": "2026-12-21",
-  "summary": {
-    "slug": "south-africa",
-    "name": "South Africa",
-    "region": "Africa",
-    "hub_url": "https://pastcustoms.com/expat/south-africa",
-    "affordability": {
-      "benchmark_cities": "Cape Town / Johannesburg",
-      "price_level_index_us_100": 43.3,
-      "solo_modest_usd": 962,
-      "couple_comfortable_usd": 1737,
-      "couple_pct_vs_us_baseline": -58.3,
-      "family_comfortable_usd": 2562
-    },
+  "last_verified": "2026-12-20",
+  "datasets": {
     "tax_treaty": {
       "irs_income_tax_treaty": "Yes",
       "treaty_in_force_date": "1998-01-01",
+      "saving_clause_notes": "US-South Africa Income Tax Treaty (effective Jan 1, 1998) includes a saving clause and coordinates double-taxation relief on wages, dividends, and pensions (Article 18). No US-South Africa SSA totalization agreement exists.",
       "ssa_totalization": "No",
       "totalization_in_force_date": null,
       "tax_system": "Worldwide",
       "special_expat_regimes": [
-        "Remote Work Visa SARS Registration Exemption (<183 Days): Foreign remote workers on a Remote Work Visitor Visa spending fewer than 183 days in a 12-month period are exempt from registering as taxpayers with SARS."
+        {
+          "name": "Remote Work Visa SARS Registration Exemption (<183 Days)",
+          "summary": "Foreign remote workers on a Remote Work Visitor Visa spending fewer than 183 days in a 12-month period are exempt from registering as taxpayers with SARS."
+        }
+      ],
+      "roth_ira_treatment": "Not explicitly carved out in the 1998 treaty; consult a dual US-South Africa CPA on SARS pension and foreign trust classification",
+      "sources": [
+        {
+          "title": "US-South Africa Income Tax Treaty",
+          "authority": "IRS",
+          "url": "https://www.irs.gov/businesses/international-businesses/south-africa-tax-treaty-documents",
+          "verified_date": "2026-12-21"
+        },
+        {
+          "title": "Status of International Social Security Agreements",
+          "authority": "SSA",
+          "url": "https://www.ssa.gov/international/status.html",
+          "verified_date": "2026-12-21"
+        },
+        {
+          "title": "South African Revenue Service (SARS) - Tax Residency",
+          "authority": "Government of South Africa",
+          "url": "https://www.sars.gov.za/",
+          "verified_date": "2026-12-21"
+        }
       ]
     },
-    "visa": {
+    "visa_thresholds": {
+      "fx_rate_date": "2026-12-20",
+      "has_digital_nomad_visa": true,
+      "has_passive_retirement_visa": false,
+      "has_active_investor_visa": true,
       "lowest_monthly_income_usd": 3052,
-      "digital_nomad": {
-        "name": "Remote Work Visitor Visa (Section 11(1)(b))",
-        "status": "Active",
-        "min_monthly_income_usd": 3052
-      },
-      "retirement_passive": {
-        "name": null,
-        "status": "Not offered",
-        "min_monthly_income_usd": null
-      }
+      "yoy_change_note": "South Africa's Remote Work Visitor Visa (ZAR 650,000/yr foreign employer income, up to 3 years) is live alongside the no-age-minimum Retired Person Visa (ZAR 37,000/mo) and ZAR 12M Financially Independent PR.",
+      "pathways": [
+        {
+          "visa_name": "Remote Work Visitor Visa (Section 11(1)(b))",
+          "category": "digital_nomad",
+          "status": "Active",
+          "min_monthly_income_local": 54167,
+          "min_annual_income_local": 650004,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": "ZAR",
+          "min_monthly_income_usd": 3052,
+          "min_annual_income_usd": 36629,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": "2026-12-20",
+          "dependent_addon_notes": "Accompanying visitor visas for spouse and minor children",
+          "max_duration_notes": "Up to 3 years",
+          "effective_date": "2024-10-09",
+          "yoy_change_pct": null,
+          "notes": "Requires ZAR 650,000/yr (~USD 36,600) gross salary from a foreign employer; exempt from SARS registration if staying <183 days in 12 months."
+        },
+        {
+          "visa_name": "Retired Person Visa (Section 20)",
+          "category": "retirement",
+          "status": "Active",
+          "min_monthly_income_local": 37000,
+          "min_annual_income_local": 444000,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": "ZAR",
+          "min_monthly_income_usd": 2085,
+          "min_annual_income_usd": 25020,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": "2026-12-20",
+          "dependent_addon_notes": "Each adult applicant must meet ZAR 37,000/mo pension or equivalent net worth",
+          "max_duration_notes": "Up to 4 years (renewable)",
+          "effective_date": "2020-01-01",
+          "yoy_change_pct": null,
+          "notes": "No minimum age requirement; ZAR 37,000/month (~USD 2,100) pension/passive income or equivalent net worth."
+        },
+        {
+          "visa_name": "Financially Independent Permit (Direct PR)",
+          "category": "investor",
+          "status": "Active",
+          "min_monthly_income_local": null,
+          "min_annual_income_local": null,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": "ZAR",
+          "min_monthly_income_usd": null,
+          "min_annual_income_usd": null,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": "2026-12-20",
+          "dependent_addon_notes": null,
+          "max_duration_notes": "Permanent Residency",
+          "effective_date": "2020-01-01",
+          "yoy_change_pct": null,
+          "notes": "Requires ZAR 12,000,000 (~USD 675,000) certified net worth plus ZAR 120,000 fee upon PR approval."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.dha.gov.za/",
+          "authority": "Department of Home Affairs South Africa",
+          "title": "Remote Work, Retired & PR Permits",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.sars.gov.za/",
+          "authority": "South African Revenue Service",
+          "title": "Remote Work & Tax Residency Guidance",
+          "verified_date": "2026-12-20"
+        }
+      ]
     },
     "social_security": {
+      "ssa_year": 2027,
+      "ssa_cola_pct": 3.6,
+      "ssa_single_avg_usd": 2170,
+      "ssa_couple_avg_usd": 3355,
+      "benchmark_cities": "Cape Town / Johannesburg",
       "solo_monthly_cost_usd": 962,
+      "couple_monthly_cost_usd": 1737,
       "single_monthly_surplus_usd": 1208,
       "single_pct_of_ssa_required": 44.3,
       "single_ssa_covers_100pct": true,
       "couple_monthly_surplus_usd": 1618,
+      "couple_pct_of_ssa_required": 51.8,
+      "couple_ssa_covers_100pct": true,
+      "retirement_visa_program": null,
+      "retirement_visa_floor_usd": null,
+      "retirement_visa_gap_usd": null,
       "single_ssa_qualifies_retirement_visa": "No Visa Track",
-      "local_tax_category": "Exempt Locally (US-SA Tax Treaty Art. 18)"
+      "ssa_payments_abroad_allowed": true,
+      "ssa_idd_available": true,
+      "local_tax_category": "Exempt Locally (US-SA Tax Treaty Art. 18)",
+      "local_tax_exempt": true,
+      "local_tax_notes": "Under Article 18(2) of the US-South Africa income tax treaty, US Social Security benefits are taxable only by the United States.",
+      "sources": [
+        {
+          "url": "https://www.ssa.gov/cola/factsheets/2027.html",
+          "authority": "Social Security Administration (SSA)",
+          "title": "2027 Cost-of-Living Adjustment (COLA) Fact Sheet (3.6% COLA; $2,170 Single / $3,355 Couple)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ssa.gov/international/countrylist6.htm",
+          "authority": "Social Security Administration (SSA)",
+          "title": "Country List 6: International Direct Deposit (IDD) Eligible Countries",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ssa.gov/pubs/EN-05-10137.pdf",
+          "authority": "Social Security Administration (SSA)",
+          "title": "Your Payments While You Are Outside the United States (Pub. EN-05-10137)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "authority": "Past Customs Research",
+          "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (World Bank PPP + BLS + BEA)",
+          "verified_date": "2026-12-20"
+        }
+      ]
     },
     "citizenship_clock": {
       "years_to_permanent_residency": 5,
+      "pr_notes": "Permanent Residence is available after 5 years on continuous Work Visas, or directly via the Financially Independent Permit (ZAR 12M net worth) or Retired PR.",
       "years_to_citizenship": 10,
+      "citizenship_clock_notes": "5 years of Permanent Residence (typically 10 years total if starting from temporary work visas) for naturalization.",
       "physical_presence_days_per_year": 183,
+      "physical_presence_rule": "Must remain ordinarily resident in South Africa with no absence exceeding 90 days per year during the 5-year PR naturalization window.",
       "language_level_required": "English (or official SA language)",
+      "language_cefr_tier": "Fluent / Conversational",
       "dual_citizenship_allowed": "Yes",
-      "citizenship_test_required": "No"
+      "dual_citizenship_notes": "South Africa permits dual citizenship (following Constitutional Court rulings protecting existing citizenship retention); verify latest Home Affairs retention procedures.",
+      "citizenship_by_descent": "South African parent (birth or descent).",
+      "citizenship_test_required": "No",
+      "recent_law_change_2024_2026": null,
+      "sources": [
+        {
+          "title": "Department of Home Affairs - Citizenship & PR",
+          "authority": "Republic of South Africa",
+          "url": "https://www.dha.gov.za/",
+          "verified_date": "2026-12-20"
+        }
+      ]
     },
     "healthcare": {
       "public_healthcare_system": "Mediclinic, Netcare & Life Healthcare Private Hospital Networks",
       "public_access_tier": "Private Required / Limited Public",
       "public_eligibility_wait_label": "Immediate world-class private hospital access in Cape Town and Johannesburg; public hospitals face long waits",
+      "public_eligibility_wait_months": 0,
+      "public_eligibility_notes": "South Africa's private hospital groups (Mediclinic, Netcare, Life Healthcare) rival top US medical centers at a fraction of US prices; long-term expats join local medical aid (Discovery Health, Bonitas) or carry international coverage.",
+      "statutory_buy_in_type": "Local South African Medical Aid or International Expat Health Insurance",
+      "statutory_buy_in_local": "Strongly recommended; proof of medical cover expected for long-stay visa filings",
+      "statutory_buy_in_usd_monthly": 195,
       "private_insurance_monthly_usd_age_40": [
         150,
         340
@@ -70,36 +215,348 @@
         340,
         740
       ],
-      "visa_private_insurance_mandate": "Yes"
+      "private_insurance_notes": "Comprehensive local medical aid (e.g., Discovery Health) or international expat policies typically cost $150-$340/month at age 40.",
+      "visa_private_insurance_mandate": "Yes",
+      "visa_insurance_notes": "Proof of adequate medical coverage is expected for Remote Work and Retired Person visa applications.",
+      "medicare_abroad_covered": false,
+      "sources": [
+        {
+          "title": "U.S. Embassy South Africa: Medical Assistance",
+          "authority": "U.S. Embassy South Africa",
+          "url": "https://za.usembassy.gov/u-s-citizen-services/doctors/",
+          "verified_date": "2026-12-20"
+        }
+      ]
     },
     "banking_fatca": {
+      "fatca_iga_model": "Model 1",
       "fatca_iga_status": "Model 1A IGA (Reciprocal)",
-      "fatca_friction_tier": "Low",
-      "non_resident_account_possible": true,
+      "fatca_iga_date": "2014-10-28",
+      "fatca_iga_notes": "US-South Africa Model 1 FATCA IGA in force since Oct 2014; South African banks enforce strict FICA KYC, Form W-9, and SARB Balance of Payments (BOP) exchange-control coding.",
+      "eu_basic_payment_account_right": true,
       "local_tax_id_required": "Yes",
       "local_tax_id_name": "Passport + valid SA visa/permit + FICA proof of address + SARS tax number (if resident) + Form W-9",
-      "eu_basic_payment_account_right": true,
+      "residency_card_required": "Yes (Resident Only)",
+      "non_resident_account_possible": true,
+      "w9_or_fatca_self_cert_required": "Yes",
+      "fatca_friction_tier": "Low",
+      "retail_checking_friction": "Moderate",
+      "investment_brokerage_friction": "Moderate",
       "typical_days_to_open": "5-14 days",
-      "investment_brokerage_friction": "Moderate"
+      "typical_days_to_open_min": 5,
+      "typical_days_to_open_max": 14,
+      "fbar_and_8938_applicable": true,
+      "us_citizen_friction_notes": "FNB, Standard Bank, Nedbank, and Investec offer strong digital banking; retain bank BOP deal receipts for all inbound USD wires used to buy property so proceeds can be repatriated cleanly.",
+      "friction_score": 3,
+      "sources": [
+        {
+          "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
+          "authority": "U.S. Department of the Treasury",
+          "title": "Foreign Account Tax Compliance Act (FATCA) Intergovernmental Agreement (IGA) Archive",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://eur-lex.europa.eu/eli/dir/2014/92/oj",
+          "authority": "European Union (EUR-Lex)",
+          "title": "Directive 2014/92/EU on Payment Accounts (Basic Payment Account Right for Legal Residents)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.fincen.gov/report-foreign-bank-and-financial-accounts",
+          "authority": "Financial Crimes Enforcement Network (FinCEN)",
+          "title": "Report of Foreign Bank and Financial Accounts (FBAR, FinCEN Form 114 - $10,000 Aggregate Threshold)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.irs.gov/businesses/corporations/summary-of-fatca-reporting-for-us-taxpayers",
+          "authority": "Internal Revenue Service (IRS)",
+          "title": "Summary of FATCA Reporting for U.S. Taxpayers (Form 8938 Thresholds & Comparison to FBAR)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.resbank.co.za/",
+          "authority": "South African Reserve Bank (SARB)",
+          "title": "Exchange Control & Banking Regulations",
+          "verified_date": "2026-12-20"
+        }
+      ]
     },
-    "paperwork": {
+    "paperwork_apostille": {
       "hague_apostille_member": "Yes",
+      "hague_apostille_party": "Yes",
+      "hague_apostille_date": true,
+      "hague_status_note": "Hague Apostille Convention member since 1995; US apostilled civil records and FBI clearances are accepted by DHA and SA consulates.",
       "fbi_background_check_required": "Yes",
+      "fbi_check_validity_days": 180,
+      "fbi_background_check_validity_days": 180,
+      "fbi_check_validity_note": "FBI Identity History Summary (issued within 6 months) required for Remote Work, Retired, and Work visas.",
+      "fbi_federal_apostille_required": "Yes: FBI Identity History Summary is a federal document and needs a U.S. Department of State apostille (not a state apostille)",
+      "fbi_check_notes": "Hague Apostille accepted.",
       "sworn_translation_required": "No",
+      "sworn_translator_term": "English is an official working language",
+      "translation_notes": "All Department of Home Affairs, VFS Global, and SARS filings are in English.",
       "consular_filing_required": "Consular Required",
+      "consular_filing_notes": "First-time Remote Work, Retired, and Work visas must be lodged at a South African Embassy/Consulate in the US.",
+      "post_arrival_registration_days": 30,
+      "post_arrival_registration_note": "Enter on consular visa; register with SARS if staying 183+ days/year; keep SARB BOP forms for inbound USD wires.",
+      "biometrics_card_wait_weeks": "Visa Sticker / PR Certificate",
       "us_license_exchange": "No Exchange",
+      "us_license_exchange_notes": "US license + IDP valid for short stays; long-term residents must take South African K53 road/theory test or verify provincial conversion rules; drive on the left.",
       "paperwork_friction_tier": "High",
-      "paperwork_friction_score": 3.5
+      "paperwork_friction_score": 3.5,
+      "friction_score_breakdown": {
+        "fbi_background_check": 1.0,
+        "tight_validity_window": 0.0,
+        "sworn_translation": 0.0,
+        "consular_filing": 0.5,
+        "us_license_exchange": 1.0
+      },
+      "sources": [
+        {
+          "url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+          "authority": "HCCH (Hague Conference on Private International Law)",
+          "title": "Status Table: Convention of 5 October 1961 Abolishing the Requirement of Legalisation for Foreign Public Documents (Apostille Convention)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.fbi.gov/services/cjis/identity-history-summary-checks",
+          "authority": "FBI, Criminal Justice Information Services (CJIS)",
+          "title": "Identity History Summary Checks (FBI Background Check)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/office-of-authentications.html",
+          "authority": "U.S. Department of State, Office of Authentications",
+          "title": "Office of Authentications: Federal Apostilles for FBI and Other Federal Documents",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.dha.gov.za/",
+          "authority": "Department of Home Affairs",
+          "title": "Visa & Permit Checklists",
+          "verified_date": "2026-12-20"
+        }
+      ]
     },
     "family_schools": {
       "school_hub_city": "Cape Town",
+      "intl_school_tuition_low_usd": 16500,
       "intl_school_tuition_median_usd": 19800,
-      "childcare_monthly_usd": 420,
+      "intl_school_tuition_high_usd": 23200,
+      "intl_school_tuition_bands": {
+        "band_1": 16500,
+        "band_2": 19800,
+        "band_3": 23200
+      },
+      "benchmark_school_examples": [
+        "American International School of Cape Town (AISCT)"
+      ],
+      "tuition_school_year": "2026-2027",
+      "tuition_currency_original": "USD",
       "public_school_access": "Private / International Standard",
       "public_school_language": "English",
+      "public_school_notes": "Cape Town and Johannesburg offer both US-curriculum schools (AISCT, AISJ) and strong English-medium South African private schools (Bishops, Reddam, Roedean) at lower ZAR tuition.",
+      "childcare_monthly_usd": 420,
+      "childcare_monthly_usd_range": [
+        280,
+        650
+      ],
+      "childcare_subsidy_notes": "No national fee cap applied to the figure; reported private full-day preschool fees in the hub city.",
+      "family_4_baseline_source_usd": 2562,
       "family_4_monthly_cost_no_school_usd": 2562,
       "family_4_monthly_cost_with_2_intl_schools_usd": 5862,
-      "family_affordability_tier": "Moderate"
+      "family_cost_formula": "family_comfortable_usd 2,562 (Past Customs 2027 Affordability Index) + 2 x median tuition 19,800 / 12 = 2,562 + 3,300 = 5,862",
+      "dependent_visa_addon_notes": "Accompanying spouse and minor children apply for linked visitor/study visas alongside the principal Remote Work, Retired, or Work visa.",
+      "family_affordability_tier": "Moderate",
+      "fx_rate_date": "2026-12-20",
+      "verified_date": "2026-12-20",
+      "intl_school_annual_tuition_usd_range": [
+        16500,
+        23200
+      ],
+      "dependent_income_addon_notes": "Accompanying spouse and minor children apply for linked visitor/study visas alongside the principal Remote Work, Retired, or Work visa.",
+      "sources": [
+        {
+          "url": "https://www.aisct.org/",
+          "authority": "American International School of Cape Town",
+          "title": "Published Tuition & Capital Fees (US/AP Curriculum)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Cape Town",
+          "authority": "Numbeo Cost of Living (crowdsourced)",
+          "title": "Cape Town: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "authority": "Past Customs",
+          "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (family_comfortable_usd)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "pet_import": {
+      "iso_microchip_required": "Yes",
+      "microchip_notes": "ISO 11784/11785 15-digit microchip mandatory prior to vaccinations and blood tests.",
+      "rabies_vaccine_wait_days": 30,
+      "rabies_vaccine_notes": "Valid rabies vaccination given at least 30 days (and within 12 months) before departure.",
+      "rabies_titer_test_required": "No",
+      "rabies_titer_notes": "No rabies titer test for US pets, BUT dogs require 5 specific blood tests (Brucella canis, Trypanosoma evansi, Babesia gibsoni, Dirofilaria immitis, Leishmania) within 30 days of export.",
+      "usda_aphis_endorsement_required": "Yes",
+      "usda_endorsement_notes": "USDA APHIS-endorsed South Africa Veterinary Health Certificate required.",
+      "usda_certificate_validity_days": 10,
+      "certificate_validity_notes": "Health certificate endorsed within 10 days of departure; pets must arrive as manifested air cargo.",
+      "mandatory_quarantine": "No",
+      "quarantine_notes": "No quarantine for US dogs and cats that pass all DALRRD blood tests and hold a pre-approved Veterinary Import Permit.",
+      "tapeworm_treatment_dogs": "No",
+      "import_permit_required": "Yes",
+      "extra_requirements": "Dogs require 5 specific DALRRD blood tests within 30 days of flight and must arrive as manifested cargo (not in-cabin) into JNB or CPT.",
+      "banned_or_restricted_breeds": "No blanket import breed ban, though airlines restrict snub-nosed breeds in cargo.",
+      "breed_import_ban": "No",
+      "regulatory_framework": "South Africa Department of Agriculture (DALRRD) Veterinary Import Permit",
+      "pet_friction_score": 2.25,
+      "pet_friction_tier": "Moderate",
+      "friction_score_breakdown": {
+        "base": 1.0,
+        "microchip": 0.25,
+        "rabies_wait": 0.25,
+        "rabies_titer": 0.0,
+        "usda_endorsement": 0.25,
+        "short_certificate_window": 0.25,
+        "quarantine": 0.0,
+        "tapeworm": 0.0,
+        "breed_ban": 0.0,
+        "permit_or_consular": 0.25
+      },
+      "primary_source_url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-south-africa",
+      "primary_source_title": "Pet Travel From the United States to South Africa",
+      "primary_source_authority": "USDA APHIS, Pet Travel",
+      "verified_date": "2026-12-20",
+      "sources": [
+        {
+          "url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-south-africa",
+          "authority": "USDA APHIS, Pet Travel",
+          "title": "Pet Travel From the United States to South Africa",
+          "verified_date": "2026-12-20"
+        }
+      ]
     }
-  }
+  },
+  "sources": [
+    {
+      "title": "US-South Africa Income Tax Treaty",
+      "authority": "IRS",
+      "url": "https://www.irs.gov/businesses/international-businesses/south-africa-tax-treaty-documents",
+      "verified_date": "2026-12-21"
+    },
+    {
+      "title": "Status of International Social Security Agreements",
+      "authority": "SSA",
+      "url": "https://www.ssa.gov/international/status.html",
+      "verified_date": "2026-12-21"
+    },
+    {
+      "title": "South African Revenue Service (SARS) - Tax Residency",
+      "authority": "Government of South Africa",
+      "url": "https://www.sars.gov.za/",
+      "verified_date": "2026-12-21"
+    },
+    {
+      "url": "https://www.dha.gov.za/",
+      "authority": "Department of Home Affairs South Africa",
+      "title": "Remote Work, Retired & PR Permits",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/cola/factsheets/2027.html",
+      "authority": "Social Security Administration (SSA)",
+      "title": "2027 Cost-of-Living Adjustment (COLA) Fact Sheet (3.6% COLA; $2,170 Single / $3,355 Couple)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/international/countrylist6.htm",
+      "authority": "Social Security Administration (SSA)",
+      "title": "Country List 6: International Direct Deposit (IDD) Eligible Countries",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/pubs/EN-05-10137.pdf",
+      "authority": "Social Security Administration (SSA)",
+      "title": "Your Payments While You Are Outside the United States (Pub. EN-05-10137)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+      "authority": "Past Customs Research",
+      "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (World Bank PPP + BLS + BEA)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
+      "authority": "U.S. Department of the Treasury",
+      "title": "Foreign Account Tax Compliance Act (FATCA) Intergovernmental Agreement (IGA) Archive",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://eur-lex.europa.eu/eli/dir/2014/92/oj",
+      "authority": "European Union (EUR-Lex)",
+      "title": "Directive 2014/92/EU on Payment Accounts (Basic Payment Account Right for Legal Residents)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.fincen.gov/report-foreign-bank-and-financial-accounts",
+      "authority": "Financial Crimes Enforcement Network (FinCEN)",
+      "title": "Report of Foreign Bank and Financial Accounts (FBAR, FinCEN Form 114 - $10,000 Aggregate Threshold)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.irs.gov/businesses/corporations/summary-of-fatca-reporting-for-us-taxpayers",
+      "authority": "Internal Revenue Service (IRS)",
+      "title": "Summary of FATCA Reporting for U.S. Taxpayers (Form 8938 Thresholds & Comparison to FBAR)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.resbank.co.za/",
+      "authority": "South African Reserve Bank (SARB)",
+      "title": "Exchange Control & Banking Regulations",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+      "authority": "HCCH (Hague Conference on Private International Law)",
+      "title": "Status Table: Convention of 5 October 1961 Abolishing the Requirement of Legalisation for Foreign Public Documents (Apostille Convention)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.fbi.gov/services/cjis/identity-history-summary-checks",
+      "authority": "FBI, Criminal Justice Information Services (CJIS)",
+      "title": "Identity History Summary Checks (FBI Background Check)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/office-of-authentications.html",
+      "authority": "U.S. Department of State, Office of Authentications",
+      "title": "Office of Authentications: Federal Apostilles for FBI and Other Federal Documents",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.aisct.org/",
+      "authority": "American International School of Cape Town",
+      "title": "Published Tuition & Capital Fees (US/AP Curriculum)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.numbeo.com/cost-of-living/in/Cape Town",
+      "authority": "Numbeo Cost of Living (crowdsourced)",
+      "title": "Cape Town: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-south-africa",
+      "authority": "USDA APHIS, Pet Travel",
+      "title": "Pet Travel From the United States to South Africa",
+      "verified_date": "2026-12-20"
+    }
+  ]
 }

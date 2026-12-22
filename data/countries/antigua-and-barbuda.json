@@ -4,65 +4,213 @@
   "iso2": "AG",
   "region": "Central America & Caribbean",
   "hub_url": "https://pastcustoms.com/expat/antigua-and-barbuda",
-  "last_verified": "2026-12-21",
-  "summary": {
-    "slug": "antigua-and-barbuda",
-    "name": "Antigua and Barbuda",
-    "region": "Caribbean",
-    "hub_url": "https://pastcustoms.com/expat/antigua-and-barbuda",
-    "affordability": {
-      "benchmark_cities": "St. John's",
-      "price_level_index_us_100": 81.2,
-      "solo_modest_usd": 1856,
-      "couple_comfortable_usd": 3344,
-      "couple_pct_vs_us_baseline": -19.7,
-      "family_comfortable_usd": 4933
-    },
+  "last_verified": "2026-12-20",
+  "datasets": {
     "tax_treaty": {
       "irs_income_tax_treaty": "No",
       "treaty_in_force_date": null,
+      "saving_clause_notes": "No US-Antigua and Barbuda income tax treaty or SSA totalization agreement is in force. Antigua and Barbuda abolished personal income tax in 2016 (0% personal income, capital gains, and inheritance tax); US citizens file Form 1040 worldwide and commonly use FEIE (Form 2555).",
       "ssa_totalization": "No",
       "totalization_in_force_date": null,
       "tax_system": "Territorial",
       "special_expat_regimes": [
-        "Zero Personal Income Tax (Abolished 2016): Antigua and Barbuda levies 0% personal income tax, 0% capital gains tax, and 0% inheritance tax on all residents, including NDR visa holders.",
-        "Permanent Tax Residency Scheme: Residents maintaining local property, 30+ days physical presence, and USD 100,000+ income can obtain an Antiguan tax residency certificate for a flat USD 20,000 annual levy."
+        {
+          "name": "Zero Personal Income Tax (Abolished 2016)",
+          "summary": "Antigua and Barbuda levies 0% personal income tax, 0% capital gains tax, and 0% inheritance tax on all residents, including NDR visa holders."
+        },
+        {
+          "name": "Permanent Tax Residency Scheme",
+          "summary": "Residents maintaining local property, 30+ days physical presence, and USD 100,000+ income can obtain an Antiguan tax residency certificate for a flat USD 20,000 annual levy."
+        }
+      ],
+      "roth_ira_treatment": "0% local personal income tax means Roth IRA distributions are untaxed in Antigua and Barbuda",
+      "sources": [
+        {
+          "title": "United States Income Tax Treaties A to Z",
+          "authority": "IRS",
+          "url": "https://www.irs.gov/businesses/international-businesses/united-states-income-tax-treaties-a-to-z",
+          "verified_date": "2026-12-21"
+        },
+        {
+          "title": "Status of International Social Security Agreements",
+          "authority": "SSA",
+          "url": "https://www.ssa.gov/international/status.html",
+          "verified_date": "2026-12-21"
+        },
+        {
+          "title": "Antigua and Barbuda Inland Revenue Department",
+          "authority": "Government of Antigua and Barbuda",
+          "url": "https://ird.gov.ag/",
+          "verified_date": "2026-12-21"
+        }
       ]
     },
-    "visa": {
+    "visa_thresholds": {
+      "fx_rate_date": "2026-12-20",
+      "has_digital_nomad_visa": true,
+      "has_passive_retirement_visa": false,
+      "has_active_investor_visa": true,
       "lowest_monthly_income_usd": 4167,
-      "digital_nomad": {
-        "name": "Nomad Digital Residence (NDR) Visa",
-        "status": "Active",
-        "min_monthly_income_usd": 4167
-      },
-      "retirement_passive": {
-        "name": null,
-        "status": "Not offered",
-        "min_monthly_income_usd": null
-      }
+      "yoy_change_note": "2-year Nomad Digital Residence (NDR) visa remains active at USD 50,000/yr minimum foreign income (USD 1,500 solo / USD 2,000 couple / USD 3,000 family) with 0% local income tax; CBI NDF minimum is USD 230,000.",
+      "pathways": [
+        {
+          "visa_name": "Nomad Digital Residence (NDR) Visa",
+          "category": "digital_nomad",
+          "status": "Active",
+          "min_monthly_income_local": 4167,
+          "min_annual_income_local": 50004,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": "USD",
+          "min_monthly_income_usd": 4167,
+          "min_annual_income_usd": 50004,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": "2026-12-20",
+          "dependent_addon_notes": "USD 2,000 couple fee / USD 3,000 family (3+) fee (vs USD 1,500 individual)",
+          "max_duration_notes": "2 years",
+          "effective_date": "2020-09-01",
+          "yoy_change_pct": null,
+          "notes": "Requires USD 50,000/yr foreign remote income, FBI clearance, and active health insurance; 0% local personal income tax."
+        },
+        {
+          "visa_name": "Permanent Tax Residency Scheme",
+          "category": "retirement",
+          "status": "Active",
+          "min_monthly_income_local": 8333,
+          "min_annual_income_local": 99996,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": "USD",
+          "min_monthly_income_usd": 8333,
+          "min_annual_income_usd": 99996,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": "2026-12-20",
+          "dependent_addon_notes": null,
+          "max_duration_notes": "Indefinite (annual levy renewal)",
+          "effective_date": "2020-01-01",
+          "yoy_change_pct": null,
+          "notes": "Requires local property, 30+ days physical presence, USD 100,000+ annual income, and a USD 20,000 flat annual levy."
+        },
+        {
+          "visa_name": "Citizenship by Investment (CBI - NDF / Real Estate)",
+          "category": "investor",
+          "status": "Active",
+          "min_monthly_income_local": null,
+          "min_annual_income_local": null,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": "USD",
+          "min_monthly_income_usd": null,
+          "min_annual_income_usd": null,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": "2026-12-20",
+          "dependent_addon_notes": null,
+          "max_duration_notes": "Lifetime citizenship",
+          "effective_date": "2024-07-01",
+          "yoy_change_pct": null,
+          "notes": "USD 230,000+ National Development Fund donation (family up to 4) or USD 300,000+ approved real estate held 5 years."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://immigration.gov.ag/",
+          "authority": "Antigua and Barbuda Immigration",
+          "title": "Visas & Nomad Digital Residence",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://cip.gov.ag/",
+          "authority": "Citizenship by Investment Unit",
+          "title": "CBI Program Thresholds",
+          "verified_date": "2026-12-20"
+        }
+      ]
     },
     "social_security": {
+      "ssa_year": 2027,
+      "ssa_cola_pct": 3.6,
+      "ssa_single_avg_usd": 2170,
+      "ssa_couple_avg_usd": 3355,
+      "benchmark_cities": "St. John's",
       "solo_monthly_cost_usd": 1856,
+      "couple_monthly_cost_usd": 3344,
       "single_monthly_surplus_usd": 314,
       "single_pct_of_ssa_required": 85.5,
       "single_ssa_covers_100pct": true,
       "couple_monthly_surplus_usd": 11,
+      "couple_pct_of_ssa_required": 99.7,
+      "couple_ssa_covers_100pct": true,
+      "retirement_visa_program": null,
+      "retirement_visa_floor_usd": null,
+      "retirement_visa_gap_usd": null,
       "single_ssa_qualifies_retirement_visa": "No Visa Track",
-      "local_tax_category": "Exempt Locally (0% Income Tax)"
+      "ssa_payments_abroad_allowed": true,
+      "ssa_idd_available": true,
+      "local_tax_category": "Exempt Locally (0% Income Tax)",
+      "local_tax_exempt": true,
+      "local_tax_notes": "Antigua and Barbuda levies 0% personal income tax on all residents, so US Social Security benefits are completely untaxed locally (US federal rules still apply).",
+      "sources": [
+        {
+          "url": "https://www.ssa.gov/cola/factsheets/2027.html",
+          "authority": "Social Security Administration (SSA)",
+          "title": "2027 Cost-of-Living Adjustment (COLA) Fact Sheet (3.6% COLA; $2,170 Single / $3,355 Couple)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ssa.gov/international/countrylist6.htm",
+          "authority": "Social Security Administration (SSA)",
+          "title": "Country List 6: International Direct Deposit (IDD) Eligible Countries",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ssa.gov/pubs/EN-05-10137.pdf",
+          "authority": "Social Security Administration (SSA)",
+          "title": "Your Payments While You Are Outside the United States (Pub. EN-05-10137)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "authority": "Past Customs Research",
+          "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (World Bank PPP + BLS + BEA)",
+          "verified_date": "2026-12-20"
+        }
+      ]
     },
     "citizenship_clock": {
       "years_to_permanent_residency": 4,
+      "pr_notes": "Permanent residence may be applied for after 4 years of continuous legal residence (or directly under the Permanent Tax Residency Scheme with property and USD 20k levy).",
       "years_to_citizenship": 7,
+      "citizenship_clock_notes": "7 years of continuous lawful residence for standard naturalization (or 4-7 months via Citizenship by Investment starting at USD 230k NDF).",
       "physical_presence_days_per_year": 183,
+      "physical_presence_rule": "Standard naturalization requires continuous lawful residence; CBI requires only 5 days physical presence in the first 5 years.",
       "language_level_required": "English",
+      "language_cefr_tier": "Native / Fluent",
       "dual_citizenship_allowed": "Yes",
-      "citizenship_test_required": "No"
+      "dual_citizenship_notes": "Antigua and Barbuda permits dual citizenship; US citizens do not need to renounce US citizenship.",
+      "citizenship_by_descent": "Antiguan/Barbudan parent (birth or descent).",
+      "citizenship_test_required": "No",
+      "recent_law_change_2024_2026": null,
+      "sources": [
+        {
+          "title": "Antigua and Barbuda Immigration Department",
+          "authority": "Government of Antigua and Barbuda",
+          "url": "https://immigration.gov.ag/",
+          "verified_date": "2026-12-20"
+        }
+      ]
     },
     "healthcare": {
       "public_healthcare_system": "Sir Lester Bird Medical Centre & Private Clinics (St. John's)",
       "public_access_tier": "Private Required / Limited Public",
       "public_eligibility_wait_label": "Immediate private clinic access in St. John's; complex cases evacuate to Miami or San Juan",
+      "public_eligibility_wait_months": 0,
+      "public_eligibility_notes": "Sir Lester Bird Medical Centre handles acute local hospital care alongside private clinics (Belmont Clinic, Woods Medical Centre); NDR holders must hold international health insurance with US/Caribbean air evacuation.",
+      "statutory_buy_in_type": "Private International Health + Medevac Insurance",
+      "statutory_buy_in_local": "Mandatory for Nomad Digital Residence (NDR) visa approval",
+      "statutory_buy_in_usd_monthly": 250,
       "private_insurance_monthly_usd_age_40": [
         200,
         440
@@ -71,36 +219,354 @@
         420,
         900
       ],
-      "visa_private_insurance_mandate": "Yes"
+      "private_insurance_notes": "International expat plans covering Antigua and Barbuda with Miami/San Juan evacuation typically run $200-$440/month at age 40.",
+      "visa_private_insurance_mandate": "Yes",
+      "visa_insurance_notes": "Active international health insurance covering Antigua and Barbuda is mandatory for the 2-year NDR visa.",
+      "medicare_abroad_covered": false,
+      "sources": [
+        {
+          "title": "U.S. Department of State: Antigua and Barbuda Medical Info",
+          "authority": "U.S. Department of State",
+          "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/AntiguaandBarbuda.html",
+          "verified_date": "2026-12-20"
+        }
+      ]
     },
     "banking_fatca": {
+      "fatca_iga_model": "Model 1",
       "fatca_iga_status": "Model 1A IGA (Reciprocal)",
-      "fatca_friction_tier": "Moderate",
-      "non_resident_account_possible": false,
+      "fatca_iga_date": "2017-03-01",
+      "fatca_iga_notes": "US-Antigua and Barbuda Model 1 FATCA IGA in force; local banks enforce Form W-9, two bank/professional references, and source-of-funds KYC.",
+      "eu_basic_payment_account_right": true,
       "local_tax_id_required": "Yes",
       "local_tax_id_name": "Passport + NDR or residency letter + local address + 2 references + Form W-9",
-      "eu_basic_payment_account_right": true,
+      "residency_card_required": "Yes (Resident Only)",
+      "non_resident_account_possible": false,
+      "w9_or_fatca_self_cert_required": "Yes",
+      "fatca_friction_tier": "Moderate",
+      "retail_checking_friction": "Moderate",
+      "investment_brokerage_friction": "High",
       "typical_days_to_open": "14-30 days",
-      "investment_brokerage_friction": "High"
+      "typical_days_to_open_min": 14,
+      "typical_days_to_open_max": 30,
+      "fbar_and_8938_applicable": true,
+      "us_citizen_friction_notes": "CIBC Caribbean, Eastern Caribbean Amalgamated Bank (ECAB), and Antigua Commercial Bank open XCD (2.70:1 USD-pegged) and USD accounts for residents.",
+      "friction_score": 4,
+      "sources": [
+        {
+          "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
+          "authority": "U.S. Department of the Treasury",
+          "title": "Foreign Account Tax Compliance Act (FATCA) Intergovernmental Agreement (IGA) Archive",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://eur-lex.europa.eu/eli/dir/2014/92/oj",
+          "authority": "European Union (EUR-Lex)",
+          "title": "Directive 2014/92/EU on Payment Accounts (Basic Payment Account Right for Legal Residents)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.fincen.gov/report-foreign-bank-and-financial-accounts",
+          "authority": "Financial Crimes Enforcement Network (FinCEN)",
+          "title": "Report of Foreign Bank and Financial Accounts (FBAR, FinCEN Form 114 - $10,000 Aggregate Threshold)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.irs.gov/businesses/corporations/summary-of-fatca-reporting-for-us-taxpayers",
+          "authority": "Internal Revenue Service (IRS)",
+          "title": "Summary of FATCA Reporting for U.S. Taxpayers (Form 8938 Thresholds & Comparison to FBAR)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.eccb-centralbank.org/",
+          "authority": "Eastern Caribbean Central Bank",
+          "title": "Regional Banking & XCD Peg",
+          "verified_date": "2026-12-20"
+        }
+      ]
     },
-    "paperwork": {
+    "paperwork_apostille": {
       "hague_apostille_member": "Yes",
+      "hague_apostille_party": "Yes",
+      "hague_apostille_date": true,
+      "hague_status_note": "Hague Apostille Convention member since 1981; US apostilled FBI checks and vital records are accepted directly.",
       "fbi_background_check_required": "Yes",
+      "fbi_check_validity_days": 180,
+      "fbi_background_check_validity_days": 180,
+      "fbi_check_validity_note": "Clean FBI Identity History Summary required for all NDR applicants aged 16+ and CBI/Permanent Residency.",
+      "fbi_federal_apostille_required": "Yes: FBI Identity History Summary is a federal document and needs a U.S. Department of State apostille (not a state apostille)",
+      "fbi_check_notes": "Hague Apostille accepted.",
       "sworn_translation_required": "No",
+      "sworn_translator_term": "English is the official language",
+      "translation_notes": "All Antigua and Barbuda Immigration, ABIPCO, and Inland Revenue filings are in English.",
       "consular_filing_required": "In-Country Allowed",
+      "consular_filing_notes": "NDR visa is filed 100% online (2-4 weeks approval); CBI filed via licensed CIU agent.",
+      "post_arrival_registration_days": 14,
+      "post_arrival_registration_note": "Present NDR approval letter and ArriveAntigua.com declaration at V.C. Bird International Airport (ANU).",
+      "biometrics_card_wait_weeks": "NDR Entry Endorsement",
       "us_license_exchange": "Partial",
+      "us_license_exchange_notes": "US driver's license holders buy a temporary Antigua local driving permit (XCD 50 / ~USD 19) without a test; drive on the left.",
       "paperwork_friction_tier": "Moderate",
-      "paperwork_friction_score": 2.5
+      "paperwork_friction_score": 2.5,
+      "friction_score_breakdown": {
+        "fbi_background_check": 1.0,
+        "tight_validity_window": 0.0,
+        "sworn_translation": 0.0,
+        "consular_filing": 0.0,
+        "us_license_exchange": 0.5
+      },
+      "sources": [
+        {
+          "url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+          "authority": "HCCH (Hague Conference on Private International Law)",
+          "title": "Status Table: Convention of 5 October 1961 Abolishing the Requirement of Legalisation for Foreign Public Documents (Apostille Convention)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.fbi.gov/services/cjis/identity-history-summary-checks",
+          "authority": "FBI, Criminal Justice Information Services (CJIS)",
+          "title": "Identity History Summary Checks (FBI Background Check)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/office-of-authentications.html",
+          "authority": "U.S. Department of State, Office of Authentications",
+          "title": "Office of Authentications: Federal Apostilles for FBI and Other Federal Documents",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://immigration.gov.ag/",
+          "authority": "Antigua and Barbuda Immigration",
+          "title": "NDR & Residency Procedures",
+          "verified_date": "2026-12-20"
+        }
+      ]
     },
     "family_schools": {
       "school_hub_city": "St. John's",
+      "intl_school_tuition_low_usd": 9500,
       "intl_school_tuition_median_usd": 11800,
-      "childcare_monthly_usd": 500,
+      "intl_school_tuition_high_usd": 14500,
+      "intl_school_tuition_bands": {
+        "band_1": 9500,
+        "band_2": 11800,
+        "band_3": 14500
+      },
+      "benchmark_school_examples": [
+        "Island Academy International (IB World School, Antigua)"
+      ],
+      "tuition_school_year": "2026-2027",
+      "tuition_currency_original": "USD",
       "public_school_access": "Private / International Standard",
       "public_school_language": "English",
+      "public_school_notes": "Expat families typically enroll at Island Academy International (IB) or St. Nicholas Primary.",
+      "childcare_monthly_usd": 500,
+      "childcare_monthly_usd_range": [
+        350,
+        750
+      ],
+      "childcare_subsidy_notes": "No national fee cap applied to the figure; reported private full-day preschool fees in the hub city.",
+      "family_4_baseline_source_usd": 4933,
       "family_4_monthly_cost_no_school_usd": 4933,
       "family_4_monthly_cost_with_2_intl_schools_usd": 6900,
-      "family_affordability_tier": "Premium"
+      "family_cost_formula": "family_comfortable_usd 4,933 (Past Customs 2027 Affordability Index) + 2 x median tuition 11,800 / 12 = 4,933 + 1,967 = 6,900",
+      "dependent_visa_addon_notes": "NDR family fee (USD 3,000 total) covers applicant, spouse, and accompanying dependents.",
+      "family_affordability_tier": "Premium",
+      "fx_rate_date": "2026-12-20",
+      "verified_date": "2026-12-20",
+      "intl_school_annual_tuition_usd_range": [
+        9500,
+        14500
+      ],
+      "dependent_income_addon_notes": "NDR family fee (USD 3,000 total) covers applicant, spouse, and accompanying dependents.",
+      "sources": [
+        {
+          "url": "https://www.islandacademy.com/",
+          "authority": "Island Academy International",
+          "title": "Published Tuition Schedule (IB PYP/MYP/DP)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/St. John's",
+          "authority": "Numbeo Cost of Living (crowdsourced)",
+          "title": "St. John's: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "authority": "Past Customs",
+          "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (family_comfortable_usd)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "pet_import": {
+      "iso_microchip_required": "Yes",
+      "microchip_notes": "ISO 11784/11785 15-digit microchip required prior to rabies vaccination.",
+      "rabies_vaccine_wait_days": 30,
+      "rabies_vaccine_notes": "Current rabies vaccination administered at least 30 days prior to travel.",
+      "rabies_titer_test_required": "Yes",
+      "rabies_titer_notes": "FAVN rabies antibody titer test (>= 0.5 IU/mL) required before import permit issuance.",
+      "usda_aphis_endorsement_required": "Yes",
+      "usda_endorsement_notes": "USDA APHIS-endorsed Official Health Certificate required.",
+      "usda_certificate_validity_days": 7,
+      "certificate_validity_notes": "Health certificate must be issued and endorsed within 7 days of arrival.",
+      "mandatory_quarantine": "No",
+      "quarantine_notes": "No quarantine when Import Permit, FAVN titer, and parasite treatments are completed cleanly.",
+      "tapeworm_treatment_dogs": "No",
+      "import_permit_required": "Yes",
+      "extra_requirements": "Apply in advance for an Antigua Veterinary Import Permit and complete internal/external parasite treatments within 7 days of flight.",
+      "banned_or_restricted_breeds": "No blanket breed ban for standard pets, though restricted fighting breeds require prior clearance.",
+      "breed_import_ban": "No",
+      "regulatory_framework": "Antigua and Barbuda Veterinary and Livestock Division",
+      "pet_friction_score": 3.25,
+      "pet_friction_tier": "High",
+      "friction_score_breakdown": {
+        "base": 1.0,
+        "microchip": 0.25,
+        "rabies_wait": 0.25,
+        "rabies_titer": 1.0,
+        "usda_endorsement": 0.25,
+        "short_certificate_window": 0.25,
+        "quarantine": 0.0,
+        "tapeworm": 0.0,
+        "breed_ban": 0.0,
+        "permit_or_consular": 0.25
+      },
+      "primary_source_url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-antigua-and-barbuda",
+      "primary_source_title": "Pet Travel From the United States to Antigua and Barbuda",
+      "primary_source_authority": "USDA APHIS, Pet Travel",
+      "verified_date": "2026-12-20",
+      "sources": [
+        {
+          "url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-antigua-and-barbuda",
+          "authority": "USDA APHIS, Pet Travel",
+          "title": "Pet Travel From the United States to Antigua and Barbuda",
+          "verified_date": "2026-12-20"
+        }
+      ]
     }
-  }
+  },
+  "sources": [
+    {
+      "title": "United States Income Tax Treaties A to Z",
+      "authority": "IRS",
+      "url": "https://www.irs.gov/businesses/international-businesses/united-states-income-tax-treaties-a-to-z",
+      "verified_date": "2026-12-21"
+    },
+    {
+      "title": "Status of International Social Security Agreements",
+      "authority": "SSA",
+      "url": "https://www.ssa.gov/international/status.html",
+      "verified_date": "2026-12-21"
+    },
+    {
+      "title": "Antigua and Barbuda Inland Revenue Department",
+      "authority": "Government of Antigua and Barbuda",
+      "url": "https://ird.gov.ag/",
+      "verified_date": "2026-12-21"
+    },
+    {
+      "url": "https://immigration.gov.ag/",
+      "authority": "Antigua and Barbuda Immigration",
+      "title": "Visas & Nomad Digital Residence",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://cip.gov.ag/",
+      "authority": "Citizenship by Investment Unit",
+      "title": "CBI Program Thresholds",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/cola/factsheets/2027.html",
+      "authority": "Social Security Administration (SSA)",
+      "title": "2027 Cost-of-Living Adjustment (COLA) Fact Sheet (3.6% COLA; $2,170 Single / $3,355 Couple)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/international/countrylist6.htm",
+      "authority": "Social Security Administration (SSA)",
+      "title": "Country List 6: International Direct Deposit (IDD) Eligible Countries",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/pubs/EN-05-10137.pdf",
+      "authority": "Social Security Administration (SSA)",
+      "title": "Your Payments While You Are Outside the United States (Pub. EN-05-10137)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+      "authority": "Past Customs Research",
+      "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (World Bank PPP + BLS + BEA)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
+      "authority": "U.S. Department of the Treasury",
+      "title": "Foreign Account Tax Compliance Act (FATCA) Intergovernmental Agreement (IGA) Archive",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://eur-lex.europa.eu/eli/dir/2014/92/oj",
+      "authority": "European Union (EUR-Lex)",
+      "title": "Directive 2014/92/EU on Payment Accounts (Basic Payment Account Right for Legal Residents)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.fincen.gov/report-foreign-bank-and-financial-accounts",
+      "authority": "Financial Crimes Enforcement Network (FinCEN)",
+      "title": "Report of Foreign Bank and Financial Accounts (FBAR, FinCEN Form 114 - $10,000 Aggregate Threshold)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.irs.gov/businesses/corporations/summary-of-fatca-reporting-for-us-taxpayers",
+      "authority": "Internal Revenue Service (IRS)",
+      "title": "Summary of FATCA Reporting for U.S. Taxpayers (Form 8938 Thresholds & Comparison to FBAR)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.eccb-centralbank.org/",
+      "authority": "Eastern Caribbean Central Bank",
+      "title": "Regional Banking & XCD Peg",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+      "authority": "HCCH (Hague Conference on Private International Law)",
+      "title": "Status Table: Convention of 5 October 1961 Abolishing the Requirement of Legalisation for Foreign Public Documents (Apostille Convention)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.fbi.gov/services/cjis/identity-history-summary-checks",
+      "authority": "FBI, Criminal Justice Information Services (CJIS)",
+      "title": "Identity History Summary Checks (FBI Background Check)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/office-of-authentications.html",
+      "authority": "U.S. Department of State, Office of Authentications",
+      "title": "Office of Authentications: Federal Apostilles for FBI and Other Federal Documents",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.islandacademy.com/",
+      "authority": "Island Academy International",
+      "title": "Published Tuition Schedule (IB PYP/MYP/DP)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.numbeo.com/cost-of-living/in/St. John's",
+      "authority": "Numbeo Cost of Living (crowdsourced)",
+      "title": "St. John's: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-antigua-and-barbuda",
+      "authority": "USDA APHIS, Pet Travel",
+      "title": "Pet Travel From the United States to Antigua and Barbuda",
+      "verified_date": "2026-12-20"
+    }
+  ]
 }

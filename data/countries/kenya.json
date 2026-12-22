@@ -4,64 +4,209 @@
   "iso2": "KE",
   "region": "Africa",
   "hub_url": "https://pastcustoms.com/expat/kenya",
-  "last_verified": "2026-12-21",
-  "summary": {
-    "slug": "kenya",
-    "name": "Kenya",
-    "region": "Africa",
-    "hub_url": "https://pastcustoms.com/expat/kenya",
-    "affordability": {
-      "benchmark_cities": "Nairobi / Mombasa",
-      "price_level_index_us_100": 34.8,
-      "solo_modest_usd": 761,
-      "couple_comfortable_usd": 1380,
-      "couple_pct_vs_us_baseline": -66.9,
-      "family_comfortable_usd": 2029
-    },
+  "last_verified": "2026-12-20",
+  "datasets": {
     "tax_treaty": {
       "irs_income_tax_treaty": "No",
       "treaty_in_force_date": null,
+      "saving_clause_notes": "No US-Kenya income tax treaty or SSA totalization agreement is in force. KRA taxes residents on Kenya-sourced income and employment performed in Kenya at progressive rates (10% to 35%); US expats coordinate Foreign Tax Credits (Form 1116) or FEIE (Form 2555).",
       "ssa_totalization": "No",
       "totalization_in_force_date": null,
       "tax_system": "Territorial",
       "special_expat_regimes": [
-        "Source-Based Foreign Passive Income Treatment: Kenya primarily taxes income derived from or accrued in Kenya (including work physically performed in Kenya); foreign passive income kept offshore faces limited local tax exposure, though KRA compliance review is required."
+        {
+          "name": "Source-Based Foreign Passive Income Treatment",
+          "summary": "Kenya primarily taxes income derived from or accrued in Kenya (including work physically performed in Kenya); foreign passive income kept offshore faces limited local tax exposure, though KRA compliance review is required."
+        }
+      ],
+      "roth_ira_treatment": "No bilateral treaty; US-sourced passive retirement distributions kept outside Kenya are generally outside Kenyan PAYE scope, subject to KRA advisor confirmation",
+      "sources": [
+        {
+          "title": "United States Income Tax Treaties A to Z",
+          "authority": "IRS",
+          "url": "https://www.irs.gov/businesses/international-businesses/united-states-income-tax-treaties-a-to-z",
+          "verified_date": "2026-12-21"
+        },
+        {
+          "title": "Status of International Social Security Agreements",
+          "authority": "SSA",
+          "url": "https://www.ssa.gov/international/status.html",
+          "verified_date": "2026-12-21"
+        },
+        {
+          "title": "Kenya Revenue Authority (KRA)",
+          "authority": "Government of Kenya",
+          "url": "https://www.kra.go.ke/",
+          "verified_date": "2026-12-21"
+        }
       ]
     },
-    "visa": {
+    "visa_thresholds": {
+      "fx_rate_date": "2026-12-20",
+      "has_digital_nomad_visa": true,
+      "has_passive_retirement_visa": false,
+      "has_active_investor_visa": true,
       "lowest_monthly_income_usd": 4583,
-      "digital_nomad": {
-        "name": "Class N Digital Nomad Permit",
-        "status": "Active",
-        "min_monthly_income_usd": 4583
-      },
-      "retirement_passive": {
-        "name": null,
-        "status": "Not offered",
-        "min_monthly_income_usd": null
-      }
+      "yoy_change_note": "Kenya launched the Class N Digital Nomad Permit (USD 55,000/yr foreign income) in October 2024 alongside eTA entry (~USD 30, 90 days) and Class K Ordinary Resident Permit (USD 24,000/yr, age 35+).",
+      "pathways": [
+        {
+          "visa_name": "Class N Digital Nomad Permit",
+          "category": "digital_nomad",
+          "status": "Active",
+          "min_monthly_income_local": 4583,
+          "min_annual_income_local": 54996,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": "USD",
+          "min_monthly_income_usd": 4583,
+          "min_annual_income_usd": 54996,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": "2026-12-20",
+          "dependent_addon_notes": "Spouse and minor children apply for Dependant's Passes via eFNS",
+          "max_duration_notes": "1 to 2 years (renewable)",
+          "effective_date": "2024-10-01",
+          "yoy_change_pct": null,
+          "notes": "Requires USD 55,000/yr remote income from non-Kenyan employers/clients, accommodation proof, and clean police clearance."
+        },
+        {
+          "visa_name": "Class K Ordinary Resident Permit (Retiree / Passive)",
+          "category": "retirement",
+          "status": "Active",
+          "min_monthly_income_local": 2000,
+          "min_annual_income_local": 24000,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": "USD",
+          "min_monthly_income_usd": 2000,
+          "min_annual_income_usd": 24000,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": "2026-12-20",
+          "dependent_addon_notes": "Dependant's Passes available for spouse and children",
+          "max_duration_notes": "2 years (renewable; PR after 7 yrs)",
+          "effective_date": "2020-01-01",
+          "yoy_change_pct": null,
+          "notes": "Requires age 35+ and USD 24,000/yr assured non-employment passive income (Social Security, pension, dividends)."
+        },
+        {
+          "visa_name": "Class G Investor / Class D Employment Permit",
+          "category": "investor",
+          "status": "Active",
+          "min_monthly_income_local": null,
+          "min_annual_income_local": null,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": "USD",
+          "min_monthly_income_usd": null,
+          "min_annual_income_usd": null,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": "2026-12-20",
+          "dependent_addon_notes": null,
+          "max_duration_notes": "2 years (renewable; PR after 7 yrs)",
+          "effective_date": "2020-01-01",
+          "yoy_change_pct": null,
+          "notes": "Class G requires USD 100,000+ capital in a Kenyan business; Class D is employer-sponsored for skilled roles."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://fns.immigration.go.ke/",
+          "authority": "Kenya Directorate of Immigration Services",
+          "title": "eFNS Class N, Class K & Class D Permits",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.etakenya.go.ke/",
+          "authority": "Kenya eTA Portal",
+          "title": "Electronic Travel Authorisation",
+          "verified_date": "2026-12-20"
+        }
+      ]
     },
     "social_security": {
+      "ssa_year": 2027,
+      "ssa_cola_pct": 3.6,
+      "ssa_single_avg_usd": 2170,
+      "ssa_couple_avg_usd": 3355,
+      "benchmark_cities": "Nairobi / Mombasa",
       "solo_monthly_cost_usd": 761,
+      "couple_monthly_cost_usd": 1380,
       "single_monthly_surplus_usd": 1409,
       "single_pct_of_ssa_required": 35.1,
       "single_ssa_covers_100pct": true,
       "couple_monthly_surplus_usd": 1975,
+      "couple_pct_of_ssa_required": 41.1,
+      "couple_ssa_covers_100pct": true,
+      "retirement_visa_program": null,
+      "retirement_visa_floor_usd": null,
+      "retirement_visa_gap_usd": null,
       "single_ssa_qualifies_retirement_visa": "No Visa Track",
-      "local_tax_category": "Generally Exempt Locally (Source-Based)"
+      "ssa_payments_abroad_allowed": true,
+      "ssa_idd_available": true,
+      "local_tax_category": "Generally Exempt Locally (Source-Based)",
+      "local_tax_exempt": true,
+      "local_tax_notes": "Kenya's source-based income tax framework generally does not tax foreign-source US Social Security benefits paid outside Kenya, though there is no US-Kenya tax treaty.",
+      "sources": [
+        {
+          "url": "https://www.ssa.gov/cola/factsheets/2027.html",
+          "authority": "Social Security Administration (SSA)",
+          "title": "2027 Cost-of-Living Adjustment (COLA) Fact Sheet (3.6% COLA; $2,170 Single / $3,355 Couple)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ssa.gov/international/countrylist6.htm",
+          "authority": "Social Security Administration (SSA)",
+          "title": "Country List 6: International Direct Deposit (IDD) Eligible Countries",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ssa.gov/pubs/EN-05-10137.pdf",
+          "authority": "Social Security Administration (SSA)",
+          "title": "Your Payments While You Are Outside the United States (Pub. EN-05-10137)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "authority": "Past Customs Research",
+          "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (World Bank PPP + BLS + BEA)",
+          "verified_date": "2026-12-20"
+        }
+      ]
     },
     "citizenship_clock": {
       "years_to_permanent_residency": 7,
+      "pr_notes": "Kenya Permanent Residence (Category B) requires 7 continuous years holding valid Kenyan work/residency permits (including 3 continuous years immediately prior).",
       "years_to_citizenship": 7,
+      "citizenship_clock_notes": "7 years of continuous lawful residence for registration as a Kenyan citizen (requires Swahili or local language knowledge).",
       "physical_presence_days_per_year": 183,
+      "physical_presence_rule": "Maintain continuous valid permits and Alien Card registration without unlawful gaps.",
       "language_level_required": "English / Swahili",
+      "language_cefr_tier": "Basic Swahili or English",
       "dual_citizenship_allowed": "Yes",
-      "citizenship_test_required": "No"
+      "dual_citizenship_notes": "Kenya permits dual citizenship under the 2010 Constitution; US citizens do not need to renounce US citizenship.",
+      "citizenship_by_descent": "Kenyan mother or father (birth or descent).",
+      "citizenship_test_required": "No",
+      "recent_law_change_2024_2026": null,
+      "sources": [
+        {
+          "title": "Kenya Directorate of Immigration Services - eFNS",
+          "authority": "Government of Kenya",
+          "url": "https://fns.immigration.go.ke/",
+          "verified_date": "2026-12-20"
+        }
+      ]
     },
     "healthcare": {
       "public_healthcare_system": "Aga Khan University Hospital & The Nairobi Hospital",
       "public_access_tier": "Private Required / Limited Public",
       "public_eligibility_wait_label": "Immediate regional-leading private hospital access in Nairobi; limited rural/coastal trauma care",
+      "public_eligibility_wait_months": 0,
+      "public_eligibility_notes": "Nairobi hosts East Africa's premier private hospitals (Aga Khan University Hospital, Nairobi Hospital, MP Shah); US expats carry international medical insurance plus AMREF Flying Doctors air evacuation for upcountry or coastal travel.",
+      "statutory_buy_in_type": "Private International Health + AMREF / Air Evacuation Insurance",
+      "statutory_buy_in_local": "Mandatory for Class N Digital Nomad Permit; essential for all expats",
+      "statutory_buy_in_usd_monthly": 185,
       "private_insurance_monthly_usd_age_40": [
         145,
         330
@@ -70,36 +215,354 @@
         320,
         690
       ],
-      "visa_private_insurance_mandate": "Yes"
+      "private_insurance_notes": "International expat plans covering Kenya and regional/Europe medical evacuation typically cost $145-$330/month at age 40.",
+      "visa_private_insurance_mandate": "Yes",
+      "visa_insurance_notes": "Active health insurance covering Kenya is required for Class N Digital Nomad Permit and strongly advised for Class K.",
+      "medicare_abroad_covered": false,
+      "sources": [
+        {
+          "title": "U.S. Embassy Nairobi: Medical Assistance",
+          "authority": "U.S. Embassy Nairobi",
+          "url": "https://ke.usembassy.gov/u-s-citizen-services/doctors/",
+          "verified_date": "2026-12-20"
+        }
+      ]
     },
     "banking_fatca": {
+      "fatca_iga_model": "No IGA",
       "fatca_iga_status": "Direct FFI Reporting (Non-IGA)",
-      "fatca_friction_tier": "Low",
-      "non_resident_account_possible": false,
+      "fatca_iga_date": null,
+      "fatca_iga_notes": "No formal FATCA IGA signed, but Kenyan Tier-1 banks (Stanbic, Standard Chartered Kenya, NCBA, Equity) comply directly with FATCA via Form W-9 and require an Alien Card and KRA PIN.",
+      "eu_basic_payment_account_right": true,
       "local_tax_id_required": "Yes",
       "local_tax_id_name": "US passport + Alien Card + KRA PIN + proof of address/lease + Form W-9",
-      "eu_basic_payment_account_right": true,
+      "residency_card_required": "Yes (Resident Only)",
+      "non_resident_account_possible": false,
+      "w9_or_fatca_self_cert_required": "Yes",
+      "fatca_friction_tier": "Low",
+      "retail_checking_friction": "Moderate",
+      "investment_brokerage_friction": "Moderate",
       "typical_days_to_open": "7-14 days",
-      "investment_brokerage_friction": "Moderate"
+      "typical_days_to_open_min": 7,
+      "typical_days_to_open_max": 14,
+      "fbar_and_8938_applicable": true,
+      "us_citizen_friction_notes": "Multi-currency KES/USD accounts pair directly with Safaricom M-Pesa mobile money, which handles almost all daily retail, utility, and ride-hailing payments.",
+      "friction_score": 3,
+      "sources": [
+        {
+          "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
+          "authority": "U.S. Department of the Treasury",
+          "title": "Foreign Account Tax Compliance Act (FATCA) Intergovernmental Agreement (IGA) Archive",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://eur-lex.europa.eu/eli/dir/2014/92/oj",
+          "authority": "European Union (EUR-Lex)",
+          "title": "Directive 2014/92/EU on Payment Accounts (Basic Payment Account Right for Legal Residents)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.fincen.gov/report-foreign-bank-and-financial-accounts",
+          "authority": "Financial Crimes Enforcement Network (FinCEN)",
+          "title": "Report of Foreign Bank and Financial Accounts (FBAR, FinCEN Form 114 - $10,000 Aggregate Threshold)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.irs.gov/businesses/corporations/summary-of-fatca-reporting-for-us-taxpayers",
+          "authority": "Internal Revenue Service (IRS)",
+          "title": "Summary of FATCA Reporting for U.S. Taxpayers (Form 8938 Thresholds & Comparison to FBAR)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.centralbank.go.ke/",
+          "authority": "Central Bank of Kenya",
+          "title": "Commercial Banking & Foreign Exchange",
+          "verified_date": "2026-12-20"
+        }
+      ]
     },
-    "paperwork": {
+    "paperwork_apostille": {
       "hague_apostille_member": "No",
+      "hague_apostille_party": "No",
+      "hague_apostille_date": false,
+      "hague_status_note": "Not a Hague Apostille Convention member; US vital records and documents requiring official authentication follow US State Department authentication and Kenyan Embassy legalization.",
       "fbi_background_check_required": "Yes",
+      "fbi_check_validity_days": 180,
+      "fbi_background_check_validity_days": 180,
+      "fbi_check_validity_note": "Clean FBI Identity History Summary required for Class N Digital Nomad Permit and Class K/D/G eFNS filings.",
+      "fbi_federal_apostille_required": "Yes: FBI Identity History Summary is a federal document and needs a U.S. Department of State apostille (not a state apostille)",
+      "fbi_check_notes": "Non-Hague: Embassy legalization if requested.",
       "sworn_translation_required": "No",
+      "sworn_translator_term": "English is an official language",
+      "translation_notes": "All eTA, eFNS Immigration, KRA, and BRS business filings are in English.",
       "consular_filing_required": "In-Country Allowed",
+      "consular_filing_notes": "Class N and Class K permits are submitted online via eFNS (fns.immigration.go.ke), followed by Nyayo House endorsement.",
+      "post_arrival_registration_days": 90,
+      "post_arrival_registration_note": "All foreigners staying over 90 days must enroll biometrics for a Foreign National Certificate (Alien Card) and obtain a KRA PIN.",
+      "biometrics_card_wait_weeks": "Alien Card + KRA PIN",
       "us_license_exchange": "Partial",
+      "us_license_exchange_notes": "US license + IDP valid up to 90 days; residents with Alien Card convert/obtain a Kenyan NTSA driving license (drive on the left).",
       "paperwork_friction_tier": "Moderate",
-      "paperwork_friction_score": 2.5
+      "paperwork_friction_score": 2.5,
+      "friction_score_breakdown": {
+        "fbi_background_check": 1.0,
+        "tight_validity_window": 0.0,
+        "sworn_translation": 0.0,
+        "consular_filing": 0.0,
+        "us_license_exchange": 0.5
+      },
+      "sources": [
+        {
+          "url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+          "authority": "HCCH (Hague Conference on Private International Law)",
+          "title": "Status Table: Convention of 5 October 1961 Abolishing the Requirement of Legalisation for Foreign Public Documents (Apostille Convention)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.fbi.gov/services/cjis/identity-history-summary-checks",
+          "authority": "FBI, Criminal Justice Information Services (CJIS)",
+          "title": "Identity History Summary Checks (FBI Background Check)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/office-of-authentications.html",
+          "authority": "U.S. Department of State, Office of Authentications",
+          "title": "Office of Authentications: Federal Apostilles for FBI and Other Federal Documents",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://fns.immigration.go.ke/",
+          "authority": "Kenya Immigration Services",
+          "title": "eFNS Permit & Alien Card Rules",
+          "verified_date": "2026-12-20"
+        }
+      ]
     },
     "family_schools": {
       "school_hub_city": "Nairobi",
+      "intl_school_tuition_low_usd": 21500,
       "intl_school_tuition_median_usd": 26500,
-      "childcare_monthly_usd": 360,
+      "intl_school_tuition_high_usd": 31500,
+      "intl_school_tuition_bands": {
+        "band_1": 21500,
+        "band_2": 26500,
+        "band_3": 31500
+      },
+      "benchmark_school_examples": [
+        "International School of Kenya (ISK, Nairobi)"
+      ],
+      "tuition_school_year": "2026-2027",
+      "tuition_currency_original": "USD",
       "public_school_access": "Private / International Standard",
       "public_school_language": "English",
+      "public_school_notes": "Nairobi has a deep international school market including ISK (US/IB), Rosslyn Academy (US curriculum, lower fees), Braeburn, and Peponi.",
+      "childcare_monthly_usd": 360,
+      "childcare_monthly_usd_range": [
+        240,
+        550
+      ],
+      "childcare_subsidy_notes": "No national fee cap applied to the figure; reported private full-day preschool fees in the hub city.",
+      "family_4_baseline_source_usd": 2029,
       "family_4_monthly_cost_no_school_usd": 2029,
       "family_4_monthly_cost_with_2_intl_schools_usd": 6446,
-      "family_affordability_tier": "Premium"
+      "family_cost_formula": "family_comfortable_usd 2,029 (Past Customs 2027 Affordability Index) + 2 x median tuition 26,500 / 12 = 2,029 + 4,417 = 6,446",
+      "dependent_visa_addon_notes": "Spouse and minor children apply for eFNS Dependant's Passes linked to Class N, Class K, or Class D permits (plus Pupil's Pass for school enrollment).",
+      "family_affordability_tier": "Premium",
+      "fx_rate_date": "2026-12-20",
+      "verified_date": "2026-12-20",
+      "intl_school_annual_tuition_usd_range": [
+        21500,
+        31500
+      ],
+      "dependent_income_addon_notes": "Spouse and minor children apply for eFNS Dependant's Passes linked to Class N, Class K, or Class D permits (plus Pupil's Pass for school enrollment).",
+      "sources": [
+        {
+          "url": "https://www.isk.ac.ke/",
+          "authority": "International School of Kenya",
+          "title": "Published Annual Tuition Schedule (US/IB Curriculum)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Nairobi",
+          "authority": "Numbeo Cost of Living (crowdsourced)",
+          "title": "Nairobi: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "authority": "Past Customs",
+          "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (family_comfortable_usd)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "pet_import": {
+      "iso_microchip_required": "Yes",
+      "microchip_notes": "ISO 11784/11785 15-digit microchip required for pet identification.",
+      "rabies_vaccine_wait_days": 30,
+      "rabies_vaccine_notes": "Valid rabies vaccination administered at least 30 days (and <12 months) prior to arrival.",
+      "rabies_titer_test_required": "No",
+      "rabies_titer_notes": "No rabies titer test required from the US, though a DVS Import Permit must be approved before departure.",
+      "usda_aphis_endorsement_required": "Yes",
+      "usda_endorsement_notes": "USDA APHIS-endorsed Official Veterinary Health Certificate required.",
+      "usda_certificate_validity_days": 10,
+      "certificate_validity_notes": "Health certificate endorsed within 10 days of departure; airline cargo or accompanied checked baggage per carrier rules.",
+      "mandatory_quarantine": "No",
+      "quarantine_notes": "No quarantine for US pets arriving with a valid Kenya DVS Import Permit and APHIS health certificate.",
+      "tapeworm_treatment_dogs": "No",
+      "import_permit_required": "Yes",
+      "extra_requirements": "Obtain a Kenya DVS Import Permit (via local pet relocator or online DVS portal) 2-4 weeks before travel.",
+      "banned_or_restricted_breeds": "No blanket national breed ban.",
+      "breed_import_ban": "No",
+      "regulatory_framework": "Kenya Directorate of Veterinary Services (DVS) Import Permit",
+      "pet_friction_score": 2.25,
+      "pet_friction_tier": "Moderate",
+      "friction_score_breakdown": {
+        "base": 1.0,
+        "microchip": 0.25,
+        "rabies_wait": 0.25,
+        "rabies_titer": 0.0,
+        "usda_endorsement": 0.25,
+        "short_certificate_window": 0.25,
+        "quarantine": 0.0,
+        "tapeworm": 0.0,
+        "breed_ban": 0.0,
+        "permit_or_consular": 0.25
+      },
+      "primary_source_url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-kenya",
+      "primary_source_title": "Pet Travel From the United States to Kenya",
+      "primary_source_authority": "USDA APHIS, Pet Travel",
+      "verified_date": "2026-12-20",
+      "sources": [
+        {
+          "url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-kenya",
+          "authority": "USDA APHIS, Pet Travel",
+          "title": "Pet Travel From the United States to Kenya",
+          "verified_date": "2026-12-20"
+        }
+      ]
     }
-  }
+  },
+  "sources": [
+    {
+      "title": "United States Income Tax Treaties A to Z",
+      "authority": "IRS",
+      "url": "https://www.irs.gov/businesses/international-businesses/united-states-income-tax-treaties-a-to-z",
+      "verified_date": "2026-12-21"
+    },
+    {
+      "title": "Status of International Social Security Agreements",
+      "authority": "SSA",
+      "url": "https://www.ssa.gov/international/status.html",
+      "verified_date": "2026-12-21"
+    },
+    {
+      "title": "Kenya Revenue Authority (KRA)",
+      "authority": "Government of Kenya",
+      "url": "https://www.kra.go.ke/",
+      "verified_date": "2026-12-21"
+    },
+    {
+      "url": "https://fns.immigration.go.ke/",
+      "authority": "Kenya Directorate of Immigration Services",
+      "title": "eFNS Class N, Class K & Class D Permits",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.etakenya.go.ke/",
+      "authority": "Kenya eTA Portal",
+      "title": "Electronic Travel Authorisation",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/cola/factsheets/2027.html",
+      "authority": "Social Security Administration (SSA)",
+      "title": "2027 Cost-of-Living Adjustment (COLA) Fact Sheet (3.6% COLA; $2,170 Single / $3,355 Couple)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/international/countrylist6.htm",
+      "authority": "Social Security Administration (SSA)",
+      "title": "Country List 6: International Direct Deposit (IDD) Eligible Countries",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/pubs/EN-05-10137.pdf",
+      "authority": "Social Security Administration (SSA)",
+      "title": "Your Payments While You Are Outside the United States (Pub. EN-05-10137)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+      "authority": "Past Customs Research",
+      "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (World Bank PPP + BLS + BEA)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
+      "authority": "U.S. Department of the Treasury",
+      "title": "Foreign Account Tax Compliance Act (FATCA) Intergovernmental Agreement (IGA) Archive",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://eur-lex.europa.eu/eli/dir/2014/92/oj",
+      "authority": "European Union (EUR-Lex)",
+      "title": "Directive 2014/92/EU on Payment Accounts (Basic Payment Account Right for Legal Residents)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.fincen.gov/report-foreign-bank-and-financial-accounts",
+      "authority": "Financial Crimes Enforcement Network (FinCEN)",
+      "title": "Report of Foreign Bank and Financial Accounts (FBAR, FinCEN Form 114 - $10,000 Aggregate Threshold)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.irs.gov/businesses/corporations/summary-of-fatca-reporting-for-us-taxpayers",
+      "authority": "Internal Revenue Service (IRS)",
+      "title": "Summary of FATCA Reporting for U.S. Taxpayers (Form 8938 Thresholds & Comparison to FBAR)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.centralbank.go.ke/",
+      "authority": "Central Bank of Kenya",
+      "title": "Commercial Banking & Foreign Exchange",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+      "authority": "HCCH (Hague Conference on Private International Law)",
+      "title": "Status Table: Convention of 5 October 1961 Abolishing the Requirement of Legalisation for Foreign Public Documents (Apostille Convention)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.fbi.gov/services/cjis/identity-history-summary-checks",
+      "authority": "FBI, Criminal Justice Information Services (CJIS)",
+      "title": "Identity History Summary Checks (FBI Background Check)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/office-of-authentications.html",
+      "authority": "U.S. Department of State, Office of Authentications",
+      "title": "Office of Authentications: Federal Apostilles for FBI and Other Federal Documents",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.isk.ac.ke/",
+      "authority": "International School of Kenya",
+      "title": "Published Annual Tuition Schedule (US/IB Curriculum)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.numbeo.com/cost-of-living/in/Nairobi",
+      "authority": "Numbeo Cost of Living (crowdsourced)",
+      "title": "Nairobi: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-kenya",
+      "authority": "USDA APHIS, Pet Travel",
+      "title": "Pet Travel From the United States to Kenya",
+      "verified_date": "2026-12-20"
+    }
+  ]
 }

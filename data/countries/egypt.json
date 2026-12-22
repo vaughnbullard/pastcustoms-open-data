@@ -4,64 +4,209 @@
   "iso2": "EG",
   "region": "Africa",
   "hub_url": "https://pastcustoms.com/expat/egypt",
-  "last_verified": "2026-12-21",
-  "summary": {
-    "slug": "egypt",
-    "name": "Egypt",
-    "region": "Africa",
-    "hub_url": "https://pastcustoms.com/expat/egypt",
-    "affordability": {
-      "benchmark_cities": "Cairo / Hurghada",
-      "price_level_index_us_100": 15.7,
-      "solo_modest_usd": 332,
-      "couple_comfortable_usd": 604,
-      "couple_pct_vs_us_baseline": -85.5,
-      "family_comfortable_usd": 888
-    },
+  "last_verified": "2026-12-20",
+  "datasets": {
     "tax_treaty": {
       "irs_income_tax_treaty": "Yes",
       "treaty_in_force_date": "1981-12-31",
+      "saving_clause_notes": "US-Egypt Income Tax Treaty (in force Dec 31, 1981) includes a saving clause and coordinates double-taxation relief on covered wages, pensions, and dividends. No US-Egypt SSA totalization agreement exists.",
       "ssa_totalization": "No",
       "totalization_in_force_date": null,
       "tax_system": "Worldwide",
       "special_expat_regimes": [
-        "Progressive Income Tax Cap (27.5%): Egyptian personal income tax tops out at 27.5% on Egypt-sourced and Egypt-centered resident income, coordinated with US Foreign Tax Credits under the 1981 treaty."
+        {
+          "name": "Progressive Income Tax Cap (27.5%)",
+          "summary": "Egyptian personal income tax tops out at 27.5% on Egypt-sourced and Egypt-centered resident income, coordinated with US Foreign Tax Credits under the 1981 treaty."
+        }
+      ],
+      "roth_ira_treatment": "Not explicitly protected by the 1981 treaty; consult a dual US-Egypt CPA regarding Article 19 pension sourcing",
+      "sources": [
+        {
+          "title": "US-Egypt Income Tax Treaty",
+          "authority": "IRS",
+          "url": "https://www.irs.gov/businesses/international-businesses/egypt-tax-treaty-documents",
+          "verified_date": "2026-12-21"
+        },
+        {
+          "title": "Status of International Social Security Agreements",
+          "authority": "SSA",
+          "url": "https://www.ssa.gov/international/status.html",
+          "verified_date": "2026-12-21"
+        },
+        {
+          "title": "General Authority for Investment and Free Zones (GAFI)",
+          "authority": "Government of Egypt",
+          "url": "https://www.gafi.gov.eg/",
+          "verified_date": "2026-12-21"
+        }
       ]
     },
-    "visa": {
+    "visa_thresholds": {
+      "fx_rate_date": "2026-12-20",
+      "has_digital_nomad_visa": true,
+      "has_passive_retirement_visa": false,
+      "has_active_investor_visa": true,
       "lowest_monthly_income_usd": null,
-      "digital_nomad": {
-        "name": "Lease-Backed Non-Tourist Residency Extension",
-        "status": "Active",
-        "min_monthly_income_usd": null
-      },
-      "retirement_passive": {
-        "name": null,
-        "status": "Not offered",
-        "min_monthly_income_usd": null
-      }
+      "yoy_change_note": "US citizens enter via USD 25 30-day e-Visa or Visa on Arrival and secure renewable residency via registered property (USD 50k/100k/200k for 1/3/5 yrs), state-bank USD deposits (USD 50k/100k), or notarized lease extensions.",
+      "pathways": [
+        {
+          "visa_name": "Real Estate Ownership Residency (1 / 3 / 5 Years)",
+          "category": "investor",
+          "status": "Active",
+          "min_monthly_income_local": null,
+          "min_annual_income_local": null,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": "USD",
+          "min_monthly_income_usd": null,
+          "min_annual_income_usd": null,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": "2026-12-20",
+          "dependent_addon_notes": "Covers spouse and minor children",
+          "max_duration_notes": "1, 3, or 5 years (renewable)",
+          "effective_date": "2020-01-01",
+          "yoy_change_pct": null,
+          "notes": "Registered Egyptian property valued at USD 50,000+ (1 yr), USD 100,000+ (3 yrs), or USD 200,000+ (5 yrs) wired via Egyptian bank."
+        },
+        {
+          "visa_name": "State-Bank USD Deposit Residency",
+          "category": "retirement",
+          "status": "Active",
+          "min_monthly_income_local": null,
+          "min_annual_income_local": null,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": "USD",
+          "min_monthly_income_usd": null,
+          "min_annual_income_usd": null,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": "2026-12-20",
+          "dependent_addon_notes": "Covers spouse and minor children",
+          "max_duration_notes": "1 or 3 years (renewable)",
+          "effective_date": "2020-01-01",
+          "yoy_change_pct": null,
+          "notes": "USD 50,000 (1 yr) or USD 100,000 (3 yrs) deposit placed in a state-owned Egyptian bank (NBE or Banque Misr)."
+        },
+        {
+          "visa_name": "Lease-Backed Non-Tourist Residency Extension",
+          "category": "digital_nomad",
+          "status": "Active",
+          "min_monthly_income_local": null,
+          "min_annual_income_local": null,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": "USD",
+          "min_monthly_income_usd": null,
+          "min_annual_income_usd": null,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": "2026-12-20",
+          "dependent_addon_notes": null,
+          "max_duration_notes": "6 months to 1 year (renewable)",
+          "effective_date": "2020-01-01",
+          "yoy_change_pct": null,
+          "notes": "Filed in-country at Abbassia (Cairo) or regional Hurghada/Alexandria immigration with a Shahr El Akari notarized lease."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://visa2egypt.gov.eg/",
+          "authority": "Egypt Ministry of Interior",
+          "title": "Official e-Visa Portal",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.gafi.gov.eg/",
+          "authority": "GAFI Egypt",
+          "title": "Investor & Property Residency Guidance",
+          "verified_date": "2026-12-20"
+        }
+      ]
     },
     "social_security": {
+      "ssa_year": 2027,
+      "ssa_cola_pct": 3.6,
+      "ssa_single_avg_usd": 2170,
+      "ssa_couple_avg_usd": 3355,
+      "benchmark_cities": "Cairo / Hurghada",
       "solo_monthly_cost_usd": 332,
+      "couple_monthly_cost_usd": 604,
       "single_monthly_surplus_usd": 1838,
       "single_pct_of_ssa_required": 15.3,
       "single_ssa_covers_100pct": true,
       "couple_monthly_surplus_usd": 2751,
+      "couple_pct_of_ssa_required": 18.0,
+      "couple_ssa_covers_100pct": true,
+      "retirement_visa_program": null,
+      "retirement_visa_floor_usd": null,
+      "retirement_visa_gap_usd": null,
       "single_ssa_qualifies_retirement_visa": "No Visa Track",
-      "local_tax_category": "Treaty-Coordinated (US-Egypt Tax Treaty Art. 19)"
+      "ssa_payments_abroad_allowed": true,
+      "ssa_idd_available": true,
+      "local_tax_category": "Treaty-Coordinated (US-Egypt Tax Treaty Art. 19)",
+      "local_tax_exempt": true,
+      "local_tax_notes": "Article 19 of the US-Egypt income tax treaty allocates taxing rights on Social Security benefits to the paying state (United States).",
+      "sources": [
+        {
+          "url": "https://www.ssa.gov/cola/factsheets/2027.html",
+          "authority": "Social Security Administration (SSA)",
+          "title": "2027 Cost-of-Living Adjustment (COLA) Fact Sheet (3.6% COLA; $2,170 Single / $3,355 Couple)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ssa.gov/international/countrylist6.htm",
+          "authority": "Social Security Administration (SSA)",
+          "title": "Country List 6: International Direct Deposit (IDD) Eligible Countries",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ssa.gov/pubs/EN-05-10137.pdf",
+          "authority": "Social Security Administration (SSA)",
+          "title": "Your Payments While You Are Outside the United States (Pub. EN-05-10137)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "authority": "Past Customs Research",
+          "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (World Bank PPP + BLS + BEA)",
+          "verified_date": "2026-12-20"
+        }
+      ]
     },
     "citizenship_clock": {
       "years_to_permanent_residency": 5,
+      "pr_notes": "Multi-year renewable residency (up to 5 years via USD 200k property) is available; formal permanent residency is rare outside long-term renewals.",
       "years_to_citizenship": 10,
+      "citizenship_clock_notes": "10 consecutive years of legal residence for ordinary naturalization (requires Arabic proficiency and security clearance; separate CBI route starts at USD 250k donation).",
       "physical_presence_days_per_year": 183,
+      "physical_presence_rule": "Maintain continuous legal residency permits and valid re-entry visas during the 10-year period.",
       "language_level_required": "Arabic",
+      "language_cefr_tier": "Conversational / Reading",
       "dual_citizenship_allowed": "Yes",
-      "citizenship_test_required": "No"
+      "dual_citizenship_notes": "Egypt permits dual citizenship with Ministry of Interior permission; US citizens do not have to renounce US citizenship.",
+      "citizenship_by_descent": "Egyptian mother or father (birth or descent).",
+      "citizenship_test_required": "No",
+      "recent_law_change_2024_2026": null,
+      "sources": [
+        {
+          "title": "GAFI Egypt - Residency & Citizenship Info",
+          "authority": "Government of Egypt",
+          "url": "https://www.gafi.gov.eg/",
+          "verified_date": "2026-12-20"
+        }
+      ]
     },
     "healthcare": {
       "public_healthcare_system": "As-Salam International, Dar Al Fouad (Cairo) & El Gouna Hospital",
       "public_access_tier": "Private Required / Limited Public",
       "public_eligibility_wait_label": "Immediate private hospital access in Cairo (Maadi) and El Gouna at very low USD prices",
+      "public_eligibility_wait_months": 0,
+      "public_eligibility_notes": "Private hospitals in Cairo (As-Salam International, Dar Al Fouad, Cleopatra) and El Gouna Hospital on the Red Sea provide English-speaking care at low USD rates; carry international insurance with Europe evacuation for major trauma.",
+      "statutory_buy_in_type": "Private International Health + Europe Medevac Insurance",
+      "statutory_buy_in_local": "Strongly recommended for all US expats in Cairo and Red Sea hubs",
+      "statutory_buy_in_usd_monthly": 145,
       "private_insurance_monthly_usd_age_40": [
         115,
         260
@@ -70,36 +215,348 @@
         250,
         560
       ],
-      "visa_private_insurance_mandate": "No"
+      "private_insurance_notes": "International expat policies covering Egypt and Europe evacuation typically run $115-$260/month at age 40; private doctor visits often cost $20-$45.",
+      "visa_private_insurance_mandate": "No",
+      "visa_insurance_notes": "Not mandatory for 30-day e-Visa entry, though private international health insurance is essential for long-stay residents.",
+      "medicare_abroad_covered": false,
+      "sources": [
+        {
+          "title": "U.S. Embassy Cairo: Medical Assistance",
+          "authority": "U.S. Embassy Cairo",
+          "url": "https://eg.usembassy.gov/u-s-citizen-services/doctors/",
+          "verified_date": "2026-12-20"
+        }
+      ]
     },
     "banking_fatca": {
+      "fatca_iga_model": "No IGA",
       "fatca_iga_status": "Direct FFI Reporting (Non-IGA)",
-      "fatca_friction_tier": "Moderate",
-      "non_resident_account_possible": false,
+      "fatca_iga_date": null,
+      "fatca_iga_notes": "No formal FATCA IGA in force, though major Egyptian banks (CIB, HSBC Egypt, QNB Alahli) enforce Form W-9 and Central Bank of Egypt KYC rules for US account holders.",
+      "eu_basic_payment_account_right": true,
       "local_tax_id_required": "Yes",
       "local_tax_id_name": "US passport + valid 6+ month Residency Card + notarized lease + proof of income + Form W-9",
-      "eu_basic_payment_account_right": true,
+      "residency_card_required": "Yes (Resident Only)",
+      "non_resident_account_possible": false,
+      "w9_or_fatca_self_cert_required": "Yes",
+      "fatca_friction_tier": "Moderate",
+      "retail_checking_friction": "High",
+      "investment_brokerage_friction": "High",
       "typical_days_to_open": "14-30 days",
-      "investment_brokerage_friction": "High"
+      "typical_days_to_open_min": 14,
+      "typical_days_to_open_max": 30,
+      "fbar_and_8938_applicable": true,
+      "us_citizen_friction_notes": "Because of high local EGP inflation and occasional FX transfer limits, keep core savings in US USD accounts and fund Egyptian accounts (CIB/HSBC) only for monthly living expenses.",
+      "friction_score": 5,
+      "sources": [
+        {
+          "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
+          "authority": "U.S. Department of the Treasury",
+          "title": "Foreign Account Tax Compliance Act (FATCA) Intergovernmental Agreement (IGA) Archive",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://eur-lex.europa.eu/eli/dir/2014/92/oj",
+          "authority": "European Union (EUR-Lex)",
+          "title": "Directive 2014/92/EU on Payment Accounts (Basic Payment Account Right for Legal Residents)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.fincen.gov/report-foreign-bank-and-financial-accounts",
+          "authority": "Financial Crimes Enforcement Network (FinCEN)",
+          "title": "Report of Foreign Bank and Financial Accounts (FBAR, FinCEN Form 114 - $10,000 Aggregate Threshold)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.irs.gov/businesses/corporations/summary-of-fatca-reporting-for-us-taxpayers",
+          "authority": "Internal Revenue Service (IRS)",
+          "title": "Summary of FATCA Reporting for U.S. Taxpayers (Form 8938 Thresholds & Comparison to FBAR)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.cbe.org.eg/",
+          "authority": "Central Bank of Egypt",
+          "title": "Banking & Foreign Currency Regulations",
+          "verified_date": "2026-12-20"
+        }
+      ]
     },
-    "paperwork": {
+    "paperwork_apostille": {
       "hague_apostille_member": "No",
+      "hague_apostille_party": "No",
+      "hague_apostille_date": false,
+      "hague_status_note": "Not a Hague Apostille Convention member; US documents used for Egyptian residency or property filings require US State Department authentication and Egyptian Consulate legalization.",
       "fbi_background_check_required": "No",
+      "fbi_check_validity_days": 180,
+      "fbi_background_check_validity_days": 180,
+      "fbi_check_validity_note": "Standard lease/property/deposit residency relies on Egyptian internal security clearance rather than an FBI check (employer work permits may require legalized degree/clearance).",
+      "fbi_federal_apostille_required": "Not applicable: no FBI certificate required for the standard long-stay route",
+      "fbi_check_notes": "Non-Hague: Egyptian Consulate legalization when required.",
       "sworn_translation_required": "Yes",
+      "sworn_translator_term": "Arabic (for Shahr El Akari notarized leases and property deeds)",
+      "translation_notes": "Official leases, property deeds, and immigration forms are processed in Arabic.",
       "consular_filing_required": "In-Country Allowed",
+      "consular_filing_notes": "Enter on 30-day e-Visa or arrival visa, notarize lease at Shahr El Akari, and file residency at Abbassia or regional immigration.",
+      "post_arrival_registration_days": 30,
+      "post_arrival_registration_note": "Register lease at Shahr El Akari and submit residency application before day 30; obtain Return Visa before flying out.",
+      "biometrics_card_wait_weeks": "Egyptian Residency Card",
       "us_license_exchange": "No Exchange",
+      "us_license_exchange_notes": "US license + IDP valid for visitors; residents apply for an Egyptian driver's license via the Traffic Department (Moroor) with medical/driving check.",
       "paperwork_friction_tier": "Moderate",
-      "paperwork_friction_score": 3.0
+      "paperwork_friction_score": 3.0,
+      "friction_score_breakdown": {
+        "fbi_background_check": 0.0,
+        "tight_validity_window": 0.0,
+        "sworn_translation": 1.0,
+        "consular_filing": 0.0,
+        "us_license_exchange": 1.0
+      },
+      "sources": [
+        {
+          "url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+          "authority": "HCCH (Hague Conference on Private International Law)",
+          "title": "Status Table: Convention of 5 October 1961 Abolishing the Requirement of Legalisation for Foreign Public Documents (Apostille Convention)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.fbi.gov/services/cjis/identity-history-summary-checks",
+          "authority": "FBI, Criminal Justice Information Services (CJIS)",
+          "title": "Identity History Summary Checks (FBI Background Check)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/office-of-authentications.html",
+          "authority": "U.S. Department of State, Office of Authentications",
+          "title": "Office of Authentications: Federal Apostilles for FBI and Other Federal Documents",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://visa2egypt.gov.eg/",
+          "authority": "Egypt Ministry of Interior",
+          "title": "Visa & Residency Procedures",
+          "verified_date": "2026-12-20"
+        }
+      ]
     },
     "family_schools": {
       "school_hub_city": "Cairo (Maadi)",
+      "intl_school_tuition_low_usd": 22000,
       "intl_school_tuition_median_usd": 25500,
-      "childcare_monthly_usd": 240,
+      "intl_school_tuition_high_usd": 28500,
+      "intl_school_tuition_bands": {
+        "band_1": 22000,
+        "band_2": 25500,
+        "band_3": 28500
+      },
+      "benchmark_school_examples": [
+        "Cairo American College (CAC, Maadi)"
+      ],
+      "tuition_school_year": "2026-2027",
+      "tuition_currency_original": "USD",
       "public_school_access": "Private / International Standard",
       "public_school_language": "English",
+      "public_school_notes": "US families choose Cairo American College (Maadi), American International School in Egypt (New Cairo), or El Gouna International School on the Red Sea.",
+      "childcare_monthly_usd": 240,
+      "childcare_monthly_usd_range": [
+        160,
+        390
+      ],
+      "childcare_subsidy_notes": "No national fee cap applied to the figure; reported private full-day preschool fees in the hub city.",
+      "family_4_baseline_source_usd": 888,
       "family_4_monthly_cost_no_school_usd": 888,
       "family_4_monthly_cost_with_2_intl_schools_usd": 5138,
-      "family_affordability_tier": "Moderate"
+      "family_cost_formula": "family_comfortable_usd 888 (Past Customs 2027 Affordability Index) + 2 x median tuition 25,500 / 12 = 888 + 4,250 = 5,138",
+      "dependent_visa_addon_notes": "Spouse and minor children are eligible for linked residency permits under Property, Bank-Deposit, Work, or Lease-Backed filings.",
+      "family_affordability_tier": "Moderate",
+      "fx_rate_date": "2026-12-20",
+      "verified_date": "2026-12-20",
+      "intl_school_annual_tuition_usd_range": [
+        22000,
+        28500
+      ],
+      "dependent_income_addon_notes": "Spouse and minor children are eligible for linked residency permits under Property, Bank-Deposit, Work, or Lease-Backed filings.",
+      "sources": [
+        {
+          "url": "https://www.cacegypt.org/",
+          "authority": "Cairo American College",
+          "title": "Published Tuition Schedule (US/IB Curriculum)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Cairo",
+          "authority": "Numbeo Cost of Living (crowdsourced)",
+          "title": "Cairo: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "authority": "Past Customs",
+          "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (family_comfortable_usd)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "pet_import": {
+      "iso_microchip_required": "Yes",
+      "microchip_notes": "ISO 11784/11785 15-digit microchip strongly recommended (and mandatory for US/EU return travel).",
+      "rabies_vaccine_wait_days": 30,
+      "rabies_vaccine_notes": "Valid rabies vaccination administered at least 30 days prior to arrival.",
+      "rabies_titer_test_required": "No",
+      "rabies_titer_notes": "No titer test required to enter Egypt from the US, BUT because Egypt is CDC high-risk for dog rabies, complete CDC US-re-entry microchip/rabies paperwork before leaving the US.",
+      "usda_aphis_endorsement_required": "Yes",
+      "usda_endorsement_notes": "USDA APHIS-endorsed Official Veterinary Health Certificate required.",
+      "usda_certificate_validity_days": 10,
+      "certificate_validity_notes": "Health certificate must be endorsed within 10 days of departure; veterinary inspection occurs on arrival at CAI.",
+      "mandatory_quarantine": "No",
+      "quarantine_notes": "No quarantine for healthy accompanied US pets with complete APHIS endorsement.",
+      "tapeworm_treatment_dogs": "No",
+      "import_permit_required": "No",
+      "extra_requirements": "Egypt is on the US CDC high-risk dog rabies list: ensure your dog has an ISO microchip and US-issued rabies vaccination record before departing the US to simplify any future return.",
+      "banned_or_restricted_breeds": "Egypt Law 29 of 2023 restricts dangerous dog breeds (e.g., Pit Bull, Rottweiler, Cane Corso, Dogo Argentino) without special licensing.",
+      "breed_import_ban": "Yes",
+      "regulatory_framework": "General Organization for Veterinary Services (GOVS) Egypt",
+      "pet_friction_score": 2.5,
+      "pet_friction_tier": "Moderate",
+      "friction_score_breakdown": {
+        "base": 1.0,
+        "microchip": 0.25,
+        "rabies_wait": 0.25,
+        "rabies_titer": 0.0,
+        "usda_endorsement": 0.25,
+        "short_certificate_window": 0.25,
+        "quarantine": 0.0,
+        "tapeworm": 0.0,
+        "breed_ban": 0.5,
+        "permit_or_consular": 0.0
+      },
+      "primary_source_url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-egypt",
+      "primary_source_title": "Pet Travel From the United States to Egypt",
+      "primary_source_authority": "USDA APHIS, Pet Travel",
+      "verified_date": "2026-12-20",
+      "sources": [
+        {
+          "url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-egypt",
+          "authority": "USDA APHIS, Pet Travel",
+          "title": "Pet Travel From the United States to Egypt",
+          "verified_date": "2026-12-20"
+        }
+      ]
     }
-  }
+  },
+  "sources": [
+    {
+      "title": "US-Egypt Income Tax Treaty",
+      "authority": "IRS",
+      "url": "https://www.irs.gov/businesses/international-businesses/egypt-tax-treaty-documents",
+      "verified_date": "2026-12-21"
+    },
+    {
+      "title": "Status of International Social Security Agreements",
+      "authority": "SSA",
+      "url": "https://www.ssa.gov/international/status.html",
+      "verified_date": "2026-12-21"
+    },
+    {
+      "title": "General Authority for Investment and Free Zones (GAFI)",
+      "authority": "Government of Egypt",
+      "url": "https://www.gafi.gov.eg/",
+      "verified_date": "2026-12-21"
+    },
+    {
+      "url": "https://visa2egypt.gov.eg/",
+      "authority": "Egypt Ministry of Interior",
+      "title": "Official e-Visa Portal",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/cola/factsheets/2027.html",
+      "authority": "Social Security Administration (SSA)",
+      "title": "2027 Cost-of-Living Adjustment (COLA) Fact Sheet (3.6% COLA; $2,170 Single / $3,355 Couple)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/international/countrylist6.htm",
+      "authority": "Social Security Administration (SSA)",
+      "title": "Country List 6: International Direct Deposit (IDD) Eligible Countries",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/pubs/EN-05-10137.pdf",
+      "authority": "Social Security Administration (SSA)",
+      "title": "Your Payments While You Are Outside the United States (Pub. EN-05-10137)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+      "authority": "Past Customs Research",
+      "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (World Bank PPP + BLS + BEA)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
+      "authority": "U.S. Department of the Treasury",
+      "title": "Foreign Account Tax Compliance Act (FATCA) Intergovernmental Agreement (IGA) Archive",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://eur-lex.europa.eu/eli/dir/2014/92/oj",
+      "authority": "European Union (EUR-Lex)",
+      "title": "Directive 2014/92/EU on Payment Accounts (Basic Payment Account Right for Legal Residents)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.fincen.gov/report-foreign-bank-and-financial-accounts",
+      "authority": "Financial Crimes Enforcement Network (FinCEN)",
+      "title": "Report of Foreign Bank and Financial Accounts (FBAR, FinCEN Form 114 - $10,000 Aggregate Threshold)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.irs.gov/businesses/corporations/summary-of-fatca-reporting-for-us-taxpayers",
+      "authority": "Internal Revenue Service (IRS)",
+      "title": "Summary of FATCA Reporting for U.S. Taxpayers (Form 8938 Thresholds & Comparison to FBAR)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.cbe.org.eg/",
+      "authority": "Central Bank of Egypt",
+      "title": "Banking & Foreign Currency Regulations",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+      "authority": "HCCH (Hague Conference on Private International Law)",
+      "title": "Status Table: Convention of 5 October 1961 Abolishing the Requirement of Legalisation for Foreign Public Documents (Apostille Convention)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.fbi.gov/services/cjis/identity-history-summary-checks",
+      "authority": "FBI, Criminal Justice Information Services (CJIS)",
+      "title": "Identity History Summary Checks (FBI Background Check)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/office-of-authentications.html",
+      "authority": "U.S. Department of State, Office of Authentications",
+      "title": "Office of Authentications: Federal Apostilles for FBI and Other Federal Documents",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.cacegypt.org/",
+      "authority": "Cairo American College",
+      "title": "Published Tuition Schedule (US/IB Curriculum)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.numbeo.com/cost-of-living/in/Cairo",
+      "authority": "Numbeo Cost of Living (crowdsourced)",
+      "title": "Cairo: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-egypt",
+      "authority": "USDA APHIS, Pet Travel",
+      "title": "Pet Travel From the United States to Egypt",
+      "verified_date": "2026-12-20"
+    }
+  ]
 }
