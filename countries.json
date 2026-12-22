@@ -1,6 +1,6 @@
 {
-  "registry": "Past Customs US Expat Open Data: canonical 60-country registry",
-  "source": "Live /var/www/pastcustoms/expat/*.html and /assets/data/2027-us-expat-affordability-index.csv",
+  "registry": "Past Customs US Expat Open Data: canonical 113-country registry",
+  "source": "Live pastcustoms.com /expat country guides and the 2027 US Expat Cost and Visa Affordability Index",
   "count": 113,
   "countries": [
     {
