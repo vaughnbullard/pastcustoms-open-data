@@ -1,0 +1,562 @@
+{
+  "slug": "ghana",
+  "name": "Ghana",
+  "iso2": "GH",
+  "region": "Africa",
+  "hub_url": "https://pastcustoms.com/expat/ghana",
+  "last_verified": "2026-12-20",
+  "datasets": {
+    "tax_treaty": {
+      "irs_income_tax_treaty": "No",
+      "treaty_in_force_date": null,
+      "saving_clause_notes": "No US-Ghana income tax treaty or SSA totalization agreement is in force. GRA taxes residents (183+ days in any 12-month period) progressively from 0% to 35% on worldwide income; US expats rely on FEIE (Form 2555) and Foreign Tax Credits (Form 1116).",
+      "ssa_totalization": "No",
+      "totalization_in_force_date": null,
+      "tax_system": "Worldwide",
+      "special_expat_regimes": [
+        {
+          "name": "GIPC Registered Enterprise Incentives",
+          "summary": "Qualifying foreign-owned enterprises registered with the Ghana Investment Promotion Centre (GIPC) receive automatic expatriate work-permit quotas and sector-specific corporate tax incentives."
+        }
+      ],
+      "roth_ira_treatment": "No bilateral treaty; resident individuals should confirm GRA treatment of foreign pension distributions with a Ghanaian tax advisor",
+      "sources": [
+        {
+          "title": "Ghana Revenue Authority (GRA)",
+          "authority": "Republic of Ghana",
+          "url": "https://gra.gov.gh/",
+          "verified_date": "2026-12-21"
+        },
+        {
+          "title": "Ghana Investment Promotion Centre (GIPC)",
+          "authority": "Republic of Ghana",
+          "url": "https://gipc.gov.gh/",
+          "verified_date": "2026-12-21"
+        },
+        {
+          "title": "Status of International Social Security Agreements",
+          "authority": "SSA",
+          "url": "https://www.ssa.gov/international/status.html",
+          "verified_date": "2026-12-21"
+        }
+      ]
+    },
+    "visa_thresholds": {
+      "fx_rate_date": "2026-12-20",
+      "has_digital_nomad_visa": false,
+      "has_passive_retirement_visa": false,
+      "has_active_investor_visa": true,
+      "lowest_monthly_income_usd": null,
+      "yoy_change_note": "Ghana requires advance embassy visas and Yellow Fever proof; no standalone digital nomad visa. Long-term US expats use GIS Work/Residence Permits, GIPC investor quotas, or Right of Abode.",
+      "pathways": [
+        {
+          "visa_name": "GIS Work & Residence Permit",
+          "category": "work",
+          "status": "Active",
+          "min_monthly_income_local": null,
+          "min_annual_income_local": null,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": "USD",
+          "min_monthly_income_usd": null,
+          "min_annual_income_usd": null,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": "2026-12-20",
+          "dependent_addon_notes": null,
+          "max_duration_notes": "1 to 2 years (renewable)",
+          "effective_date": "2020-01-01",
+          "yoy_change_pct": null,
+          "notes": "Employer-sponsored permit issued by Ghana Immigration Service; requires Non-Citizen Ghana Card (USD 120 initial / USD 60 annual)."
+        },
+        {
+          "visa_name": "GIPC Investor Quota",
+          "category": "investor",
+          "status": "Active",
+          "min_monthly_income_local": null,
+          "min_annual_income_local": null,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": "USD",
+          "min_monthly_income_usd": null,
+          "min_annual_income_usd": null,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": "2026-12-20",
+          "dependent_addon_notes": null,
+          "max_duration_notes": "Tied to active company registration",
+          "effective_date": "2013-08-26",
+          "yoy_change_pct": null,
+          "notes": "USD 200,000 minimum foreign equity for a joint venture (10%+ Ghanaian partner) or USD 500,000 for 100% foreign-owned enterprise; grants automatic expatriate quotas."
+        },
+        {
+          "visa_name": "GIS Residence Permit (Retiree) & Right of Abode",
+          "category": "retirement",
+          "status": "Active",
+          "min_monthly_income_local": 1500,
+          "min_annual_income_local": 18000,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": "USD",
+          "min_monthly_income_usd": 1500,
+          "min_annual_income_usd": 18000,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": "2026-12-20",
+          "dependent_addon_notes": null,
+          "max_duration_notes": "1 year renewable / Indefinite (Right of Abode)",
+          "effective_date": "2000-02-02",
+          "yoy_change_pct": null,
+          "notes": "Annual GIS Residence Permit with proof of support, or indefinite Right of Abode via Ministry of the Interior for African diaspora applicants meeting statutory residency."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://home.gis.gov.gh/",
+          "authority": "Ghana Immigration Service",
+          "title": "Work & Residence Permits",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://gipc.gov.gh/",
+          "authority": "Ghana Investment Promotion Centre",
+          "title": "Foreign Equity Thresholds & Automatic Quotas",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "social_security": {
+      "ssa_year": 2027,
+      "ssa_cola_pct": 3.6,
+      "ssa_single_avg_usd": 2170,
+      "ssa_couple_avg_usd": 3355,
+      "benchmark_cities": "Accra",
+      "solo_monthly_cost_usd": 927,
+      "couple_monthly_cost_usd": 1675,
+      "single_monthly_surplus_usd": 1243,
+      "single_pct_of_ssa_required": 42.7,
+      "single_ssa_covers_100pct": true,
+      "couple_monthly_surplus_usd": 1680,
+      "couple_pct_of_ssa_required": 49.9,
+      "couple_ssa_covers_100pct": true,
+      "retirement_visa_program": null,
+      "retirement_visa_floor_usd": null,
+      "retirement_visa_gap_usd": null,
+      "single_ssa_qualifies_retirement_visa": "No Visa Track",
+      "ssa_payments_abroad_allowed": true,
+      "ssa_idd_available": true,
+      "local_tax_category": "Taxable Locally (No US Treaty)",
+      "local_tax_exempt": false,
+      "local_tax_notes": "No US-Ghana tax treaty; GRA taxes resident individuals (183+ days) progressively up to 35% on worldwide income, subject to statutory pension exemptions and Foreign Tax Credit coordination.",
+      "sources": [
+        {
+          "url": "https://www.ssa.gov/cola/factsheets/2027.html",
+          "authority": "Social Security Administration (SSA)",
+          "title": "2027 Cost-of-Living Adjustment (COLA) Fact Sheet (3.6% COLA; $2,170 Single / $3,355 Couple)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ssa.gov/international/countrylist6.htm",
+          "authority": "Social Security Administration (SSA)",
+          "title": "Country List 6: International Direct Deposit (IDD) Eligible Countries",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ssa.gov/pubs/EN-05-10137.pdf",
+          "authority": "Social Security Administration (SSA)",
+          "title": "Your Payments While You Are Outside the United States (Pub. EN-05-10137)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "authority": "Past Customs Research",
+          "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (World Bank PPP + BLS + BEA)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "citizenship_clock": {
+      "years_to_permanent_residency": 5,
+      "pr_notes": "Indefinite Residence Permit available after 5+ years of continuous lawful residence; Right of Abode available for African diaspora applicants meeting statutory residency (historically 7 of 10 years).",
+      "years_to_citizenship": 7,
+      "citizenship_clock_notes": "7 years aggregate lawful residence (including 5 years within the preceding 7 years and 12 continuous months immediately prior) for naturalization under the Ghana Citizenship Act.",
+      "physical_presence_days_per_year": 183,
+      "physical_presence_rule": "Maintain valid GIS Residence Permits and annual Non-Citizen Ghana Card renewals.",
+      "language_level_required": "English",
+      "language_cefr_tier": "Basic Ghanaian language or English",
+      "dual_citizenship_allowed": "Yes",
+      "dual_citizenship_notes": "Ghana permits dual citizenship under Act 591; US citizens can hold both US and Ghanaian citizenship.",
+      "citizenship_by_descent": "Ghanaian parent or grandparent (descent).",
+      "citizenship_test_required": "No",
+      "recent_law_change_2024_2026": null,
+      "sources": [
+        {
+          "title": "Ghana Immigration Service",
+          "authority": "Republic of Ghana",
+          "url": "https://home.gis.gov.gh/",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "healthcare": {
+      "public_healthcare_system": "Nyaho Medical Centre & Euracare (Accra) / NHIS Public",
+      "public_access_tier": "Private Required / Limited Public",
+      "public_eligibility_wait_label": "Immediate private clinic and hospital care in Accra; regional evacuation to South Africa or Europe for complex trauma",
+      "public_eligibility_wait_months": 0,
+      "public_eligibility_notes": "Accra's Nyaho Medical Centre, Euracare, and The Bank Hospital handle primary, cardiac, and diagnostic care for expats; international medical insurance with air evacuation is essential.",
+      "statutory_buy_in_type": "Private International Health + Medevac Insurance",
+      "statutory_buy_in_local": "Strongly recommended for all US expats in Accra",
+      "statutory_buy_in_usd_monthly": 230,
+      "private_insurance_monthly_usd_age_40": [
+        180,
+        400
+      ],
+      "private_insurance_monthly_usd_age_60": [
+        380,
+        820
+      ],
+      "private_insurance_notes": "International expat plans covering West Africa with medical evacuation typically run $180-$400/mo at age 40.",
+      "visa_private_insurance_mandate": "No",
+      "visa_insurance_notes": "Not always checked at embassy visa counter, but essential for GIS residency and private Accra hospital admission.",
+      "medicare_abroad_covered": false,
+      "sources": [
+        {
+          "title": "U.S. Department of State: Ghana Medical Info",
+          "authority": "U.S. Department of State",
+          "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Ghana.html",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "banking_fatca": {
+      "fatca_iga_model": "No IGA",
+      "fatca_iga_status": "Direct FFI Reporting (Non-IGA)",
+      "fatca_iga_date": null,
+      "fatca_iga_notes": "No formal FATCA IGA signed, but Accra Tier-1 banks (Stanbic Bank Ghana, Ecobank, Standard Chartered Ghana, Absa) comply directly via Form W-9 and require the Non-Citizen Ghana Card.",
+      "eu_basic_payment_account_right": true,
+      "local_tax_id_required": "Yes",
+      "local_tax_id_name": "US passport + GIS Residence Permit + Non-Citizen Ghana Card + GRA TIN + lease + Form W-9",
+      "residency_card_required": "Yes (Resident Only)",
+      "non_resident_account_possible": false,
+      "w9_or_fatca_self_cert_required": "Yes",
+      "fatca_friction_tier": "Low",
+      "retail_checking_friction": "Moderate",
+      "investment_brokerage_friction": "Moderate",
+      "typical_days_to_open": "7-21 days",
+      "typical_days_to_open_min": 7,
+      "typical_days_to_open_max": 21,
+      "fbar_and_8938_applicable": true,
+      "us_citizen_friction_notes": "Open paired GHS and USD Foreign Exchange accounts to protect savings against Cedi volatility; MTN Mobile Money (MoMo) handles everyday retail payments.",
+      "friction_score": 3,
+      "sources": [
+        {
+          "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
+          "authority": "U.S. Department of the Treasury",
+          "title": "Foreign Account Tax Compliance Act (FATCA) Intergovernmental Agreement (IGA) Archive",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://eur-lex.europa.eu/eli/dir/2014/92/oj",
+          "authority": "European Union (EUR-Lex)",
+          "title": "Directive 2014/92/EU on Payment Accounts (Basic Payment Account Right for Legal Residents)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.fincen.gov/report-foreign-bank-and-financial-accounts",
+          "authority": "Financial Crimes Enforcement Network (FinCEN)",
+          "title": "Report of Foreign Bank and Financial Accounts (FBAR, FinCEN Form 114 - $10,000 Aggregate Threshold)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.irs.gov/businesses/corporations/summary-of-fatca-reporting-for-us-taxpayers",
+          "authority": "Internal Revenue Service (IRS)",
+          "title": "Summary of FATCA Reporting for U.S. Taxpayers (Form 8938 Thresholds & Comparison to FBAR)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.bog.gov.gh/",
+          "authority": "Bank of Ghana",
+          "title": "Foreign Exchange & Banking Rules",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "paperwork_apostille": {
+      "hague_apostille_member": "No",
+      "hague_apostille_party": "No",
+      "hague_apostille_date": false,
+      "hague_status_note": "Not a Hague Apostille Convention member; US civil and FBI documents requiring official use in Ghana follow US State Department authentication and Ghanaian Embassy legalization.",
+      "fbi_background_check_required": "Yes",
+      "fbi_check_validity_days": 180,
+      "fbi_background_check_validity_days": 180,
+      "fbi_check_validity_note": "Clean FBI Identity History Summary required for GIS Work/Residence Permits and Right of Abode filings.",
+      "fbi_federal_apostille_required": "Yes: FBI Identity History Summary is a federal document and needs a U.S. Department of State apostille (not a state apostille)",
+      "fbi_check_notes": "Non-Hague: Embassy legalization if requested.",
+      "sworn_translation_required": "No",
+      "sworn_translator_term": "English is the official language",
+      "translation_notes": "All GIS, GIPC, NIA, and GRA government forms are in English.",
+      "consular_filing_required": "Consular Required",
+      "consular_filing_notes": "Enter on an advance Ghana Embassy visa, then register for the Non-Citizen Ghana Card and file GIS Residence Permit in Accra.",
+      "post_arrival_registration_days": 90,
+      "post_arrival_registration_note": "All foreign nationals staying 90+ days in a calendar year must register for the Non-Citizen Ghana Card (NIA) and obtain a GRA TIN.",
+      "biometrics_card_wait_weeks": "Non-Citizen Ghana Card + GRA TIN",
+      "us_license_exchange": "Partial",
+      "us_license_exchange_notes": "US license + IDP valid briefly; residents convert to a Ghanaian license via DVLA with Residence Permit and Non-Citizen Ghana Card (drive on the right).",
+      "paperwork_friction_tier": "Moderate",
+      "paperwork_friction_score": 3.0,
+      "friction_score_breakdown": {
+        "fbi_background_check": 1.0,
+        "tight_validity_window": 0.0,
+        "sworn_translation": 0.0,
+        "consular_filing": 0.5,
+        "us_license_exchange": 0.5
+      },
+      "sources": [
+        {
+          "url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+          "authority": "HCCH (Hague Conference on Private International Law)",
+          "title": "Status Table: Convention of 5 October 1961 Abolishing the Requirement of Legalisation for Foreign Public Documents (Apostille Convention)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.fbi.gov/services/cjis/identity-history-summary-checks",
+          "authority": "FBI, Criminal Justice Information Services (CJIS)",
+          "title": "Identity History Summary Checks (FBI Background Check)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/office-of-authentications.html",
+          "authority": "U.S. Department of State, Office of Authentications",
+          "title": "Office of Authentications: Federal Apostilles for FBI and Other Federal Documents",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://home.gis.gov.gh/",
+          "authority": "Ghana Immigration Service",
+          "title": "Permit & NIA Registration Rules",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "family_schools": {
+      "school_hub_city": "Accra",
+      "intl_school_tuition_low_usd": 22500,
+      "intl_school_tuition_median_usd": 27500,
+      "intl_school_tuition_high_usd": 32500,
+      "intl_school_tuition_bands": {
+        "band_1": 22500,
+        "band_2": 27500,
+        "band_3": 32500
+      },
+      "benchmark_school_examples": [
+        "Lincoln Community School (Accra)"
+      ],
+      "tuition_school_year": "2026-2027",
+      "tuition_currency_original": "USD",
+      "public_school_access": "Private / International Standard",
+      "public_school_language": "English",
+      "public_school_notes": "Accra offers accredited IB and US-curriculum schools led by Lincoln Community School, Ghana International School (GIS), and American International School (AIS).",
+      "childcare_monthly_usd": 350,
+      "childcare_monthly_usd_range": [
+        220,
+        520
+      ],
+      "childcare_subsidy_notes": "No national fee cap applied to the figure; reported private full-day preschool fees in the hub city.",
+      "family_4_baseline_source_usd": 2469,
+      "family_4_monthly_cost_no_school_usd": 2469,
+      "family_4_monthly_cost_with_2_intl_schools_usd": 7052,
+      "family_cost_formula": "family_comfortable_usd 2,469 (Past Customs 2027 Affordability Index) + 2 x median tuition 27,500 / 12 = 2,469 + 4,583 = 7,052",
+      "dependent_visa_addon_notes": "Spouses and minor children receive GIS Dependent Residence Permits linked to the primary Work or GIPC Investor Permit, plus Non-Citizen Ghana Cards.",
+      "family_affordability_tier": "Premium",
+      "fx_rate_date": "2026-12-20",
+      "verified_date": "2026-12-20",
+      "intl_school_annual_tuition_usd_range": [
+        22500,
+        32500
+      ],
+      "dependent_income_addon_notes": "Spouses and minor children receive GIS Dependent Residence Permits linked to the primary Work or GIPC Investor Permit, plus Non-Citizen Ghana Cards.",
+      "sources": [
+        {
+          "url": "https://www.lincoln.edu.gh/",
+          "authority": "Lincoln Community School Accra",
+          "title": "Published Annual IB Tuition Schedule",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Accra",
+          "authority": "Numbeo Cost of Living (crowdsourced)",
+          "title": "Accra: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "authority": "Past Customs",
+          "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (family_comfortable_usd)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "pet_import": {
+      "iso_microchip_required": "Yes",
+      "microchip_notes": "ISO 11784/11785 microchip strongly recommended and standard for airline export.",
+      "rabies_vaccine_wait_days": 30,
+      "rabies_vaccine_notes": "Valid rabies vaccination administered at least 30 days prior to arrival.",
+      "rabies_titer_test_required": "No",
+      "rabies_titer_notes": "No rabies titer test required for US pets entering Ghana.",
+      "usda_aphis_endorsement_required": "Yes",
+      "usda_endorsement_notes": "USDA APHIS-endorsed International Health Certificate required.",
+      "usda_certificate_validity_days": 10,
+      "certificate_validity_notes": "Health certificate endorsed within 10 days of departure alongside pre-approved Ghana VSD import permit.",
+      "mandatory_quarantine": "No",
+      "quarantine_notes": "No mandatory quarantine when arriving at Kotoka International Airport (ACC) with valid VSD permit and APHIS certificate.",
+      "tapeworm_treatment_dogs": "No",
+      "import_permit_required": "Yes",
+      "extra_requirements": "Secure the Ghana Veterinary Services Directorate import permit in advance (often via a local Accra customs broker).",
+      "banned_or_restricted_breeds": "No statutory national breed ban; verify carrier-specific rules on Delta/United or cargo airlines.",
+      "breed_import_ban": "No",
+      "regulatory_framework": "Ghana Veterinary Services Directorate (VSD) Import Permit",
+      "pet_friction_score": 2.25,
+      "pet_friction_tier": "Moderate",
+      "friction_score_breakdown": {
+        "base": 1.0,
+        "microchip": 0.25,
+        "rabies_wait": 0.25,
+        "rabies_titer": 0.0,
+        "usda_endorsement": 0.25,
+        "short_certificate_window": 0.25,
+        "quarantine": 0.0,
+        "tapeworm": 0.0,
+        "breed_ban": 0.0,
+        "permit_or_consular": 0.25
+      },
+      "primary_source_url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-ghana",
+      "primary_source_title": "Pet Travel From the United States to Ghana",
+      "primary_source_authority": "USDA APHIS, Pet Travel",
+      "verified_date": "2026-12-20",
+      "sources": [
+        {
+          "url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-ghana",
+          "authority": "USDA APHIS, Pet Travel",
+          "title": "Pet Travel From the United States to Ghana",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    }
+  },
+  "sources": [
+    {
+      "title": "Ghana Revenue Authority (GRA)",
+      "authority": "Republic of Ghana",
+      "url": "https://gra.gov.gh/",
+      "verified_date": "2026-12-21"
+    },
+    {
+      "title": "Ghana Investment Promotion Centre (GIPC)",
+      "authority": "Republic of Ghana",
+      "url": "https://gipc.gov.gh/",
+      "verified_date": "2026-12-21"
+    },
+    {
+      "title": "Status of International Social Security Agreements",
+      "authority": "SSA",
+      "url": "https://www.ssa.gov/international/status.html",
+      "verified_date": "2026-12-21"
+    },
+    {
+      "url": "https://home.gis.gov.gh/",
+      "authority": "Ghana Immigration Service",
+      "title": "Work & Residence Permits",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/cola/factsheets/2027.html",
+      "authority": "Social Security Administration (SSA)",
+      "title": "2027 Cost-of-Living Adjustment (COLA) Fact Sheet (3.6% COLA; $2,170 Single / $3,355 Couple)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/international/countrylist6.htm",
+      "authority": "Social Security Administration (SSA)",
+      "title": "Country List 6: International Direct Deposit (IDD) Eligible Countries",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/pubs/EN-05-10137.pdf",
+      "authority": "Social Security Administration (SSA)",
+      "title": "Your Payments While You Are Outside the United States (Pub. EN-05-10137)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+      "authority": "Past Customs Research",
+      "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (World Bank PPP + BLS + BEA)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
+      "authority": "U.S. Department of the Treasury",
+      "title": "Foreign Account Tax Compliance Act (FATCA) Intergovernmental Agreement (IGA) Archive",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://eur-lex.europa.eu/eli/dir/2014/92/oj",
+      "authority": "European Union (EUR-Lex)",
+      "title": "Directive 2014/92/EU on Payment Accounts (Basic Payment Account Right for Legal Residents)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.fincen.gov/report-foreign-bank-and-financial-accounts",
+      "authority": "Financial Crimes Enforcement Network (FinCEN)",
+      "title": "Report of Foreign Bank and Financial Accounts (FBAR, FinCEN Form 114 - $10,000 Aggregate Threshold)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.irs.gov/businesses/corporations/summary-of-fatca-reporting-for-us-taxpayers",
+      "authority": "Internal Revenue Service (IRS)",
+      "title": "Summary of FATCA Reporting for U.S. Taxpayers (Form 8938 Thresholds & Comparison to FBAR)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.bog.gov.gh/",
+      "authority": "Bank of Ghana",
+      "title": "Foreign Exchange & Banking Rules",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+      "authority": "HCCH (Hague Conference on Private International Law)",
+      "title": "Status Table: Convention of 5 October 1961 Abolishing the Requirement of Legalisation for Foreign Public Documents (Apostille Convention)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.fbi.gov/services/cjis/identity-history-summary-checks",
+      "authority": "FBI, Criminal Justice Information Services (CJIS)",
+      "title": "Identity History Summary Checks (FBI Background Check)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/office-of-authentications.html",
+      "authority": "U.S. Department of State, Office of Authentications",
+      "title": "Office of Authentications: Federal Apostilles for FBI and Other Federal Documents",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.lincoln.edu.gh/",
+      "authority": "Lincoln Community School Accra",
+      "title": "Published Annual IB Tuition Schedule",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.numbeo.com/cost-of-living/in/Accra",
+      "authority": "Numbeo Cost of Living (crowdsourced)",
+      "title": "Accra: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-ghana",
+      "authority": "USDA APHIS, Pet Travel",
+      "title": "Pet Travel From the United States to Ghana",
+      "verified_date": "2026-12-20"
+    }
+  ]
+}

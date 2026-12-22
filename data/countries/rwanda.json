@@ -1,0 +1,568 @@
+{
+  "slug": "rwanda",
+  "name": "Rwanda",
+  "iso2": "RW",
+  "region": "Africa",
+  "hub_url": "https://pastcustoms.com/expat/rwanda",
+  "last_verified": "2026-12-20",
+  "datasets": {
+    "tax_treaty": {
+      "irs_income_tax_treaty": "No",
+      "treaty_in_force_date": null,
+      "saving_clause_notes": "No US-Rwanda income tax treaty or SSA totalization agreement is in force. RRA taxes residents (183+ days in a 12-month period or permanent residence) progressively from 0% to 30% on worldwide income; US citizens coordinate FEIE (Form 2555) and Foreign Tax Credits (Form 1116).",
+      "ssa_totalization": "No",
+      "totalization_in_force_date": null,
+      "tax_system": "Worldwide",
+      "special_expat_regimes": [
+        {
+          "name": "Kigali International Financial Centre & RDB Investor Incentives",
+          "summary": "Qualifying holding, fintech, and regional headquarters entities registered via RDB and KIFC can access preferential corporate tax rates and fast-tracked investor residency."
+        }
+      ],
+      "roth_ira_treatment": "No bilateral treaty; confirm RRA treatment of US retirement withdrawals with a Kigali tax advisor if establishing 183+ day tax residency",
+      "sources": [
+        {
+          "title": "Rwanda Revenue Authority (RRA)",
+          "authority": "Republic of Rwanda",
+          "url": "https://www.rra.gov.rw/",
+          "verified_date": "2026-12-21"
+        },
+        {
+          "title": "Rwanda Development Board (RDB)",
+          "authority": "Republic of Rwanda",
+          "url": "https://rdb.rw/",
+          "verified_date": "2026-12-21"
+        },
+        {
+          "title": "Status of International Social Security Agreements",
+          "authority": "SSA",
+          "url": "https://www.ssa.gov/international/status.html",
+          "verified_date": "2026-12-21"
+        }
+      ]
+    },
+    "visa_thresholds": {
+      "fx_rate_date": "2026-12-20",
+      "has_digital_nomad_visa": false,
+      "has_passive_retirement_visa": false,
+      "has_active_investor_visa": true,
+      "lowest_monthly_income_usd": null,
+      "yoy_change_note": "US citizens receive a 30-day visa on arrival (USD 50) or 90-day East Africa Tourist Visa (USD 100); long-term DGIE Class H/G/I/V permits are filed 100% online via IremboGov.",
+      "pathways": [
+        {
+          "visa_name": "Class H Work Permit (H1 / H2)",
+          "category": "work",
+          "status": "Active",
+          "min_monthly_income_local": null,
+          "min_annual_income_local": null,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": "USD",
+          "min_monthly_income_usd": null,
+          "min_annual_income_usd": null,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": "2026-12-20",
+          "dependent_addon_notes": null,
+          "max_duration_notes": "1 to 2 years (renewable)",
+          "effective_date": "2021-01-01",
+          "yoy_change_pct": null,
+          "notes": "Employer-sponsored permit filed online via IremboGov; Occupations in Demand receive streamlined approval."
+        },
+        {
+          "visa_name": "Class G / Class I Investor & Entrepreneur Permit",
+          "category": "investor",
+          "status": "Active",
+          "min_monthly_income_local": null,
+          "min_annual_income_local": null,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": "USD",
+          "min_monthly_income_usd": null,
+          "min_annual_income_usd": null,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": "2026-12-20",
+          "dependent_addon_notes": null,
+          "max_duration_notes": "2 years (renewable; PR eligible)",
+          "effective_date": "2021-01-01",
+          "yoy_change_pct": null,
+          "notes": "Backed by fast RDB online company registration (often under 24 hours), business plan, and operating capital proof."
+        },
+        {
+          "visa_name": "Class V Temporary Residence / Retiree Permit",
+          "category": "retirement",
+          "status": "Active",
+          "min_monthly_income_local": 1500,
+          "min_annual_income_local": 18000,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": "USD",
+          "min_monthly_income_usd": 1500,
+          "min_annual_income_usd": 18000,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": "2026-12-20",
+          "dependent_addon_notes": null,
+          "max_duration_notes": "1 to 2 years (renewable)",
+          "effective_date": "2021-01-01",
+          "yoy_change_pct": null,
+          "notes": "For retirees and financially self-sufficient expats living in Kigali with offshore income, local lease, health insurance, and FBI clearance."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.migration.gov.rw/",
+          "authority": "DGIE Rwanda",
+          "title": "Visas & Residence Permits",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://irembo.gov.rw/",
+          "authority": "IremboGov",
+          "title": "Rwanda Online Immigration Portal",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "social_security": {
+      "ssa_year": 2027,
+      "ssa_cola_pct": 3.6,
+      "ssa_single_avg_usd": 2170,
+      "ssa_couple_avg_usd": 3355,
+      "benchmark_cities": "Kigali",
+      "solo_monthly_cost_usd": 558,
+      "couple_monthly_cost_usd": 1011,
+      "single_monthly_surplus_usd": 1612,
+      "single_pct_of_ssa_required": 25.7,
+      "single_ssa_covers_100pct": true,
+      "couple_monthly_surplus_usd": 2344,
+      "couple_pct_of_ssa_required": 30.1,
+      "couple_ssa_covers_100pct": true,
+      "retirement_visa_program": null,
+      "retirement_visa_floor_usd": null,
+      "retirement_visa_gap_usd": null,
+      "single_ssa_qualifies_retirement_visa": "No Visa Track",
+      "ssa_payments_abroad_allowed": true,
+      "ssa_idd_available": true,
+      "local_tax_category": "Taxable Locally (No US Treaty)",
+      "local_tax_exempt": false,
+      "local_tax_notes": "No US-Rwanda tax treaty; RRA taxes resident individuals (183+ days) progressively up to 30% on worldwide income, so US retirees coordinate Foreign Tax Credits with a Kigali CPA.",
+      "sources": [
+        {
+          "url": "https://www.ssa.gov/cola/factsheets/2027.html",
+          "authority": "Social Security Administration (SSA)",
+          "title": "2027 Cost-of-Living Adjustment (COLA) Fact Sheet (3.6% COLA; $2,170 Single / $3,355 Couple)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ssa.gov/international/countrylist6.htm",
+          "authority": "Social Security Administration (SSA)",
+          "title": "Country List 6: International Direct Deposit (IDD) Eligible Countries",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ssa.gov/pubs/EN-05-10137.pdf",
+          "authority": "Social Security Administration (SSA)",
+          "title": "Your Payments While You Are Outside the United States (Pub. EN-05-10137)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "authority": "Past Customs Research",
+          "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (World Bank PPP + BLS + BEA)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "citizenship_clock": {
+      "years_to_permanent_residency": 5,
+      "pr_notes": "Permanent Residence available through DGIE after 5+ years of continuous legal residence (or sooner for major qualifying RDB investors).",
+      "years_to_citizenship": 5,
+      "citizenship_clock_notes": "5 years of continuous lawful residence in Rwanda for naturalization under the Organic Law on Rwandan Nationality (2021).",
+      "physical_presence_days_per_year": 183,
+      "physical_presence_rule": "Maintain continuous DGIE residence permits via IremboGov without overstays.",
+      "language_level_required": "English / Kinyarwanda / French",
+      "language_cefr_tier": "Basic Kinyarwanda or official language & civic integration",
+      "dual_citizenship_allowed": "Yes",
+      "dual_citizenship_notes": "Rwanda permits dual citizenship; US citizens are not required to renounce US citizenship.",
+      "citizenship_by_descent": "Rwandan parent (by descent).",
+      "citizenship_test_required": "No",
+      "recent_law_change_2024_2026": null,
+      "sources": [
+        {
+          "title": "DGIE Rwanda",
+          "authority": "Republic of Rwanda",
+          "url": "https://www.migration.gov.rw/",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "healthcare": {
+      "public_healthcare_system": "King Faisal Hospital Rwanda & Legacy Clinics (Kigali)",
+      "public_access_tier": "Private Required / Limited Public",
+      "public_eligibility_wait_label": "Immediate private specialist care at King Faisal Hospital in Kigali; Nairobi or South Africa evacuation for tertiary care",
+      "public_eligibility_wait_months": 0,
+      "public_eligibility_notes": "King Faisal Hospital in Kigali is Rwanda's premier referral hospital for expats and diplomats; international health insurance with Nairobi/South Africa air evacuation covers complex surgical or trauma needs.",
+      "statutory_buy_in_type": "Private International Health + Medevac Insurance",
+      "statutory_buy_in_local": "Required for long-stay Class V residency and advised for all expats",
+      "statutory_buy_in_usd_monthly": 195,
+      "private_insurance_monthly_usd_age_40": [
+        150,
+        340
+      ],
+      "private_insurance_monthly_usd_age_60": [
+        320,
+        700
+      ],
+      "private_insurance_notes": "International expat health insurance covering East Africa with Nairobi evacuation runs roughly $150-$340/mo at age 40.",
+      "visa_private_insurance_mandate": "Yes",
+      "visa_insurance_notes": "Health insurance proof is requested for long-stay Class V temporary residence applications on IremboGov.",
+      "medicare_abroad_covered": false,
+      "sources": [
+        {
+          "title": "U.S. Department of State: Rwanda Medical Info",
+          "authority": "U.S. Department of State",
+          "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Rwanda.html",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "banking_fatca": {
+      "fatca_iga_model": "No IGA",
+      "fatca_iga_status": "Direct FFI Reporting (Non-IGA)",
+      "fatca_iga_date": null,
+      "fatca_iga_notes": "No formal FATCA IGA signed, but Kigali Tier-1 banks (Bank of Kigali, I&M Bank Rwanda, Equity Bank Rwanda) onboard US expats smoothly with DGIE residence card and Form W-9.",
+      "eu_basic_payment_account_right": true,
+      "local_tax_id_required": "Yes",
+      "local_tax_id_name": "US passport + DGIE Foreigner ID/permit + Kigali lease + Form W-9",
+      "residency_card_required": "Yes (Resident Only)",
+      "non_resident_account_possible": false,
+      "w9_or_fatca_self_cert_required": "Yes",
+      "fatca_friction_tier": "Low",
+      "retail_checking_friction": "Easy",
+      "investment_brokerage_friction": "Easy",
+      "typical_days_to_open": "3-10 days",
+      "typical_days_to_open_min": 3,
+      "typical_days_to_open_max": 10,
+      "fbar_and_8938_applicable": true,
+      "us_citizen_friction_notes": "Paired RWF and USD accounts integrate cleanly with MTN MoMo for cashless Kigali living; Bank of Kigali and I&M Bank are the most expat-friendly.",
+      "friction_score": 3,
+      "sources": [
+        {
+          "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
+          "authority": "U.S. Department of the Treasury",
+          "title": "Foreign Account Tax Compliance Act (FATCA) Intergovernmental Agreement (IGA) Archive",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://eur-lex.europa.eu/eli/dir/2014/92/oj",
+          "authority": "European Union (EUR-Lex)",
+          "title": "Directive 2014/92/EU on Payment Accounts (Basic Payment Account Right for Legal Residents)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.fincen.gov/report-foreign-bank-and-financial-accounts",
+          "authority": "Financial Crimes Enforcement Network (FinCEN)",
+          "title": "Report of Foreign Bank and Financial Accounts (FBAR, FinCEN Form 114 - $10,000 Aggregate Threshold)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.irs.gov/businesses/corporations/summary-of-fatca-reporting-for-us-taxpayers",
+          "authority": "Internal Revenue Service (IRS)",
+          "title": "Summary of FATCA Reporting for U.S. Taxpayers (Form 8938 Thresholds & Comparison to FBAR)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.bnr.rw/",
+          "authority": "National Bank of Rwanda",
+          "title": "Financial Sector Supervision",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "paperwork_apostille": {
+      "hague_apostille_member": "Yes",
+      "hague_apostille_party": "Yes",
+      "hague_apostille_date": true,
+      "hague_status_note": "Hague Apostille Convention member (entered into force June 2024); US documents with standard Hague apostilles are accepted for IremboGov DGIE permit filings.",
+      "fbi_background_check_required": "Yes",
+      "fbi_check_validity_days": 180,
+      "fbi_background_check_validity_days": 180,
+      "fbi_check_validity_note": "Apostilled FBI Identity History Summary (issued within 6 months) required for DGIE Class H, G, I, and V permits on IremboGov.",
+      "fbi_federal_apostille_required": "Yes: FBI Identity History Summary is a federal document and needs a U.S. Department of State apostille (not a state apostille)",
+      "fbi_check_notes": "Hague Apostille (member since June 2024)",
+      "sworn_translation_required": "No",
+      "sworn_translator_term": "English is an official language",
+      "translation_notes": "IremboGov, DGIE, RDB, and RRA operate full English-language digital portals.",
+      "consular_filing_required": "In-Country Allowed",
+      "consular_filing_notes": "Enter on 30-day V1 visa or 90-day EATV and file your DGIE residence permit 100% online via IremboGov.",
+      "post_arrival_registration_days": 30,
+      "post_arrival_registration_note": "Complete DGIE biometrics in Kacyiru, Kigali upon online approval to collect your Foreigner ID card.",
+      "biometrics_card_wait_weeks": "DGIE Foreigner ID + RRA TIN",
+      "us_license_exchange": "Partial",
+      "us_license_exchange_notes": "US license + IDP valid for visitors; residents convert/register through Rwanda National Police via IremboGov (drive on the right).",
+      "paperwork_friction_tier": "Moderate",
+      "paperwork_friction_score": 2.5,
+      "friction_score_breakdown": {
+        "fbi_background_check": 1.0,
+        "tight_validity_window": 0.0,
+        "sworn_translation": 0.0,
+        "consular_filing": 0.0,
+        "us_license_exchange": 0.5
+      },
+      "sources": [
+        {
+          "url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+          "authority": "HCCH (Hague Conference on Private International Law)",
+          "title": "Status Table: Convention of 5 October 1961 Abolishing the Requirement of Legalisation for Foreign Public Documents (Apostille Convention)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.fbi.gov/services/cjis/identity-history-summary-checks",
+          "authority": "FBI, Criminal Justice Information Services (CJIS)",
+          "title": "Identity History Summary Checks (FBI Background Check)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/office-of-authentications.html",
+          "authority": "U.S. Department of State, Office of Authentications",
+          "title": "Office of Authentications: Federal Apostilles for FBI and Other Federal Documents",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://irembo.gov.rw/",
+          "authority": "IremboGov",
+          "title": "Rwanda DGIE Permit Services",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "family_schools": {
+      "school_hub_city": "Kigali",
+      "intl_school_tuition_low_usd": 14500,
+      "intl_school_tuition_median_usd": 18500,
+      "intl_school_tuition_high_usd": 22500,
+      "intl_school_tuition_bands": {
+        "band_1": 14500,
+        "band_2": 18500,
+        "band_3": 22500
+      },
+      "benchmark_school_examples": [
+        "International School of Kigali (ISK) / Green Hills Academy"
+      ],
+      "tuition_school_year": "2026-2027",
+      "tuition_currency_original": "USD",
+      "public_school_access": "Private / International Standard",
+      "public_school_language": "English",
+      "public_school_notes": "Kigali offers well-regarded English international schools including ISK, Green Hills Academy (IB), and Kigali International Community School (KICS).",
+      "childcare_monthly_usd": 240,
+      "childcare_monthly_usd_range": [
+        160,
+        380
+      ],
+      "childcare_subsidy_notes": "No national fee cap applied to the figure; reported private full-day preschool fees in the hub city.",
+      "family_4_baseline_source_usd": 1485,
+      "family_4_monthly_cost_no_school_usd": 1485,
+      "family_4_monthly_cost_with_2_intl_schools_usd": 4568,
+      "family_cost_formula": "family_comfortable_usd 1,485 (Past Customs 2027 Affordability Index) + 2 x median tuition 18,500 / 12 = 1,485 + 3,083 = 4,568",
+      "dependent_visa_addon_notes": "Spouses and dependent children apply online via IremboGov as dependents attached to the principal's Class H, G, or I DGIE permit.",
+      "family_affordability_tier": "Moderate",
+      "fx_rate_date": "2026-12-20",
+      "verified_date": "2026-12-20",
+      "intl_school_annual_tuition_usd_range": [
+        14500,
+        22500
+      ],
+      "dependent_income_addon_notes": "Spouses and dependent children apply online via IremboGov as dependents attached to the principal's Class H, G, or I DGIE permit.",
+      "sources": [
+        {
+          "url": "https://www.iskr.org/",
+          "authority": "International School of Kigali",
+          "title": "Published Annual US/IB Tuition Schedule",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Kigali",
+          "authority": "Numbeo Cost of Living (crowdsourced)",
+          "title": "Kigali: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "authority": "Past Customs",
+          "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (family_comfortable_usd)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "pet_import": {
+      "iso_microchip_required": "Yes",
+      "microchip_notes": "ISO 11784/11785 15-digit microchip required for identification.",
+      "rabies_vaccine_wait_days": 30,
+      "rabies_vaccine_notes": "Valid rabies vaccination administered at least 30 days (and <12 months) prior to arrival in Kigali.",
+      "rabies_titer_test_required": "No",
+      "rabies_titer_notes": "No rabies titer test required from the United States.",
+      "usda_aphis_endorsement_required": "Yes",
+      "usda_endorsement_notes": "USDA APHIS-endorsed Official Veterinary Health Certificate required.",
+      "usda_certificate_validity_days": 10,
+      "certificate_validity_notes": "Health certificate endorsed within 10 days of departure plus advance RAB import permit.",
+      "mandatory_quarantine": "No",
+      "quarantine_notes": "No mandatory quarantine for US pets clearing KGL airport with a valid RAB permit and APHIS health certificate.",
+      "tapeworm_treatment_dogs": "No",
+      "import_permit_required": "Yes",
+      "extra_requirements": "Apply for the RAB veterinary import permit ahead of travel and notify Kigali airport customs of arrival flight details.",
+      "banned_or_restricted_breeds": "No statutory national breed ban; airline crate and breed policies apply.",
+      "breed_import_ban": "No",
+      "regulatory_framework": "Rwanda Agriculture and Animal Resources Development Board (RAB) Import Permit",
+      "pet_friction_score": 2.25,
+      "pet_friction_tier": "Moderate",
+      "friction_score_breakdown": {
+        "base": 1.0,
+        "microchip": 0.25,
+        "rabies_wait": 0.25,
+        "rabies_titer": 0.0,
+        "usda_endorsement": 0.25,
+        "short_certificate_window": 0.25,
+        "quarantine": 0.0,
+        "tapeworm": 0.0,
+        "breed_ban": 0.0,
+        "permit_or_consular": 0.25
+      },
+      "primary_source_url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-rwanda",
+      "primary_source_title": "Pet Travel From the United States to Rwanda",
+      "primary_source_authority": "USDA APHIS, Pet Travel",
+      "verified_date": "2026-12-20",
+      "sources": [
+        {
+          "url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-rwanda",
+          "authority": "USDA APHIS, Pet Travel",
+          "title": "Pet Travel From the United States to Rwanda",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    }
+  },
+  "sources": [
+    {
+      "title": "Rwanda Revenue Authority (RRA)",
+      "authority": "Republic of Rwanda",
+      "url": "https://www.rra.gov.rw/",
+      "verified_date": "2026-12-21"
+    },
+    {
+      "title": "Rwanda Development Board (RDB)",
+      "authority": "Republic of Rwanda",
+      "url": "https://rdb.rw/",
+      "verified_date": "2026-12-21"
+    },
+    {
+      "title": "Status of International Social Security Agreements",
+      "authority": "SSA",
+      "url": "https://www.ssa.gov/international/status.html",
+      "verified_date": "2026-12-21"
+    },
+    {
+      "url": "https://www.migration.gov.rw/",
+      "authority": "DGIE Rwanda",
+      "title": "Visas & Residence Permits",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://irembo.gov.rw/",
+      "authority": "IremboGov",
+      "title": "Rwanda Online Immigration Portal",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/cola/factsheets/2027.html",
+      "authority": "Social Security Administration (SSA)",
+      "title": "2027 Cost-of-Living Adjustment (COLA) Fact Sheet (3.6% COLA; $2,170 Single / $3,355 Couple)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/international/countrylist6.htm",
+      "authority": "Social Security Administration (SSA)",
+      "title": "Country List 6: International Direct Deposit (IDD) Eligible Countries",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/pubs/EN-05-10137.pdf",
+      "authority": "Social Security Administration (SSA)",
+      "title": "Your Payments While You Are Outside the United States (Pub. EN-05-10137)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+      "authority": "Past Customs Research",
+      "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (World Bank PPP + BLS + BEA)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
+      "authority": "U.S. Department of the Treasury",
+      "title": "Foreign Account Tax Compliance Act (FATCA) Intergovernmental Agreement (IGA) Archive",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://eur-lex.europa.eu/eli/dir/2014/92/oj",
+      "authority": "European Union (EUR-Lex)",
+      "title": "Directive 2014/92/EU on Payment Accounts (Basic Payment Account Right for Legal Residents)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.fincen.gov/report-foreign-bank-and-financial-accounts",
+      "authority": "Financial Crimes Enforcement Network (FinCEN)",
+      "title": "Report of Foreign Bank and Financial Accounts (FBAR, FinCEN Form 114 - $10,000 Aggregate Threshold)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.irs.gov/businesses/corporations/summary-of-fatca-reporting-for-us-taxpayers",
+      "authority": "Internal Revenue Service (IRS)",
+      "title": "Summary of FATCA Reporting for U.S. Taxpayers (Form 8938 Thresholds & Comparison to FBAR)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.bnr.rw/",
+      "authority": "National Bank of Rwanda",
+      "title": "Financial Sector Supervision",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+      "authority": "HCCH (Hague Conference on Private International Law)",
+      "title": "Status Table: Convention of 5 October 1961 Abolishing the Requirement of Legalisation for Foreign Public Documents (Apostille Convention)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.fbi.gov/services/cjis/identity-history-summary-checks",
+      "authority": "FBI, Criminal Justice Information Services (CJIS)",
+      "title": "Identity History Summary Checks (FBI Background Check)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/office-of-authentications.html",
+      "authority": "U.S. Department of State, Office of Authentications",
+      "title": "Office of Authentications: Federal Apostilles for FBI and Other Federal Documents",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.iskr.org/",
+      "authority": "International School of Kigali",
+      "title": "Published Annual US/IB Tuition Schedule",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.numbeo.com/cost-of-living/in/Kigali",
+      "authority": "Numbeo Cost of Living (crowdsourced)",
+      "title": "Kigali: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-rwanda",
+      "authority": "USDA APHIS, Pet Travel",
+      "title": "Pet Travel From the United States to Rwanda",
+      "verified_date": "2026-12-20"
+    }
+  ]
+}

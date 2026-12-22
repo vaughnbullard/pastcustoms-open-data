@@ -1,9 +1,9 @@
 {
-  "title": "Past Customs 2027 All-Countries US Expat Dataset (96 Countries)",
+  "title": "Past Customs 2027 All-Countries US Expat Dataset (100 Countries)",
   "publisher": "Past Customs",
   "license": "CC BY 4.0",
-  "country_count": 96,
-  "updated": "2026-12-21",
+  "country_count": 100,
+  "updated": "2026-12-22",
   "countries": [
     {
       "slug": "albania",
@@ -3382,6 +3382,103 @@
       }
     },
     {
+      "slug": "ghana",
+      "name": "Ghana",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/ghana",
+      "affordability": {
+        "benchmark_cities": "Accra",
+        "price_level_index_us_100": 41.8,
+        "solo_modest_usd": 927,
+        "couple_comfortable_usd": 1675,
+        "couple_pct_vs_us_baseline": -59.8,
+        "family_comfortable_usd": 2469
+      },
+      "tax_treaty": {
+        "irs_income_tax_treaty": "No",
+        "treaty_in_force_date": null,
+        "ssa_totalization": "No",
+        "totalization_in_force_date": null,
+        "tax_system": "Worldwide",
+        "special_expat_regimes": [
+          "GIPC Registered Enterprise Incentives: Qualifying foreign-owned enterprises registered with the Ghana Investment Promotion Centre (GIPC) receive automatic expatriate work-permit quotas and sector-specific corporate tax incentives."
+        ]
+      },
+      "visa": {
+        "lowest_monthly_income_usd": null,
+        "digital_nomad": {
+          "name": null,
+          "status": "Not offered",
+          "min_monthly_income_usd": null
+        },
+        "retirement_passive": {
+          "name": null,
+          "status": "Not offered",
+          "min_monthly_income_usd": null
+        }
+      },
+      "social_security": {
+        "solo_monthly_cost_usd": 927,
+        "single_monthly_surplus_usd": 1243,
+        "single_pct_of_ssa_required": 42.7,
+        "single_ssa_covers_100pct": true,
+        "couple_monthly_surplus_usd": 1680,
+        "single_ssa_qualifies_retirement_visa": "No Visa Track",
+        "local_tax_category": "Taxable Locally (No US Treaty)"
+      },
+      "citizenship_clock": {
+        "years_to_permanent_residency": 5,
+        "years_to_citizenship": 7,
+        "physical_presence_days_per_year": 183,
+        "language_level_required": "English",
+        "dual_citizenship_allowed": "Yes",
+        "citizenship_test_required": "No"
+      },
+      "healthcare": {
+        "public_healthcare_system": "Nyaho Medical Centre & Euracare (Accra) / NHIS Public",
+        "public_access_tier": "Private Required / Limited Public",
+        "public_eligibility_wait_label": "Immediate private clinic and hospital care in Accra; regional evacuation to South Africa or Europe for complex trauma",
+        "private_insurance_monthly_usd_age_40": [
+          180,
+          400
+        ],
+        "private_insurance_monthly_usd_age_60": [
+          380,
+          820
+        ],
+        "visa_private_insurance_mandate": "No"
+      },
+      "banking_fatca": {
+        "fatca_iga_status": "Direct FFI Reporting (Non-IGA)",
+        "fatca_friction_tier": "Low",
+        "non_resident_account_possible": false,
+        "local_tax_id_required": "Yes",
+        "local_tax_id_name": "US passport + GIS Residence Permit + Non-Citizen Ghana Card + GRA TIN + lease + Form W-9",
+        "eu_basic_payment_account_right": true,
+        "typical_days_to_open": "7-21 days",
+        "investment_brokerage_friction": "Moderate"
+      },
+      "paperwork": {
+        "hague_apostille_member": "No",
+        "fbi_background_check_required": "Yes",
+        "sworn_translation_required": "No",
+        "consular_filing_required": "Consular Required",
+        "us_license_exchange": "Partial",
+        "paperwork_friction_tier": "Moderate",
+        "paperwork_friction_score": 3.0
+      },
+      "family_schools": {
+        "school_hub_city": "Accra",
+        "intl_school_tuition_median_usd": 27500,
+        "childcare_monthly_usd": 350,
+        "public_school_access": "Private / International Standard",
+        "public_school_language": "English",
+        "family_4_monthly_cost_no_school_usd": 2469,
+        "family_4_monthly_cost_with_2_intl_schools_usd": 7052,
+        "family_affordability_tier": "Premium"
+      }
+    },
+    {
       "slug": "greece",
       "name": "Greece",
       "region": "Europe",
@@ -5415,6 +5512,103 @@
       }
     },
     {
+      "slug": "mauritius",
+      "name": "Mauritius",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/mauritius",
+      "affordability": {
+        "benchmark_cities": "Port Louis / Grand Baie",
+        "price_level_index_us_100": 43.7,
+        "solo_modest_usd": 972,
+        "couple_comfortable_usd": 1757,
+        "couple_pct_vs_us_baseline": -57.8,
+        "family_comfortable_usd": 2586
+      },
+      "tax_treaty": {
+        "irs_income_tax_treaty": "No",
+        "treaty_in_force_date": null,
+        "ssa_totalization": "No",
+        "totalization_in_force_date": null,
+        "tax_system": "Remittance",
+        "special_expat_regimes": [
+          "Remittance Basis & Zero Capital Gains Tax: Non-domiciled foreign residents (including Premium Visa and Retired Permit holders) are taxed by MRA on foreign-source income only when remitted to Mauritius, with 0% capital gains and inheritance tax."
+        ]
+      },
+      "visa": {
+        "lowest_monthly_income_usd": 1500,
+        "digital_nomad": {
+          "name": "Premium Visa",
+          "status": "Active",
+          "min_monthly_income_usd": 1500
+        },
+        "retirement_passive": {
+          "name": null,
+          "status": "Not offered",
+          "min_monthly_income_usd": null
+        }
+      },
+      "social_security": {
+        "solo_monthly_cost_usd": 972,
+        "single_monthly_surplus_usd": 1198,
+        "single_pct_of_ssa_required": 44.8,
+        "single_ssa_covers_100pct": true,
+        "couple_monthly_surplus_usd": 1598,
+        "single_ssa_qualifies_retirement_visa": "No Visa Track",
+        "local_tax_category": "Remittance-Based (Exempt if Unremitted)"
+      },
+      "citizenship_clock": {
+        "years_to_permanent_residency": 3,
+        "years_to_citizenship": 5,
+        "physical_presence_days_per_year": 183,
+        "language_level_required": "English / French",
+        "dual_citizenship_allowed": "Yes",
+        "citizenship_test_required": "Yes"
+      },
+      "healthcare": {
+        "public_healthcare_system": "Public Ministry of Health Hospitals & C-Care Private Network",
+        "public_access_tier": "Universal on Residency",
+        "public_eligibility_wait_label": "Free public hospitals for residents; immediate private care at C-Care Wellkin (Moka) and C-Care Darne (Floreal)",
+        "private_insurance_monthly_usd_age_40": [
+          160,
+          360
+        ],
+        "private_insurance_monthly_usd_age_60": [
+          340,
+          740
+        ],
+        "visa_private_insurance_mandate": "Yes"
+      },
+      "banking_fatca": {
+        "fatca_iga_status": "Model 1 Reciprocal (In Force)",
+        "fatca_friction_tier": "Low",
+        "non_resident_account_possible": false,
+        "local_tax_id_required": "Yes",
+        "local_tax_id_name": "US passport + EDB Approval-in-Principle/permit + proof of address + bank reference + Form W-9",
+        "eu_basic_payment_account_right": true,
+        "typical_days_to_open": "5-14 days",
+        "investment_brokerage_friction": "Easy"
+      },
+      "paperwork": {
+        "hague_apostille_member": "Yes",
+        "fbi_background_check_required": "Yes",
+        "sworn_translation_required": "No",
+        "consular_filing_required": "In-Country Allowed",
+        "us_license_exchange": "Partial",
+        "paperwork_friction_tier": "Moderate",
+        "paperwork_friction_score": 2.5
+      },
+      "family_schools": {
+        "school_hub_city": "Moka / Grand Baie",
+        "intl_school_tuition_median_usd": 9400,
+        "childcare_monthly_usd": 320,
+        "public_school_access": "Private / International Standard",
+        "public_school_language": "English / French",
+        "family_4_monthly_cost_no_school_usd": 2586,
+        "family_4_monthly_cost_with_2_intl_schools_usd": 4153,
+        "family_affordability_tier": "Moderate"
+      }
+    },
+    {
       "slug": "mexico",
       "name": "Mexico",
       "region": "Central America & Caribbean",
@@ -5892,6 +6086,103 @@
         "public_school_language": "English / French",
         "family_4_monthly_cost_no_school_usd": 2500,
         "family_4_monthly_cost_with_2_intl_schools_usd": 5700,
+        "family_affordability_tier": "Moderate"
+      }
+    },
+    {
+      "slug": "namibia",
+      "name": "Namibia",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/namibia",
+      "affordability": {
+        "benchmark_cities": "Windhoek / Swakopmund",
+        "price_level_index_us_100": 41.3,
+        "solo_modest_usd": 915,
+        "couple_comfortable_usd": 1654,
+        "couple_pct_vs_us_baseline": -60.3,
+        "family_comfortable_usd": 2435
+      },
+      "tax_treaty": {
+        "irs_income_tax_treaty": "No",
+        "treaty_in_force_date": null,
+        "ssa_totalization": "No",
+        "totalization_in_force_date": null,
+        "tax_system": "Territorial",
+        "special_expat_regimes": [
+          "Source-Based Foreign Passive Income Exemption: Namibia taxes individuals on income derived from a Namibian source; offshore pensions, US Social Security, and foreign brokerage income are generally outside NamRA scope."
+        ]
+      },
+      "visa": {
+        "lowest_monthly_income_usd": 2000,
+        "digital_nomad": {
+          "name": "Namibia Digital Nomad Visa",
+          "status": "Active",
+          "min_monthly_income_usd": 2000
+        },
+        "retirement_passive": {
+          "name": null,
+          "status": "Not offered",
+          "min_monthly_income_usd": null
+        }
+      },
+      "social_security": {
+        "solo_monthly_cost_usd": 915,
+        "single_monthly_surplus_usd": 1255,
+        "single_pct_of_ssa_required": 42.2,
+        "single_ssa_covers_100pct": true,
+        "couple_monthly_surplus_usd": 1701,
+        "single_ssa_qualifies_retirement_visa": "No Visa Track",
+        "local_tax_category": "Generally Exempt Locally (Source-Based)"
+      },
+      "citizenship_clock": {
+        "years_to_permanent_residency": 5,
+        "years_to_citizenship": 10,
+        "physical_presence_days_per_year": 183,
+        "language_level_required": "English",
+        "dual_citizenship_allowed": "No",
+        "citizenship_test_required": "No"
+      },
+      "healthcare": {
+        "public_healthcare_system": "Lady Pohamba Private Hospital & Mediclinic Windhoek",
+        "public_access_tier": "Private Required / Limited Public",
+        "public_eligibility_wait_label": "Immediate private hospital access in Windhoek and Swakopmund; tertiary evacuation to Cape Town or Johannesburg",
+        "private_insurance_monthly_usd_age_40": [
+          170,
+          380
+        ],
+        "private_insurance_monthly_usd_age_60": [
+          360,
+          780
+        ],
+        "visa_private_insurance_mandate": "Yes"
+      },
+      "banking_fatca": {
+        "fatca_iga_status": "Direct FFI Reporting (Non-IGA)",
+        "fatca_friction_tier": "Low",
+        "non_resident_account_possible": false,
+        "local_tax_id_required": "Yes",
+        "local_tax_id_name": "US passport + MHAISS residence/work permit + local address/lease + Form W-9",
+        "eu_basic_payment_account_right": true,
+        "typical_days_to_open": "7-14 days",
+        "investment_brokerage_friction": "Moderate"
+      },
+      "paperwork": {
+        "hague_apostille_member": "Yes",
+        "fbi_background_check_required": "Yes",
+        "sworn_translation_required": "No",
+        "consular_filing_required": "Both",
+        "us_license_exchange": "Partial",
+        "paperwork_friction_tier": "Moderate",
+        "paperwork_friction_score": 2.75
+      },
+      "family_schools": {
+        "school_hub_city": "Windhoek",
+        "intl_school_tuition_median_usd": 12600,
+        "childcare_monthly_usd": 260,
+        "public_school_access": "Private / International Standard",
+        "public_school_language": "English",
+        "family_4_monthly_cost_no_school_usd": 2435,
+        "family_4_monthly_cost_with_2_intl_schools_usd": 4535,
         "family_affordability_tier": "Moderate"
       }
     },
@@ -7245,6 +7536,103 @@
         "family_4_monthly_cost_no_school_usd": 2906,
         "family_4_monthly_cost_with_2_intl_schools_usd": 7606,
         "family_affordability_tier": "Premium"
+      }
+    },
+    {
+      "slug": "rwanda",
+      "name": "Rwanda",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/rwanda",
+      "affordability": {
+        "benchmark_cities": "Kigali",
+        "price_level_index_us_100": 26.1,
+        "solo_modest_usd": 558,
+        "couple_comfortable_usd": 1011,
+        "couple_pct_vs_us_baseline": -75.7,
+        "family_comfortable_usd": 1485
+      },
+      "tax_treaty": {
+        "irs_income_tax_treaty": "No",
+        "treaty_in_force_date": null,
+        "ssa_totalization": "No",
+        "totalization_in_force_date": null,
+        "tax_system": "Worldwide",
+        "special_expat_regimes": [
+          "Kigali International Financial Centre & RDB Investor Incentives: Qualifying holding, fintech, and regional headquarters entities registered via RDB and KIFC can access preferential corporate tax rates and fast-tracked investor residency."
+        ]
+      },
+      "visa": {
+        "lowest_monthly_income_usd": null,
+        "digital_nomad": {
+          "name": null,
+          "status": "Not offered",
+          "min_monthly_income_usd": null
+        },
+        "retirement_passive": {
+          "name": null,
+          "status": "Not offered",
+          "min_monthly_income_usd": null
+        }
+      },
+      "social_security": {
+        "solo_monthly_cost_usd": 558,
+        "single_monthly_surplus_usd": 1612,
+        "single_pct_of_ssa_required": 25.7,
+        "single_ssa_covers_100pct": true,
+        "couple_monthly_surplus_usd": 2344,
+        "single_ssa_qualifies_retirement_visa": "No Visa Track",
+        "local_tax_category": "Taxable Locally (No US Treaty)"
+      },
+      "citizenship_clock": {
+        "years_to_permanent_residency": 5,
+        "years_to_citizenship": 5,
+        "physical_presence_days_per_year": 183,
+        "language_level_required": "English / Kinyarwanda / French",
+        "dual_citizenship_allowed": "Yes",
+        "citizenship_test_required": "No"
+      },
+      "healthcare": {
+        "public_healthcare_system": "King Faisal Hospital Rwanda & Legacy Clinics (Kigali)",
+        "public_access_tier": "Private Required / Limited Public",
+        "public_eligibility_wait_label": "Immediate private specialist care at King Faisal Hospital in Kigali; Nairobi or South Africa evacuation for tertiary care",
+        "private_insurance_monthly_usd_age_40": [
+          150,
+          340
+        ],
+        "private_insurance_monthly_usd_age_60": [
+          320,
+          700
+        ],
+        "visa_private_insurance_mandate": "Yes"
+      },
+      "banking_fatca": {
+        "fatca_iga_status": "Direct FFI Reporting (Non-IGA)",
+        "fatca_friction_tier": "Low",
+        "non_resident_account_possible": false,
+        "local_tax_id_required": "Yes",
+        "local_tax_id_name": "US passport + DGIE Foreigner ID/permit + Kigali lease + Form W-9",
+        "eu_basic_payment_account_right": true,
+        "typical_days_to_open": "3-10 days",
+        "investment_brokerage_friction": "Easy"
+      },
+      "paperwork": {
+        "hague_apostille_member": "Yes",
+        "fbi_background_check_required": "Yes",
+        "sworn_translation_required": "No",
+        "consular_filing_required": "In-Country Allowed",
+        "us_license_exchange": "Partial",
+        "paperwork_friction_tier": "Moderate",
+        "paperwork_friction_score": 2.5
+      },
+      "family_schools": {
+        "school_hub_city": "Kigali",
+        "intl_school_tuition_median_usd": 18500,
+        "childcare_monthly_usd": 240,
+        "public_school_access": "Private / International Standard",
+        "public_school_language": "English",
+        "family_4_monthly_cost_no_school_usd": 1485,
+        "family_4_monthly_cost_with_2_intl_schools_usd": 4568,
+        "family_affordability_tier": "Moderate"
       }
     },
     {

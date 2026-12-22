@@ -1,7 +1,7 @@
 {
   "registry": "Past Customs US Expat Open Data: canonical 60-country registry",
   "source": "Live /var/www/pastcustoms/expat/*.html and /assets/data/2027-us-expat-affordability-index.csv",
-  "count": 96,
+  "count": 100,
   "countries": [
     {
       "slug": "albania",
@@ -251,6 +251,13 @@
       "hub_url": "https://pastcustoms.com/expat/germany"
     },
     {
+      "slug": "ghana",
+      "name": "Ghana",
+      "iso2": "GH",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/ghana"
+    },
+    {
       "slug": "greece",
       "name": "Greece",
       "iso2": "GR",
@@ -398,6 +405,13 @@
       "hub_url": "https://pastcustoms.com/expat/malta"
     },
     {
+      "slug": "mauritius",
+      "name": "Mauritius",
+      "iso2": "MU",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/mauritius"
+    },
+    {
       "slug": "mexico",
       "name": "Mexico",
       "iso2": "MX",
@@ -431,6 +445,13 @@
       "iso2": "MA",
       "region": "Africa",
       "hub_url": "https://pastcustoms.com/expat/morocco"
+    },
+    {
+      "slug": "namibia",
+      "name": "Namibia",
+      "iso2": "NA",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/namibia"
     },
     {
       "slug": "nepal",
@@ -529,6 +550,13 @@
       "iso2": "RO",
       "region": "Europe",
       "hub_url": "https://pastcustoms.com/expat/romania"
+    },
+    {
+      "slug": "rwanda",
+      "name": "Rwanda",
+      "iso2": "RW",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/rwanda"
     },
     {
       "slug": "saint-lucia",

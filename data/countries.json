@@ -1,7 +1,7 @@
 {
   "registry": "Past Customs US Expat Open Data: canonical 60-country registry",
   "source": "Live /var/www/pastcustoms/expat/*.html and /assets/data/2027-us-expat-affordability-index.csv",
-  "count": 72,
+  "count": 100,
   "countries": [
     {
       "slug": "albania",
@@ -16,6 +16,13 @@
       "iso2": "AD",
       "region": "Europe",
       "hub_url": "https://pastcustoms.com/expat/andorra"
+    },
+    {
+      "slug": "antigua-and-barbuda",
+      "name": "Antigua and Barbuda",
+      "iso2": "AG",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/antigua-and-barbuda"
     },
     {
       "slug": "argentina",
@@ -46,6 +53,20 @@
       "hub_url": "https://pastcustoms.com/expat/austria"
     },
     {
+      "slug": "bahamas",
+      "name": "Bahamas",
+      "iso2": "BS",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/bahamas"
+    },
+    {
+      "slug": "barbados",
+      "name": "Barbados",
+      "iso2": "BB",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/barbados"
+    },
+    {
       "slug": "belgium",
       "name": "Belgium",
       "iso2": "BE",
@@ -58,6 +79,13 @@
       "iso2": "BZ",
       "region": "Central America & Caribbean",
       "hub_url": "https://pastcustoms.com/expat/belize"
+    },
+    {
+      "slug": "bermuda",
+      "name": "Bermuda",
+      "iso2": "BM",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/bermuda"
     },
     {
       "slug": "bolivia",
@@ -81,11 +109,25 @@
       "hub_url": "https://pastcustoms.com/expat/bulgaria"
     },
     {
+      "slug": "cambodia",
+      "name": "Cambodia",
+      "iso2": "KH",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/cambodia"
+    },
+    {
       "slug": "canada",
       "name": "Canada",
       "iso2": "CA",
       "region": "North America",
       "hub_url": "https://pastcustoms.com/expat/canada"
+    },
+    {
+      "slug": "cayman-islands",
+      "name": "Cayman Islands",
+      "iso2": "KY",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/cayman-islands"
     },
     {
       "slug": "chile",
@@ -152,6 +194,20 @@
       "hub_url": "https://pastcustoms.com/expat/ecuador"
     },
     {
+      "slug": "egypt",
+      "name": "Egypt",
+      "iso2": "EG",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/egypt"
+    },
+    {
+      "slug": "el-salvador",
+      "name": "El Salvador",
+      "iso2": "SV",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/el-salvador"
+    },
+    {
       "slug": "england",
       "name": "England",
       "iso2": "GB",
@@ -193,6 +249,13 @@
       "iso2": "DE",
       "region": "Europe",
       "hub_url": "https://pastcustoms.com/expat/germany"
+    },
+    {
+      "slug": "ghana",
+      "name": "Ghana",
+      "iso2": "GH",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/ghana"
     },
     {
       "slug": "greece",
@@ -237,6 +300,13 @@
       "hub_url": "https://pastcustoms.com/expat/iceland"
     },
     {
+      "slug": "india",
+      "name": "India",
+      "iso2": "IN",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/india"
+    },
+    {
       "slug": "indonesia",
       "name": "Indonesia",
       "iso2": "ID",
@@ -251,6 +321,13 @@
       "hub_url": "https://pastcustoms.com/expat/ireland"
     },
     {
+      "slug": "israel",
+      "name": "Israel",
+      "iso2": "IL",
+      "region": "Middle East",
+      "hub_url": "https://pastcustoms.com/expat/israel"
+    },
+    {
       "slug": "italy",
       "name": "Italy",
       "iso2": "IT",
@@ -258,11 +335,39 @@
       "hub_url": "https://pastcustoms.com/expat/italy"
     },
     {
+      "slug": "jamaica",
+      "name": "Jamaica",
+      "iso2": "JM",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/jamaica"
+    },
+    {
       "slug": "japan",
       "name": "Japan",
       "iso2": "JP",
       "region": "Asia",
       "hub_url": "https://pastcustoms.com/expat/japan"
+    },
+    {
+      "slug": "jordan",
+      "name": "Jordan",
+      "iso2": "JO",
+      "region": "Middle East",
+      "hub_url": "https://pastcustoms.com/expat/jordan"
+    },
+    {
+      "slug": "kenya",
+      "name": "Kenya",
+      "iso2": "KE",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/kenya"
+    },
+    {
+      "slug": "laos",
+      "name": "Laos",
+      "iso2": "LA",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/laos"
     },
     {
       "slug": "latvia",
@@ -300,6 +405,13 @@
       "hub_url": "https://pastcustoms.com/expat/malta"
     },
     {
+      "slug": "mauritius",
+      "name": "Mauritius",
+      "iso2": "MU",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/mauritius"
+    },
+    {
       "slug": "mexico",
       "name": "Mexico",
       "iso2": "MX",
@@ -314,11 +426,39 @@
       "hub_url": "https://pastcustoms.com/expat/monaco"
     },
     {
+      "slug": "mongolia",
+      "name": "Mongolia",
+      "iso2": "MN",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/mongolia"
+    },
+    {
       "slug": "montenegro",
       "name": "Montenegro",
       "iso2": "ME",
       "region": "Europe",
       "hub_url": "https://pastcustoms.com/expat/montenegro"
+    },
+    {
+      "slug": "morocco",
+      "name": "Morocco",
+      "iso2": "MA",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/morocco"
+    },
+    {
+      "slug": "namibia",
+      "name": "Namibia",
+      "iso2": "NA",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/namibia"
+    },
+    {
+      "slug": "nepal",
+      "name": "Nepal",
+      "iso2": "NP",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/nepal"
     },
     {
       "slug": "netherlands",
@@ -347,6 +487,13 @@
       "iso2": "NO",
       "region": "Europe",
       "hub_url": "https://pastcustoms.com/expat/norway"
+    },
+    {
+      "slug": "oman",
+      "name": "Oman",
+      "iso2": "OM",
+      "region": "Middle East",
+      "hub_url": "https://pastcustoms.com/expat/oman"
     },
     {
       "slug": "panama",
@@ -391,11 +538,39 @@
       "hub_url": "https://pastcustoms.com/expat/portugal"
     },
     {
+      "slug": "qatar",
+      "name": "Qatar",
+      "iso2": "QA",
+      "region": "Middle East",
+      "hub_url": "https://pastcustoms.com/expat/qatar"
+    },
+    {
       "slug": "romania",
       "name": "Romania",
       "iso2": "RO",
       "region": "Europe",
       "hub_url": "https://pastcustoms.com/expat/romania"
+    },
+    {
+      "slug": "rwanda",
+      "name": "Rwanda",
+      "iso2": "RW",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/rwanda"
+    },
+    {
+      "slug": "saint-lucia",
+      "name": "Saint Lucia",
+      "iso2": "LC",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/saint-lucia"
+    },
+    {
+      "slug": "saudi-arabia",
+      "name": "Saudi Arabia",
+      "iso2": "SA",
+      "region": "Middle East",
+      "hub_url": "https://pastcustoms.com/expat/saudi-arabia"
     },
     {
       "slug": "scotland",
@@ -434,6 +609,13 @@
       "hub_url": "https://pastcustoms.com/expat/slovenia"
     },
     {
+      "slug": "south-africa",
+      "name": "South Africa",
+      "iso2": "ZA",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/south-africa"
+    },
+    {
       "slug": "south-korea",
       "name": "South Korea",
       "iso2": "KR",
@@ -446,6 +628,13 @@
       "iso2": "ES",
       "region": "Europe",
       "hub_url": "https://pastcustoms.com/expat/spain"
+    },
+    {
+      "slug": "sri-lanka",
+      "name": "Sri Lanka",
+      "iso2": "LK",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/sri-lanka"
     },
     {
       "slug": "sweden",
@@ -474,6 +663,13 @@
       "iso2": "TH",
       "region": "Asia",
       "hub_url": "https://pastcustoms.com/expat/thailand"
+    },
+    {
+      "slug": "trinidad-and-tobago",
+      "name": "Trinidad and Tobago",
+      "iso2": "TT",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/trinidad-and-tobago"
     },
     {
       "slug": "turkey",
