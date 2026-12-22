@@ -1,0 +1,562 @@
+{
+  "slug": "curacao",
+  "name": "Curacao",
+  "iso2": "CW",
+  "region": "Central America & Caribbean",
+  "hub_url": "https://pastcustoms.com/expat/curacao",
+  "last_verified": "2026-12-20",
+  "datasets": {
+    "tax_treaty": {
+      "irs_income_tax_treaty": "No",
+      "treaty_in_force_date": null,
+      "saving_clause_notes": "No US-Curacao income tax treaty or SSA totalization agreement is in force. Ordinary Curacao residents pay progressive tax up to 46.5%, while @HOME remote workers pay 0% locally and age 50+ retirees may elect the flat 10% Penshonado regime; US citizens file Form 1040 with Form 1116 or Form 2555.",
+      "ssa_totalization": "No",
+      "totalization_in_force_date": null,
+      "tax_system": "Worldwide",
+      "special_expat_regimes": [
+        {
+          "name": "Curacao 10% Penshonado Regime & @HOME Exemption",
+          "summary": "@HOME in Curacao remote workers pay 0% Curacao income tax on foreign remote earnings for up to 12 months; retirees aged 50+ buying ANG 450,000+ housing can elect a flat 10% rate on foreign-sourced income."
+        }
+      ],
+      "roth_ira_treatment": "No bilateral treaty; foreign retirement distributions are evaluated under ordinary Curacao rules or the 10% Penshonado election.",
+      "sources": [
+        {
+          "authority": "Government of Curacao",
+          "title": "Inspectie der Belastingen Curacao",
+          "url": "https://www.belastingdienst.cw/",
+          "verified_date": "2026-12-21"
+        },
+        {
+          "authority": "Curacao Tourist Board",
+          "title": "@HOME in Curacao Remote Worker Program",
+          "url": "https://www.athomeincuracao.com/",
+          "verified_date": "2026-12-21"
+        },
+        {
+          "authority": "SSA",
+          "title": "Status of International Social Security Agreements",
+          "url": "https://www.ssa.gov/international/status.html",
+          "verified_date": "2026-12-21"
+        }
+      ]
+    },
+    "visa_thresholds": {
+      "fx_rate_date": "2026-12-20",
+      "has_digital_nomad_visa": true,
+      "has_passive_retirement_visa": true,
+      "has_active_investor_visa": true,
+      "lowest_monthly_income_usd": null,
+      "yoy_change_note": "@HOME in Curacao offers 6-to-12-month remote stays (USD 294 fee, 0% local tax); Investor Permits start at ANG 500,000 (~USD 279k) for 3 years alongside DAFT and 10% Penshonado residency.",
+      "pathways": [
+        {
+          "visa_name": "@HOME in Curacao",
+          "category": "digital_nomad",
+          "status": "Active",
+          "min_monthly_income_local": null,
+          "min_annual_income_local": null,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": "USD",
+          "min_monthly_income_usd": null,
+          "min_annual_income_usd": null,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": "2026-12-20",
+          "dependent_addon_notes": "Family members may apply alongside principal",
+          "max_duration_notes": "6 months (+6 mo extension = 12 mo)",
+          "effective_date": "2021-02-01",
+          "yoy_change_pct": null,
+          "notes": "USD 294 online application fee; proof of offshore employment/business and health insurance; 0% Curacao income tax on foreign remote earnings."
+        },
+        {
+          "visa_name": "Investor Residence Permit",
+          "category": "investor",
+          "status": "Active",
+          "min_monthly_income_local": null,
+          "min_annual_income_local": null,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": "ANG",
+          "min_monthly_income_usd": null,
+          "min_annual_income_usd": null,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": "2026-12-20",
+          "dependent_addon_notes": "Spouse and dependent children included",
+          "max_duration_notes": "3 years (ANG 500k), 5 years (ANG 750k), or Indefinite (ANG 1.5M)",
+          "effective_date": "2014-01-01",
+          "yoy_change_pct": null,
+          "notes": "Qualifying local real estate or business investment via Toelatingsorganisatie Curacao."
+        },
+        {
+          "visa_name": "Penshonado / Rentier & DAFT Permit",
+          "category": "retirement_passive",
+          "status": "Active",
+          "min_monthly_income_local": null,
+          "min_annual_income_local": null,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": "ANG",
+          "min_monthly_income_usd": null,
+          "min_annual_income_usd": null,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": "2026-12-20",
+          "dependent_addon_notes": "Spouse and dependents eligible",
+          "max_duration_notes": "1 year (renewable; PR after 5 yrs)",
+          "effective_date": "2024-01-01",
+          "yoy_change_pct": null,
+          "notes": "Retirees aged 50+ buying ANG 450,000+ housing qualify for the 10% Penshonado tax regime; US citizens also have streamlined DAFT admission."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.athomeincuracao.com/",
+          "authority": "Curacao Tourist Board",
+          "title": "@HOME in Curacao Program",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.belastingdienst.cw/",
+          "authority": "Government of Curacao",
+          "title": "Inspectie der Belastingen - Penshonado Regime",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "social_security": {
+      "ssa_year": 2027,
+      "ssa_cola_pct": 3.6,
+      "ssa_single_avg_usd": 2170,
+      "ssa_couple_avg_usd": 3355,
+      "benchmark_cities": "Willemstad",
+      "solo_monthly_cost_usd": 1798,
+      "couple_monthly_cost_usd": 3239,
+      "single_monthly_surplus_usd": 372,
+      "single_pct_of_ssa_required": 82.9,
+      "single_ssa_covers_100pct": true,
+      "couple_monthly_surplus_usd": 116,
+      "couple_pct_of_ssa_required": 96.5,
+      "couple_ssa_covers_100pct": true,
+      "retirement_visa_program": "Penshonado / Rentier & DAFT Permit",
+      "retirement_visa_floor_usd": null,
+      "retirement_visa_gap_usd": null,
+      "single_ssa_qualifies_retirement_visa": "Case-by-Case",
+      "ssa_payments_abroad_allowed": true,
+      "ssa_idd_available": true,
+      "local_tax_category": "Taxable (10% Penshonado Cap Option)",
+      "local_tax_exempt": true,
+      "local_tax_notes": "No US-Curacao tax treaty; ordinary residents pay progressive rates, while qualifying age 50+ homeowners may elect the flat 10% Penshonado regime.",
+      "sources": [
+        {
+          "url": "https://www.ssa.gov/cola/factsheets/2027.html",
+          "authority": "Social Security Administration (SSA)",
+          "title": "2027 Cost-of-Living Adjustment (COLA) Fact Sheet (3.6% COLA; $2,170 Single / $3,355 Couple)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ssa.gov/international/countrylist6.htm",
+          "authority": "Social Security Administration (SSA)",
+          "title": "Country List 6: International Direct Deposit (IDD) Eligible Countries",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ssa.gov/pubs/EN-05-10137.pdf",
+          "authority": "Social Security Administration (SSA)",
+          "title": "Your Payments While You Are Outside the United States (Pub. EN-05-10137)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "authority": "Past Customs Research",
+          "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (World Bank PPP + BLS + BEA)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "citizenship_clock": {
+      "years_to_permanent_residency": 5,
+      "pr_notes": "Permanent residence (onbepaalde tijd) available after 5 continuous years of legal residence (or immediately via ANG 1.5M Indefinite Investor Permit).",
+      "years_to_citizenship": 5,
+      "citizenship_clock_notes": "5 continuous years of legal residence in the Kingdom of the Netherlands plus Dutch/Papiamentu naturalization exam.",
+      "physical_presence_days_per_year": 183,
+      "physical_presence_rule": "Maintain uninterrupted Kranshi registration and valid residence permits.",
+      "language_level_required": "Dutch / Papiamentu",
+      "language_cefr_tier": "A2 civic integration exam (Dutch & Papiamentu)",
+      "dual_citizenship_allowed": "No",
+      "dual_citizenship_notes": "Kingdom of the Netherlands naturalization generally requires renouncing prior citizenship (with narrow marriage exceptions); most US expats keep permanent residency instead.",
+      "citizenship_by_descent": "Dutch citizen parent.",
+      "citizenship_test_required": "No",
+      "recent_law_change_2024_2026": "ANG 500k-1.5M Investor Permits grant multi-year or indefinite residency, not direct citizenship.",
+      "sources": [
+        {
+          "title": "Curacao Admissions / Government Portal",
+          "authority": "Government of Curacao",
+          "url": "https://www.gobiernu.cw/",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "healthcare": {
+      "public_healthcare_system": "Curacao Medical Center (CMC) & SVB Basic Insurance",
+      "public_access_tier": "Contributory / Buy-In",
+      "public_eligibility_wait_label": "Modern inpatient care at Curacao Medical Center (Willemstad); SVB or private expat insurance upon residency",
+      "public_eligibility_wait_months": 190,
+      "public_eligibility_notes": "Curacao Medical Center (CMC) provides modern hospital care in Willemstad; @HOME remote workers carry private international insurance, while long-term residents enroll in SVB or approved private plans.",
+      "statutory_buy_in_type": "Private International Health Insurance / SVB",
+      "statutory_buy_in_local": "Mandatory for @HOME in Curacao and DIMAS/Toelatingsorganisatie permits",
+      "statutory_buy_in_usd_monthly": 230,
+      "private_insurance_monthly_usd_age_40": [
+        175,
+        395
+      ],
+      "private_insurance_monthly_usd_age_60": [
+        380,
+        810
+      ],
+      "private_insurance_notes": "Private international plans covering Curacao run roughly $175-$395/mo at age 40 and $380-$810/mo at age 60.",
+      "visa_private_insurance_mandate": "Yes",
+      "visa_insurance_notes": "Proof of comprehensive health insurance is mandatory for @HOME in Curacao and multi-year permits.",
+      "medicare_abroad_covered": false,
+      "sources": [
+        {
+          "title": "U.S. Department of State: Curacao Medical Info",
+          "authority": "U.S. Department of State",
+          "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Curacao.html",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "banking_fatca": {
+      "fatca_iga_model": "Model 1",
+      "fatca_iga_status": "Model 1 - In Force",
+      "fatca_iga_date": "2016-08-03",
+      "fatca_iga_notes": "Curacao has a FATCA Model 1 IGA in force; MCB (Maduro & Curiel's Bank), Banco di Caribe, and Orco Bank onboard US citizens holding a Sedula, CRIB tax number, and Form W-9.",
+      "eu_basic_payment_account_right": true,
+      "local_tax_id_required": "Yes",
+      "local_tax_id_name": "US passport + Sedula (Kranshi) + CRIB tax number + 6 months US bank statements + Form W-9",
+      "residency_card_required": "Yes (Resident Only)",
+      "non_resident_account_possible": false,
+      "w9_or_fatca_self_cert_required": "Yes",
+      "fatca_friction_tier": "Moderate",
+      "retail_checking_friction": "Moderate",
+      "investment_brokerage_friction": "Moderate",
+      "typical_days_to_open": "10-28 days",
+      "typical_days_to_open_min": 10,
+      "typical_days_to_open_max": 28,
+      "fbar_and_8938_applicable": true,
+      "us_citizen_friction_notes": "Local currency is pegged strictly at 1.79 per USD (ANG/XCG transition); expect thorough source-of-funds review at MCB.",
+      "friction_score": 3,
+      "sources": [
+        {
+          "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
+          "authority": "U.S. Department of the Treasury",
+          "title": "Foreign Account Tax Compliance Act (FATCA) Intergovernmental Agreement (IGA) Archive",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://eur-lex.europa.eu/eli/dir/2014/92/oj",
+          "authority": "European Union (EUR-Lex)",
+          "title": "Directive 2014/92/EU on Payment Accounts (Basic Payment Account Right for Legal Residents)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.fincen.gov/report-foreign-bank-and-financial-accounts",
+          "authority": "Financial Crimes Enforcement Network (FinCEN)",
+          "title": "Report of Foreign Bank and Financial Accounts (FBAR, FinCEN Form 114 - $10,000 Aggregate Threshold)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.irs.gov/businesses/corporations/summary-of-fatca-reporting-for-us-taxpayers",
+          "authority": "Internal Revenue Service (IRS)",
+          "title": "Summary of FATCA Reporting for U.S. Taxpayers (Form 8938 Thresholds & Comparison to FBAR)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.centralbank.cw/",
+          "authority": "Centrale Bank van Curacao en Sint Maarten",
+          "title": "Banking Supervision",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "paperwork_apostille": {
+      "hague_apostille_member": "Yes",
+      "hague_apostille_party": "Yes",
+      "hague_apostille_date": true,
+      "hague_status_note": "Covered under the Kingdom of the Netherlands Hague Apostille extension; US civil and FBI records require standard US apostilles.",
+      "fbi_background_check_required": "Yes",
+      "fbi_check_validity_days": 180,
+      "fbi_background_check_validity_days": 180,
+      "fbi_check_validity_note": "Apostilled FBI Identity History Summary required for Investor, Pensionado, and DAFT permits (not required for @HOME).",
+      "fbi_federal_apostille_required": "Yes: FBI Identity History Summary is a federal document and needs a U.S. Department of State apostille (not a state apostille)",
+      "fbi_check_notes": "Hague Apostille (US State Dept.)",
+      "sworn_translation_required": "No",
+      "sworn_translator_term": "Dutch & Papiamentu are official; English accepted",
+      "translation_notes": "Toelatingsorganisatie Curacao and Kranshi accept apostilled English US civil records.",
+      "consular_filing_required": "Both",
+      "consular_filing_notes": "@HOME in Curacao is 100% online (10-14 days); multi-year permits file through Toelatingsorganisatie Curacao.",
+      "post_arrival_registration_days": 30,
+      "post_arrival_registration_note": "Register at Kranshi (Civil Registry) for your Sedula ID card and obtain a CRIB tax number from Inspectie der Belastingen (file Penshonado election within 2 months).",
+      "biometrics_card_wait_weeks": "Sedula (Kranshi) + CRIB Tax ID",
+      "us_license_exchange": "Partial",
+      "us_license_exchange_notes": "US license valid for visitors/@HOME; Sedula holders convert to a Curacao driver's license locally.",
+      "paperwork_friction_tier": "Moderate",
+      "paperwork_friction_score": 2.75,
+      "friction_score_breakdown": {
+        "fbi_background_check": 1.0,
+        "tight_validity_window": 0.0,
+        "sworn_translation": 0.0,
+        "consular_filing": 0.25,
+        "us_license_exchange": 0.5
+      },
+      "sources": [
+        {
+          "url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+          "authority": "HCCH (Hague Conference on Private International Law)",
+          "title": "Status Table: Convention of 5 October 1961 Abolishing the Requirement of Legalisation for Foreign Public Documents (Apostille Convention)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.fbi.gov/services/cjis/identity-history-summary-checks",
+          "authority": "FBI, Criminal Justice Information Services (CJIS)",
+          "title": "Identity History Summary Checks (FBI Background Check)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/office-of-authentications.html",
+          "authority": "U.S. Department of State, Office of Authentications",
+          "title": "Office of Authentications: Federal Apostilles for FBI and Other Federal Documents",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.athomeincuracao.com/",
+          "authority": "Curacao Tourist Board",
+          "title": "@HOME Application Checklist",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "family_schools": {
+      "school_hub_city": "Willemstad",
+      "intl_school_tuition_low_usd": 13200,
+      "intl_school_tuition_median_usd": 15800,
+      "intl_school_tuition_high_usd": 18200,
+      "intl_school_tuition_bands": {
+        "band_1": 13200,
+        "band_2": 15800,
+        "band_3": 18200
+      },
+      "benchmark_school_examples": [
+        "International School of Curacao (ISC)"
+      ],
+      "tuition_school_year": "2026-2027",
+      "tuition_currency_original": "USD",
+      "public_school_access": "Private / International Standard",
+      "public_school_language": "Dutch / Papiamentu",
+      "public_school_notes": "Public schools teach in Dutch and Papiamentu; International School of Curacao offers US-accredited English and IB Diploma education.",
+      "childcare_monthly_usd": 440,
+      "childcare_monthly_usd_range": [
+        310,
+        680
+      ],
+      "childcare_subsidy_notes": "No national fee cap applied to the figure; reported private full-day preschool fees in the hub city.",
+      "family_4_baseline_source_usd": 4774,
+      "family_4_monthly_cost_no_school_usd": 4774,
+      "family_4_monthly_cost_with_2_intl_schools_usd": 7407,
+      "family_cost_formula": "family_comfortable_usd 4,774 (Past Customs 2027 Affordability Index) + 2 x median tuition 15,800 / 12 = 4,774 + 2,633 = 7,407",
+      "dependent_visa_addon_notes": "Dependent spouses and children can join @HOME in Curacao, Investor, Pensionado, and DAFT permits.",
+      "family_affordability_tier": "Premium",
+      "fx_rate_date": "2026-12-20",
+      "verified_date": "2026-12-20",
+      "intl_school_annual_tuition_usd_range": [
+        13200,
+        18200
+      ],
+      "dependent_income_addon_notes": "Dependent spouses and children can join @HOME in Curacao, Investor, Pensionado, and DAFT permits.",
+      "sources": [
+        {
+          "url": "https://www.isc.cw/",
+          "authority": "International School of Curacao",
+          "title": "Published Annual Tuition Schedule (US / IB Curriculum)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Willemstad",
+          "authority": "Numbeo Cost of Living (crowdsourced)",
+          "title": "Willemstad: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "authority": "Past Customs",
+          "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (family_comfortable_usd)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "pet_import": {
+      "iso_microchip_required": "Yes",
+      "microchip_notes": "ISO 15-digit microchip required prior to rabies vaccination.",
+      "rabies_vaccine_wait_days": 30,
+      "rabies_vaccine_notes": "Valid rabies vaccination administered at least 30 days and no more than 12 months before arrival.",
+      "rabies_titer_test_required": "No",
+      "rabies_titer_notes": "No rabies titer test required from the US.",
+      "usda_aphis_endorsement_required": "Yes",
+      "usda_endorsement_notes": "USDA APHIS-endorsed International Health Certificate required.",
+      "usda_certificate_validity_days": 10,
+      "certificate_validity_notes": "Endorsed within 10 days of departure; tick/tapeworm treatment within 14 days.",
+      "mandatory_quarantine": "No",
+      "quarantine_notes": "No quarantine for healthy US pets with compliant USDA documentation.",
+      "tapeworm_treatment_dogs": "No",
+      "import_permit_required": "No",
+      "extra_requirements": "Pets from South/Central America face stricter rules; direct flights from the US follow standard APHIS protocol.",
+      "banned_or_restricted_breeds": "No blanket breed ban for US domestic pets; check carrier rules.",
+      "breed_import_ban": "No",
+      "regulatory_framework": "Curacao Veterinary Services (UO Veterinaire Zaken) Entry Rules",
+      "pet_friction_score": 2.0,
+      "pet_friction_tier": "Moderate",
+      "friction_score_breakdown": {
+        "base": 1.0,
+        "microchip": 0.25,
+        "rabies_wait": 0.25,
+        "rabies_titer": 0.0,
+        "usda_endorsement": 0.25,
+        "short_certificate_window": 0.25,
+        "quarantine": 0.0,
+        "tapeworm": 0.0,
+        "breed_ban": 0.0,
+        "permit_or_consular": 0.0
+      },
+      "primary_source_url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-curacao",
+      "primary_source_title": "Pet Travel From the United States to Curacao",
+      "primary_source_authority": "USDA APHIS, Pet Travel",
+      "verified_date": "2026-12-20",
+      "sources": [
+        {
+          "url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-curacao",
+          "authority": "USDA APHIS, Pet Travel",
+          "title": "Pet Travel From the United States to Curacao",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    }
+  },
+  "sources": [
+    {
+      "authority": "Government of Curacao",
+      "title": "Inspectie der Belastingen Curacao",
+      "url": "https://www.belastingdienst.cw/",
+      "verified_date": "2026-12-21"
+    },
+    {
+      "authority": "Curacao Tourist Board",
+      "title": "@HOME in Curacao Remote Worker Program",
+      "url": "https://www.athomeincuracao.com/",
+      "verified_date": "2026-12-21"
+    },
+    {
+      "authority": "SSA",
+      "title": "Status of International Social Security Agreements",
+      "url": "https://www.ssa.gov/international/status.html",
+      "verified_date": "2026-12-21"
+    },
+    {
+      "url": "https://www.ssa.gov/cola/factsheets/2027.html",
+      "authority": "Social Security Administration (SSA)",
+      "title": "2027 Cost-of-Living Adjustment (COLA) Fact Sheet (3.6% COLA; $2,170 Single / $3,355 Couple)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/international/countrylist6.htm",
+      "authority": "Social Security Administration (SSA)",
+      "title": "Country List 6: International Direct Deposit (IDD) Eligible Countries",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/pubs/EN-05-10137.pdf",
+      "authority": "Social Security Administration (SSA)",
+      "title": "Your Payments While You Are Outside the United States (Pub. EN-05-10137)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+      "authority": "Past Customs Research",
+      "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (World Bank PPP + BLS + BEA)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "title": "Curacao Admissions / Government Portal",
+      "authority": "Government of Curacao",
+      "url": "https://www.gobiernu.cw/",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
+      "authority": "U.S. Department of the Treasury",
+      "title": "Foreign Account Tax Compliance Act (FATCA) Intergovernmental Agreement (IGA) Archive",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://eur-lex.europa.eu/eli/dir/2014/92/oj",
+      "authority": "European Union (EUR-Lex)",
+      "title": "Directive 2014/92/EU on Payment Accounts (Basic Payment Account Right for Legal Residents)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.fincen.gov/report-foreign-bank-and-financial-accounts",
+      "authority": "Financial Crimes Enforcement Network (FinCEN)",
+      "title": "Report of Foreign Bank and Financial Accounts (FBAR, FinCEN Form 114 - $10,000 Aggregate Threshold)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.irs.gov/businesses/corporations/summary-of-fatca-reporting-for-us-taxpayers",
+      "authority": "Internal Revenue Service (IRS)",
+      "title": "Summary of FATCA Reporting for U.S. Taxpayers (Form 8938 Thresholds & Comparison to FBAR)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.centralbank.cw/",
+      "authority": "Centrale Bank van Curacao en Sint Maarten",
+      "title": "Banking Supervision",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+      "authority": "HCCH (Hague Conference on Private International Law)",
+      "title": "Status Table: Convention of 5 October 1961 Abolishing the Requirement of Legalisation for Foreign Public Documents (Apostille Convention)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.fbi.gov/services/cjis/identity-history-summary-checks",
+      "authority": "FBI, Criminal Justice Information Services (CJIS)",
+      "title": "Identity History Summary Checks (FBI Background Check)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/office-of-authentications.html",
+      "authority": "U.S. Department of State, Office of Authentications",
+      "title": "Office of Authentications: Federal Apostilles for FBI and Other Federal Documents",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.isc.cw/",
+      "authority": "International School of Curacao",
+      "title": "Published Annual Tuition Schedule (US / IB Curriculum)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.numbeo.com/cost-of-living/in/Willemstad",
+      "authority": "Numbeo Cost of Living (crowdsourced)",
+      "title": "Willemstad: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-curacao",
+      "authority": "USDA APHIS, Pet Travel",
+      "title": "Pet Travel From the United States to Curacao",
+      "verified_date": "2026-12-20"
+    }
+  ]
+}

@@ -1,0 +1,556 @@
+{
+  "slug": "aruba",
+  "name": "Aruba",
+  "iso2": "AW",
+  "region": "Central America & Caribbean",
+  "hub_url": "https://pastcustoms.com/expat/aruba",
+  "last_verified": "2026-12-20",
+  "datasets": {
+    "tax_treaty": {
+      "irs_income_tax_treaty": "No",
+      "treaty_in_force_date": null,
+      "saving_clause_notes": "No US-Aruba income tax treaty or SSA totalization agreement is in force. Aruba DIMP taxes residents progressively up to 52%, though qualifying retirees may elect the flat 10% Pensionado tax facility; US citizens coordinate IRS Form 1040 with Foreign Tax Credits (Form 1116).",
+      "ssa_totalization": "No",
+      "totalization_in_force_date": null,
+      "tax_system": "Worldwide",
+      "special_expat_regimes": [
+        {
+          "name": "Aruba 10% Pensionado Tax Facility",
+          "summary": "Qualifying foreign retirees relocating after 5+ years abroad who acquire AWG 240,000+ local residential property may elect a flat 10% tax rate on foreign-source pension and passive income."
+        }
+      ],
+      "roth_ira_treatment": "No bilateral treaty; US retirees should verify Roth distribution classification with a local DIMP tax advisor under ordinary or 10% Pensionado rules.",
+      "sources": [
+        {
+          "authority": "Government of Aruba",
+          "title": "Departamento di Impuesto (DIMP)",
+          "url": "https://www.impuesto.aw/",
+          "verified_date": "2026-12-21"
+        },
+        {
+          "authority": "Government of Aruba",
+          "title": "DIMAS Aruba Residence Permits",
+          "url": "https://www.dimasaruba.aw/",
+          "verified_date": "2026-12-21"
+        },
+        {
+          "authority": "SSA",
+          "title": "Status of International Social Security Agreements",
+          "url": "https://www.ssa.gov/international/status.html",
+          "verified_date": "2026-12-21"
+        }
+      ]
+    },
+    "visa_thresholds": {
+      "fx_rate_date": "2026-12-20",
+      "has_digital_nomad_visa": true,
+      "has_passive_retirement_visa": true,
+      "has_active_investor_visa": false,
+      "lowest_monthly_income_usd": 2328,
+      "yoy_change_note": "One Happy Workation allows 90-day US remote stays; DIMAS Pensionado (AWG 50,000/yr, age 55+) and Rentier (AWG 100,000/yr) permits provide annual renewable residency.",
+      "pathways": [
+        {
+          "visa_name": "One Happy Workation",
+          "category": "digital_nomad",
+          "status": "Active",
+          "min_monthly_income_local": null,
+          "min_annual_income_local": null,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": "AWG",
+          "min_monthly_income_usd": null,
+          "min_annual_income_usd": null,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": "2026-12-20",
+          "dependent_addon_notes": "Family members enter on matching 90-day stay",
+          "max_duration_notes": "90 days",
+          "effective_date": "2020-09-01",
+          "yoy_change_pct": null,
+          "notes": "Remote-work stay for US citizens working for US employers; no local work permit or Aruban income tax triggered."
+        },
+        {
+          "visa_name": "Pensionado Residence Permit (DIMAS)",
+          "category": "retirement_passive",
+          "status": "Active",
+          "min_monthly_income_local": 4167,
+          "min_annual_income_local": 50004,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": "AWG",
+          "min_monthly_income_usd": 2328,
+          "min_annual_income_usd": 27935,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": "2026-12-20",
+          "dependent_addon_notes": "Spouse eligible on joint pension file",
+          "max_duration_notes": "1 year (renewable; PR after 5 yrs)",
+          "effective_date": "2024-01-01",
+          "yoy_change_pct": null,
+          "notes": "Age 55+ with AWG 50,000/yr (~USD 27,933) pension; eligible for 10% Pensionado tax facility if buying AWG 240k+ home."
+        },
+        {
+          "visa_name": "Rentier Residence Permit (DIMAS)",
+          "category": "retirement_passive",
+          "status": "Active",
+          "min_monthly_income_local": 8333,
+          "min_annual_income_local": 99996,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": "AWG",
+          "min_monthly_income_usd": 4655,
+          "min_annual_income_usd": 55864,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": "2026-12-20",
+          "dependent_addon_notes": "Spouse and dependents eligible",
+          "max_duration_notes": "1 year (renewable; PR after 5 yrs)",
+          "effective_date": "2024-01-01",
+          "yoy_change_pct": null,
+          "notes": "AWG 100,000/yr (~USD 55,866) independent passive income; no local Aruban employment."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.dimasaruba.aw/",
+          "authority": "Government of Aruba",
+          "title": "DIMAS Residence Permit Categories",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.impuesto.aw/",
+          "authority": "Government of Aruba",
+          "title": "DIMP Pensionado Tax Facility",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "social_security": {
+      "ssa_year": 2027,
+      "ssa_cola_pct": 3.6,
+      "ssa_single_avg_usd": 2170,
+      "ssa_couple_avg_usd": 3355,
+      "benchmark_cities": "Oranjestad / Noord",
+      "solo_monthly_cost_usd": 1934,
+      "couple_monthly_cost_usd": 3485,
+      "single_monthly_surplus_usd": 236,
+      "single_pct_of_ssa_required": 89.1,
+      "single_ssa_covers_100pct": true,
+      "couple_monthly_surplus_usd": -130,
+      "couple_pct_of_ssa_required": 103.9,
+      "couple_ssa_covers_100pct": false,
+      "retirement_visa_program": "Pensionado Residence Permit (DIMAS)",
+      "retirement_visa_floor_usd": 2328,
+      "retirement_visa_gap_usd": -158,
+      "single_ssa_qualifies_retirement_visa": "No",
+      "ssa_payments_abroad_allowed": true,
+      "ssa_idd_available": true,
+      "local_tax_category": "Taxable (10% Pensionado Cap Option)",
+      "local_tax_exempt": true,
+      "local_tax_notes": "No US-Aruba tax treaty; ordinary residents face progressive DIMP brackets, while qualifying retirees may elect the flat 10% Pensionado tax facility.",
+      "sources": [
+        {
+          "url": "https://www.ssa.gov/cola/factsheets/2027.html",
+          "authority": "Social Security Administration (SSA)",
+          "title": "2027 Cost-of-Living Adjustment (COLA) Fact Sheet (3.6% COLA; $2,170 Single / $3,355 Couple)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ssa.gov/international/countrylist6.htm",
+          "authority": "Social Security Administration (SSA)",
+          "title": "Country List 6: International Direct Deposit (IDD) Eligible Countries",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ssa.gov/pubs/EN-05-10137.pdf",
+          "authority": "Social Security Administration (SSA)",
+          "title": "Your Payments While You Are Outside the United States (Pub. EN-05-10137)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "authority": "Past Customs Research",
+          "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (World Bank PPP + BLS + BEA)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "citizenship_clock": {
+      "years_to_permanent_residency": 5,
+      "pr_notes": "Permanent residence (vergunning tot onbepaalde tijd) available after 5 consecutive years of uninterrupted DIMAS temporary residence permits.",
+      "years_to_citizenship": 5,
+      "citizenship_clock_notes": "5 continuous years of legal residence in the Kingdom of the Netherlands plus Dutch/Papiamento civic integration exam.",
+      "physical_presence_days_per_year": 183,
+      "physical_presence_rule": "Maintain uninterrupted Censo registration and annual DIMAS permit renewals.",
+      "language_level_required": "Dutch / Papiamento",
+      "language_cefr_tier": "A2 civic integration exam (Dutch & Papiamento)",
+      "dual_citizenship_allowed": "No",
+      "dual_citizenship_notes": "Kingdom of the Netherlands naturalization generally requires renouncing prior citizenship (with narrow marriage exceptions); most US expats keep permanent residency instead.",
+      "citizenship_by_descent": "Dutch citizen parent.",
+      "citizenship_test_required": "No",
+      "recent_law_change_2024_2026": "No citizenship by investment; DIMAS Pensionado/Rentier leads to 5-year permanent residence.",
+      "sources": [
+        {
+          "title": "DIMAS Aruba",
+          "authority": "Government of Aruba",
+          "url": "https://www.dimasaruba.aw/",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "healthcare": {
+      "public_healthcare_system": "AZV Universal Health Insurance & Dr. Horacio E. Oduber Hospital",
+      "public_access_tier": "Universal on Residency",
+      "public_eligibility_wait_label": "Mandatory AZV enrollment upon Censo registration; Dr. Horacio E. Oduber Hospital in Oranjestad",
+      "public_eligibility_wait_months": 180,
+      "public_eligibility_notes": "Legal residents enroll in AZV (Algemene Ziektekosten Verzekering) via income-based premiums; many US expats add private international medical evacuation insurance to Miami for complex tertiary care.",
+      "statutory_buy_in_type": "AZV Public Coverage + Supplemental Medevac Insurance",
+      "statutory_buy_in_local": "Private insurance required until AZV enrollment takes effect",
+      "statutory_buy_in_usd_monthly": 240,
+      "private_insurance_monthly_usd_age_40": [
+        180,
+        410
+      ],
+      "private_insurance_monthly_usd_age_60": [
+        390,
+        840
+      ],
+      "private_insurance_notes": "Combined AZV/supplemental international evacuation plans run roughly $180-$410/mo at age 40 and $390-$840/mo at age 60.",
+      "visa_private_insurance_mandate": "Yes",
+      "visa_insurance_notes": "Health insurance proof is mandatory for DIMAS residence permits and One Happy Workation.",
+      "medicare_abroad_covered": false,
+      "sources": [
+        {
+          "title": "U.S. Department of State: Aruba Medical Info",
+          "authority": "U.S. Department of State",
+          "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Aruba.html",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "banking_fatca": {
+      "fatca_iga_model": "Model 1",
+      "fatca_iga_status": "Model 1 - In Force",
+      "fatca_iga_date": "2016-06-29",
+      "fatca_iga_notes": "Aruba has a FATCA Model 1 IGA with the US; local banks (Aruba Bank, CMB, RBC Royal Bank Aruba) onboard US residents with DIMAS permit, Censo extract, and Form W-9.",
+      "eu_basic_payment_account_right": true,
+      "local_tax_id_required": "Yes",
+      "local_tax_id_name": "US passport + DIMAS permit + Censo registration + income proof + Form W-9",
+      "residency_card_required": "Yes (Resident Only)",
+      "non_resident_account_possible": false,
+      "w9_or_fatca_self_cert_required": "Yes",
+      "fatca_friction_tier": "Moderate",
+      "retail_checking_friction": "Moderate",
+      "investment_brokerage_friction": "Moderate",
+      "typical_days_to_open": "7-21 days",
+      "typical_days_to_open_min": 7,
+      "typical_days_to_open_max": 21,
+      "fbar_and_8938_applicable": true,
+      "us_citizen_friction_notes": "Aruban Florin is fixed at 1.79 AWG/USD; Aruba Bank and CMB offer AWG and USD accounts with strict KYC onboarding.",
+      "friction_score": 3,
+      "sources": [
+        {
+          "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
+          "authority": "U.S. Department of the Treasury",
+          "title": "Foreign Account Tax Compliance Act (FATCA) Intergovernmental Agreement (IGA) Archive",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://eur-lex.europa.eu/eli/dir/2014/92/oj",
+          "authority": "European Union (EUR-Lex)",
+          "title": "Directive 2014/92/EU on Payment Accounts (Basic Payment Account Right for Legal Residents)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.fincen.gov/report-foreign-bank-and-financial-accounts",
+          "authority": "Financial Crimes Enforcement Network (FinCEN)",
+          "title": "Report of Foreign Bank and Financial Accounts (FBAR, FinCEN Form 114 - $10,000 Aggregate Threshold)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.irs.gov/businesses/corporations/summary-of-fatca-reporting-for-us-taxpayers",
+          "authority": "Internal Revenue Service (IRS)",
+          "title": "Summary of FATCA Reporting for U.S. Taxpayers (Form 8938 Thresholds & Comparison to FBAR)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.cbaruba.org/",
+          "authority": "Centrale Bank van Aruba",
+          "title": "Banking Supervision",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "paperwork_apostille": {
+      "hague_apostille_member": "Yes",
+      "hague_apostille_party": "Yes",
+      "hague_apostille_date": true,
+      "hague_status_note": "Covered under the Kingdom of the Netherlands Hague Apostille extension; US civil and FBI records require standard US apostilles.",
+      "fbi_background_check_required": "Yes",
+      "fbi_check_validity_days": 180,
+      "fbi_background_check_validity_days": 180,
+      "fbi_check_validity_note": "Apostilled FBI Identity History Summary issued within 6 months required for DIMAS Pensionado/Rentier permits.",
+      "fbi_federal_apostille_required": "Yes: FBI Identity History Summary is a federal document and needs a U.S. Department of State apostille (not a state apostille)",
+      "fbi_check_notes": "Hague Apostille (US State Dept.)",
+      "sworn_translation_required": "No",
+      "sworn_translator_term": "Dutch & Papiamento are official; English accepted",
+      "translation_notes": "DIMAS and Censo accept English US documents with standard Hague Apostilles.",
+      "consular_filing_required": "Consular Required",
+      "consular_filing_notes": "First-time DIMAS residence permit applicants generally await formal approval outside Aruba before entering to finalize Censo registration.",
+      "post_arrival_registration_days": 14,
+      "post_arrival_registration_note": "Complete DIMAS biometrics, register at Censo for your persoonsnummer, register with DIMP, and enroll in AZV.",
+      "biometrics_card_wait_weeks": "DIMAS Permit + Censo ID + AZV",
+      "us_license_exchange": "Partial",
+      "us_license_exchange_notes": "US license valid for visitors/Workation; legal residents convert to an Aruban driver's license locally.",
+      "paperwork_friction_tier": "Moderate",
+      "paperwork_friction_score": 3.0,
+      "friction_score_breakdown": {
+        "fbi_background_check": 1.0,
+        "tight_validity_window": 0.0,
+        "sworn_translation": 0.0,
+        "consular_filing": 0.5,
+        "us_license_exchange": 0.5
+      },
+      "sources": [
+        {
+          "url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+          "authority": "HCCH (Hague Conference on Private International Law)",
+          "title": "Status Table: Convention of 5 October 1961 Abolishing the Requirement of Legalisation for Foreign Public Documents (Apostille Convention)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.fbi.gov/services/cjis/identity-history-summary-checks",
+          "authority": "FBI, Criminal Justice Information Services (CJIS)",
+          "title": "Identity History Summary Checks (FBI Background Check)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/office-of-authentications.html",
+          "authority": "U.S. Department of State, Office of Authentications",
+          "title": "Office of Authentications: Federal Apostilles for FBI and Other Federal Documents",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.dimasaruba.aw/",
+          "authority": "Government of Aruba",
+          "title": "DIMAS Document Checklist",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "family_schools": {
+      "school_hub_city": "Oranjestad / Noord",
+      "intl_school_tuition_low_usd": 14500,
+      "intl_school_tuition_median_usd": 16800,
+      "intl_school_tuition_high_usd": 18900,
+      "intl_school_tuition_bands": {
+        "band_1": 14500,
+        "band_2": 16800,
+        "band_3": 18900
+      },
+      "benchmark_school_examples": [
+        "International School of Aruba (ISA)"
+      ],
+      "tuition_school_year": "2026-2027",
+      "tuition_currency_original": "USD",
+      "public_school_access": "Private / International Standard",
+      "public_school_language": "Dutch / Papiamento",
+      "public_school_notes": "Public schools instruct in Dutch and Papiamento; US families overwhelmingly choose International School of Aruba (US-accredited, English).",
+      "childcare_monthly_usd": 480,
+      "childcare_monthly_usd_range": [
+        340,
+        720
+      ],
+      "childcare_subsidy_notes": "No national fee cap applied to the figure; reported private full-day preschool fees in the hub city.",
+      "family_4_baseline_source_usd": 5138,
+      "family_4_monthly_cost_no_school_usd": 5138,
+      "family_4_monthly_cost_with_2_intl_schools_usd": 7938,
+      "family_cost_formula": "family_comfortable_usd 5,138 (Past Customs 2027 Affordability Index) + 2 x median tuition 16,800 / 12 = 5,138 + 2,800 = 7,938",
+      "dependent_visa_addon_notes": "DIMAS allows dependent spouses and children on Rentier, Pensionado, and employer-sponsored family reunification permits.",
+      "family_affordability_tier": "Premium",
+      "fx_rate_date": "2026-12-20",
+      "verified_date": "2026-12-20",
+      "intl_school_annual_tuition_usd_range": [
+        14500,
+        18900
+      ],
+      "dependent_income_addon_notes": "DIMAS allows dependent spouses and children on Rentier, Pensionado, and employer-sponsored family reunification permits.",
+      "sources": [
+        {
+          "url": "https://www.isaruba.com/",
+          "authority": "International School of Aruba",
+          "title": "Published Annual Tuition Schedule (US / AP Curriculum)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Oranjestad",
+          "authority": "Numbeo Cost of Living (crowdsourced)",
+          "title": "Oranjestad: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "authority": "Past Customs",
+          "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (family_comfortable_usd)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "pet_import": {
+      "iso_microchip_required": "Yes",
+      "microchip_notes": "ISO 15-digit microchip required prior to vaccination.",
+      "rabies_vaccine_wait_days": 30,
+      "rabies_vaccine_notes": "Valid rabies vaccination administered at least 30 days before travel.",
+      "rabies_titer_test_required": "No",
+      "rabies_titer_notes": "No rabies titer test required for direct US arrivals.",
+      "usda_aphis_endorsement_required": "Yes",
+      "usda_endorsement_notes": "USDA APHIS-endorsed health certificate required.",
+      "usda_certificate_validity_days": 10,
+      "certificate_validity_notes": "Endorsed within 10 days of travel; advance email clearance from Veterinaire Dienst Aruba required.",
+      "mandatory_quarantine": "No",
+      "quarantine_notes": "No quarantine for compliant US pets.",
+      "tapeworm_treatment_dogs": "No",
+      "import_permit_required": "Yes",
+      "extra_requirements": "Submit health certificate and vaccination records to Veterinaire Dienst Aruba at least 2 weeks before departure.",
+      "banned_or_restricted_breeds": "No broad breed ban for standard pets; verify airline rules.",
+      "breed_import_ban": "No",
+      "regulatory_framework": "Aruba Veterinary Services (Veterinaire Dienst) Import Permit",
+      "pet_friction_score": 2.25,
+      "pet_friction_tier": "Moderate",
+      "friction_score_breakdown": {
+        "base": 1.0,
+        "microchip": 0.25,
+        "rabies_wait": 0.25,
+        "rabies_titer": 0.0,
+        "usda_endorsement": 0.25,
+        "short_certificate_window": 0.25,
+        "quarantine": 0.0,
+        "tapeworm": 0.0,
+        "breed_ban": 0.0,
+        "permit_or_consular": 0.25
+      },
+      "primary_source_url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-aruba",
+      "primary_source_title": "Pet Travel From the United States to Aruba",
+      "primary_source_authority": "USDA APHIS, Pet Travel",
+      "verified_date": "2026-12-20",
+      "sources": [
+        {
+          "url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-aruba",
+          "authority": "USDA APHIS, Pet Travel",
+          "title": "Pet Travel From the United States to Aruba",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    }
+  },
+  "sources": [
+    {
+      "authority": "Government of Aruba",
+      "title": "Departamento di Impuesto (DIMP)",
+      "url": "https://www.impuesto.aw/",
+      "verified_date": "2026-12-21"
+    },
+    {
+      "authority": "Government of Aruba",
+      "title": "DIMAS Aruba Residence Permits",
+      "url": "https://www.dimasaruba.aw/",
+      "verified_date": "2026-12-21"
+    },
+    {
+      "authority": "SSA",
+      "title": "Status of International Social Security Agreements",
+      "url": "https://www.ssa.gov/international/status.html",
+      "verified_date": "2026-12-21"
+    },
+    {
+      "url": "https://www.ssa.gov/cola/factsheets/2027.html",
+      "authority": "Social Security Administration (SSA)",
+      "title": "2027 Cost-of-Living Adjustment (COLA) Fact Sheet (3.6% COLA; $2,170 Single / $3,355 Couple)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/international/countrylist6.htm",
+      "authority": "Social Security Administration (SSA)",
+      "title": "Country List 6: International Direct Deposit (IDD) Eligible Countries",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/pubs/EN-05-10137.pdf",
+      "authority": "Social Security Administration (SSA)",
+      "title": "Your Payments While You Are Outside the United States (Pub. EN-05-10137)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+      "authority": "Past Customs Research",
+      "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (World Bank PPP + BLS + BEA)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
+      "authority": "U.S. Department of the Treasury",
+      "title": "Foreign Account Tax Compliance Act (FATCA) Intergovernmental Agreement (IGA) Archive",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://eur-lex.europa.eu/eli/dir/2014/92/oj",
+      "authority": "European Union (EUR-Lex)",
+      "title": "Directive 2014/92/EU on Payment Accounts (Basic Payment Account Right for Legal Residents)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.fincen.gov/report-foreign-bank-and-financial-accounts",
+      "authority": "Financial Crimes Enforcement Network (FinCEN)",
+      "title": "Report of Foreign Bank and Financial Accounts (FBAR, FinCEN Form 114 - $10,000 Aggregate Threshold)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.irs.gov/businesses/corporations/summary-of-fatca-reporting-for-us-taxpayers",
+      "authority": "Internal Revenue Service (IRS)",
+      "title": "Summary of FATCA Reporting for U.S. Taxpayers (Form 8938 Thresholds & Comparison to FBAR)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.cbaruba.org/",
+      "authority": "Centrale Bank van Aruba",
+      "title": "Banking Supervision",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+      "authority": "HCCH (Hague Conference on Private International Law)",
+      "title": "Status Table: Convention of 5 October 1961 Abolishing the Requirement of Legalisation for Foreign Public Documents (Apostille Convention)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.fbi.gov/services/cjis/identity-history-summary-checks",
+      "authority": "FBI, Criminal Justice Information Services (CJIS)",
+      "title": "Identity History Summary Checks (FBI Background Check)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/office-of-authentications.html",
+      "authority": "U.S. Department of State, Office of Authentications",
+      "title": "Office of Authentications: Federal Apostilles for FBI and Other Federal Documents",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.isaruba.com/",
+      "authority": "International School of Aruba",
+      "title": "Published Annual Tuition Schedule (US / AP Curriculum)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.numbeo.com/cost-of-living/in/Oranjestad",
+      "authority": "Numbeo Cost of Living (crowdsourced)",
+      "title": "Oranjestad: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-aruba",
+      "authority": "USDA APHIS, Pet Travel",
+      "title": "Pet Travel From the United States to Aruba",
+      "verified_date": "2026-12-20"
+    }
+  ]
+}

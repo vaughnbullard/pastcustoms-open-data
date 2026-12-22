@@ -59,6 +59,12 @@
     "verified_date": "2026-12-20"
    },
    {
+    "url": "https://www.cbaruba.org/",
+    "authority": "Centrale Bank van Aruba",
+    "title": "Banking Supervision",
+    "verified_date": "2026-12-20"
+   },
+   {
     "url": "https://www.apra.gov.au/",
     "authority": "APRA (Australia)",
     "title": "Australian Prudential Regulation Authority Banking & FATCA Reporting",
@@ -74,6 +80,12 @@
     "url": "https://www.centralbankbahamas.com/",
     "authority": "Central Bank of The Bahamas",
     "title": "Exchange Control & Banking Guidelines",
+    "verified_date": "2026-12-20"
+   },
+   {
+    "url": "https://www.cbb.gov.bh/",
+    "authority": "Central Bank of Bahrain",
+    "title": "Banking Supervision & FATCA",
     "verified_date": "2026-12-20"
    },
    {
@@ -161,6 +173,12 @@
     "verified_date": "2026-12-20"
    },
    {
+    "url": "https://www.centralbank.cw/",
+    "authority": "Centrale Bank van Curacao en Sint Maarten",
+    "title": "Banking Supervision",
+    "verified_date": "2026-12-20"
+   },
+   {
     "url": "https://www.centralbank.cy/en",
     "authority": "Central Bank of Cyprus",
     "title": "Central Bank of Cyprus Payment Accounts & AML Directives",
@@ -215,6 +233,12 @@
     "verified_date": "2026-12-20"
    },
    {
+    "url": "https://www.rbf.gov.fj/",
+    "authority": "Reserve Bank of Fiji",
+    "title": "Banking & Exchange Controls",
+    "verified_date": "2026-12-20"
+   },
+   {
     "url": "https://www.finanssivalvonta.fi/en/",
     "authority": "Finnish Financial Supervisory Authority (FIN-FSA)",
     "title": "Basic Banking Services Guidance",
@@ -236,6 +260,12 @@
     "url": "https://www.bafin.de/EN/Verbraucher/Bank/Produkte/Basiskonto/basiskonto_node_en.html",
     "authority": "BaFin (Federal Financial Supervisory Authority)",
     "title": "Basic Payment Account (Basiskonto) Right in Germany",
+    "verified_date": "2026-12-20"
+   },
+   {
+    "url": "https://www.bog.gov.gh/",
+    "authority": "Bank of Ghana",
+    "title": "Foreign Exchange & Banking Rules",
     "verified_date": "2026-12-20"
    },
    {
@@ -359,6 +389,12 @@
     "verified_date": "2026-12-20"
    },
    {
+    "url": "https://www.bom.mu/",
+    "authority": "Bank of Mauritius",
+    "title": "Banking Supervision & FATCA",
+    "verified_date": "2026-12-20"
+   },
+   {
     "url": "https://www.gob.mx/cnbv",
     "authority": "Comision Nacional Bancaria y de Valores (CNBV)",
     "title": "CNBV Banking Regulations & Account Identification Rules",
@@ -389,6 +425,12 @@
     "verified_date": "2026-12-20"
    },
    {
+    "url": "https://www.bon.com.na/",
+    "authority": "Bank of Namibia",
+    "title": "Commercial Banking Regulation",
+    "verified_date": "2026-12-20"
+   },
+   {
     "url": "https://www.nrb.org.np/",
     "authority": "Nepal Rastra Bank",
     "title": "Foreign Exchange Management Directives",
@@ -404,6 +446,12 @@
     "url": "https://www.ird.govt.nz/international-tax/exchange-of-information/fatca",
     "authority": "Inland Revenue (New Zealand)",
     "title": "IRD FATCA Reporting & Guidance",
+    "verified_date": "2026-12-20"
+   },
+   {
+    "url": "https://www.superintendencia.gob.ni/",
+    "authority": "SIBOIF Nicaragua",
+    "title": "Banking Supervision",
     "verified_date": "2026-12-20"
    },
    {
@@ -470,6 +518,12 @@
     "url": "https://www.bnr.ro/Home.aspx",
     "authority": "National Bank of Romania (BNR)",
     "title": "BNR Payment Accounts & Banking Supervision",
+    "verified_date": "2026-12-20"
+   },
+   {
+    "url": "https://www.bnr.rw/",
+    "authority": "National Bank of Rwanda",
+    "title": "Financial Sector Supervision",
     "verified_date": "2026-12-20"
    },
    {
@@ -557,6 +611,12 @@
     "verified_date": "2026-12-20"
    },
    {
+    "url": "https://tcifsc.tc/",
+    "authority": "Turks and Caicos Islands FSC",
+    "title": "Financial Services Supervision",
+    "verified_date": "2026-12-20"
+   },
+   {
     "url": "https://www.centralbank.ae/en/",
     "authority": "Central Bank of the UAE (CBUAE)",
     "title": "CBUAE Banking Regulations & FATCA Guidance",
@@ -578,19 +638,19 @@
   "citation_apa": "Bullard, V. (2026). 2027 US Citizen Banking & FATCA Friction Index. Past Customs: The Professional Expat™. https://pastcustoms.com/research/us-banking-fatca-friction-2027",
   "year": 2026,
   "summary": {
-   "total_countries": 96,
-   "fatca_iga_model_1": 69,
-   "fatca_iga_model_1_in_force": 53,
+   "total_countries": 106,
+   "fatca_iga_model_1": 74,
+   "fatca_iga_model_1_in_force": 57,
    "fatca_iga_model_2": 9,
-   "fatca_no_iga": 18,
-   "eu_basic_payment_account_right_2014_92_eu": 53,
+   "fatca_no_iga": 23,
+   "eu_basic_payment_account_right_2014_92_eu": 63,
    "non_resident_account_possible": 29,
-   "local_tax_id_mandatory": 57,
-   "friction_tier_low": 17,
-   "friction_tier_moderate": 55,
+   "local_tax_id_mandatory": 67,
+   "friction_tier_low": 23,
+   "friction_tier_moderate": 59,
    "friction_tier_high": 24,
-   "w9_required_countries": 96,
-   "fbar_and_8938_applicable_countries": 96
+   "w9_required_countries": 106,
+   "fbar_and_8938_applicable_countries": 106
   }
  },
  "columns": [
@@ -1217,6 +1277,34 @@
    "verified_date": "2026-12-20"
   },
   {
+   "slug": "aruba",
+   "country": "Aruba",
+   "iso2": "AW",
+   "region": "Central America & Caribbean",
+   "hub_url": "https://pastcustoms.comhttps://pastcustoms.com/expat/aruba",
+   "fatca_iga_model": "Model 1",
+   "fatca_iga_status": "Model 1 - In Force",
+   "fatca_iga_date": "2016-06-29",
+   "fatca_iga_notes": "Aruba has a FATCA Model 1 IGA with the US; local banks (Aruba Bank, CMB, RBC Royal Bank Aruba) onboard US residents with DIMAS permit, Censo extract, and Form W-9.",
+   "eu_basic_payment_account_right": "Yes",
+   "local_tax_id_required": "Yes",
+   "local_tax_id_name": "US passport + DIMAS permit + Censo registration + income proof + Form W-9",
+   "residency_card_required": "Yes (Resident Only)",
+   "non_resident_account_possible": "No",
+   "w9_or_fatca_self_cert_required": "Yes",
+   "fatca_friction_tier": "Moderate",
+   "retail_checking_friction": "Moderate",
+   "investment_brokerage_friction": "Moderate",
+   "typical_days_to_open": "7-21 days",
+   "typical_days_to_open_min": 7,
+   "typical_days_to_open_max": 21,
+   "friction_score": 3,
+   "fbar_and_8938_applicable": "Yes ($10,000 FBAR / Form 8938)",
+   "us_citizen_friction_notes": "Aruban Florin is fixed at 1.79 AWG/USD; Aruba Bank and CMB offer AWG and USD accounts with strict KYC onboarding.",
+   "primary_source_url": "https://www.cbaruba.org/",
+   "verified_date": "2026-12-20"
+  },
+  {
    "slug": "brazil",
    "country": "Brazil",
    "iso2": "BR",
@@ -1354,6 +1442,34 @@
    "fbar_and_8938_applicable": "Yes ($10,000 FBAR / Form 8938)",
    "us_citizen_friction_notes": "Obtaining a Croatian OIB tax number is fast and allows non-resident or Digital Nomad bank opening at major banks (ZABA, PBZ, Erste) with W-9; local brokerage access for US persons is restricted under EU PRIIPs.",
    "primary_source_url": "https://www.hnb.hr/en",
+   "verified_date": "2026-12-20"
+  },
+  {
+   "slug": "curacao",
+   "country": "Curacao",
+   "iso2": "CW",
+   "region": "Central America & Caribbean",
+   "hub_url": "https://pastcustoms.comhttps://pastcustoms.com/expat/curacao",
+   "fatca_iga_model": "Model 1",
+   "fatca_iga_status": "Model 1 - In Force",
+   "fatca_iga_date": "2016-08-03",
+   "fatca_iga_notes": "Curacao has a FATCA Model 1 IGA in force; MCB (Maduro & Curiel's Bank), Banco di Caribe, and Orco Bank onboard US citizens holding a Sedula, CRIB tax number, and Form W-9.",
+   "eu_basic_payment_account_right": "Yes",
+   "local_tax_id_required": "Yes",
+   "local_tax_id_name": "US passport + Sedula (Kranshi) + CRIB tax number + 6 months US bank statements + Form W-9",
+   "residency_card_required": "Yes (Resident Only)",
+   "non_resident_account_possible": "No",
+   "w9_or_fatca_self_cert_required": "Yes",
+   "fatca_friction_tier": "Moderate",
+   "retail_checking_friction": "Moderate",
+   "investment_brokerage_friction": "Moderate",
+   "typical_days_to_open": "10-28 days",
+   "typical_days_to_open_min": 10,
+   "typical_days_to_open_max": 28,
+   "friction_score": 3,
+   "fbar_and_8938_applicable": "Yes ($10,000 FBAR / Form 8938)",
+   "us_citizen_friction_notes": "Local currency is pegged strictly at 1.79 per USD (ANG/XCG transition); expect thorough source-of-funds review at MCB.",
+   "primary_source_url": "https://www.centralbank.cw/",
    "verified_date": "2026-12-20"
   },
   {
@@ -1497,6 +1613,34 @@
    "verified_date": "2026-12-20"
   },
   {
+   "slug": "fiji",
+   "country": "Fiji",
+   "iso2": "FJ",
+   "region": "Oceania",
+   "hub_url": "https://pastcustoms.comhttps://pastcustoms.com/expat/fiji",
+   "fatca_iga_model": "No IGA",
+   "fatca_iga_status": "No IGA",
+   "fatca_iga_date": null,
+   "fatca_iga_notes": "Fiji banks (ANZ Fiji, Westpac Fiji, BSP) operate as FATCA-compliant FFIs and routinely open FJD/USD accounts for US citizens with Immigration Approval-in-Principle (for FJD 100k deposits), FRCS TIN, and Form W-9.",
+   "eu_basic_payment_account_right": "Yes",
+   "local_tax_id_required": "Yes",
+   "local_tax_id_name": "US passport + Fiji Immigration AIP/permit + FRCS TIN + proof of address + Form W-9",
+   "residency_card_required": "Yes (Resident Only)",
+   "non_resident_account_possible": "No",
+   "w9_or_fatca_self_cert_required": "Yes",
+   "fatca_friction_tier": "Moderate",
+   "retail_checking_friction": "Moderate",
+   "investment_brokerage_friction": "Moderate",
+   "typical_days_to_open": "5-14 days",
+   "typical_days_to_open_min": 5,
+   "typical_days_to_open_max": 14,
+   "friction_score": 3,
+   "fbar_and_8938_applicable": "Yes ($10,000 FBAR / Form 8938)",
+   "us_citizen_friction_notes": "Save SWIFT wire confirmations for all inward remittances to satisfy Reserve Bank of Fiji exchange-control repatriation rules.",
+   "primary_source_url": "https://www.rbf.gov.fj/",
+   "verified_date": "2026-12-20"
+  },
+  {
    "slug": "finland",
    "country": "Finland",
    "iso2": "FI",
@@ -1522,6 +1666,34 @@
    "fbar_and_8938_applicable": "Yes ($10,000 FBAR / Form 8938)",
    "us_citizen_friction_notes": "EU Directive 2014/92/EU guarantees legal residents a basic payment account, but obtaining full Finnish online banking credentials (strong electronic ID) requires a Henkilotunnus and municipal registration. Local brokerage accounts are routinely closed to US persons.",
    "primary_source_url": "https://www.finanssivalvonta.fi/en/",
+   "verified_date": "2026-12-20"
+  },
+  {
+   "slug": "ghana",
+   "country": "Ghana",
+   "iso2": "GH",
+   "region": "Africa",
+   "hub_url": "https://pastcustoms.comhttps://pastcustoms.com/expat/ghana",
+   "fatca_iga_model": "No IGA",
+   "fatca_iga_status": "Direct FFI Reporting (Non-IGA)",
+   "fatca_iga_date": null,
+   "fatca_iga_notes": "No formal FATCA IGA signed, but Accra Tier-1 banks (Stanbic Bank Ghana, Ecobank, Standard Chartered Ghana, Absa) comply directly via Form W-9 and require the Non-Citizen Ghana Card.",
+   "eu_basic_payment_account_right": "Yes",
+   "local_tax_id_required": "Yes",
+   "local_tax_id_name": "US passport + GIS Residence Permit + Non-Citizen Ghana Card + GRA TIN + lease + Form W-9",
+   "residency_card_required": "Yes (Resident Only)",
+   "non_resident_account_possible": "No",
+   "w9_or_fatca_self_cert_required": "Yes",
+   "fatca_friction_tier": "Low",
+   "retail_checking_friction": "Moderate",
+   "investment_brokerage_friction": "Moderate",
+   "typical_days_to_open": "7-21 days",
+   "typical_days_to_open_min": 7,
+   "typical_days_to_open_max": 21,
+   "friction_score": 3,
+   "fbar_and_8938_applicable": "Yes ($10,000 FBAR / Form 8938)",
+   "us_citizen_friction_notes": "Open paired GHS and USD Foreign Exchange accounts to protect savings against Cedi volatility; MTN Mobile Money (MoMo) handles everyday retail payments.",
+   "primary_source_url": "https://www.bog.gov.gh/",
    "verified_date": "2026-12-20"
   },
   {
@@ -1805,6 +1977,34 @@
    "verified_date": "2026-12-20"
   },
   {
+   "slug": "mauritius",
+   "country": "Mauritius",
+   "iso2": "MU",
+   "region": "Africa",
+   "hub_url": "https://pastcustoms.comhttps://pastcustoms.com/expat/mauritius",
+   "fatca_iga_model": "Model 1",
+   "fatca_iga_status": "Model 1 Reciprocal (In Force)",
+   "fatca_iga_date": "2014-08-29",
+   "fatca_iga_notes": "Mauritius signed a FATCA Model 1 IGA with the US; Tier-1 local banks (MCB, Absa Mauritius, SBM) onboard US citizens smoothly with Form W-9 and EDB permit proof.",
+   "eu_basic_payment_account_right": "Yes",
+   "local_tax_id_required": "Yes",
+   "local_tax_id_name": "US passport + EDB Approval-in-Principle/permit + proof of address + bank reference + Form W-9",
+   "residency_card_required": "Yes (Resident Only)",
+   "non_resident_account_possible": "No",
+   "w9_or_fatca_self_cert_required": "Yes",
+   "fatca_friction_tier": "Low",
+   "retail_checking_friction": "Easy",
+   "investment_brokerage_friction": "Easy",
+   "typical_days_to_open": "5-14 days",
+   "typical_days_to_open_min": 5,
+   "typical_days_to_open_max": 14,
+   "friction_score": 3,
+   "fbar_and_8938_applicable": "Yes ($10,000 FBAR / Form 8938)",
+   "us_citizen_friction_notes": "MCB and Absa Mauritius offer multi-currency MUR/USD/EUR accounts with clean SWIFT incoming wires required for Retired Permit USD 24,000/yr audits.",
+   "primary_source_url": "https://www.bom.mu/",
+   "verified_date": "2026-12-20"
+  },
+  {
    "slug": "mongolia",
    "country": "Mongolia",
    "iso2": "MN",
@@ -1830,6 +2030,62 @@
    "fbar_and_8938_applicable": "Yes ($10,000 FBAR / Form 8938)",
    "us_citizen_friction_notes": "Golomt Bank, Khan Bank, and TDB open MNT and USD accounts with strong mobile apps (SocialPay) for Residence Permit holders; standard source-of-funds rules apply to large outbound USD wires.",
    "primary_source_url": "https://www.mongolbank.mn/en",
+   "verified_date": "2026-12-20"
+  },
+  {
+   "slug": "namibia",
+   "country": "Namibia",
+   "iso2": "NA",
+   "region": "Africa",
+   "hub_url": "https://pastcustoms.comhttps://pastcustoms.com/expat/namibia",
+   "fatca_iga_model": "No IGA",
+   "fatca_iga_status": "Direct FFI Reporting (Non-IGA)",
+   "fatca_iga_date": null,
+   "fatca_iga_notes": "No formal FATCA IGA signed, but major Namibian banks (FNB Namibia, Standard Bank Namibia, Bank Windhoek, Nedbank) are FATCA-compliant FFIs requiring Form W-9 and MHAISS permit proof.",
+   "eu_basic_payment_account_right": "Yes",
+   "local_tax_id_required": "Yes",
+   "local_tax_id_name": "US passport + MHAISS residence/work permit + local address/lease + Form W-9",
+   "residency_card_required": "Yes (Resident Only)",
+   "non_resident_account_possible": "No",
+   "w9_or_fatca_self_cert_required": "Yes",
+   "fatca_friction_tier": "Low",
+   "retail_checking_friction": "Moderate",
+   "investment_brokerage_friction": "Moderate",
+   "typical_days_to_open": "7-14 days",
+   "typical_days_to_open_min": 7,
+   "typical_days_to_open_max": 14,
+   "friction_score": 3,
+   "fbar_and_8938_applicable": "Yes ($10,000 FBAR / Form 8938)",
+   "us_citizen_friction_notes": "NAD is pegged 1:1 to South African Rand (ZAR); FNB Namibia and Standard Bank provide modern digital banking and international wire transfers.",
+   "primary_source_url": "https://www.bon.com.na/",
+   "verified_date": "2026-12-20"
+  },
+  {
+   "slug": "nicaragua",
+   "country": "Nicaragua",
+   "iso2": "NI",
+   "region": "Central America & Caribbean",
+   "hub_url": "https://pastcustoms.comhttps://pastcustoms.com/expat/nicaragua",
+   "fatca_iga_model": "No IGA",
+   "fatca_iga_status": "No IGA",
+   "fatca_iga_date": null,
+   "fatca_iga_notes": "Nicaragua has no bilateral FATCA IGA; major private banks (BAC Credomatic, Lafise Bancentro, Banpro) report directly as FATCA-compliant FFIs and require a cedula de residencia and Form W-9.",
+   "eu_basic_payment_account_right": "Yes",
+   "local_tax_id_required": "Yes",
+   "local_tax_id_name": "US passport + cedula de residencia + utility proof + income verification + Form W-9",
+   "residency_card_required": "Yes (Resident Only)",
+   "non_resident_account_possible": "No",
+   "w9_or_fatca_self_cert_required": "Yes",
+   "fatca_friction_tier": "Moderate",
+   "retail_checking_friction": "Moderate",
+   "investment_brokerage_friction": "Moderate",
+   "typical_days_to_open": "7-21 days",
+   "typical_days_to_open_min": 7,
+   "typical_days_to_open_max": 21,
+   "friction_score": 3,
+   "fbar_and_8938_applicable": "Yes ($10,000 FBAR / Form 8938)",
+   "us_citizen_friction_notes": "BAC Credomatic and Lafise offer dual USD/NIO accounts; verify US bank access and wire policies before relocating.",
+   "primary_source_url": "https://www.superintendencia.gob.ni/",
    "verified_date": "2026-12-20"
   },
   {
@@ -1998,6 +2254,34 @@
    "fbar_and_8938_applicable": "Yes ($10,000 FBAR / Form 8938)",
    "us_citizen_friction_notes": "EU basic payment account right applies to legal residents; ING Romania, Banca Transilvania, and BCR open RON/EUR accounts once CNP residence permit is issued, with W-9 collection.",
    "primary_source_url": "https://www.bnr.ro/Home.aspx",
+   "verified_date": "2026-12-20"
+  },
+  {
+   "slug": "rwanda",
+   "country": "Rwanda",
+   "iso2": "RW",
+   "region": "Africa",
+   "hub_url": "https://pastcustoms.comhttps://pastcustoms.com/expat/rwanda",
+   "fatca_iga_model": "No IGA",
+   "fatca_iga_status": "Direct FFI Reporting (Non-IGA)",
+   "fatca_iga_date": null,
+   "fatca_iga_notes": "No formal FATCA IGA signed, but Kigali Tier-1 banks (Bank of Kigali, I&M Bank Rwanda, Equity Bank Rwanda) onboard US expats smoothly with DGIE residence card and Form W-9.",
+   "eu_basic_payment_account_right": "Yes",
+   "local_tax_id_required": "Yes",
+   "local_tax_id_name": "US passport + DGIE Foreigner ID/permit + Kigali lease + Form W-9",
+   "residency_card_required": "Yes (Resident Only)",
+   "non_resident_account_possible": "No",
+   "w9_or_fatca_self_cert_required": "Yes",
+   "fatca_friction_tier": "Low",
+   "retail_checking_friction": "Easy",
+   "investment_brokerage_friction": "Easy",
+   "typical_days_to_open": "3-10 days",
+   "typical_days_to_open_min": 3,
+   "typical_days_to_open_max": 10,
+   "friction_score": 3,
+   "fbar_and_8938_applicable": "Yes ($10,000 FBAR / Form 8938)",
+   "us_citizen_friction_notes": "Paired RWF and USD accounts integrate cleanly with MTN MoMo for cashless Kigali living; Bank of Kigali and I&M Bank are the most expat-friendly.",
+   "primary_source_url": "https://www.bnr.rw/",
    "verified_date": "2026-12-20"
   },
   {
@@ -2253,6 +2537,34 @@
    "verified_date": "2026-12-20"
   },
   {
+   "slug": "turks-and-caicos",
+   "country": "Turks and Caicos",
+   "iso2": "TC",
+   "region": "Central America & Caribbean",
+   "hub_url": "https://pastcustoms.comhttps://pastcustoms.com/expat/turks-and-caicos",
+   "fatca_iga_model": "Model 1",
+   "fatca_iga_status": "Model 1 - In Force",
+   "fatca_iga_date": "2015-08-12",
+   "fatca_iga_notes": "Turks and Caicos has a FATCA Model 1 IGA in force; CIBC Caribbean, Scotiabank TCI, and RBC onboard US PRC and permit holders in US dollars with standard KYC and Form W-9.",
+   "eu_basic_payment_account_right": "Yes",
+   "local_tax_id_required": "Yes",
+   "local_tax_id_name": "US passport + PRC or Annual Residence Permit + Land Register deed/lease + bank references + Form W-9",
+   "residency_card_required": "Yes (Resident Only)",
+   "non_resident_account_possible": "No",
+   "w9_or_fatca_self_cert_required": "Yes",
+   "fatca_friction_tier": "Low",
+   "retail_checking_friction": "Moderate",
+   "investment_brokerage_friction": "Low",
+   "typical_days_to_open": "7-21 days",
+   "typical_days_to_open_min": 7,
+   "typical_days_to_open_max": 21,
+   "friction_score": 3,
+   "fbar_and_8938_applicable": "Yes ($10,000 FBAR / Form 8938)",
+   "us_citizen_friction_notes": "Official currency is USD, eliminating FX conversion friction for US citizens banking on Providenciales.",
+   "primary_source_url": "https://tcifsc.tc/",
+   "verified_date": "2026-12-20"
+  },
+  {
    "slug": "uruguay",
    "country": "Uruguay",
    "iso2": "UY",
@@ -2446,6 +2758,34 @@
    "fbar_and_8938_applicable": "Yes ($10,000 FBAR / Form 8938)",
    "us_citizen_friction_notes": "RBC, Scotiabank, and CIBC Caribbean open BSD (pegged 1:1 USD) accounts for permitted residents, though KYC takes 2-3 weeks; many BEATS nomads keep primary US bank accounts.",
    "primary_source_url": "https://www.centralbankbahamas.com/",
+   "verified_date": "2026-12-20"
+  },
+  {
+   "slug": "bahrain",
+   "country": "Bahrain",
+   "iso2": "BH",
+   "region": "Middle East",
+   "hub_url": "https://pastcustoms.comhttps://pastcustoms.com/expat/bahrain",
+   "fatca_iga_model": "Model 1",
+   "fatca_iga_status": "Model 1 - In Force",
+   "fatca_iga_date": "2017-01-18",
+   "fatca_iga_notes": "Bahrain has a FATCA Model 1 IGA in force with the US; Tier-1 banks (NBB, BBK, Standard Chartered Bahrain) onboard US residents cleanly once the CPR smart ID card is issued.",
+   "eu_basic_payment_account_right": "Yes",
+   "local_tax_id_required": "Yes",
+   "local_tax_id_name": "US passport + Bahrain CPR ID card + employment/CR letter or Golden Residency + lease + Form W-9",
+   "residency_card_required": "Yes (Resident Only)",
+   "non_resident_account_possible": "No",
+   "w9_or_fatca_self_cert_required": "Yes",
+   "fatca_friction_tier": "Low",
+   "retail_checking_friction": "Low",
+   "investment_brokerage_friction": "Low",
+   "typical_days_to_open": "3-10 days",
+   "typical_days_to_open_min": 3,
+   "typical_days_to_open_max": 10,
+   "friction_score": 4,
+   "fbar_and_8938_applicable": "Yes ($10,000 FBAR / Form 8938)",
+   "us_citizen_friction_notes": "BHD is pegged strictly to USD (1 BHD = 2.65 USD); NBB and Standard Chartered support multi-currency BHD/USD accounts.",
+   "primary_source_url": "https://www.cbb.gov.bh/",
    "verified_date": "2026-12-20"
   },
   {

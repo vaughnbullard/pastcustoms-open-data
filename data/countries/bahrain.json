@@ -1,0 +1,562 @@
+{
+  "slug": "bahrain",
+  "name": "Bahrain",
+  "iso2": "BH",
+  "region": "Middle East",
+  "hub_url": "https://pastcustoms.com/expat/bahrain",
+  "last_verified": "2026-12-20",
+  "datasets": {
+    "tax_treaty": {
+      "irs_income_tax_treaty": "No",
+      "treaty_in_force_date": null,
+      "saving_clause_notes": "No US-Bahrain income tax treaty or SSA totalization agreement is in force. Bahrain levies 0% personal income tax and 0% capital gains tax on individuals (10% VAT); US citizens file Form 1040 worldwide and often apply FEIE (Form 2555) to qualifying earned income.",
+      "ssa_totalization": "No",
+      "totalization_in_force_date": null,
+      "tax_system": "Territorial",
+      "special_expat_regimes": [
+        {
+          "name": "0% Personal Income & Capital Gains Tax",
+          "summary": "Bahrain imposes zero personal income tax on salaries, pensions, dividends, and capital gains for both residents and Golden Residency Visa holders."
+        }
+      ],
+      "roth_ira_treatment": "No bilateral treaty; Bahrain levies 0% personal income tax on all retirement distributions.",
+      "sources": [
+        {
+          "authority": "Kingdom of Bahrain",
+          "title": "National Bureau for Revenue (NBR)",
+          "url": "https://www.nbr.gov.bh/",
+          "verified_date": "2026-12-21"
+        },
+        {
+          "authority": "Kingdom of Bahrain",
+          "title": "eGovernment Portal - Golden Residency",
+          "url": "https://www.bahrain.bh/",
+          "verified_date": "2026-12-21"
+        },
+        {
+          "authority": "SSA",
+          "title": "Status of International Social Security Agreements",
+          "url": "https://www.ssa.gov/international/status.html",
+          "verified_date": "2026-12-21"
+        }
+      ]
+    },
+    "visa_thresholds": {
+      "fx_rate_date": "2026-12-20",
+      "has_digital_nomad_visa": false,
+      "has_passive_retirement_visa": true,
+      "has_active_investor_visa": true,
+      "lowest_monthly_income_usd": 10638,
+      "yoy_change_note": "10-year renewable Golden Residency Visa covers BHD 200,000+ (~USD 530k) freehold property owners, retirees (BHD 4,000/mo offshore or BHD 2,000/mo local), and 5-year residents earning BHD 2,000+/mo.",
+      "pathways": [
+        {
+          "visa_name": "Golden Residency Visa (Retiree)",
+          "category": "retirement_passive",
+          "status": "Active",
+          "min_monthly_income_local": 4000,
+          "min_annual_income_local": 48000,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": "BHD",
+          "min_monthly_income_usd": 10638,
+          "min_annual_income_usd": 127660,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": "2026-12-20",
+          "dependent_addon_notes": "Spouse, children, and parents eligible",
+          "max_duration_notes": "10 years (renewable)",
+          "effective_date": "2022-02-07",
+          "yoy_change_pct": null,
+          "notes": "BHD 4,000/mo foreign pension (or BHD 2,000/mo for retirees who worked 15+ years in Bahrain); requires 90 days/yr stay."
+        },
+        {
+          "visa_name": "Golden Residency Visa (Property Investor)",
+          "category": "investor",
+          "status": "Active",
+          "min_monthly_income_local": null,
+          "min_annual_income_local": null,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": "BHD",
+          "min_monthly_income_usd": null,
+          "min_annual_income_usd": null,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": "2026-12-20",
+          "dependent_addon_notes": "Spouse, children, and parents eligible",
+          "max_duration_notes": "10 years (renewable)",
+          "effective_date": "2022-02-07",
+          "yoy_change_pct": null,
+          "notes": "Own BHD 200,000+ (~USD 530,000) in freehold real estate in designated Bahrain freehold zones; 90 days/yr stay."
+        },
+        {
+          "visa_name": "LMRA Employer Work / Sijilat Investor CR",
+          "category": "work",
+          "status": "Active",
+          "min_monthly_income_local": null,
+          "min_annual_income_local": null,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": "BHD",
+          "min_monthly_income_usd": null,
+          "min_annual_income_usd": null,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": "2026-12-20",
+          "dependent_addon_notes": "Family sponsorship available at BHD 400+/mo salary",
+          "max_duration_notes": "2 years (renewable)",
+          "effective_date": "2024-01-01",
+          "yoy_change_pct": null,
+          "notes": "2-year renewable employer-sponsored LMRA work visa or 100% foreign-owned W.L.L. investor CR via Sijilat."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.bahrain.bh/",
+          "authority": "Kingdom of Bahrain",
+          "title": "NPRA Golden Residency Portal",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.lmra.gov.bh/",
+          "authority": "Kingdom of Bahrain",
+          "title": "Labour Market Regulatory Authority (LMRA)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "social_security": {
+      "ssa_year": 2027,
+      "ssa_cola_pct": 3.6,
+      "ssa_single_avg_usd": 2170,
+      "ssa_couple_avg_usd": 3355,
+      "benchmark_cities": "Manama / Riffa",
+      "solo_monthly_cost_usd": 1092,
+      "couple_monthly_cost_usd": 1971,
+      "single_monthly_surplus_usd": 1078,
+      "single_pct_of_ssa_required": 50.3,
+      "single_ssa_covers_100pct": true,
+      "couple_monthly_surplus_usd": 1384,
+      "couple_pct_of_ssa_required": 58.7,
+      "couple_ssa_covers_100pct": true,
+      "retirement_visa_program": "Golden Residency Visa (Retiree)",
+      "retirement_visa_floor_usd": 10638,
+      "retirement_visa_gap_usd": -8468,
+      "single_ssa_qualifies_retirement_visa": "No",
+      "ssa_payments_abroad_allowed": true,
+      "ssa_idd_available": true,
+      "local_tax_category": "Exempt (0% Income Tax)",
+      "local_tax_exempt": true,
+      "local_tax_notes": "No US-Bahrain tax treaty; Bahrain levies 0% personal income tax on all pensions and Social Security benefits.",
+      "sources": [
+        {
+          "url": "https://www.ssa.gov/cola/factsheets/2027.html",
+          "authority": "Social Security Administration (SSA)",
+          "title": "2027 Cost-of-Living Adjustment (COLA) Fact Sheet (3.6% COLA; $2,170 Single / $3,355 Couple)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ssa.gov/international/countrylist6.htm",
+          "authority": "Social Security Administration (SSA)",
+          "title": "Country List 6: International Direct Deposit (IDD) Eligible Countries",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ssa.gov/pubs/EN-05-10137.pdf",
+          "authority": "Social Security Administration (SSA)",
+          "title": "Your Payments While You Are Outside the United States (Pub. EN-05-10137)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "authority": "Past Customs Research",
+          "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (World Bank PPP + BLS + BEA)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "citizenship_clock": {
+      "years_to_permanent_residency": 10,
+      "pr_notes": "10-year renewable Golden Residency Visa grants long-term self-sponsored residency immediately upon meeting property (BHD 200k+) or income rules.",
+      "years_to_citizenship": 25,
+      "citizenship_clock_notes": "25 years of continuous legal residence (15 years for Arab nationals) with fluency in Arabic and real estate ownership under the Bahraini Citizenship Act; naturalization is discretionary and rare.",
+      "physical_presence_days_per_year": 90,
+      "physical_presence_rule": "Golden Residency requires 90 days per year in Bahrain to remain active.",
+      "language_level_required": "Arabic",
+      "language_cefr_tier": "Fluent Arabic required for naturalization",
+      "dual_citizenship_allowed": "No",
+      "dual_citizenship_notes": "Bahrain generally does not permit dual citizenship for naturalized foreigners.",
+      "citizenship_by_descent": "Bahraini father (limited maternal transmission).",
+      "citizenship_test_required": "No",
+      "recent_law_change_2024_2026": "BHD 200,000+ property grants 10-year renewable Golden Residency, not citizenship.",
+      "sources": [
+        {
+          "title": "Bahrain eGovernment Portal",
+          "authority": "Kingdom of Bahrain",
+          "url": "https://www.bahrain.bh/",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "healthcare": {
+      "public_healthcare_system": "Royal Bahrain Hospital, American Mission Hospital & Bahrain Specialist",
+      "public_access_tier": "Contributory / Buy-In",
+      "public_eligibility_wait_label": "Immediate English-speaking private hospital access across Manama; public care available at nominal resident fees",
+      "public_eligibility_wait_months": 40,
+      "public_eligibility_notes": "Bahrain offers high-standard English-speaking private hospitals including American Mission Hospital and Royal Bahrain Hospital; employers typically provide private coverage and Golden Residency holders carry private insurance.",
+      "statutory_buy_in_type": "Private Bahrain or International Expat Health Insurance",
+      "statutory_buy_in_local": "Mandatory for Golden Residency and standard on LMRA work visas",
+      "statutory_buy_in_usd_monthly": 220,
+      "private_insurance_monthly_usd_age_40": [
+        170,
+        390
+      ],
+      "private_insurance_monthly_usd_age_60": [
+        360,
+        780
+      ],
+      "private_insurance_notes": "Private health plans in Bahrain run roughly $170-$390/mo at age 40 and $360-$780/mo at age 60.",
+      "visa_private_insurance_mandate": "Yes",
+      "visa_insurance_notes": "Valid health insurance covering Bahrain is required for Golden Residency Visa approval.",
+      "medicare_abroad_covered": false,
+      "sources": [
+        {
+          "title": "U.S. Department of State: Bahrain Medical Info",
+          "authority": "U.S. Department of State",
+          "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Bahrain.html",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "banking_fatca": {
+      "fatca_iga_model": "Model 1",
+      "fatca_iga_status": "Model 1 - In Force",
+      "fatca_iga_date": "2017-01-18",
+      "fatca_iga_notes": "Bahrain has a FATCA Model 1 IGA in force with the US; Tier-1 banks (NBB, BBK, Standard Chartered Bahrain) onboard US residents cleanly once the CPR smart ID card is issued.",
+      "eu_basic_payment_account_right": true,
+      "local_tax_id_required": "Yes",
+      "local_tax_id_name": "US passport + Bahrain CPR ID card + employment/CR letter or Golden Residency + lease + Form W-9",
+      "residency_card_required": "Yes (Resident Only)",
+      "non_resident_account_possible": false,
+      "w9_or_fatca_self_cert_required": "Yes",
+      "fatca_friction_tier": "Low",
+      "retail_checking_friction": "Low",
+      "investment_brokerage_friction": "Low",
+      "typical_days_to_open": "3-10 days",
+      "typical_days_to_open_min": 3,
+      "typical_days_to_open_max": 10,
+      "fbar_and_8938_applicable": true,
+      "us_citizen_friction_notes": "BHD is pegged strictly to USD (1 BHD = 2.65 USD); NBB and Standard Chartered support multi-currency BHD/USD accounts.",
+      "friction_score": 4,
+      "sources": [
+        {
+          "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
+          "authority": "U.S. Department of the Treasury",
+          "title": "Foreign Account Tax Compliance Act (FATCA) Intergovernmental Agreement (IGA) Archive",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://eur-lex.europa.eu/eli/dir/2014/92/oj",
+          "authority": "European Union (EUR-Lex)",
+          "title": "Directive 2014/92/EU on Payment Accounts (Basic Payment Account Right for Legal Residents)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.fincen.gov/report-foreign-bank-and-financial-accounts",
+          "authority": "Financial Crimes Enforcement Network (FinCEN)",
+          "title": "Report of Foreign Bank and Financial Accounts (FBAR, FinCEN Form 114 - $10,000 Aggregate Threshold)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.irs.gov/businesses/corporations/summary-of-fatca-reporting-for-us-taxpayers",
+          "authority": "Internal Revenue Service (IRS)",
+          "title": "Summary of FATCA Reporting for U.S. Taxpayers (Form 8938 Thresholds & Comparison to FBAR)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.cbb.gov.bh/",
+          "authority": "Central Bank of Bahrain",
+          "title": "Banking Supervision & FATCA",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "paperwork_apostille": {
+      "hague_apostille_member": "Yes",
+      "hague_apostille_party": "Yes",
+      "hague_apostille_date": true,
+      "hague_status_note": "Hague Apostille Convention member since 2013; US birth, marriage, and degree documents require standard US apostilles without embassy legalization.",
+      "fbi_background_check_required": "Yes",
+      "fbi_check_validity_days": 180,
+      "fbi_background_check_validity_days": 180,
+      "fbi_check_validity_note": "Police clearance certificate required for Golden Residency Visa applications.",
+      "fbi_federal_apostille_required": "Yes: FBI Identity History Summary is a federal document and needs a U.S. Department of State apostille (not a state apostille)",
+      "fbi_check_notes": "Hague Apostille (US State Dept.)",
+      "sworn_translation_required": "No",
+      "sworn_translator_term": "Arabic is official; English is widely accepted",
+      "translation_notes": "NPRA, LMRA, and Sijilat accept English documents directly for most expat filings.",
+      "consular_filing_required": "In-Country Allowed",
+      "consular_filing_notes": "Golden Residency and LMRA/Sijilat permits can be processed online via bahrain.bh and finalized in-country.",
+      "post_arrival_registration_days": 14,
+      "post_arrival_registration_note": "Complete in-country medical exam, LMRA/NPRA biometrics, and collect your CPR smart ID card from iGA.",
+      "biometrics_card_wait_weeks": "CPR Smart ID Card (iGA)",
+      "us_license_exchange": "Full Reciprocity",
+      "us_license_exchange_notes": "US driver's license holders with a Bahrain CPR card can generally exchange directly for a Bahraini license after a vision test.",
+      "paperwork_friction_tier": "Low",
+      "paperwork_friction_score": 2.0,
+      "friction_score_breakdown": {
+        "fbi_background_check": 1.0,
+        "tight_validity_window": 0.0,
+        "sworn_translation": 0.0,
+        "consular_filing": 0.0,
+        "us_license_exchange": 0.0
+      },
+      "sources": [
+        {
+          "url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+          "authority": "HCCH (Hague Conference on Private International Law)",
+          "title": "Status Table: Convention of 5 October 1961 Abolishing the Requirement of Legalisation for Foreign Public Documents (Apostille Convention)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.fbi.gov/services/cjis/identity-history-summary-checks",
+          "authority": "FBI, Criminal Justice Information Services (CJIS)",
+          "title": "Identity History Summary Checks (FBI Background Check)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/office-of-authentications.html",
+          "authority": "U.S. Department of State, Office of Authentications",
+          "title": "Office of Authentications: Federal Apostilles for FBI and Other Federal Documents",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.bahrain.bh/",
+          "authority": "Kingdom of Bahrain",
+          "title": "NPRA & iGA Residency Checklist",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "family_schools": {
+      "school_hub_city": "Manama / Saar",
+      "intl_school_tuition_low_usd": 14800,
+      "intl_school_tuition_median_usd": 18500,
+      "intl_school_tuition_high_usd": 22400,
+      "intl_school_tuition_bands": {
+        "band_1": 14800,
+        "band_2": 18500,
+        "band_3": 22400
+      },
+      "benchmark_school_examples": [
+        "Bahrain School (US / IB) & St. Christopher's School"
+      ],
+      "tuition_school_year": "2026-2027",
+      "tuition_currency_original": "USD",
+      "public_school_access": "Private / International Standard",
+      "public_school_language": "Arabic",
+      "public_school_notes": "Expat families use Bahrain School (US curriculum), St. Christopher's School, or British School of Bahrain in Saar and Isa Town.",
+      "childcare_monthly_usd": 520,
+      "childcare_monthly_usd_range": [
+        360,
+        780
+      ],
+      "childcare_subsidy_notes": "No national fee cap applied to the figure; reported private full-day preschool fees in the hub city.",
+      "family_4_baseline_source_usd": 2906,
+      "family_4_monthly_cost_no_school_usd": 2906,
+      "family_4_monthly_cost_with_2_intl_schools_usd": 5989,
+      "family_cost_formula": "family_comfortable_usd 2,906 (Past Customs 2027 Affordability Index) + 2 x median tuition 18,500 / 12 = 2,906 + 3,083 = 5,989",
+      "dependent_visa_addon_notes": "Golden Residency covers spouse, children, and parents; LMRA work visas sponsor dependents at BHD 400+/mo salary.",
+      "family_affordability_tier": "Moderate",
+      "fx_rate_date": "2026-12-20",
+      "verified_date": "2026-12-20",
+      "intl_school_annual_tuition_usd_range": [
+        14800,
+        22400
+      ],
+      "dependent_income_addon_notes": "Golden Residency covers spouse, children, and parents; LMRA work visas sponsor dependents at BHD 400+/mo salary.",
+      "sources": [
+        {
+          "url": "https://www.dodea.edu/",
+          "authority": "Bahrain School / St. Christopher's",
+          "title": "Published International Tuition Schedule (US / British / IB)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Manama",
+          "authority": "Numbeo Cost of Living (crowdsourced)",
+          "title": "Manama: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "authority": "Past Customs",
+          "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (family_comfortable_usd)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "pet_import": {
+      "iso_microchip_required": "Yes",
+      "microchip_notes": "ISO 11784/11785 15-digit microchip required prior to rabies vaccination.",
+      "rabies_vaccine_wait_days": 30,
+      "rabies_vaccine_notes": "Valid rabies vaccination administered at least 30 days and no more than 12 months before arrival.",
+      "rabies_titer_test_required": "No",
+      "rabies_titer_notes": "No rabies titer test required from the US.",
+      "usda_aphis_endorsement_required": "Yes",
+      "usda_endorsement_notes": "USDA APHIS-endorsed Veterinary Health Certificate required.",
+      "usda_certificate_validity_days": 10,
+      "certificate_validity_notes": "Endorsed within 10 days of travel; advance Bahrain Veterinary Import Permit mandatory.",
+      "mandatory_quarantine": "No",
+      "quarantine_notes": "No quarantine if paperwork and import permit are in order (non-compliant pets face detention).",
+      "tapeworm_treatment_dogs": "No",
+      "import_permit_required": "Yes",
+      "extra_requirements": "Pets must arrive as manifested cargo on several Gulf carriers; check airline heat-embargo rules in summer.",
+      "banned_or_restricted_breeds": "Certain restricted/fighting dog breeds may face import refusal; confirm breed approval on the import permit.",
+      "breed_import_ban": "Yes",
+      "regulatory_framework": "Bahrain Ministry of Municipalities Affairs & Agriculture Import Permit",
+      "pet_friction_score": 2.75,
+      "pet_friction_tier": "Moderate",
+      "friction_score_breakdown": {
+        "base": 1.0,
+        "microchip": 0.25,
+        "rabies_wait": 0.25,
+        "rabies_titer": 0.0,
+        "usda_endorsement": 0.25,
+        "short_certificate_window": 0.25,
+        "quarantine": 0.0,
+        "tapeworm": 0.0,
+        "breed_ban": 0.5,
+        "permit_or_consular": 0.25
+      },
+      "primary_source_url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-bahrain",
+      "primary_source_title": "Pet Travel From the United States to Bahrain",
+      "primary_source_authority": "USDA APHIS, Pet Travel",
+      "verified_date": "2026-12-20",
+      "sources": [
+        {
+          "url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-bahrain",
+          "authority": "USDA APHIS, Pet Travel",
+          "title": "Pet Travel From the United States to Bahrain",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    }
+  },
+  "sources": [
+    {
+      "authority": "Kingdom of Bahrain",
+      "title": "National Bureau for Revenue (NBR)",
+      "url": "https://www.nbr.gov.bh/",
+      "verified_date": "2026-12-21"
+    },
+    {
+      "authority": "Kingdom of Bahrain",
+      "title": "eGovernment Portal - Golden Residency",
+      "url": "https://www.bahrain.bh/",
+      "verified_date": "2026-12-21"
+    },
+    {
+      "authority": "SSA",
+      "title": "Status of International Social Security Agreements",
+      "url": "https://www.ssa.gov/international/status.html",
+      "verified_date": "2026-12-21"
+    },
+    {
+      "url": "https://www.lmra.gov.bh/",
+      "authority": "Kingdom of Bahrain",
+      "title": "Labour Market Regulatory Authority (LMRA)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/cola/factsheets/2027.html",
+      "authority": "Social Security Administration (SSA)",
+      "title": "2027 Cost-of-Living Adjustment (COLA) Fact Sheet (3.6% COLA; $2,170 Single / $3,355 Couple)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/international/countrylist6.htm",
+      "authority": "Social Security Administration (SSA)",
+      "title": "Country List 6: International Direct Deposit (IDD) Eligible Countries",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/pubs/EN-05-10137.pdf",
+      "authority": "Social Security Administration (SSA)",
+      "title": "Your Payments While You Are Outside the United States (Pub. EN-05-10137)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+      "authority": "Past Customs Research",
+      "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (World Bank PPP + BLS + BEA)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
+      "authority": "U.S. Department of the Treasury",
+      "title": "Foreign Account Tax Compliance Act (FATCA) Intergovernmental Agreement (IGA) Archive",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://eur-lex.europa.eu/eli/dir/2014/92/oj",
+      "authority": "European Union (EUR-Lex)",
+      "title": "Directive 2014/92/EU on Payment Accounts (Basic Payment Account Right for Legal Residents)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.fincen.gov/report-foreign-bank-and-financial-accounts",
+      "authority": "Financial Crimes Enforcement Network (FinCEN)",
+      "title": "Report of Foreign Bank and Financial Accounts (FBAR, FinCEN Form 114 - $10,000 Aggregate Threshold)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.irs.gov/businesses/corporations/summary-of-fatca-reporting-for-us-taxpayers",
+      "authority": "Internal Revenue Service (IRS)",
+      "title": "Summary of FATCA Reporting for U.S. Taxpayers (Form 8938 Thresholds & Comparison to FBAR)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.cbb.gov.bh/",
+      "authority": "Central Bank of Bahrain",
+      "title": "Banking Supervision & FATCA",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+      "authority": "HCCH (Hague Conference on Private International Law)",
+      "title": "Status Table: Convention of 5 October 1961 Abolishing the Requirement of Legalisation for Foreign Public Documents (Apostille Convention)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.fbi.gov/services/cjis/identity-history-summary-checks",
+      "authority": "FBI, Criminal Justice Information Services (CJIS)",
+      "title": "Identity History Summary Checks (FBI Background Check)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/office-of-authentications.html",
+      "authority": "U.S. Department of State, Office of Authentications",
+      "title": "Office of Authentications: Federal Apostilles for FBI and Other Federal Documents",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.dodea.edu/",
+      "authority": "Bahrain School / St. Christopher's",
+      "title": "Published International Tuition Schedule (US / British / IB)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.numbeo.com/cost-of-living/in/Manama",
+      "authority": "Numbeo Cost of Living (crowdsourced)",
+      "title": "Manama: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-bahrain",
+      "authority": "USDA APHIS, Pet Travel",
+      "title": "Pet Travel From the United States to Bahrain",
+      "verified_date": "2026-12-20"
+    }
+  ]
+}

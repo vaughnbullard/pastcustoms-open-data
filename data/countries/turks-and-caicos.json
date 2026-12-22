@@ -1,0 +1,556 @@
+{
+  "slug": "turks-and-caicos",
+  "name": "Turks and Caicos",
+  "iso2": "TC",
+  "region": "Central America & Caribbean",
+  "hub_url": "https://pastcustoms.com/expat/turks-and-caicos",
+  "last_verified": "2026-12-20",
+  "datasets": {
+    "tax_treaty": {
+      "irs_income_tax_treaty": "No",
+      "treaty_in_force_date": null,
+      "saving_clause_notes": "No US-Turks and Caicos income tax treaty or SSA totalization agreement is in force. TCI levies 0% personal income tax, 0% capital gains tax, and 0% annual property tax; US citizens file Form 1040 worldwide and may apply FEIE (Form 2555) to qualifying foreign earned income.",
+      "ssa_totalization": "No",
+      "totalization_in_force_date": null,
+      "tax_system": "Territorial",
+      "special_expat_regimes": [
+        {
+          "name": "0% Personal Income, Capital Gains & Property Tax",
+          "summary": "Turks and Caicos levies zero direct income, capital gains, inheritance, or annual property tax; real estate buyers pay one-time stamp duty (up to 10% on Providenciales)."
+        }
+      ],
+      "roth_ira_treatment": "No bilateral treaty; TCI levies 0% local tax on all retirement distributions.",
+      "sources": [
+        {
+          "authority": "Government of Turks and Caicos Islands",
+          "title": "Ministry of Immigration and Border Services",
+          "url": "https://www.gov.tc/immigration/",
+          "verified_date": "2026-12-21"
+        },
+        {
+          "authority": "U.S. Department of State",
+          "title": "Turks and Caicos Travel Information",
+          "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/TurksandCaicosIslands.html",
+          "verified_date": "2026-12-21"
+        },
+        {
+          "authority": "SSA",
+          "title": "Status of International Social Security Agreements",
+          "url": "https://www.ssa.gov/international/status.html",
+          "verified_date": "2026-12-21"
+        }
+      ]
+    },
+    "visa_thresholds": {
+      "fx_rate_date": "2026-12-20",
+      "has_digital_nomad_visa": false,
+      "has_passive_retirement_visa": true,
+      "has_active_investor_visa": true,
+      "lowest_monthly_income_usd": null,
+      "yoy_change_note": "Permanent Residence Certificate (PRC) requires USD 1,000,000 completed home on Providenciales/West Caicos or USD 300,000 on Grand Turk and Family Islands, plus USD 25,000 issuance fee.",
+      "pathways": [
+        {
+          "visa_name": "Permanent Residence Certificate (PRC - Property)",
+          "category": "investor",
+          "status": "Active",
+          "min_monthly_income_local": null,
+          "min_annual_income_local": null,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": "USD",
+          "min_monthly_income_usd": null,
+          "min_annual_income_usd": null,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": "2026-12-20",
+          "dependent_addon_notes": "Spouse and dependent children endorsed on PRC",
+          "max_duration_notes": "Lifetime",
+          "effective_date": "2016-04-01",
+          "yoy_change_pct": null,
+          "notes": "USD 1,000,000+ completed home on Providenciales/West Caicos or USD 300,000+ on Grand Turk/Family Islands, plus USD 25,000 government fee; no local work right."
+        },
+        {
+          "visa_name": "Annual Residence Permit (Home Owner / Independent Means)",
+          "category": "retirement_passive",
+          "status": "Active",
+          "min_monthly_income_local": null,
+          "min_annual_income_local": null,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": "USD",
+          "min_monthly_income_usd": null,
+          "min_annual_income_usd": null,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": "2026-12-20",
+          "dependent_addon_notes": "Spouse and dependents eligible",
+          "max_duration_notes": "1 year (renewable)",
+          "effective_date": "2024-01-01",
+          "yoy_change_pct": null,
+          "notes": "Renewable annual permit for homeowners or financially independent retirees who do not purchase PRC-level property; no local work right."
+        },
+        {
+          "visa_name": "Employer-Sponsored Work Permit",
+          "category": "work",
+          "status": "Active",
+          "min_monthly_income_local": null,
+          "min_annual_income_local": null,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": "USD",
+          "min_monthly_income_usd": null,
+          "min_annual_income_usd": null,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": "2026-12-20",
+          "dependent_addon_notes": "Dependents endorsed subject to income/housing",
+          "max_duration_notes": "1 year (renewable)",
+          "effective_date": "2024-01-01",
+          "yoy_change_pct": null,
+          "notes": "Sponsored by a licensed TCI employer after Belonger labor-market clearance."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.gov.tc/immigration/",
+          "authority": "Government of Turks and Caicos Islands",
+          "title": "Ministry of Immigration - PRC & Permits",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/TurksandCaicosIslands.html",
+          "authority": "U.S. Department of State",
+          "title": "Turks and Caicos Country Info",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "social_security": {
+      "ssa_year": 2027,
+      "ssa_cola_pct": 3.6,
+      "ssa_single_avg_usd": 2170,
+      "ssa_couple_avg_usd": 3355,
+      "benchmark_cities": "Providenciales / Grand Turk",
+      "solo_monthly_cost_usd": 3048,
+      "couple_monthly_cost_usd": 5485,
+      "single_monthly_surplus_usd": -878,
+      "single_pct_of_ssa_required": 140.5,
+      "single_ssa_covers_100pct": false,
+      "couple_monthly_surplus_usd": -2130,
+      "couple_pct_of_ssa_required": 163.5,
+      "couple_ssa_covers_100pct": false,
+      "retirement_visa_program": "Annual Residence Permit (Home Owner / Independent Means)",
+      "retirement_visa_floor_usd": null,
+      "retirement_visa_gap_usd": null,
+      "single_ssa_qualifies_retirement_visa": "Case-by-Case",
+      "ssa_payments_abroad_allowed": true,
+      "ssa_idd_available": true,
+      "local_tax_category": "Exempt (0% Income Tax)",
+      "local_tax_exempt": true,
+      "local_tax_notes": "No US-TCI tax treaty; Turks and Caicos imposes 0% personal income tax on all pensions and Social Security benefits.",
+      "sources": [
+        {
+          "url": "https://www.ssa.gov/cola/factsheets/2027.html",
+          "authority": "Social Security Administration (SSA)",
+          "title": "2027 Cost-of-Living Adjustment (COLA) Fact Sheet (3.6% COLA; $2,170 Single / $3,355 Couple)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ssa.gov/international/countrylist6.htm",
+          "authority": "Social Security Administration (SSA)",
+          "title": "Country List 6: International Direct Deposit (IDD) Eligible Countries",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ssa.gov/pubs/EN-05-10137.pdf",
+          "authority": "Social Security Administration (SSA)",
+          "title": "Your Payments While You Are Outside the United States (Pub. EN-05-10137)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "authority": "Past Customs Research",
+          "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (World Bank PPP + BLS + BEA)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "citizenship_clock": {
+      "years_to_permanent_residency": 0,
+      "pr_notes": "Permanent Residence Certificate (PRC) grants lifetime residency immediately upon qualifying property (USD 300k-1M+) or business investment.",
+      "years_to_citizenship": 5,
+      "citizenship_clock_notes": "5 years of continuous legal residence (including 1 year holding PRC) for British Overseas Territories Citizenship (BOTC) naturalization.",
+      "physical_presence_days_per_year": 183,
+      "physical_presence_rule": "PRC by investment has no rigid annual stay quota to retain residency; BOTC naturalization requires statutory physical presence.",
+      "language_level_required": "English",
+      "language_cefr_tier": "English proficiency and Life in the UK / TCI civics",
+      "dual_citizenship_allowed": "Yes",
+      "dual_citizenship_notes": "BOTC and UK citizenship permit dual nationality alongside US citizenship.",
+      "citizenship_by_descent": "BOTC parent born or naturalized in TCI.",
+      "citizenship_test_required": "No",
+      "recent_law_change_2024_2026": "PRC grants lifetime residency via investment, not immediate citizenship.",
+      "sources": [
+        {
+          "title": "TCI Ministry of Immigration",
+          "authority": "Government of Turks and Caicos Islands",
+          "url": "https://www.gov.tc/immigration/",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "healthcare": {
+      "public_healthcare_system": "Cheshire Hall Medical Centre (Provo) & NHIP / Private Medevac",
+      "public_access_tier": "Private Required / Limited Public",
+      "public_eligibility_wait_label": "Accredited local care on Providenciales and Grand Turk; 90-minute air evacuation to Miami for tertiary care",
+      "public_eligibility_wait_months": 0,
+      "public_eligibility_notes": "Cheshire Hall Medical Centre handles routine and emergency care on Providenciales; US PRC and Annual Permit holders carry comprehensive international health insurance with Miami air-ambulance evacuation.",
+      "statutory_buy_in_type": "Private International Health + Miami Medevac Insurance",
+      "statutory_buy_in_local": "Mandatory for PRC and Annual Residence Permit applications",
+      "statutory_buy_in_usd_monthly": 310,
+      "private_insurance_monthly_usd_age_40": [
+        240,
+        520
+      ],
+      "private_insurance_monthly_usd_age_60": [
+        500,
+        1080
+      ],
+      "private_insurance_notes": "International expat plans including US/Miami evacuation run roughly $240-$520/mo at age 40 and $500-$1,080/mo at age 60.",
+      "visa_private_insurance_mandate": "Yes",
+      "visa_insurance_notes": "Valid health insurance covering Turks and Caicos is required for PRC and Annual Residence Permits.",
+      "medicare_abroad_covered": false,
+      "sources": [
+        {
+          "title": "U.S. Department of State: Turks and Caicos Medical Info",
+          "authority": "U.S. Department of State",
+          "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/TurksandCaicosIslands.html",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "banking_fatca": {
+      "fatca_iga_model": "Model 1",
+      "fatca_iga_status": "Model 1 - In Force",
+      "fatca_iga_date": "2015-08-12",
+      "fatca_iga_notes": "Turks and Caicos has a FATCA Model 1 IGA in force; CIBC Caribbean, Scotiabank TCI, and RBC onboard US PRC and permit holders in US dollars with standard KYC and Form W-9.",
+      "eu_basic_payment_account_right": true,
+      "local_tax_id_required": "Yes",
+      "local_tax_id_name": "US passport + PRC or Annual Residence Permit + Land Register deed/lease + bank references + Form W-9",
+      "residency_card_required": "Yes (Resident Only)",
+      "non_resident_account_possible": false,
+      "w9_or_fatca_self_cert_required": "Yes",
+      "fatca_friction_tier": "Low",
+      "retail_checking_friction": "Moderate",
+      "investment_brokerage_friction": "Low",
+      "typical_days_to_open": "7-21 days",
+      "typical_days_to_open_min": 7,
+      "typical_days_to_open_max": 21,
+      "fbar_and_8938_applicable": true,
+      "us_citizen_friction_notes": "Official currency is USD, eliminating FX conversion friction for US citizens banking on Providenciales.",
+      "friction_score": 3,
+      "sources": [
+        {
+          "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
+          "authority": "U.S. Department of the Treasury",
+          "title": "Foreign Account Tax Compliance Act (FATCA) Intergovernmental Agreement (IGA) Archive",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://eur-lex.europa.eu/eli/dir/2014/92/oj",
+          "authority": "European Union (EUR-Lex)",
+          "title": "Directive 2014/92/EU on Payment Accounts (Basic Payment Account Right for Legal Residents)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.fincen.gov/report-foreign-bank-and-financial-accounts",
+          "authority": "Financial Crimes Enforcement Network (FinCEN)",
+          "title": "Report of Foreign Bank and Financial Accounts (FBAR, FinCEN Form 114 - $10,000 Aggregate Threshold)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.irs.gov/businesses/corporations/summary-of-fatca-reporting-for-us-taxpayers",
+          "authority": "Internal Revenue Service (IRS)",
+          "title": "Summary of FATCA Reporting for U.S. Taxpayers (Form 8938 Thresholds & Comparison to FBAR)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://tcifsc.tc/",
+          "authority": "Turks and Caicos Islands FSC",
+          "title": "Financial Services Supervision",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "paperwork_apostille": {
+      "hague_apostille_member": "Yes",
+      "hague_apostille_party": "Yes",
+      "hague_apostille_date": true,
+      "hague_status_note": "Covered under the UK Hague Apostille extension for British Overseas Territories; US civil and FBI records require standard US apostilles.",
+      "fbi_background_check_required": "Yes",
+      "fbi_check_validity_days": 180,
+      "fbi_background_check_validity_days": 180,
+      "fbi_check_validity_note": "Apostilled FBI Identity History Summary (issued within 6 months) required for PRC and Annual Residence Permits.",
+      "fbi_federal_apostille_required": "Yes: FBI Identity History Summary is a federal document and needs a U.S. Department of State apostille (not a state apostille)",
+      "fbi_check_notes": "Hague Apostille (US State Dept.)",
+      "sworn_translation_required": "No",
+      "sworn_translator_term": "English is the official language",
+      "translation_notes": "All TCI Immigration, Land Registry, and banking documents are processed directly in English.",
+      "consular_filing_required": "In-Country Allowed",
+      "consular_filing_notes": "PRC and Annual Residence Permit files are submitted through local TCI counsel to the Ministry of Immigration.",
+      "post_arrival_registration_days": 30,
+      "post_arrival_registration_note": "Record Land Register deed (for PRC), complete approved medical exam, and endorse passport upon permit approval.",
+      "biometrics_card_wait_weeks": "PRC Certificate / Residence Permit",
+      "us_license_exchange": "Partial",
+      "us_license_exchange_notes": "US license valid for short visits; residents convert to a TCI driver's license (drive on the left).",
+      "paperwork_friction_tier": "Moderate",
+      "paperwork_friction_score": 2.5,
+      "friction_score_breakdown": {
+        "fbi_background_check": 1.0,
+        "tight_validity_window": 0.0,
+        "sworn_translation": 0.0,
+        "consular_filing": 0.0,
+        "us_license_exchange": 0.5
+      },
+      "sources": [
+        {
+          "url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+          "authority": "HCCH (Hague Conference on Private International Law)",
+          "title": "Status Table: Convention of 5 October 1961 Abolishing the Requirement of Legalisation for Foreign Public Documents (Apostille Convention)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.fbi.gov/services/cjis/identity-history-summary-checks",
+          "authority": "FBI, Criminal Justice Information Services (CJIS)",
+          "title": "Identity History Summary Checks (FBI Background Check)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/office-of-authentications.html",
+          "authority": "U.S. Department of State, Office of Authentications",
+          "title": "Office of Authentications: Federal Apostilles for FBI and Other Federal Documents",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.gov.tc/immigration/",
+          "authority": "Government of Turks and Caicos Islands",
+          "title": "PRC & Residence Permit Checklist",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "family_schools": {
+      "school_hub_city": "Providenciales",
+      "intl_school_tuition_low_usd": 13500,
+      "intl_school_tuition_median_usd": 16200,
+      "intl_school_tuition_high_usd": 19800,
+      "intl_school_tuition_bands": {
+        "band_1": 13500,
+        "band_2": 16200,
+        "band_3": 19800
+      },
+      "benchmark_school_examples": [
+        "International School of the Turks and Caicos Islands / British West Indies Collegiate"
+      ],
+      "tuition_school_year": "2026-2027",
+      "tuition_currency_original": "USD",
+      "public_school_access": "Private / International Standard",
+      "public_school_language": "English",
+      "public_school_notes": "Instruction is in English island-wide; US expat families on Providenciales use International School TCI (primary) and BWIC (secondary).",
+      "childcare_monthly_usd": 720,
+      "childcare_monthly_usd_range": [
+        520,
+        1050
+      ],
+      "childcare_subsidy_notes": "No national fee cap applied to the figure; reported private full-day preschool fees in the hub city.",
+      "family_4_baseline_source_usd": 8089,
+      "family_4_monthly_cost_no_school_usd": 8089,
+      "family_4_monthly_cost_with_2_intl_schools_usd": 10789,
+      "family_cost_formula": "family_comfortable_usd 8,089 (Past Customs 2027 Affordability Index) + 2 x median tuition 16,200 / 12 = 8,089 + 2,700 = 10,789",
+      "dependent_visa_addon_notes": "Spouses and dependent children under 18 (or full-time students up to 24) can be endorsed on a Permanent Residence Certificate (PRC).",
+      "family_affordability_tier": "Ultra-Premium",
+      "fx_rate_date": "2026-12-20",
+      "verified_date": "2026-12-20",
+      "intl_school_annual_tuition_usd_range": [
+        13500,
+        19800
+      ],
+      "dependent_income_addon_notes": "Spouses and dependent children under 18 (or full-time students up to 24) can be endorsed on a Permanent Residence Certificate (PRC).",
+      "sources": [
+        {
+          "url": "https://www.internationalschooltci.com/",
+          "authority": "International School TCI / BWIC",
+          "title": "Published Annual Tuition Schedule (English / Cambridge / IB)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Providenciales",
+          "authority": "Numbeo Cost of Living (crowdsourced)",
+          "title": "Providenciales: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "authority": "Past Customs",
+          "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (family_comfortable_usd)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "pet_import": {
+      "iso_microchip_required": "Yes",
+      "microchip_notes": "ISO 15-digit microchip mandatory prior to rabies vaccination.",
+      "rabies_vaccine_wait_days": 30,
+      "rabies_vaccine_notes": "Valid rabies vaccination administered at least 30 days and under 12 months before arrival.",
+      "rabies_titer_test_required": "No",
+      "rabies_titer_notes": "No rabies titer test required for US arrivals.",
+      "usda_aphis_endorsement_required": "Yes",
+      "usda_endorsement_notes": "USDA APHIS-endorsed International Health Certificate required.",
+      "usda_certificate_validity_days": 10,
+      "certificate_validity_notes": "Endorsed within 10 days of travel; advance TCI Animal Import Permit mandatory.",
+      "mandatory_quarantine": "No",
+      "quarantine_notes": "No quarantine for compliant US pets.",
+      "tapeworm_treatment_dogs": "No",
+      "import_permit_required": "Yes",
+      "extra_requirements": "Negative heartworm/Lyme/Ehrlichia test results required for dogs under TCI Department of Agriculture rules.",
+      "banned_or_restricted_breeds": "Restricted fighting dog breeds (including Pit Bull, Dogo Argentino, Fila Brasileiro, Japanese Tosa) are banned from import.",
+      "breed_import_ban": "Yes",
+      "regulatory_framework": "TCI Department of Agriculture Animal Import Permit",
+      "pet_friction_score": 2.75,
+      "pet_friction_tier": "Moderate",
+      "friction_score_breakdown": {
+        "base": 1.0,
+        "microchip": 0.25,
+        "rabies_wait": 0.25,
+        "rabies_titer": 0.0,
+        "usda_endorsement": 0.25,
+        "short_certificate_window": 0.25,
+        "quarantine": 0.0,
+        "tapeworm": 0.0,
+        "breed_ban": 0.5,
+        "permit_or_consular": 0.25
+      },
+      "primary_source_url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-turks-and-caicos-islands",
+      "primary_source_title": "Pet Travel From the United States to Turks and Caicos",
+      "primary_source_authority": "USDA APHIS, Pet Travel",
+      "verified_date": "2026-12-20",
+      "sources": [
+        {
+          "url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-turks-and-caicos-islands",
+          "authority": "USDA APHIS, Pet Travel",
+          "title": "Pet Travel From the United States to Turks and Caicos",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    }
+  },
+  "sources": [
+    {
+      "authority": "Government of Turks and Caicos Islands",
+      "title": "Ministry of Immigration and Border Services",
+      "url": "https://www.gov.tc/immigration/",
+      "verified_date": "2026-12-21"
+    },
+    {
+      "authority": "U.S. Department of State",
+      "title": "Turks and Caicos Travel Information",
+      "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/TurksandCaicosIslands.html",
+      "verified_date": "2026-12-21"
+    },
+    {
+      "authority": "SSA",
+      "title": "Status of International Social Security Agreements",
+      "url": "https://www.ssa.gov/international/status.html",
+      "verified_date": "2026-12-21"
+    },
+    {
+      "url": "https://www.ssa.gov/cola/factsheets/2027.html",
+      "authority": "Social Security Administration (SSA)",
+      "title": "2027 Cost-of-Living Adjustment (COLA) Fact Sheet (3.6% COLA; $2,170 Single / $3,355 Couple)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/international/countrylist6.htm",
+      "authority": "Social Security Administration (SSA)",
+      "title": "Country List 6: International Direct Deposit (IDD) Eligible Countries",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/pubs/EN-05-10137.pdf",
+      "authority": "Social Security Administration (SSA)",
+      "title": "Your Payments While You Are Outside the United States (Pub. EN-05-10137)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+      "authority": "Past Customs Research",
+      "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (World Bank PPP + BLS + BEA)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
+      "authority": "U.S. Department of the Treasury",
+      "title": "Foreign Account Tax Compliance Act (FATCA) Intergovernmental Agreement (IGA) Archive",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://eur-lex.europa.eu/eli/dir/2014/92/oj",
+      "authority": "European Union (EUR-Lex)",
+      "title": "Directive 2014/92/EU on Payment Accounts (Basic Payment Account Right for Legal Residents)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.fincen.gov/report-foreign-bank-and-financial-accounts",
+      "authority": "Financial Crimes Enforcement Network (FinCEN)",
+      "title": "Report of Foreign Bank and Financial Accounts (FBAR, FinCEN Form 114 - $10,000 Aggregate Threshold)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.irs.gov/businesses/corporations/summary-of-fatca-reporting-for-us-taxpayers",
+      "authority": "Internal Revenue Service (IRS)",
+      "title": "Summary of FATCA Reporting for U.S. Taxpayers (Form 8938 Thresholds & Comparison to FBAR)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://tcifsc.tc/",
+      "authority": "Turks and Caicos Islands FSC",
+      "title": "Financial Services Supervision",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+      "authority": "HCCH (Hague Conference on Private International Law)",
+      "title": "Status Table: Convention of 5 October 1961 Abolishing the Requirement of Legalisation for Foreign Public Documents (Apostille Convention)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.fbi.gov/services/cjis/identity-history-summary-checks",
+      "authority": "FBI, Criminal Justice Information Services (CJIS)",
+      "title": "Identity History Summary Checks (FBI Background Check)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/office-of-authentications.html",
+      "authority": "U.S. Department of State, Office of Authentications",
+      "title": "Office of Authentications: Federal Apostilles for FBI and Other Federal Documents",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.internationalschooltci.com/",
+      "authority": "International School TCI / BWIC",
+      "title": "Published Annual Tuition Schedule (English / Cambridge / IB)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.numbeo.com/cost-of-living/in/Providenciales",
+      "authority": "Numbeo Cost of Living (crowdsourced)",
+      "title": "Providenciales: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-turks-and-caicos-islands",
+      "authority": "USDA APHIS, Pet Travel",
+      "title": "Pet Travel From the United States to Turks and Caicos",
+      "verified_date": "2026-12-20"
+    }
+  ]
+}
