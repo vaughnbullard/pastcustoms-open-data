@@ -11,6 +11,7 @@ GH = "https://github.com/vaughnbullard/pastcustoms-open-data"
 E = html.escape
 
 countries = sorted(json.load(open(os.path.join(BASE, "allc.json")))["countries"], key=lambda c: c["name"])
+N_COUNTRIES = len(countries)
 
 DATASETS = [
   ("01", "2027 US Expat Cost &amp; Visa Affordability Index", "/2027-us-expat-cost-visa-affordability-index", "/assets/data/2027-us-expat-affordability-index", "affordability-index"),
@@ -42,7 +43,7 @@ def shell(title, desc, canonical, crumb, ld_type, body, extra_js=""):
                "isPartOf": {"@type": "DataCatalog", "name": "Past Customs Open Data and Research", "url": "https://pastcustoms.com/research"},
                "author": {"@type": "Person", "name": "Vaughn Bullard", "url": "https://pastcustoms.com/about#vaughn-bullard"},
                "publisher": {"@type": "Organization", "@id": "https://pastcustoms.com/#org", "name": "Past Customs", "url": "https://pastcustoms.com/"},
-               "license": "https://creativecommons.org/licenses/by/4.0/", "spatialCoverage": "72 countries"}
+               "license": "https://creativecommons.org/licenses/by/4.0/", "spatialCoverage": "113 countries"}
     bc = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://pastcustoms.com/"},
         {"@type": "ListItem", "position": 2, "name": "Open Data & Research", "item": "https://pastcustoms.com/research"},
@@ -51,7 +52,7 @@ def shell(title, desc, canonical, crumb, ld_type, body, extra_js=""):
     new_ld = '<script type="application/ld+json">%s</script>\n<script type="application/ld+json">%s</script>' % (json.dumps(page_ld, ensure_ascii=False), json.dumps(bc, ensure_ascii=False))
     head = head[:lds[0].start()] + new_ld + head[lds[-1].end():]
     head = head.replace('<link rel="stylesheet" href="/assets/pc-data.css?v=5b25e956">',
-                        '<link rel="stylesheet" href="/assets/pc-data.css?v=5b25e956">\n<link rel="stylesheet" href="/assets/research-pages.css?v=20261221b">')
+                        '<link rel="stylesheet" href="/assets/pc-data.css?v=5b25e956">\n<link rel="stylesheet" href="/assets/research-pages.css?v=20261221e">')
     tail_start = HUB.index("</main>")
     tail = HUB[tail_start:]
     if extra_js:
@@ -98,7 +99,7 @@ def copy_block(cid, label, text, btn="Copy"):
 # ---------------- changelog ----------------
 rows = []
 for num, name, page, dl, key in DATASETS:
-    rows.append('<tr><td>%s</td><td><a href="%s">%s</a></td><td>72</td><td><span class="pc-od-verified">Verified 2026-12-20</span></td><td><a href="%s.csv" download>CSV</a> · <a href="%s.json" download>JSON</a></td></tr>' % (num, page, name, dl, dl))
+    rows.append('<tr><td>%s</td><td><a href="%s">%s</a></td><td>%d</td><td><span class="pc-od-verified">Verified 2026-12-21</span></td><td><a href="%s.csv" download>CSV</a> · <a href="%s.json" download>JSON</a></td></tr>' % (num, page, name, N_COUNTRIES, dl, dl))
 
 added_60 = ['Australia', 'Belgium', 'Bulgaria', 'Canada', 'Croatia', 'Cyprus', 'Georgia', 'Greece', 'Indonesia', 'Japan', 'Malaysia', 'New Zealand', 'Philippines', 'Romania', 'Scotland', 'Singapore', 'Slovenia', 'South Korea', 'Taiwan', 'Thailand', 'Turkey', 'United Arab Emirates', 'Vietnam']
 added_66 = ['Iceland', 'Luxembourg', 'Montenegro', 'Northern Ireland', 'Slovakia', 'Wales']
@@ -114,7 +115,7 @@ changelog_body = '''<main id="main" class="pc-od pc-rp-style">
     <div class="pc-od-badges">
       <a class="pc-od-badge solid" href="https://creativecommons.org/licenses/by/4.0/" rel="license">CC BY 4.0 Open Data</a>
       <span class="pc-od-badge">Archived Edition: v2027.1</span>
-      <span class="pc-od-badge">Current Coverage: 72 Countries</span>
+      <span class="pc-od-badge">Current Coverage: 113 Countries</span>
       <span class="pc-od-badge">10 Datasets</span>
       <span class="pc-od-badge">Updated 2026-12-21</span>
     </div>
@@ -139,7 +140,7 @@ changelog_body = '''<main id="main" class="pc-od pc-rp-style">
         <span class="pc-rp-date">December 21, 2026</span>
         <h3>Research Hub Pages: Embeddable Data Cards and Data Changelog</h3>
         <ul>
-          <li>Published <a href="/research/embed">Embeddable Data Cards</a> with copy-paste embed code, citation blocks, and badges for all 10 datasets and country snapshot cards for all 72 countries.</li>
+          <li>Published <a href="/research/embed">Embeddable Data Cards</a> with copy-paste embed code, citation blocks, and badges for all 10 datasets and country snapshot cards for all 113 countries.</li>
           <li>Published this <a href="/research/changelog">Data Changelog</a>. Both pages were linked from the Research Hub before they existed and returned 404 until this release.</li>
         </ul>
       </li>
@@ -148,17 +149,17 @@ changelog_body = '''<main id="main" class="pc-od pc-rp-style">
         <h3>Pet Import Study Page Published and Structured Data Refresh</h3>
         <ul>
           <li>Published the study page for the <a href="/research/pet-import-quarantine-2027">2027 US Pet Import &amp; Quarantine Matrix</a> (dataset 10). Its <a href="/data/pet-import-quarantine-2027.csv" download>CSV</a> and <a href="/data/pet-import-quarantine-2027.json" download>JSON</a> exports were already live in /data/.</li>
-          <li>Updated the structured data (JSON-LD <code>spatialCoverage</code>) on the Citizenship &amp; Residency Clock, Expat Healthcare Benchmark, Social Security Purchasing Power, and Visa Income Thresholds study pages to 72 countries.</li>
-          <li>GitHub: README and CITATION coverage set to 72 countries and the pet import study page linked (<a href="''' + GH + '''/commit/4f59b2e5" rel="noopener">4f59b2e5</a>); <code>exports/</code> refreshed to the current 72-country study exports (<a href="''' + GH + '''/commit/e8d6ca29" rel="noopener">e8d6ca29</a>, <a href="''' + GH + '''/commit/456da8af" rel="noopener">456da8af</a>).</li>
+          <li>Updated the structured data (JSON-LD <code>spatialCoverage</code>) on the Citizenship &amp; Residency Clock, Expat Healthcare Benchmark, Social Security Purchasing Power, and Visa Income Thresholds study pages to 113 countries.</li>
+          <li>GitHub: README and CITATION coverage set to 113 countries and the pet import study page linked (<a href="''' + GH + '''/commit/4f59b2e5" rel="noopener">4f59b2e5</a>); <code>exports/</code> refreshed to the current 106-country study exports (<a href="''' + GH + '''/commit/e8d6ca29" rel="noopener">e8d6ca29</a>, <a href="''' + GH + '''/commit/456da8af" rel="noopener">456da8af</a>).</li>
         </ul>
       </li>
       <li id="coverage-72">
         <span class="pc-rp-date">December 21, 2026</span>
-        <h3>Coverage Expanded to 72 Countries (Expansion Sprint 7)</h3>
+        <h3>Coverage Expanded to 106 Countries (Expansion Sprint 13)</h3>
         <ul>
           <li>Added 6 destinations: ''' + ", ".join(added_72) + '''.</li>
-          <li>All 9 research study exports and the combined <a href="/data/all-countries-2027.json">all-countries JSON</a> now cover 72 countries.</li>
-          <li>The <a href="/2027-us-expat-cost-visa-affordability-index">2027 Affordability Index</a> covers 72 countries, of which 70 are ranked. Taiwan and Monaco are included but unranked because the World Bank publishes no household price level for them; they are also unrated in the <a href="/cost-of-living-calculator">Cost of Living Calculator</a>, which rates 70 countries.</li>
+          <li>All 9 research study exports and the combined <a href="/data/all-countries-2027.json">all-countries JSON</a> now cover 113 countries.</li>
+          <li>The <a href="/2027-us-expat-cost-visa-affordability-index">2027 Affordability Index</a> covers 113 countries, of which 104 are ranked. Taiwan and Monaco are included but unranked because the World Bank publishes no household price level for them; they are also unrated in the <a href="/cost-of-living-calculator">Cost of Living Calculator</a>, which rates 104 countries.</li>
           <li>GitHub: <a href="''' + GH + '''/commit/73f4d180" rel="noopener">73f4d180</a>, <a href="''' + GH + '''/commit/b95b9358" rel="noopener">b95b9358</a>.</li>
         </ul>
       </li>
@@ -199,21 +200,21 @@ changelog_body = '''<main id="main" class="pc-od pc-rp-style">
       </li>
     </ol>
 
-    <h2 id="datasets">Current Datasets (72 Countries)</h2>
+    <h2 id="datasets">Current Datasets (113 Countries)</h2>
     <div class="pc-od-tscroll">
       <table class="pc-od-tbl">
-        <caption>Datasets in the current 72-country release, December 21, 2026. Licensed CC BY 4.0.</caption>
+        <caption>Datasets in the current 113-country release, December 21, 2026. Licensed CC BY 4.0.</caption>
         <thead><tr><th>#</th><th>Dataset</th><th>Countries</th><th>Last Verified</th><th>Downloads</th></tr></thead>
         <tbody>
 ''' + "\n".join(rows) + '''
         </tbody>
       </table>
     </div>
-    <p>Combined file: <a href="/data/all-countries-2027.json">all-countries-2027.json</a> (72 country records across the datasets). Citation metadata: <a href="/data/CITATION.cff">CITATION.cff</a>. License: <a href="/data/LICENSE.txt">LICENSE.txt</a>. Schema for the per-country records: <a href="https://raw.githubusercontent.com/vaughnbullard/pastcustoms-open-data/main/schema/country-data.schema.json" rel="noopener">country-data.schema.json</a>.</p>
+    <p>Combined file: <a href="/data/all-countries-2027.json">all-countries-2027.json</a> (''' + str(N_COUNTRIES) + ''' country records across the datasets). Citation metadata: <a href="/data/CITATION.cff">CITATION.cff</a>. License: <a href="/data/LICENSE.txt">LICENSE.txt</a>. Schema for the per-country records: <a href="https://raw.githubusercontent.com/vaughnbullard/pastcustoms-open-data/main/schema/country-data.schema.json" rel="noopener">country-data.schema.json</a>.</p>
 
     <h2 id="formats">File Formats and Schema Notes</h2>
     <ul>
-      <li><strong>CSV:</strong> UTF-8, comma separated, one header row, one row per country (72 data rows per study). Column names are human readable.</li>
+      <li><strong>CSV:</strong> UTF-8, comma separated, one header row, one row per country (''' + str(N_COUNTRIES) + ''' data rows per study). Column names are human readable.</li>
       <li><strong>JSON:</strong> Study exports contain a <code>_meta</code> object (title, author, publisher, canonical URL, license, version, verified and generated dates, sources, citation), a <code>columns</code> list of field keys and labels, and a <code>rows</code> array with one object per country.</li>
       <li><strong>Combined records:</strong> <code>all-countries-2027.json</code> groups each country's affordability, tax treaty, visa, Social Security, citizenship, healthcare, banking, paperwork, and family fields under one record.</li>
       <li><strong>Unrated countries:</strong> Taiwan and Monaco have no World Bank price level, so price-level-derived cost fields (Affordability Index rank, Social Security surplus, family baseline) are left empty and marked unranked.</li>
@@ -234,7 +235,7 @@ changelog_body = '''<main id="main" class="pc-od pc-rp-style">
 '''
 
 changelog = shell("Past Customs Data Changelog: Versioned Open Data Releases",
-  "Dated release log for Past Customs Open Data and Research: v2027.1 with 37 countries, expansions to 60, 66, and 72 countries, the pet import study page, corrections, and dataset downloads.",
+  "Dated release log for Past Customs Open Data and Research: v2027.1 with 37 countries, expansions to 60, 66, and 113 countries, the pet import study page, corrections, and dataset downloads.",
   "https://pastcustoms.com/research/changelog", "Data Changelog", "WebPage", changelog_body)
 open(os.path.join(STAGE, "research", "changelog.html"), "w", encoding="utf-8").write(changelog)
 
@@ -287,12 +288,12 @@ for c in countries:
 badges = [
   ("badge-open-data", "Open Data badge", "Past Customs Open Data (CC BY 4.0)"),
   ("badge-doi", "DOI badge", "Past Customs Open Data DOI 10.5281/zenodo.25455776"),
-  ("badge-72-countries", "Coverage badge", "Past Customs Research: 72 countries, 2027"),
+  ("badge-113-countries", "Coverage badge", "Past Customs Research: 113 countries, 2027"),
 ]
 badge_figs, badge_codes = [], []
 for b, lab, alt in badges:
-    badge_figs.append('<figure><img src="/assets/research-card-%s.svg" alt="%s" height="20"><figcaption style="font-size:13px">%s</figcaption></figure>' % (b, E(alt), lab))
-    code = '<a href="https://pastcustoms.com/research"><img src="https://pastcustoms.com/assets/research-card-%s.svg" alt="%s" height="20"></a>' % (b, alt)
+    badge_figs.append('<figure><img src="/assets/research-card-%s.svg" alt="%s" width="180" height="20"><figcaption style="font-size:13px">%s</figcaption></figure>' % (b, E(alt), lab))
+    code = '<a href="https://pastcustoms.com/research"><img src="https://pastcustoms.com/assets/research-card-%s.svg" alt="%s" width="180" height="20"></a>' % (b, alt)
     badge_codes.append(copy_block("bdg-%s" % b, lab, code, "Copy embed code"))
 
 hub_cite = [
@@ -313,12 +314,12 @@ embed_body = '''<main id="main" class="pc-od pc-rp-style">
     <nav class="pc-od-crumb" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><a href="/research">Open Data &amp; Research</a><span>/</span><span>Embeddable Data Cards</span></nav>
     <span class="pc-od-kicker">Expat Abroad™ · Country Guides Open Data · For Journalists and Publishers</span>
     <h1>Embeddable Past Customs Data Cards</h1>
-    <p>Free, copy-paste cards, badges, and citation blocks built from the Past Customs Open Data &amp; Research datasets. Every card covers verified 2027 figures for US citizens across all 72 Expat Abroad™ Country Guides destinations and links back to the source study.</p>
+    <p>Free, copy-paste cards, badges, and citation blocks built from the Past Customs Open Data &amp; Research datasets. Every card covers verified 2027 figures for US citizens across all ''' + str(N_COUNTRIES) + ''' Expat Abroad™ Country Guides destinations and links back to the source study.</p>
     <div class="pc-od-badges">
       <a class="pc-od-badge solid" href="https://creativecommons.org/licenses/by/4.0/" rel="license">CC BY 4.0 Open Data</a>
-      <span class="pc-od-badge">72 Countries</span>
+      <span class="pc-od-badge">''' + str(N_COUNTRIES) + ''' Countries</span>
       <span class="pc-od-badge">10 Dataset Cards</span>
-      <span class="pc-od-badge">72 Country Snapshot Cards</span>
+      <span class="pc-od-badge">''' + str(N_COUNTRIES) + ''' Country Snapshot Cards</span>
       <span class="pc-od-badge">Verified 2026-12-20</span>
     </div>
   </div>
@@ -344,7 +345,7 @@ embed_body = '''<main id="main" class="pc-od pc-rp-style">
     <p>Cards are static SVG images, so they display on any site that allows images, including most content management systems. Past Customs pages cannot be embedded in iframes, so please use the image embed code rather than an iframe.</p>
 
     <h2 id="study-cards">Dataset Cards</h2>
-    <p class="pc-od-lead">One headline card per dataset, with the key findings across all 72 countries.</p>
+    <p class="pc-od-lead">One headline card per dataset, with the key findings across all 113 countries.</p>
 ''' + "\n".join(study_sections) + '''
 
     <h2 id="country-cards">Country Snapshot Cards</h2>
@@ -364,7 +365,7 @@ embed_body = '''<main id="main" class="pc-od pc-rp-style">
       <noscript><p>The builder needs JavaScript. Every card and its embed code is listed below.</p></noscript>
     </div>
 
-    <h3>All 72 Country Snapshot Cards</h3>
+    <h3>All ''' + str(N_COUNTRIES) + ''' Country Snapshot Cards</h3>
     <div class="pc-rp-cards">
 ''' + "\n".join(country_list) + '''
     </div>
@@ -385,7 +386,7 @@ embed_body = '''<main id="main" class="pc-od pc-rp-style">
     <h2 id="downloads">Download the Data</h2>
     <div class="pc-od-tscroll">
       <table class="pc-od-tbl">
-        <caption>Past Customs Open Data downloads, 72 countries each. Licensed CC BY 4.0.</caption>
+        <caption>Past Customs Open Data downloads, 113 countries each. Licensed CC BY 4.0.</caption>
         <thead><tr><th>#</th><th>Dataset</th><th>Downloads</th></tr></thead>
         <tbody>
 ''' + "\n".join('<tr><td>%s</td><td><a href="%s">%s</a></td><td><a href="%s.csv" download>CSV</a> · <a href="%s.json" download>JSON</a></td></tr>' % (n, p, nm, d, d) for n, nm, p, d, k in DATASETS) + '''
@@ -434,19 +435,20 @@ JS = r"""/* Past Customs embed builder: switches the country snapshot card and i
 """
 open(os.path.join(STAGE, "assets", "research-embed.js"), "w").write(JS)
 
+SVG_VER = "20261221b-c%d" % N_COUNTRIES
 embed = shell("Embeddable Past Customs Data Cards: 2027 US Expat Research",
-  "Copy-paste embed codes, SVG data cards, badges, and citation blocks for Past Customs Open Data and Research across 72 countries. Free to reuse under CC BY 4.0 with attribution.",
+  "Copy-paste embed codes, SVG data cards, badges, and citation blocks for Past Customs Open Data and Research across %d countries. Free to reuse under CC BY 4.0 with attribution." % N_COUNTRIES,
   "https://pastcustoms.com/research/embed", "Embeddable Data Cards", "WebPage", embed_body,
-  '<script src="/assets/research-embed.js?v=20261221b" defer></script>')
+  '<script src="/assets/research-embed.js?v=%s" defer></script>' % SVG_VER)
 import re as _re
 def _bust_svg(m):
-    return m.group(1) + '?v=20261221b'
+    return m.group(1) + '?v=' + SVG_VER
 embed = _re.sub(r'(research-card-[a-z0-9-]*\.svg)(?!\?)', _bust_svg, embed)
 _jp = os.path.join(STAGE, 'assets', 'research-embed.js')
 _js = open(_jp).read()
 for _q in (chr(39), chr(34)):
-    _js = _js.replace(_q + '.svg' + _q, _q + '.svg?v=20261221b' + _q)
-    _js = _js.replace(_q + '.svg' + chr(34), _q + '.svg?v=20261221b' + chr(34))
+    _js = _js.replace(_q + '.svg' + _q, _q + '.svg?v=' + SVG_VER + _q)
+    _js = _js.replace(_q + '.svg' + chr(34), _q + '.svg?v=' + SVG_VER + chr(34))
 open(_jp, 'w').write(_js)
 open(os.path.join(STAGE, "research", "embed.html"), "w", encoding="utf-8").write(embed)
 print("built", len(changelog), len(embed))

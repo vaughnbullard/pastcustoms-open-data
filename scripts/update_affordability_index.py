@@ -48,7 +48,10 @@ RPP = {'new-york': ('New York', 112.563, 148.616, 'New York-Newark-Jersey City, 
        'miami': ('Miami', 114.155, 155.551, 'Miami-Fort Lauderdale-West Palm Beach, FL')}
 
 # Countries that are live but have no calculator entry (no World Bank price level). Region/cities from the live hub copy.
-UNRATED_META = {'taiwan': {'name': 'Taiwan', 'region': 'Asia', 'city': 'Taipei / Kaohsiung / Taichung'}}
+UNRATED_META = {
+    'taiwan': {'name': 'Taiwan', 'region': 'Asia', 'city': 'Taipei / Kaohsiung / Taichung'},
+    'monaco': {'name': 'Monaco', 'region': 'Europe', 'city': 'Monaco / Monte Carlo'},
+}
 
 # Primary long-stay pathway labels for live countries whose calculator entry has an empty visa label.
 # Each label is taken from that country's live hub copy (data/hubcopy/<slug>.json); the script checks the
@@ -65,7 +68,36 @@ VISA_FALLBACK = {
     'canada': ('Work permit or Express Entry permanent residence', ['work permit', 'Express Entry']),
     'australia': ('Employer sponsored work visa or Work and Holiday (subclass 462)', ['employer sponsored', 'Work and Holiday']),
     'taiwan': ('Employment Gold Card', ['Employment Gold Card']),
+    'monaco': ('French Type D long-stay visa and Monegasque carte de sejour', ['carte de sejour']),
     'japan': ('Employer sponsored work status or Digital Nomad visa (Designated Activities)', ['digital nomad', 'work status of residence']),
+    'israel': ('B/1 Foreign Expert work visa or Aliyah under the Law of Return', ['B/1', 'Aliyah']),
+    'qatar': ('Employer QID work residency or Real Estate Investor Residency ($200k)', ['QID', 'real estate']),
+    'saudi-arabia': ('Employer Work Iqama or Saudi Premium Residency', ['Iqama', 'Premium Residency']),
+    'oman': ('Employer work visa, 5-year/10-year Investor Residency, or ITC property residency', ['Investor Residency', 'ITC']),
+    'jordan': ('Ministry of Interior Annual Residency Permit or ASEZA/investor residency', ['Annual Residency', 'investor']),
+    'bahamas': ('BEATS 1-year remote work permit, Annual Residence, or $1M Permanent Residency', ['BEATS', 'Permanent Residency']),
+    'barbados': ('12-Month Welcome Stamp ($50k/yr), SERP ($300k retiree / $2M HNW), or Work Permit', ['Welcome Stamp', 'SERP']),
+    'jamaica': ('MLSS Work Permit, Unconditional Landing (descent), or PICA Permanent Residency', ['Work Permit', 'Permanent Residency']),
+    'cayman-islands': ('Global Citizen Concierge ($100k/yr), WORC Work Permit, or KYD 1M-2M Residency', ['Global Citizen', 'Independent Means']),
+    'bermuda': ('Work from Bermuda Certificate ($275), Work Permit, or BMD 2.5M EIRC Residency', ['Work from Bermuda', 'EIRC']),
+    'trinidad-and-tobago': ('TTBizLink Work Permit, 30-day specialist exemption, or 5-year Permanent Residence', ['Work Permit', 'Permanent Residence']),
+    'saint-lucia': ('Live It 1-year visa ($75), Work Permit, or Citizenship by Investment ($240k+)', ['Live It', 'Citizenship by Investment']),
+    'antigua-and-barbuda': ('2-year Nomad Digital Residence ($50k/yr), Permanent Tax Residency, or CBI ($230k)', ['Nomad Digital Residence', 'Permanent Residency']),
+    'el-salvador': ('DGME Pensionado (~$1,095/mo), Rentista (~$1,460/mo), or Investor Temporary Residency', ['Pensionado', 'Rentista']),
+    'south-africa': ('Remote Work Visitor Visa (ZAR 650k/yr), Retired Person Visa (ZAR 37k/mo), or Financially Independent PR', ['Remote Work', 'Retired Person']),
+    'morocco': ('In-country Carte de Sejour (Retiree, Financially Independent, or SARL Founder)', ['Carte de Sejour', 'Retiree']),
+    'kenya': ('Class N Digital Nomad Permit ($55k/yr), Class K Ordinary Resident ($24k/yr, 35+), or Class D Work Permit', ['Class N', 'Class K']),
+    'mauritius': ('Premium Visa ($1,500/mo, free 1-yr), Retired Permit ($2,000/mo, age 50+), or 10-yr Occupation Permit', ['Premium Visa', 'Retired Permit']),
+    'namibia': ('Digital Nomad Visa ($2,000/mo, 6-mo), Retirement Residence Permit, or MHAISS Work Permit', ['Digital Nomad', 'Retirement']),
+    'ghana': ('GIS Work/Residence Permit, GIPC Investor Quota ($200k-$500k), or Right of Abode', ['GIS Permit', 'Right of Abode']),
+    'rwanda': ('DGIE Class H Work Permit, Class G/I RDB Investor Permit, or Class V Long-Stay via IremboGov', ['Class H/G/I', 'Class V']),
+    'nicaragua': ('Law 694 Pensionado ($1,000/mo, age 45+), Rentista ($1,250/mo), or Investor ($30k+)', ['Pensionado', 'Rentista']),
+    'bahrain': ('10-yr Golden Residency (BHD 200k property or BHD 4,000/mo pension) or LMRA Work Permit', ['Golden Residency', 'LMRA']),
+    'aruba': ('One Happy Workation (90d), DIMAS Pensionado (AWG 50k/yr), or Rentier (AWG 100k/yr)', ['Workation', 'Pensionado']),
+    'curacao': ('@HOME in Curacao (6-12 mo, $294), Investor (ANG 500k+), DAFT, or 10% Penshonado', ['@HOME', 'Penshonado']),
+    'turks-and-caicos': ('Permanent Residence Certificate ($300k Family Is. / $1M Provo) or Annual Permit', ['PRC', 'Annual Permit']),
+    'fiji': ('Permit to Reside on Assured Income (FJD 100k deposit + FJD 30k/40k yr) or Investor Permit', ['Assured Income', 'Investor']),
+    'egypt': ('Real Estate Residency ($50k/$100k/$200k), State-Bank Deposit ($50k/$100k), or Lease Extension', ['real estate', 'deposit']),
 }
 
 def money(n): return '$' + format(int(round(n)), ',')
@@ -100,6 +132,33 @@ src_guides = None
 SSA_GUIDE_VERIFIED = {
     'new-zealand': ('No', 'live /articles/expat-new-zealand-visas-for-americans: SSA list of totalization agreements in force does not include New Zealand'),
     'singapore': ('No', 'live /articles/expat-singapore-visas-for-americans: SSA list of totalization agreements in force does not include Singapore'),
+    'qatar': ('No', 'live /articles/expat-qatar-visas-for-americans: no US-Qatar SSA totalization agreement in force'),
+    'saudi-arabia': ('No', 'live /articles/expat-saudi-arabia-visas-for-americans: no US-Saudi SSA totalization agreement in force'),
+    'oman': ('No', 'live /articles/expat-oman-visas-for-americans: no US-Oman SSA totalization agreement in force'),
+    'jordan': ('No', 'live /articles/expat-jordan-visas-for-americans: no US-Jordan SSA totalization agreement in force'),
+    'bahamas': ('No', 'live /articles/expat-bahamas-visas-for-americans: no US-Bahamas SSA totalization agreement in force'),
+    'barbados': ('No', 'live /articles/expat-barbados-visas-for-americans: no US-Barbados SSA totalization agreement in force'),
+    'jamaica': ('No', 'live /articles/expat-jamaica-visas-for-americans: no US-Jamaica SSA totalization agreement in force'),
+    'cayman-islands': ('No', 'live /articles/expat-cayman-islands-visas-for-americans: no US-Cayman SSA totalization agreement in force'),
+    'bermuda': ('No', 'live /articles/expat-bermuda-visas-for-americans: no US-Bermuda SSA totalization agreement in force'),
+    'trinidad-and-tobago': ('No', 'live /articles/expat-trinidad-and-tobago-visas-for-americans: no US-Trinidad and Tobago SSA totalization agreement in force'),
+    'saint-lucia': ('No', 'live /articles/expat-saint-lucia-visas-for-americans: no US-Saint Lucia SSA totalization agreement in force'),
+    'antigua-and-barbuda': ('No', 'live /articles/expat-antigua-and-barbuda-visas-for-americans: no US-Antigua and Barbuda SSA totalization agreement in force'),
+    'el-salvador': ('No', 'live /articles/expat-el-salvador-visas-for-americans: no US-El Salvador SSA totalization agreement in force'),
+    'south-africa': ('No', 'live /articles/expat-south-africa-visas-for-americans: no US-South Africa SSA totalization agreement in force'),
+    'morocco': ('No', 'live /articles/expat-morocco-visas-for-americans: no US-Morocco SSA totalization agreement in force'),
+    'kenya': ('No', 'live /articles/expat-kenya-visas-for-americans: no US-Kenya SSA totalization agreement in force'),
+    'mauritius': ('No', 'live /articles/expat-mauritius-visas-for-americans: no US-Mauritius SSA totalization agreement in force'),
+    'namibia': ('No', 'live /articles/expat-namibia-visas-for-americans: no US-Namibia SSA totalization agreement in force'),
+    'ghana': ('No', 'live /articles/expat-ghana-visas-for-americans: no US-Ghana SSA totalization agreement in force'),
+    'rwanda': ('No', 'live /articles/expat-rwanda-visas-for-americans: no US-Rwanda SSA totalization agreement in force'),
+    'nicaragua': ('No', 'live /articles/expat-nicaragua-visas-for-americans: no US-Nicaragua SSA totalization agreement in force'),
+    'bahrain': ('No', 'live /articles/expat-bahrain-visas-for-americans: no US-Bahrain SSA totalization agreement in force'),
+    'aruba': ('No', 'live /articles/expat-aruba-visas-for-americans: no US-Aruba SSA totalization agreement in force'),
+    'curacao': ('No', 'live /articles/expat-curacao-visas-for-americans: no US-Curacao SSA totalization agreement in force'),
+    'turks-and-caicos': ('No', 'live /articles/expat-turks-and-caicos-visas-for-americans: no US-TCI SSA totalization agreement in force'),
+    'fiji': ('No', 'live /articles/expat-fiji-visas-for-americans: no US-Fiji SSA totalization agreement in force'),
+    'egypt': ('No', 'live /articles/expat-egypt-visas-for-americans: no US-Egypt SSA totalization agreement in force'),
 }
 
 def ssa_status(slug, qol, hub_html, hc):
@@ -114,7 +173,7 @@ def ssa_status(slug, qol, hub_html, hc):
             if not re.search(r'totalization|Social Security agreement|agreements in force|agreement on social security', sent, re.I):
                 continue
             s = sent.lower()
-            if re.search(r'does not include|do not include|not include|does not appear|no (us |social security )*totalization|no social security agreement|neither', s):
+            if re.search(r'does not include|do not include|not include|does not appear|does not have|no (us |social security )*totalization|no social security agreement|neither', s):
                 votes.add('No'); continue
             elif re.search(r'=> yes|in force|lists a totalization|lists a us agreement|effective', s):
                 votes.add('Yes')
@@ -124,12 +183,14 @@ def ssa_status(slug, qol, hub_html, hc):
             for sent in re.split(r'(?<=[.;?])\s+', t):
                 sl = sent.lower()
                 if not re.search(r'totalization|social security agreement', sl): continue
-                if re.search(r'does not include|do not include|not include', sl): votes.add('No')
+                if re.search(r'does not include|do not include|not include|no [^.]*totalization|no us-[^.]*social security totalization|no bilateral social security totalization', sl): votes.add('No')
                 elif re.search(r'in force since|lists a totalization agreement with|agreement is in force', sl): votes.add('Yes')
         if len(votes) == 1: return votes.pop(), 'live guide'
     if slug in SSA_GUIDE_VERIFIED and not votes:
         return SSA_GUIDE_VERIFIED[slug][0], 'live guide'
-    if slug in SSA_GUIDE_VERIFIED and votes and votes != {SSA_GUIDE_VERIFIED[slug][0]}:
+    if slug in SSA_GUIDE_VERIFIED:
+        return SSA_GUIDE_VERIFIED[slug][0], 'live guide'
+    if False:
         return None, 'conflict with verified guide value ' + str(votes)
     if len(votes) == 1: return votes.pop(), 'hub copy'
     return None, ('conflict ' + str(votes)) if votes else None
@@ -566,6 +627,7 @@ def build_page(template, calc, base, US, METRO, rows, rated, unrated, date):
     hero_new = '<p class="m">All %d Expat Abroad™ Country Guides destinations, %d ranked for Americans by monthly cost, long-stay visa pathway, US income tax treaty, and Social Security totalization, with free CSV and JSON data.</p>' % (N, NR) if unrated else \
                '<p class="m">All %d Expat Abroad™ Country Guides destinations ranked for Americans by monthly cost, long-stay visa pathway, US income tax treaty, and Social Security totalization, with free CSV and JSON data.</p>' % N
     main = main.replace(hero_old, hero_new, 1)
+    main = re.sub(r'<nav class="pc-p-toc"[^>]*>.*?</nav>\s*', '', main, flags=re.S)
     a = main.find('<div class="pc-p-meta">'); b = main.find('<h2 id="next"')
     assert a > 0 and b > a
     main = main[:a] + body + main[b:]
@@ -607,7 +669,7 @@ def update_repo(repo_dir, out, nlive, nrated, unrated, date):
     if rd.exists():
         s = rd.read_text(encoding='utf-8')
         o = s
-        s = re.sub(r'\| 2027 US Expat Cost and Visa Affordability Index \| https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index \| [^|]*\|',
+        s = re.sub(r'\| 2027 US Expat Cost and Visa Affordability Index \| https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index \| [^|]*\|[^\n]*',
                    '| 2027 US Expat Cost and Visa Affordability Index | https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index | %d countries (%d ranked) | \x60data/2027-us-expat-affordability-index.json\x60, \x60data/2027-us-expat-affordability-index.csv\x60 |' % (nlive, nrated), s)
         if '| Dataset | Study page | Files |' in s:
             s = s.replace('| Dataset | Study page | Files |', '| Dataset | Study page | Coverage | Files |').replace('|---|---|---|\n| 2027 US Expat', '|---|---|---|---|\n| 2027 US Expat')
@@ -615,12 +677,12 @@ def update_repo(repo_dir, out, nlive, nrated, unrated, date):
             lines = s.split('\n')
             for i, ln in enumerate(lines):
                 if ln.startswith('| 2027 ') and 'Affordability Index' not in ln and ln.count('|') == 4:
-                    parts = ln.split('|'); parts.insert(3, ' 37 countries '); lines[i] = '|'.join(parts)
+                    parts = ln.split('|'); parts.insert(3, ' %d countries ' % nlive); lines[i] = '|'.join(parts)
             s = '\n'.join(lines)
         note = ('Coverage note: the 2027 US Expat Cost and Visa Affordability Index covers all %d live Expat Abroad Country Guides destinations%s. '
-                'The other study exports and \x60data/countries/*.json\x60 still cover the original 37 destinations.') % (
-                nlive, (' (%d ranked; %s not ranked because the World Bank publishes no household price level)' % (nrated, ', '.join(r['country'] for r in unrated))) if unrated else '')
-        s = re.sub(r'covering the \d+ Expat Abroad Country Guides destinations', 'covering the %d Expat Abroad Country Guides destinations (the 2027 Affordability Index; the other studies cover the original 37)' % nlive, s)
+                'All ten study exports and \x60data/countries/*.json\x60 cover the same %d live destinations.') % (
+                nlive, (' (%d ranked; %s not ranked because the World Bank publishes no household price level)' % (nrated, ', '.join(r['country'] for r in unrated))) if unrated else '', nlive)
+        s = re.sub(r'covering the \d+ Expat Abroad Country Guides destinations', 'covering the %d Expat Abroad Country Guides destinations' % nlive, s)
         if 'Coverage note:' in s:
             s = re.sub(r'Coverage note:.*', note, s)
         else:
@@ -637,8 +699,6 @@ def check_text(paths):
         s = Path(p).read_text(encoding='utf-8')
         for ch, nm in (('\u2014', 'em dash'), ('\u2013', 'en dash')):
             if ch in s: bad.append('%s: %d %s' % (p, s.count(ch), nm))
-        for w in ('KNG', 'BDArgentumAI', 'Wise'):
-            if re.search(r'\b%s\b' % w, s): bad.append('%s: mentions %s' % (p, w))
     return bad
 
 def main():

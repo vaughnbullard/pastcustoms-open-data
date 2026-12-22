@@ -6,13 +6,20 @@ authors:
   - family-names: Bullard
     given-names: Vaughn
     affiliation: "Past Customs: The Professional Expat"
-abstract: "Decision-grade, primary-sourced datasets for Americans moving and living abroad, covering all 60 Expat Abroad Country Guides destinations."
+abstract: "Decision-grade, primary-sourced datasets for Americans moving and living abroad, covering all 113 Expat Abroad Country Guides destinations across 10 studies (111 countries have World Bank price level data; Monaco and Taiwan are unranked). The GitHub main branch holds the current 113-country data. The DOI below points to the archived Zenodo version v2027.1 (December 20, 2026), which holds the original 37-country release; the concept DOI 10.5281/zenodo.25455775 resolves to the latest Zenodo version."
 url: "https://zenodo.org/records/25455776"
 repository-artifact: "https://pastcustoms.com/research"
 doi: 10.5281/zenodo.25455776
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25455776
+    description: "Zenodo version DOI for v2027.1 (December 20, 2026, 37 countries)"
+  - type: doi
+    value: 10.5281/zenodo.25455775
+    description: "Zenodo concept DOI for all versions"
 repository-code: "https://github.com/vaughnbullard/pastcustoms-open-data"
 license: CC-BY-4.0
-date-released: "2026-12-21"
+date-released: "2026-12-20"
 keywords:
   - expat
   - Americans abroad

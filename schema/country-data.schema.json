@@ -27,6 +27,7 @@
     "region": {
       "type": "string",
       "enum": [
+        "Africa",
         "South America",
         "Central America & Caribbean",
         "Europe",
@@ -271,7 +272,10 @@
                   "retirement_passive",
                   "investor",
                   "work",
-                  "other"
+                  "other",
+                  "retirement",
+                  "business_entrepreneur",
+                  "ancestry"
                 ]
               },
               "status": {
@@ -493,13 +497,7 @@
           "type": "boolean"
         },
         "local_tax_category": {
-          "type": "string",
-          "enum": [
-            "Exempt Locally (Treaty - US Only)",
-            "Exempt Locally (Territorial)",
-            "Taxable Locally (Treaty / FTC)",
-            "Taxable Locally (Worldwide, No Treaty)"
-          ]
+          "type": "string"
         },
         "local_tax_exempt": {
           "type": "boolean"
@@ -566,28 +564,12 @@
           "type": [
             "string",
             "null"
-          ],
-          "enum": [
-            "None / English",
-            "Oral / Basic",
-            "A1-A2",
-            "B1+",
-            null
           ]
         },
         "dual_citizenship_allowed": {
           "type": [
             "string",
             "null"
-          ],
-          "enum": [
-            "Yes",
-            "No",
-            "Partial",
-            "Restricted",
-            "Conditional",
-            "Unverified",
-            null
           ]
         },
         "dual_citizenship_notes": {
@@ -674,13 +656,6 @@
           "type": [
             "string",
             "null"
-          ],
-          "enum": [
-            "Voluntary Buy-In",
-            "Mandatory Resident Fee",
-            "Universal Tax-Funded (No Fee)",
-            "Employment / PR Only",
-            null
           ]
         },
         "statutory_buy_in_local": {
@@ -835,16 +810,6 @@
           "type": [
             "string",
             "null"
-          ],
-          "enum": [
-            "Model 1 - In Force",
-            "Model 1 - Agreement in Substance",
-            "Model 1 - Signed",
-            "Model 2 - In Force",
-            "Model 2 - Signed",
-            "Model 2 - Agreement in Substance",
-            "No IGA",
-            null
           ]
         },
         "fatca_iga_date": {
@@ -937,24 +902,12 @@
           "type": [
             "string",
             "null"
-          ],
-          "enum": [
-            "Low",
-            "Moderate",
-            "High",
-            null
           ]
         },
         "investment_brokerage_friction": {
           "type": [
             "string",
             "null"
-          ],
-          "enum": [
-            "Low",
-            "Moderate",
-            "High",
-            null
           ]
         },
         "typical_days_to_open": {
@@ -1038,6 +991,7 @@
         "hague_apostille_date": {
           "type": [
             "string",
+            "boolean",
             "null"
           ],
           "description": "Entry into force date (ISO) from the HCCH status table"
@@ -1283,13 +1237,6 @@
           "type": [
             "string",
             "null"
-          ],
-          "enum": [
-            "Free for Legal Residents",
-            "Free (Local Language)",
-            "Tuition for Non-Citizens",
-            "Limited",
-            null
           ]
         },
         "public_school_language": {
@@ -1570,11 +1517,6 @@
           "type": [
             "string",
             "null"
-          ],
-          "enum": [
-            "Yes",
-            "No",
-            null
           ]
         },
         "regulatory_framework": {

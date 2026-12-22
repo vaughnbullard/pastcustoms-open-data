@@ -23,6 +23,8 @@ def load_csv(name):
     return {r["Country"]: r for r in csv.DictReader(open(os.path.join(DATA, name), encoding="utf-8"))}
 
 allc = {c["name"]: c for c in json.load(open(os.path.join(BASE, "allc.json")))["countries"]}
+N_COUNTRIES = len(allc)
+N_RATED = N_COUNTRIES - 2
 paper = load_csv("relocation-paperwork-apostille-2027.csv")
 stats = json.load(open("/workspace/pastcustoms-open-data/exports/research-hub-stats.json"))
 
@@ -143,7 +145,7 @@ def country_card(name):
 
 STUDIES = [
   ("affordability-index", "01", "2027 Cost and Visa Affordability Index", "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
-   [("72", "countries covered"), ("70", "PLI-ranked"), ("2 unranked", "Taiwan and Monaco, no World Bank price level")]),
+   [(str(N_COUNTRIES), "countries covered"), (str(N_RATED), "PLI-ranked"), ("2 unranked", "Taiwan and Monaco, no World Bank price level")]),
   ("us-tax-treaties-2027", "02", "2027 US Tax Treaty and Totalization Matrix", "https://pastcustoms.com/research/us-tax-treaties-2027", None),
   ("visa-income-thresholds-2027", "03", "2027 Visa Income Threshold Tracker", "https://pastcustoms.com/research/visa-income-thresholds-2027", None),
   ("social-security-purchasing-power-2027", "04", "2027 Social Security Purchasing Power", "https://pastcustoms.com/research/social-security-purchasing-power-2027", None),
@@ -183,9 +185,9 @@ def study_card(key, num, title, url, fixed):
         for ln in wrap(lab, 28)[:3]:
             body.append('<text x="%d" y="%d" font-family="%s" font-size="13" fill="%s">%s</text>' % (x+16, yy, SANS, MUTED, E(ln)))
             yy += 18
-    body.append('<text x="24" y="282" font-family="%s" font-size="12" fill="%s">All 72 Expat Abroad Country Guides destinations. Primary sources linked on every row.</text>' % (SANS, MUTED))
+    body.append('<text x="24" y="282" font-family="%s" font-size="12" fill="%s">All %d Expat Abroad Country Guides destinations. Primary sources linked on every row.</text>' % (SANS, MUTED, N_COUNTRIES))
     foot = {"text": "Source: Past Customs (" + url.replace("https://", "") + ") - CC BY 4.0",
-            "desc": "%s: headline findings across 72 countries from Past Customs Open Data and Research. Source: Past Customs." % title}
+            "desc": "%s: headline findings across %d countries from Past Customs Open Data and Research. Source: Past Customs." % (title, N_COUNTRIES)}
     return frame(680, 320, "PAST CUSTOMS RESEARCH - DATASET " + num, title, "\n".join(body), foot)
 
 def badge(label, value, color):
@@ -212,6 +214,6 @@ for key, num, title, url, fixed in STUDIES:
     manifest["studies"].append({"key": key, "num": num, "title": title, "url": url})
 open(os.path.join(OUT, "research-card-badge-open-data.svg"), "w", encoding="utf-8").write(badge("Past Customs", "Open Data CC BY 4.0", NAVY))
 open(os.path.join(OUT, "research-card-badge-doi.svg"), "w", encoding="utf-8").write(badge("DOI", "10.5281/zenodo.25455776", NAVY))
-open(os.path.join(OUT, "research-card-badge-72-countries.svg"), "w", encoding="utf-8").write(badge("Past Customs Research", "72 countries, 2027", NAVY))
+open(os.path.join(OUT, "research-card-badge-113-countries.svg"), "w", encoding="utf-8").write(badge("Past Customs Research", "113 countries, 2027", NAVY))
 json.dump(manifest, open(os.path.join(BASE, "cards-manifest.json"), "w"), indent=1)
 print("countries", len(manifest["countries"]), "studies", len(manifest["studies"]))
