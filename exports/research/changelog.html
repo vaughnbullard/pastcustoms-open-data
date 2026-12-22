@@ -34,7 +34,7 @@
       <span class="pc-od-badge">Archived Edition: v2027.1</span>
       <span class="pc-od-badge">Current Coverage: 113 Countries</span>
       <span class="pc-od-badge">10 Datasets</span>
-      <span class="pc-od-badge">Updated 2026-12-21</span>
+      <span class="pc-od-badge">Updated 2026-12-22</span>
     </div>
   </div>
 </div>
@@ -53,6 +53,27 @@
     <h2>Release History</h2>
     <p class="pc-od-lead">Newest first. Dates are release dates. Coverage counts are the number of Expat Abroad™ Country Guides destinations in each dataset at that point, checked against the published CSV files and the <a href="https://github.com/vaughnbullard/pastcustoms-open-data/commits/main" rel="noopener">GitHub commit history</a>.</p>
     <ol class="pc-rp-tl">
+      <li id="cleanup-2026-12-22">
+        <span class="pc-rp-date">December 22, 2026</span>
+        <h3>Corrections: Open Data Consistency Cleanup</h3>
+        <ul>
+          <li>Reconciled all coverage wording to 113 countries, of which 111 are ranked (Monaco and Taiwan are unranked because the World Bank publishes no household price level for them), across the README, CITATION file, study exports, and live pages.</li>
+          <li>Added the 29 missing per-country JSON factsheets to <a href="/data/countries/albania.json">/data/countries/</a>, which now holds all 113 files.</li>
+          <li>Fixed a duplicated site prefix in the <code>hub_url</code> field of 226 records in the Relocation Paperwork &amp; Apostille and US Banking &amp; FATCA studies.</li>
+          <li>Corrected the Dominican Republic pet import note to the official 72 hours before departure for the veterinary exam (source: Dominican Republic Direcci&oacute;n General de Ganader&iacute;a import requirements).</li>
+          <li>Corrected the Denmark researcher and high-earner regime duration to "7 years (84 months)" and removed stale 84-country wording from the Argentina and Switzerland factsheets.</li>
+          <li>GitHub: <a href="https://github.com/vaughnbullard/pastcustoms-open-data/commit/159cdd77" rel="noopener">159cdd77</a>.</li>
+        </ul>
+      </li>
+      <li id="coverage-113">
+        <span class="pc-rp-date">December 22, 2026</span>
+        <h3>Coverage Expanded to 113 Countries (Expansion Sprint 14)</h3>
+        <ul>
+          <li>Added 7 destinations: Bosnia and Herzegovina, Cape Verde, Dominica, Grenada, North Macedonia, Saint Kitts and Nevis, Tanzania.</li>
+          <li>All 9 research study exports and the combined <a href="/data/all-countries-2027.json">all-countries JSON</a> now cover 113 countries.</li>
+          <li>The <a href="/2027-us-expat-cost-visa-affordability-index">2027 Affordability Index</a> covers 113 countries, of which 111 are ranked. Taiwan and Monaco are included but unranked because the World Bank publishes no household price level for them; they are also unrated in the <a href="/cost-of-living-calculator">Cost of Living Calculator</a>, which rates 111 countries.</li>
+        </ul>
+      </li>
       <li id="embed-changelog-2026-12-21">
         <span class="pc-rp-date">December 21, 2026</span>
         <h3>Research Hub Pages: Embeddable Data Cards and Data Changelog</h3>
@@ -75,8 +96,8 @@
         <h3>Coverage Expanded to 106 Countries (Expansion Sprint 13)</h3>
         <ul>
           <li>Added 6 destinations: Albania, Andorra, Armenia, Hong Kong, Monaco, Serbia.</li>
-          <li>All 9 research study exports and the combined <a href="/data/all-countries-2027.json">all-countries JSON</a> now cover 113 countries.</li>
-          <li>The <a href="/2027-us-expat-cost-visa-affordability-index">2027 Affordability Index</a> covers 113 countries, of which 111 are ranked. Taiwan and Monaco are included but unranked because the World Bank publishes no household price level for them; they are also unrated in the <a href="/cost-of-living-calculator">Cost of Living Calculator</a>, which rates 104 countries.</li>
+          <li>All 9 research study exports and the combined <a href="/data/all-countries-2027.json">all-countries JSON</a> then covered 106 countries.</li>
+          <li>The <a href="/2027-us-expat-cost-visa-affordability-index">2027 Affordability Index</a> covered 106 countries at that release, of which 104 were ranked. Taiwan and Monaco were included but unranked because the World Bank publishes no household price level for them; they were also unrated in the <a href="/cost-of-living-calculator">Cost of Living Calculator</a>, which rated 104 countries.</li>
           <li>GitHub: <a href="https://github.com/vaughnbullard/pastcustoms-open-data/commit/73f4d180" rel="noopener">73f4d180</a>, <a href="https://github.com/vaughnbullard/pastcustoms-open-data/commit/b95b9358" rel="noopener">b95b9358</a>.</li>
         </ul>
       </li>
@@ -120,7 +141,7 @@
     <h2 id="datasets">Current Datasets (113 Countries)</h2>
     <div class="pc-od-tscroll">
       <table class="pc-od-tbl">
-        <caption>Datasets in the current 113-country release, December 21, 2026. Licensed CC BY 4.0.</caption>
+        <caption>Datasets in the current 113-country release, December 22, 2026. Licensed CC BY 4.0.</caption>
         <thead><tr><th>#</th><th>Dataset</th><th>Countries</th><th>Last Verified</th><th>Downloads</th></tr></thead>
         <tbody>
 <tr><td>01</td><td><a href="/2027-us-expat-cost-visa-affordability-index">2027 US Expat Cost &amp; Visa Affordability Index</a></td><td>113</td><td><span class="pc-od-verified">Verified 2026-12-21</span></td><td><a href="/assets/data/2027-us-expat-affordability-index.csv" download>CSV</a> · <a href="/assets/data/2027-us-expat-affordability-index.json" download>JSON</a></td></tr>
