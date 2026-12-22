@@ -12,7 +12,7 @@ Last verified: December 21, 2026.
 
 | Dataset | Study page | Coverage | Files |
 |---|---|---|---|
-| 2027 US Expat Cost and Visa Affordability Index | https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index | 90 countries (88 ranked) | `data/2027-us-expat-affordability-index.json`, `data/2027-us-expat-affordability-index.csv` | `data/2027-us-expat-affordability-index.json`, `data/2027-us-expat-affordability-index.csv` | `data/2027-us-expat-affordability-index.json`, `data/2027-us-expat-affordability-index.csv` | `data/2027-us-expat-affordability-index.json`, `data/2027-us-expat-affordability-index.csv` |
+| 2027 US Expat Cost and Visa Affordability Index | https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index | 96 countries (94 ranked) | `data/2027-us-expat-affordability-index.json`, `data/2027-us-expat-affordability-index.csv` | `data/2027-us-expat-affordability-index.json`, `data/2027-us-expat-affordability-index.csv` | `data/2027-us-expat-affordability-index.json`, `data/2027-us-expat-affordability-index.csv` | `data/2027-us-expat-affordability-index.json`, `data/2027-us-expat-affordability-index.csv` |
 | 2027 US Tax Treaties and Totalization Agreements | https://pastcustoms.com/research/us-tax-treaties-2027 | 37 countries | `exports/us-tax-treaties-2027.csv`, `.json` |
 | 2027 Visa Income Thresholds | https://pastcustoms.com/research/visa-income-thresholds-2027 | 37 countries | `exports/visa-income-thresholds-2027.csv`, `.json` |
 | 2027 Social Security Purchasing Power | https://pastcustoms.com/research/social-security-purchasing-power-2027 | 37 countries | `exports/social-security-purchasing-power-2027.csv`, `.json` |
@@ -27,7 +27,7 @@ Last verified: December 21, 2026.
 
 **Coverage footnote:** World Bank WDI does not publish a Price Level Index (PLI) for Taiwan. Taiwan is included in all 72-country datasets with verified statutory tax, visa, citizenship, healthcare, FATCA, apostille, school tuition, and pet-import data, while World Bank PLI-derived living cost fields (Affordability Index rank, Social Security surplus, and Family-of-4 baseline) are explicitly marked `null` / Unranked.
 
-Coverage note: the 2027 US Expat Cost and Visa Affordability Index covers all 90 live Expat Abroad Country Guides destinations (88 ranked; Monaco, Taiwan not ranked because the World Bank publishes no household price level). The other study exports and `data/countries/*.json` still cover the original 37 destinations.
+Coverage note: the 2027 US Expat Cost and Visa Affordability Index covers all 90 live Expat Abroad Country Guides destinations (94 ranked; Monaco, Taiwan not ranked because the World Bank publishes no household price level). The other study exports and `data/countries/*.json` still cover the original 37 destinations.
 
 ## Layout
 
@@ -36,9 +36,9 @@ CITATION.cff                 Citation metadata (GitHub and Zenodo read this)
 LICENSE                      CC BY 4.0
 README.md
 schema/country-data.schema.json
-data/countries/*.json        Combined per-country records (90 countries)
+data/countries/*.json        Combined per-country records (96 countries)
 data/2027-us-expat-affordability-index.csv, .json
-exports/*.csv, exports/*.json  Flat exports per study (90 countries each)
+exports/*.csv, exports/*.json  Flat exports per study (96 countries each)
 scripts/inject_country_factsheets_2027.py  Builds the country hub fact sheets from data/countries
 ```
 

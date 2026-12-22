@@ -1,0 +1,106 @@
+{
+  "slug": "antigua-and-barbuda",
+  "name": "Antigua and Barbuda",
+  "iso2": "AG",
+  "region": "Central America & Caribbean",
+  "hub_url": "https://pastcustoms.com/expat/antigua-and-barbuda",
+  "last_verified": "2026-12-21",
+  "summary": {
+    "slug": "antigua-and-barbuda",
+    "name": "Antigua and Barbuda",
+    "region": "Caribbean",
+    "hub_url": "https://pastcustoms.com/expat/antigua-and-barbuda",
+    "affordability": {
+      "benchmark_cities": "St. John's",
+      "price_level_index_us_100": 81.2,
+      "solo_modest_usd": 1856,
+      "couple_comfortable_usd": 3344,
+      "couple_pct_vs_us_baseline": -19.7,
+      "family_comfortable_usd": 4933
+    },
+    "tax_treaty": {
+      "irs_income_tax_treaty": "No",
+      "treaty_in_force_date": null,
+      "ssa_totalization": "No",
+      "totalization_in_force_date": null,
+      "tax_system": "Territorial",
+      "special_expat_regimes": [
+        "Zero Personal Income Tax (Abolished 2016): Antigua and Barbuda levies 0% personal income tax, 0% capital gains tax, and 0% inheritance tax on all residents, including NDR visa holders.",
+        "Permanent Tax Residency Scheme: Residents maintaining local property, 30+ days physical presence, and USD 100,000+ income can obtain an Antiguan tax residency certificate for a flat USD 20,000 annual levy."
+      ]
+    },
+    "visa": {
+      "lowest_monthly_income_usd": 4167,
+      "digital_nomad": {
+        "name": "Nomad Digital Residence (NDR) Visa",
+        "status": "Active",
+        "min_monthly_income_usd": 4167
+      },
+      "retirement_passive": {
+        "name": null,
+        "status": "Not offered",
+        "min_monthly_income_usd": null
+      }
+    },
+    "social_security": {
+      "solo_monthly_cost_usd": 1856,
+      "single_monthly_surplus_usd": 314,
+      "single_pct_of_ssa_required": 85.5,
+      "single_ssa_covers_100pct": true,
+      "couple_monthly_surplus_usd": 11,
+      "single_ssa_qualifies_retirement_visa": "No Visa Track",
+      "local_tax_category": "Exempt Locally (0% Income Tax)"
+    },
+    "citizenship_clock": {
+      "years_to_permanent_residency": 4,
+      "years_to_citizenship": 7,
+      "physical_presence_days_per_year": 183,
+      "language_level_required": "English",
+      "dual_citizenship_allowed": "Yes",
+      "citizenship_test_required": "No"
+    },
+    "healthcare": {
+      "public_healthcare_system": "Sir Lester Bird Medical Centre & Private Clinics (St. John's)",
+      "public_access_tier": "Private Required / Limited Public",
+      "public_eligibility_wait_label": "Immediate private clinic access in St. John's; complex cases evacuate to Miami or San Juan",
+      "private_insurance_monthly_usd_age_40": [
+        200,
+        440
+      ],
+      "private_insurance_monthly_usd_age_60": [
+        420,
+        900
+      ],
+      "visa_private_insurance_mandate": "Yes"
+    },
+    "banking_fatca": {
+      "fatca_iga_status": "Model 1A IGA (Reciprocal)",
+      "fatca_friction_tier": "Moderate",
+      "non_resident_account_possible": false,
+      "local_tax_id_required": "Yes",
+      "local_tax_id_name": "Passport + NDR or residency letter + local address + 2 references + Form W-9",
+      "eu_basic_payment_account_right": true,
+      "typical_days_to_open": "14-30 days",
+      "investment_brokerage_friction": "High"
+    },
+    "paperwork": {
+      "hague_apostille_member": "Yes",
+      "fbi_background_check_required": "Yes",
+      "sworn_translation_required": "No",
+      "consular_filing_required": "In-Country Allowed",
+      "us_license_exchange": "Partial",
+      "paperwork_friction_tier": "Moderate",
+      "paperwork_friction_score": 2.5
+    },
+    "family_schools": {
+      "school_hub_city": "St. John's",
+      "intl_school_tuition_median_usd": 11800,
+      "childcare_monthly_usd": 500,
+      "public_school_access": "Private / International Standard",
+      "public_school_language": "English",
+      "family_4_monthly_cost_no_school_usd": 4933,
+      "family_4_monthly_cost_with_2_intl_schools_usd": 6900,
+      "family_affordability_tier": "Premium"
+    }
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "slug": "kenya",
+  "name": "Kenya",
+  "iso2": "KE",
+  "region": "Africa",
+  "hub_url": "https://pastcustoms.com/expat/kenya",
+  "last_verified": "2026-12-21",
+  "summary": {
+    "slug": "kenya",
+    "name": "Kenya",
+    "region": "Africa",
+    "hub_url": "https://pastcustoms.com/expat/kenya",
+    "affordability": {
+      "benchmark_cities": "Nairobi / Mombasa",
+      "price_level_index_us_100": 34.8,
+      "solo_modest_usd": 761,
+      "couple_comfortable_usd": 1380,
+      "couple_pct_vs_us_baseline": -66.9,
+      "family_comfortable_usd": 2029
+    },
+    "tax_treaty": {
+      "irs_income_tax_treaty": "No",
+      "treaty_in_force_date": null,
+      "ssa_totalization": "No",
+      "totalization_in_force_date": null,
+      "tax_system": "Territorial",
+      "special_expat_regimes": [
+        "Source-Based Foreign Passive Income Treatment: Kenya primarily taxes income derived from or accrued in Kenya (including work physically performed in Kenya); foreign passive income kept offshore faces limited local tax exposure, though KRA compliance review is required."
+      ]
+    },
+    "visa": {
+      "lowest_monthly_income_usd": 4583,
+      "digital_nomad": {
+        "name": "Class N Digital Nomad Permit",
+        "status": "Active",
+        "min_monthly_income_usd": 4583
+      },
+      "retirement_passive": {
+        "name": null,
+        "status": "Not offered",
+        "min_monthly_income_usd": null
+      }
+    },
+    "social_security": {
+      "solo_monthly_cost_usd": 761,
+      "single_monthly_surplus_usd": 1409,
+      "single_pct_of_ssa_required": 35.1,
+      "single_ssa_covers_100pct": true,
+      "couple_monthly_surplus_usd": 1975,
+      "single_ssa_qualifies_retirement_visa": "No Visa Track",
+      "local_tax_category": "Generally Exempt Locally (Source-Based)"
+    },
+    "citizenship_clock": {
+      "years_to_permanent_residency": 7,
+      "years_to_citizenship": 7,
+      "physical_presence_days_per_year": 183,
+      "language_level_required": "English / Swahili",
+      "dual_citizenship_allowed": "Yes",
+      "citizenship_test_required": "No"
+    },
+    "healthcare": {
+      "public_healthcare_system": "Aga Khan University Hospital & The Nairobi Hospital",
+      "public_access_tier": "Private Required / Limited Public",
+      "public_eligibility_wait_label": "Immediate regional-leading private hospital access in Nairobi; limited rural/coastal trauma care",
+      "private_insurance_monthly_usd_age_40": [
+        145,
+        330
+      ],
+      "private_insurance_monthly_usd_age_60": [
+        320,
+        690
+      ],
+      "visa_private_insurance_mandate": "Yes"
+    },
+    "banking_fatca": {
+      "fatca_iga_status": "Direct FFI Reporting (Non-IGA)",
+      "fatca_friction_tier": "Low",
+      "non_resident_account_possible": false,
+      "local_tax_id_required": "Yes",
+      "local_tax_id_name": "US passport + Alien Card + KRA PIN + proof of address/lease + Form W-9",
+      "eu_basic_payment_account_right": true,
+      "typical_days_to_open": "7-14 days",
+      "investment_brokerage_friction": "Moderate"
+    },
+    "paperwork": {
+      "hague_apostille_member": "No",
+      "fbi_background_check_required": "Yes",
+      "sworn_translation_required": "No",
+      "consular_filing_required": "In-Country Allowed",
+      "us_license_exchange": "Partial",
+      "paperwork_friction_tier": "Moderate",
+      "paperwork_friction_score": 2.5
+    },
+    "family_schools": {
+      "school_hub_city": "Nairobi",
+      "intl_school_tuition_median_usd": 26500,
+      "childcare_monthly_usd": 360,
+      "public_school_access": "Private / International Standard",
+      "public_school_language": "English",
+      "family_4_monthly_cost_no_school_usd": 2029,
+      "family_4_monthly_cost_with_2_intl_schools_usd": 6446,
+      "family_affordability_tier": "Premium"
+    }
+  }
+}

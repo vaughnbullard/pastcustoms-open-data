@@ -1,0 +1,105 @@
+{
+  "slug": "south-africa",
+  "name": "South Africa",
+  "iso2": "ZA",
+  "region": "Africa",
+  "hub_url": "https://pastcustoms.com/expat/south-africa",
+  "last_verified": "2026-12-21",
+  "summary": {
+    "slug": "south-africa",
+    "name": "South Africa",
+    "region": "Africa",
+    "hub_url": "https://pastcustoms.com/expat/south-africa",
+    "affordability": {
+      "benchmark_cities": "Cape Town / Johannesburg",
+      "price_level_index_us_100": 43.3,
+      "solo_modest_usd": 962,
+      "couple_comfortable_usd": 1737,
+      "couple_pct_vs_us_baseline": -58.3,
+      "family_comfortable_usd": 2562
+    },
+    "tax_treaty": {
+      "irs_income_tax_treaty": "Yes",
+      "treaty_in_force_date": "1998-01-01",
+      "ssa_totalization": "No",
+      "totalization_in_force_date": null,
+      "tax_system": "Worldwide",
+      "special_expat_regimes": [
+        "Remote Work Visa SARS Registration Exemption (<183 Days): Foreign remote workers on a Remote Work Visitor Visa spending fewer than 183 days in a 12-month period are exempt from registering as taxpayers with SARS."
+      ]
+    },
+    "visa": {
+      "lowest_monthly_income_usd": 3052,
+      "digital_nomad": {
+        "name": "Remote Work Visitor Visa (Section 11(1)(b))",
+        "status": "Active",
+        "min_monthly_income_usd": 3052
+      },
+      "retirement_passive": {
+        "name": null,
+        "status": "Not offered",
+        "min_monthly_income_usd": null
+      }
+    },
+    "social_security": {
+      "solo_monthly_cost_usd": 962,
+      "single_monthly_surplus_usd": 1208,
+      "single_pct_of_ssa_required": 44.3,
+      "single_ssa_covers_100pct": true,
+      "couple_monthly_surplus_usd": 1618,
+      "single_ssa_qualifies_retirement_visa": "No Visa Track",
+      "local_tax_category": "Exempt Locally (US-SA Tax Treaty Art. 18)"
+    },
+    "citizenship_clock": {
+      "years_to_permanent_residency": 5,
+      "years_to_citizenship": 10,
+      "physical_presence_days_per_year": 183,
+      "language_level_required": "English (or official SA language)",
+      "dual_citizenship_allowed": "Yes",
+      "citizenship_test_required": "No"
+    },
+    "healthcare": {
+      "public_healthcare_system": "Mediclinic, Netcare & Life Healthcare Private Hospital Networks",
+      "public_access_tier": "Private Required / Limited Public",
+      "public_eligibility_wait_label": "Immediate world-class private hospital access in Cape Town and Johannesburg; public hospitals face long waits",
+      "private_insurance_monthly_usd_age_40": [
+        150,
+        340
+      ],
+      "private_insurance_monthly_usd_age_60": [
+        340,
+        740
+      ],
+      "visa_private_insurance_mandate": "Yes"
+    },
+    "banking_fatca": {
+      "fatca_iga_status": "Model 1A IGA (Reciprocal)",
+      "fatca_friction_tier": "Low",
+      "non_resident_account_possible": true,
+      "local_tax_id_required": "Yes",
+      "local_tax_id_name": "Passport + valid SA visa/permit + FICA proof of address + SARS tax number (if resident) + Form W-9",
+      "eu_basic_payment_account_right": true,
+      "typical_days_to_open": "5-14 days",
+      "investment_brokerage_friction": "Moderate"
+    },
+    "paperwork": {
+      "hague_apostille_member": "Yes",
+      "fbi_background_check_required": "Yes",
+      "sworn_translation_required": "No",
+      "consular_filing_required": "Consular Required",
+      "us_license_exchange": "No Exchange",
+      "paperwork_friction_tier": "High",
+      "paperwork_friction_score": 3.5
+    },
+    "family_schools": {
+      "school_hub_city": "Cape Town",
+      "intl_school_tuition_median_usd": 19800,
+      "childcare_monthly_usd": 420,
+      "public_school_access": "Private / International Standard",
+      "public_school_language": "English",
+      "family_4_monthly_cost_no_school_usd": 2562,
+      "family_4_monthly_cost_with_2_intl_schools_usd": 5862,
+      "family_affordability_tier": "Moderate"
+    }
+  }
+}

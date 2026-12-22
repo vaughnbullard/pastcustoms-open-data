@@ -1,7 +1,7 @@
 {
   "registry": "Past Customs US Expat Open Data: canonical 60-country registry",
   "source": "Live /var/www/pastcustoms/expat/*.html and /assets/data/2027-us-expat-affordability-index.csv",
-  "count": 90,
+  "count": 96,
   "countries": [
     {
       "slug": "albania",
@@ -16,6 +16,13 @@
       "iso2": "AD",
       "region": "Europe",
       "hub_url": "https://pastcustoms.com/expat/andorra"
+    },
+    {
+      "slug": "antigua-and-barbuda",
+      "name": "Antigua and Barbuda",
+      "iso2": "AG",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/antigua-and-barbuda"
     },
     {
       "slug": "argentina",
@@ -187,6 +194,20 @@
       "hub_url": "https://pastcustoms.com/expat/ecuador"
     },
     {
+      "slug": "egypt",
+      "name": "Egypt",
+      "iso2": "EG",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/egypt"
+    },
+    {
+      "slug": "el-salvador",
+      "name": "El Salvador",
+      "iso2": "SV",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/el-salvador"
+    },
+    {
       "slug": "england",
       "name": "England",
       "iso2": "GB",
@@ -328,6 +349,13 @@
       "hub_url": "https://pastcustoms.com/expat/jordan"
     },
     {
+      "slug": "kenya",
+      "name": "Kenya",
+      "iso2": "KE",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/kenya"
+    },
+    {
       "slug": "laos",
       "name": "Laos",
       "iso2": "LA",
@@ -396,6 +424,13 @@
       "iso2": "ME",
       "region": "Europe",
       "hub_url": "https://pastcustoms.com/expat/montenegro"
+    },
+    {
+      "slug": "morocco",
+      "name": "Morocco",
+      "iso2": "MA",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/morocco"
     },
     {
       "slug": "nepal",
@@ -544,6 +579,13 @@
       "iso2": "SI",
       "region": "Europe",
       "hub_url": "https://pastcustoms.com/expat/slovenia"
+    },
+    {
+      "slug": "south-africa",
+      "name": "South Africa",
+      "iso2": "ZA",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/south-africa"
     },
     {
       "slug": "south-korea",

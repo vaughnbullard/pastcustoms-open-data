@@ -41,6 +41,18 @@
     "verified_date": "2026-12-20"
    },
    {
+    "url": "https://www.islandacademy.com/",
+    "authority": "Island Academy International",
+    "title": "Published Tuition Schedule (IB PYP/MYP/DP)",
+    "verified_date": "2026-12-20"
+   },
+   {
+    "url": "https://www.numbeo.com/cost-of-living/in/St. John's",
+    "authority": "Numbeo Cost of Living (crowdsourced)",
+    "title": "St. John's: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+    "verified_date": "2026-12-20"
+   },
+   {
     "url": "https://www.state.gov/wp-content/uploads/2026/08/Buenos-Aires-2026-Fact-Sheet-Argentina.pdf",
     "authority": "U.S. Department of State, Office of Overseas Schools",
     "title": "Lincoln School (Asociacion Escuelas Lincoln), Buenos Aires: 2026 Fact Sheet tuition by division",
@@ -329,6 +341,30 @@
     "verified_date": "2026-12-20"
    },
    {
+    "url": "https://www.cacegypt.org/",
+    "authority": "Cairo American College",
+    "title": "Published Tuition Schedule (US/IB Curriculum)",
+    "verified_date": "2026-12-20"
+   },
+   {
+    "url": "https://www.numbeo.com/cost-of-living/in/Cairo",
+    "authority": "Numbeo Cost of Living (crowdsourced)",
+    "title": "Cairo: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+    "verified_date": "2026-12-20"
+   },
+   {
+    "url": "https://www.amschool.edu.sv/",
+    "authority": "Escuela Americana El Salvador",
+    "title": "Published Annual Tuition & Fees (US-Accredited K-12)",
+    "verified_date": "2026-12-20"
+   },
+   {
+    "url": "https://www.numbeo.com/cost-of-living/in/San Salvador",
+    "authority": "Numbeo Cost of Living (crowdsourced)",
+    "title": "San Salvador: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+    "verified_date": "2026-12-20"
+   },
+   {
     "url": "https://www.state.gov/wp-content/uploads/2026/08/London-Cobham-2026-Fact-Sheet-UK.pdf",
     "authority": "U.S. Department of State, Office of Overseas Schools",
     "title": "ACS International School Cobham (London area): 2026 Fact Sheet tuition by division",
@@ -569,6 +605,18 @@
     "verified_date": "2026-12-20"
    },
    {
+    "url": "https://www.isk.ac.ke/",
+    "authority": "International School of Kenya",
+    "title": "Published Annual Tuition Schedule (US/IB Curriculum)",
+    "verified_date": "2026-12-20"
+   },
+   {
+    "url": "https://www.numbeo.com/cost-of-living/in/Nairobi",
+    "authority": "Numbeo Cost of Living (crowdsourced)",
+    "title": "Nairobi: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+    "verified_date": "2026-12-20"
+   },
+   {
     "url": "https://www.vislao.com/",
     "authority": "Vientiane International School",
     "title": "Published Annual Tuition Schedule",
@@ -686,6 +734,18 @@
     "url": "https://www.numbeo.com/cost-of-living/in/Podgorica",
     "authority": "Numbeo Cost of Living (crowdsourced)",
     "title": "Podgorica: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+    "verified_date": "2026-12-20"
+   },
+   {
+    "url": "https://www.cas.ac.ma/",
+    "authority": "Casablanca American School",
+    "title": "Published Tuition Schedule (US/IB Curriculum)",
+    "verified_date": "2026-12-20"
+   },
+   {
+    "url": "https://www.numbeo.com/cost-of-living/in/Casablanca",
+    "authority": "Numbeo Cost of Living (crowdsourced)",
+    "title": "Casablanca: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
     "verified_date": "2026-12-20"
    },
    {
@@ -941,6 +1001,18 @@
     "verified_date": "2026-12-20"
    },
    {
+    "url": "https://www.aisct.org/",
+    "authority": "American International School of Cape Town",
+    "title": "Published Tuition & Capital Fees (US/AP Curriculum)",
+    "verified_date": "2026-12-20"
+   },
+   {
+    "url": "https://www.numbeo.com/cost-of-living/in/Cape Town",
+    "authority": "Numbeo Cost of Living (crowdsourced)",
+    "title": "Cape Town: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+    "verified_date": "2026-12-20"
+   },
+   {
     "url": "https://www.seoulforeign.org/admissions/tuition-and-fees",
     "authority": "Seoul Foreign School",
     "title": "SFS Published Tuition Schedule",
@@ -1101,8 +1173,8 @@
   "fx_rate_date": "2026-12-20",
   "year": 2026,
   "summary": {
-   "total_countries": 90,
-   "median_benchmark_tuition_usd": 23574,
+   "total_countries": 96,
+   "median_benchmark_tuition_usd": 23500,
    "lowest_median_tuition": {
     "country": "Paraguay",
     "usd": 10099
@@ -1111,9 +1183,9 @@
     "country": "England",
     "usd": 47887
    },
-   "median_private_preschool_monthly_usd": 492,
-   "median_family_4_no_school_usd": 3726,
-   "median_family_4_with_2_schools_usd": 7440,
+   "median_private_preschool_monthly_usd": 480,
+   "median_family_4_no_school_usd": 3716,
+   "median_family_4_with_2_schools_usd": 7096,
    "lowest_family_4_with_2_schools": {
     "country": "Paraguay",
     "usd": 3951
@@ -1124,8 +1196,8 @@
    },
    "tier_counts": {
     "Budget-Friendly": 1,
-    "Moderate": 16,
-    "Premium": 46,
+    "Moderate": 20,
+    "Premium": 48,
     "Ultra-Premium": 25
    },
    "public_school_english_instruction": 15,
@@ -1283,6 +1355,33 @@
    "verified_date": "2026-12-20"
   },
   {
+   "slug": "el-salvador",
+   "country": "El Salvador",
+   "iso2": "SV",
+   "region": "Central America & Caribbean",
+   "hub_url": "https://pastcustoms.com/expat/el-salvador",
+   "school_hub_city": "San Salvador",
+   "benchmark_school_examples": "Escuela Americana (The American School of El Salvador)",
+   "tuition_school_year": "2026-2027",
+   "intl_school_tuition_low_usd": 10500,
+   "intl_school_tuition_median_usd": 12200,
+   "intl_school_tuition_high_usd": 13800,
+   "public_school_access": "Private / International Standard",
+   "public_school_language": "English / Spanish",
+   "childcare_monthly_usd": 380,
+   "childcare_monthly_low_usd": 260,
+   "childcare_monthly_high_usd": 580,
+   "childcare_subsidy_notes": "No national fee cap applied to the figure; reported private full-day preschool fees in the hub city.",
+   "family_4_monthly_cost_no_school_usd": 2786,
+   "intl_school_monthly_2_children_usd": 2033,
+   "family_4_monthly_cost_with_2_intl_schools_usd": 4819,
+   "family_cost_formula": "family_comfortable_usd 2,786 (Past Customs 2027 Affordability Index) + 2 x median tuition 12,200 / 12 = 2,786 + 2,033 = 4,819",
+   "dependent_visa_addon_notes": "Spouse and minor children are included on DGME Pensionado/Rentista family applications with apostilled birth and marriage certificates.",
+   "family_affordability_tier": "Moderate",
+   "tuition_source_url": "https://www.amschool.edu.sv/",
+   "verified_date": "2026-12-20"
+  },
+  {
    "slug": "honduras",
    "country": "Honduras",
    "iso2": "HN",
@@ -1388,6 +1487,33 @@
    "dependent_visa_addon_notes": "Pensionado and digital nomad visas: beneficiaries allowed with proof of economic dependence and health insurance.",
    "family_affordability_tier": "Moderate",
    "tuition_source_url": "https://www.state.gov/wp-content/uploads/2026/07/Bogota-2026-Fact-Sheet-Colombia.pdf",
+   "verified_date": "2026-12-20"
+  },
+  {
+   "slug": "egypt",
+   "country": "Egypt",
+   "iso2": "EG",
+   "region": "Africa",
+   "hub_url": "https://pastcustoms.com/expat/egypt",
+   "school_hub_city": "Cairo (Maadi)",
+   "benchmark_school_examples": "Cairo American College (CAC, Maadi)",
+   "tuition_school_year": "2026-2027",
+   "intl_school_tuition_low_usd": 22000,
+   "intl_school_tuition_median_usd": 25500,
+   "intl_school_tuition_high_usd": 28500,
+   "public_school_access": "Private / International Standard",
+   "public_school_language": "English",
+   "childcare_monthly_usd": 240,
+   "childcare_monthly_low_usd": 160,
+   "childcare_monthly_high_usd": 390,
+   "childcare_subsidy_notes": "No national fee cap applied to the figure; reported private full-day preschool fees in the hub city.",
+   "family_4_monthly_cost_no_school_usd": 888,
+   "intl_school_monthly_2_children_usd": 4250,
+   "family_4_monthly_cost_with_2_intl_schools_usd": 5138,
+   "family_cost_formula": "family_comfortable_usd 888 (Past Customs 2027 Affordability Index) + 2 x median tuition 25,500 / 12 = 888 + 4,250 = 5,138",
+   "dependent_visa_addon_notes": "Spouse and minor children are eligible for linked residency permits under Property, Bank-Deposit, Work, or Lease-Backed filings.",
+   "family_affordability_tier": "Moderate",
+   "tuition_source_url": "https://www.cacegypt.org/",
    "verified_date": "2026-12-20"
   },
   {
@@ -1580,6 +1706,33 @@
    "verified_date": "2026-12-20"
   },
   {
+   "slug": "morocco",
+   "country": "Morocco",
+   "iso2": "MA",
+   "region": "Africa",
+   "hub_url": "https://pastcustoms.com/expat/morocco",
+   "school_hub_city": "Casablanca / Rabat",
+   "benchmark_school_examples": "Casablanca American School (CAS) / Rabat American School (RAS)",
+   "tuition_school_year": "2026-2027",
+   "intl_school_tuition_low_usd": 15500,
+   "intl_school_tuition_median_usd": 19200,
+   "intl_school_tuition_high_usd": 22400,
+   "public_school_access": "Private / International Standard",
+   "public_school_language": "English / French",
+   "childcare_monthly_usd": 380,
+   "childcare_monthly_low_usd": 250,
+   "childcare_monthly_high_usd": 560,
+   "childcare_subsidy_notes": "No national fee cap applied to the figure; reported private full-day preschool fees in the hub city.",
+   "family_4_monthly_cost_no_school_usd": 2500,
+   "intl_school_monthly_2_children_usd": 3200,
+   "family_4_monthly_cost_with_2_intl_schools_usd": 5700,
+   "family_cost_formula": "family_comfortable_usd 2,500 (Past Customs 2027 Affordability Index) + 2 x median tuition 19,200 / 12 = 2,500 + 3,200 = 5,700",
+   "dependent_visa_addon_notes": "Spouse and minor children receive linked Carte de Sejour residency with apostilled marriage and birth certificates.",
+   "family_affordability_tier": "Moderate",
+   "tuition_source_url": "https://www.cas.ac.ma/",
+   "verified_date": "2026-12-20"
+  },
+  {
    "slug": "panama",
    "country": "Panama",
    "iso2": "PA",
@@ -1658,6 +1811,33 @@
    "dependent_visa_addon_notes": "Spouse and minor children receive dependent Non-Tourist or Business Visas linked to the principal resident.",
    "family_affordability_tier": "Moderate",
    "tuition_source_url": "https://www.lsnepal.com/",
+   "verified_date": "2026-12-20"
+  },
+  {
+   "slug": "south-africa",
+   "country": "South Africa",
+   "iso2": "ZA",
+   "region": "Africa",
+   "hub_url": "https://pastcustoms.com/expat/south-africa",
+   "school_hub_city": "Cape Town",
+   "benchmark_school_examples": "American International School of Cape Town (AISCT)",
+   "tuition_school_year": "2026-2027",
+   "intl_school_tuition_low_usd": 16500,
+   "intl_school_tuition_median_usd": 19800,
+   "intl_school_tuition_high_usd": 23200,
+   "public_school_access": "Private / International Standard",
+   "public_school_language": "English",
+   "childcare_monthly_usd": 420,
+   "childcare_monthly_low_usd": 280,
+   "childcare_monthly_high_usd": 650,
+   "childcare_subsidy_notes": "No national fee cap applied to the figure; reported private full-day preschool fees in the hub city.",
+   "family_4_monthly_cost_no_school_usd": 2562,
+   "intl_school_monthly_2_children_usd": 3300,
+   "family_4_monthly_cost_with_2_intl_schools_usd": 5862,
+   "family_cost_formula": "family_comfortable_usd 2,562 (Past Customs 2027 Affordability Index) + 2 x median tuition 19,800 / 12 = 2,562 + 3,300 = 5,862",
+   "dependent_visa_addon_notes": "Accompanying spouse and minor children apply for linked visitor/study visas alongside the principal Remote Work, Retired, or Work visa.",
+   "family_affordability_tier": "Moderate",
+   "tuition_source_url": "https://www.aisct.org/",
    "verified_date": "2026-12-20"
   },
   {
@@ -1928,6 +2108,33 @@
    "dependent_visa_addon_notes": "Work-permit/TRC holders sponsor spouse and children under 18 on TT Family Visit Visas / dependent TRCs.",
    "family_affordability_tier": "Premium",
    "tuition_source_url": "https://www.ssis.edu.vn/admissions/tuition-and-fees",
+   "verified_date": "2026-12-20"
+  },
+  {
+   "slug": "kenya",
+   "country": "Kenya",
+   "iso2": "KE",
+   "region": "Africa",
+   "hub_url": "https://pastcustoms.com/expat/kenya",
+   "school_hub_city": "Nairobi",
+   "benchmark_school_examples": "International School of Kenya (ISK, Nairobi)",
+   "tuition_school_year": "2026-2027",
+   "intl_school_tuition_low_usd": 21500,
+   "intl_school_tuition_median_usd": 26500,
+   "intl_school_tuition_high_usd": 31500,
+   "public_school_access": "Private / International Standard",
+   "public_school_language": "English",
+   "childcare_monthly_usd": 360,
+   "childcare_monthly_low_usd": 240,
+   "childcare_monthly_high_usd": 550,
+   "childcare_subsidy_notes": "No national fee cap applied to the figure; reported private full-day preschool fees in the hub city.",
+   "family_4_monthly_cost_no_school_usd": 2029,
+   "intl_school_monthly_2_children_usd": 4417,
+   "family_4_monthly_cost_with_2_intl_schools_usd": 6446,
+   "family_cost_formula": "family_comfortable_usd 2,029 (Past Customs 2027 Affordability Index) + 2 x median tuition 26,500 / 12 = 2,029 + 4,417 = 6,446",
+   "dependent_visa_addon_notes": "Spouse and minor children apply for eFNS Dependant's Passes linked to Class N, Class K, or Class D permits (plus Pupil's Pass for school enrollment).",
+   "family_affordability_tier": "Premium",
+   "tuition_source_url": "https://www.isk.ac.ke/",
    "verified_date": "2026-12-20"
   },
   {
@@ -2252,6 +2459,33 @@
    "dependent_visa_addon_notes": "Nomad Residence Permit and Global Residence Programme: spouse and dependent children may be included.",
    "family_affordability_tier": "Premium",
    "tuition_source_url": "https://www.state.gov/wp-content/uploads/2026/08/Valletta-2026-Fact-Sheet-Malta.pdf",
+   "verified_date": "2026-12-20"
+  },
+  {
+   "slug": "antigua-and-barbuda",
+   "country": "Antigua and Barbuda",
+   "iso2": "AG",
+   "region": "Central America & Caribbean",
+   "hub_url": "https://pastcustoms.com/expat/antigua-and-barbuda",
+   "school_hub_city": "St. John's",
+   "benchmark_school_examples": "Island Academy International (IB World School, Antigua)",
+   "tuition_school_year": "2026-2027",
+   "intl_school_tuition_low_usd": 9500,
+   "intl_school_tuition_median_usd": 11800,
+   "intl_school_tuition_high_usd": 14500,
+   "public_school_access": "Private / International Standard",
+   "public_school_language": "English",
+   "childcare_monthly_usd": 500,
+   "childcare_monthly_low_usd": 350,
+   "childcare_monthly_high_usd": 750,
+   "childcare_subsidy_notes": "No national fee cap applied to the figure; reported private full-day preschool fees in the hub city.",
+   "family_4_monthly_cost_no_school_usd": 4933,
+   "intl_school_monthly_2_children_usd": 1967,
+   "family_4_monthly_cost_with_2_intl_schools_usd": 6900,
+   "family_cost_formula": "family_comfortable_usd 4,933 (Past Customs 2027 Affordability Index) + 2 x median tuition 11,800 / 12 = 4,933 + 1,967 = 6,900",
+   "dependent_visa_addon_notes": "NDR family fee (USD 3,000 total) covers applicant, spouse, and accompanying dependents.",
+   "family_affordability_tier": "Premium",
+   "tuition_source_url": "https://www.islandacademy.com/",
    "verified_date": "2026-12-20"
   },
   {

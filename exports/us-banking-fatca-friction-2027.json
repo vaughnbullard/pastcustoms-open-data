@@ -47,6 +47,12 @@
     "verified_date": "2026-12-20"
    },
    {
+    "url": "https://www.eccb-centralbank.org/",
+    "authority": "Eastern Caribbean Central Bank",
+    "title": "Regional Banking & XCD Peg",
+    "verified_date": "2026-12-20"
+   },
+   {
     "url": "https://www.bcra.gob.ar/",
     "authority": "Banco Central de la Republica Argentina (BCRA)",
     "title": "BCRA Banking Account & Foreign Exchange Regulations",
@@ -185,6 +191,18 @@
     "verified_date": "2026-12-20"
    },
    {
+    "url": "https://www.cbe.org.eg/",
+    "authority": "Central Bank of Egypt",
+    "title": "Banking & Foreign Currency Regulations",
+    "verified_date": "2026-12-20"
+   },
+   {
+    "url": "https://www.bcr.gob.sv/",
+    "authority": "Banco Central de Reserva de El Salvador",
+    "title": "Banking System & USD Monetary Law",
+    "verified_date": "2026-12-20"
+   },
+   {
     "url": "https://www.fca.org.uk/consumers/basic-bank-accounts",
     "authority": "Financial Conduct Authority (FCA UK)",
     "title": "Basic Bank Accounts (Payment Accounts Regulations 2015)",
@@ -299,6 +317,12 @@
     "verified_date": "2026-12-20"
    },
    {
+    "url": "https://www.centralbank.go.ke/",
+    "authority": "Central Bank of Kenya",
+    "title": "Commercial Banking & Foreign Exchange",
+    "verified_date": "2026-12-20"
+   },
+   {
     "url": "https://www.bol.gov.la/",
     "authority": "Bank of the Lao PDR",
     "title": "Foreign Exchange & Banking Regulations",
@@ -356,6 +380,12 @@
     "url": "https://www.cbcg.me/en",
     "authority": "Central Bank of Montenegro",
     "title": "Banking Regulation & Supervision",
+    "verified_date": "2026-12-20"
+   },
+   {
+    "url": "https://www.bkam.ma/",
+    "authority": "Bank Al-Maghrib",
+    "title": "Moroccan Banking & Foreign Exchange Rules",
     "verified_date": "2026-12-20"
    },
    {
@@ -443,12 +473,6 @@
     "verified_date": "2026-12-20"
    },
    {
-    "url": "https://www.eccb-centralbank.org/",
-    "authority": "Eastern Caribbean Central Bank (ECCB)",
-    "title": "Regional Banking Regulation",
-    "verified_date": "2026-12-20"
-   },
-   {
     "url": "https://www.sama.gov.sa/",
     "authority": "Saudi Central Bank (SAMA)",
     "title": "Banking Rules & FATCA Compliance",
@@ -470,6 +494,12 @@
     "url": "https://www.bsi.si/en",
     "authority": "Bank of Slovenia",
     "title": "Bank of Slovenia Basic Payment Account & Supervision",
+    "verified_date": "2026-12-20"
+   },
+   {
+    "url": "https://www.resbank.co.za/",
+    "authority": "South African Reserve Bank (SARB)",
+    "title": "Exchange Control & Banking Regulations",
     "verified_date": "2026-12-20"
    },
    {
@@ -548,19 +578,19 @@
   "citation_apa": "Bullard, V. (2026). 2027 US Citizen Banking & FATCA Friction Index. Past Customs: The Professional Expat™. https://pastcustoms.com/research/us-banking-fatca-friction-2027",
   "year": 2026,
   "summary": {
-   "total_countries": 90,
-   "fatca_iga_model_1": 67,
+   "total_countries": 96,
+   "fatca_iga_model_1": 69,
    "fatca_iga_model_1_in_force": 53,
    "fatca_iga_model_2": 9,
-   "fatca_no_iga": 14,
-   "eu_basic_payment_account_right_2014_92_eu": 47,
-   "non_resident_account_possible": 28,
-   "local_tax_id_mandatory": 51,
-   "friction_tier_low": 14,
-   "friction_tier_moderate": 52,
+   "fatca_no_iga": 18,
+   "eu_basic_payment_account_right_2014_92_eu": 53,
+   "non_resident_account_possible": 29,
+   "local_tax_id_mandatory": 57,
+   "friction_tier_low": 17,
+   "friction_tier_moderate": 55,
    "friction_tier_high": 24,
-   "w9_required_countries": 90,
-   "fbar_and_8938_applicable_countries": 90
+   "w9_required_countries": 96,
+   "fbar_and_8938_applicable_countries": 96
   }
  },
  "columns": [
@@ -1439,6 +1469,34 @@
    "verified_date": "2026-12-20"
   },
   {
+   "slug": "el-salvador",
+   "country": "El Salvador",
+   "iso2": "SV",
+   "region": "Central America & Caribbean",
+   "hub_url": "https://pastcustoms.comhttps://pastcustoms.com/expat/el-salvador",
+   "fatca_iga_model": "No IGA",
+   "fatca_iga_status": "Direct FFI Reporting (Non-IGA)",
+   "fatca_iga_date": null,
+   "fatca_iga_notes": "No formal FATCA IGA signed, but major Salvadoran banks (Banco Agricola, BAC Credomatic, Banco Cuscatlan) register directly as FATCA FFIs and require Form W-9 and a local residency card.",
+   "eu_basic_payment_account_right": "Yes",
+   "local_tax_id_required": "Yes",
+   "local_tax_id_name": "Carnet de Residencia + NIT tax ID + US passport + local utility bill + Form W-9",
+   "residency_card_required": "Yes (Resident Only)",
+   "non_resident_account_possible": "No",
+   "w9_or_fatca_self_cert_required": "Yes",
+   "fatca_friction_tier": "Low",
+   "retail_checking_friction": "Low",
+   "investment_brokerage_friction": "Moderate",
+   "typical_days_to_open": "7-14 days",
+   "typical_days_to_open_min": 7,
+   "typical_days_to_open_max": 14,
+   "friction_score": 3,
+   "fbar_and_8938_applicable": "Yes ($10,000 FBAR / Form 8938)",
+   "us_citizen_friction_notes": "All accounts are natively USD-denominated (no currency conversion risk); BAC Credomatic and Banco Agricola offer modern online banking once residency and NIT are issued.",
+   "primary_source_url": "https://www.bcr.gob.sv/",
+   "verified_date": "2026-12-20"
+  },
+  {
    "slug": "finland",
    "country": "Finland",
    "iso2": "FI",
@@ -1660,6 +1718,34 @@
    "fbar_and_8938_applicable": "Yes ($10,000 FBAR / Form 8938)",
    "us_citizen_friction_notes": "Arab Bank, Bank al Etihad, and Housing Bank open JOD (pegged 0.709/USD) and USD accounts for Annual Residency holders with straightforward SWIFT wires.",
    "primary_source_url": "https://www.cbj.gov.jo/",
+   "verified_date": "2026-12-20"
+  },
+  {
+   "slug": "kenya",
+   "country": "Kenya",
+   "iso2": "KE",
+   "region": "Africa",
+   "hub_url": "https://pastcustoms.comhttps://pastcustoms.com/expat/kenya",
+   "fatca_iga_model": "No IGA",
+   "fatca_iga_status": "Direct FFI Reporting (Non-IGA)",
+   "fatca_iga_date": null,
+   "fatca_iga_notes": "No formal FATCA IGA signed, but Kenyan Tier-1 banks (Stanbic, Standard Chartered Kenya, NCBA, Equity) comply directly with FATCA via Form W-9 and require an Alien Card and KRA PIN.",
+   "eu_basic_payment_account_right": "Yes",
+   "local_tax_id_required": "Yes",
+   "local_tax_id_name": "US passport + Alien Card + KRA PIN + proof of address/lease + Form W-9",
+   "residency_card_required": "Yes (Resident Only)",
+   "non_resident_account_possible": "No",
+   "w9_or_fatca_self_cert_required": "Yes",
+   "fatca_friction_tier": "Low",
+   "retail_checking_friction": "Moderate",
+   "investment_brokerage_friction": "Moderate",
+   "typical_days_to_open": "7-14 days",
+   "typical_days_to_open_min": 7,
+   "typical_days_to_open_max": 14,
+   "friction_score": 3,
+   "fbar_and_8938_applicable": "Yes ($10,000 FBAR / Form 8938)",
+   "us_citizen_friction_notes": "Multi-currency KES/USD accounts pair directly with Safaricom M-Pesa mobile money, which handles almost all daily retail, utility, and ride-hailing payments.",
+   "primary_source_url": "https://www.centralbank.go.ke/",
    "verified_date": "2026-12-20"
   },
   {
@@ -1999,6 +2085,34 @@
    "verified_date": "2026-12-20"
   },
   {
+   "slug": "south-africa",
+   "country": "South Africa",
+   "iso2": "ZA",
+   "region": "Africa",
+   "hub_url": "https://pastcustoms.comhttps://pastcustoms.com/expat/south-africa",
+   "fatca_iga_model": "Model 1",
+   "fatca_iga_status": "Model 1A IGA (Reciprocal)",
+   "fatca_iga_date": "2014-10-28",
+   "fatca_iga_notes": "US-South Africa Model 1 FATCA IGA in force since Oct 2014; South African banks enforce strict FICA KYC, Form W-9, and SARB Balance of Payments (BOP) exchange-control coding.",
+   "eu_basic_payment_account_right": "Yes",
+   "local_tax_id_required": "Yes",
+   "local_tax_id_name": "Passport + valid SA visa/permit + FICA proof of address + SARS tax number (if resident) + Form W-9",
+   "residency_card_required": "Yes (Resident Only)",
+   "non_resident_account_possible": "Yes",
+   "w9_or_fatca_self_cert_required": "Yes",
+   "fatca_friction_tier": "Low",
+   "retail_checking_friction": "Moderate",
+   "investment_brokerage_friction": "Moderate",
+   "typical_days_to_open": "5-14 days",
+   "typical_days_to_open_min": 5,
+   "typical_days_to_open_max": 14,
+   "friction_score": 3,
+   "fbar_and_8938_applicable": "Yes ($10,000 FBAR / Form 8938)",
+   "us_citizen_friction_notes": "FNB, Standard Bank, Nedbank, and Investec offer strong digital banking; retain bank BOP deal receipts for all inbound USD wires used to buy property so proceeds can be repatriated cleanly.",
+   "primary_source_url": "https://www.resbank.co.za/",
+   "verified_date": "2026-12-20"
+  },
+  {
    "slug": "south-korea",
    "country": "South Korea",
    "iso2": "KR",
@@ -2220,6 +2334,34 @@
    "fbar_and_8938_applicable": "Yes ($10,000 FBAR / Form 8938)",
    "us_citizen_friction_notes": "Raiffeisen Albania, BKT, Credins, and OTP Albania open ALL/EUR accounts for US residents with a residence card and W-9; non-residents without a permit face frequent rejections.",
    "primary_source_url": "https://www.bankofalbania.org/",
+   "verified_date": "2026-12-20"
+  },
+  {
+   "slug": "antigua-and-barbuda",
+   "country": "Antigua and Barbuda",
+   "iso2": "AG",
+   "region": "Central America & Caribbean",
+   "hub_url": "https://pastcustoms.comhttps://pastcustoms.com/expat/antigua-and-barbuda",
+   "fatca_iga_model": "Model 1",
+   "fatca_iga_status": "Model 1A IGA (Reciprocal)",
+   "fatca_iga_date": "2017-03-01",
+   "fatca_iga_notes": "US-Antigua and Barbuda Model 1 FATCA IGA in force; local banks enforce Form W-9, two bank/professional references, and source-of-funds KYC.",
+   "eu_basic_payment_account_right": "Yes",
+   "local_tax_id_required": "Yes",
+   "local_tax_id_name": "Passport + NDR or residency letter + local address + 2 references + Form W-9",
+   "residency_card_required": "Yes (Resident Only)",
+   "non_resident_account_possible": "No",
+   "w9_or_fatca_self_cert_required": "Yes",
+   "fatca_friction_tier": "Moderate",
+   "retail_checking_friction": "Moderate",
+   "investment_brokerage_friction": "High",
+   "typical_days_to_open": "14-30 days",
+   "typical_days_to_open_min": 14,
+   "typical_days_to_open_max": 30,
+   "friction_score": 4,
+   "fbar_and_8938_applicable": "Yes ($10,000 FBAR / Form 8938)",
+   "us_citizen_friction_notes": "CIBC Caribbean, Eastern Caribbean Amalgamated Bank (ECAB), and Antigua Commercial Bank open XCD (2.70:1 USD-pegged) and USD accounts for residents.",
+   "primary_source_url": "https://www.eccb-centralbank.org/",
    "verified_date": "2026-12-20"
   },
   {
@@ -2839,6 +2981,34 @@
    "verified_date": "2026-12-20"
   },
   {
+   "slug": "morocco",
+   "country": "Morocco",
+   "iso2": "MA",
+   "region": "Africa",
+   "hub_url": "https://pastcustoms.comhttps://pastcustoms.com/expat/morocco",
+   "fatca_iga_model": "No IGA",
+   "fatca_iga_status": "Direct FFI Reporting (Non-IGA)",
+   "fatca_iga_date": null,
+   "fatca_iga_notes": "No formal FATCA IGA in force, but Moroccan banks (Attijariwafa, Bank of Africa, CIH) enforce Form W-9 under direct FATCA compliance and Office des Changes currency rules.",
+   "eu_basic_payment_account_right": "Yes",
+   "local_tax_id_required": "Yes",
+   "local_tax_id_name": "US passport + legalized lease + Carte de Sejour (or Recepisse) + Form W-9",
+   "residency_card_required": "Yes (Resident Only)",
+   "non_resident_account_possible": "No",
+   "w9_or_fatca_self_cert_required": "Yes",
+   "fatca_friction_tier": "Moderate",
+   "retail_checking_friction": "Moderate",
+   "investment_brokerage_friction": "Moderate",
+   "typical_days_to_open": "7-21 days",
+   "typical_days_to_open_min": 7,
+   "typical_days_to_open_max": 21,
+   "friction_score": 4,
+   "fbar_and_8938_applicable": "Yes ($10,000 FBAR / Form 8938)",
+   "us_citizen_friction_notes": "Open a Compte en Dirhams Convertibles funded via international USD/EUR wire so funds remain legally repatriable under Office des Changes regulations.",
+   "primary_source_url": "https://www.bkam.ma/",
+   "verified_date": "2026-12-20"
+  },
+  {
    "slug": "netherlands",
    "country": "Netherlands",
    "iso2": "NL",
@@ -3060,6 +3230,34 @@
    "fbar_and_8938_applicable": "Yes ($10,000 FBAR / Form 8938)",
    "us_citizen_friction_notes": "Residency card (Carnet de Identidad de Extranjero) required; USD withdrawal limits, FX shortages, and no FATCA IGA make US citizen onboarding slow and heavily scrutinized.",
    "primary_source_url": "https://www.asfi.gob.bo/",
+   "verified_date": "2026-12-20"
+  },
+  {
+   "slug": "egypt",
+   "country": "Egypt",
+   "iso2": "EG",
+   "region": "Africa",
+   "hub_url": "https://pastcustoms.comhttps://pastcustoms.com/expat/egypt",
+   "fatca_iga_model": "No IGA",
+   "fatca_iga_status": "Direct FFI Reporting (Non-IGA)",
+   "fatca_iga_date": null,
+   "fatca_iga_notes": "No formal FATCA IGA in force, though major Egyptian banks (CIB, HSBC Egypt, QNB Alahli) enforce Form W-9 and Central Bank of Egypt KYC rules for US account holders.",
+   "eu_basic_payment_account_right": "Yes",
+   "local_tax_id_required": "Yes",
+   "local_tax_id_name": "US passport + valid 6+ month Residency Card + notarized lease + proof of income + Form W-9",
+   "residency_card_required": "Yes (Resident Only)",
+   "non_resident_account_possible": "No",
+   "w9_or_fatca_self_cert_required": "Yes",
+   "fatca_friction_tier": "Moderate",
+   "retail_checking_friction": "High",
+   "investment_brokerage_friction": "High",
+   "typical_days_to_open": "14-30 days",
+   "typical_days_to_open_min": 14,
+   "typical_days_to_open_max": 30,
+   "friction_score": 5,
+   "fbar_and_8938_applicable": "Yes ($10,000 FBAR / Form 8938)",
+   "us_citizen_friction_notes": "Because of high local EGP inflation and occasional FX transfer limits, keep core savings in US USD accounts and fund Egyptian accounts (CIB/HSBC) only for monthly living expenses.",
+   "primary_source_url": "https://www.cbe.org.eg/",
    "verified_date": "2026-12-20"
   },
   {

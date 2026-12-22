@@ -1,8 +1,8 @@
 {
-  "title": "Past Customs 2027 All-Countries US Expat Dataset (90 Countries)",
+  "title": "Past Customs 2027 All-Countries US Expat Dataset (96 Countries)",
   "publisher": "Past Customs",
   "license": "CC BY 4.0",
-  "country_count": 90,
+  "country_count": 96,
   "updated": "2026-12-21",
   "countries": [
     {
@@ -196,6 +196,104 @@
         "public_school_language": "Catalan, Spanish, or French (3 free public systems)",
         "family_4_monthly_cost_no_school_usd": 4581,
         "family_4_monthly_cost_with_2_intl_schools_usd": 6807,
+        "family_affordability_tier": "Premium"
+      }
+    },
+    {
+      "slug": "antigua-and-barbuda",
+      "name": "Antigua and Barbuda",
+      "region": "Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/antigua-and-barbuda",
+      "affordability": {
+        "benchmark_cities": "St. John's",
+        "price_level_index_us_100": 81.2,
+        "solo_modest_usd": 1856,
+        "couple_comfortable_usd": 3344,
+        "couple_pct_vs_us_baseline": -19.7,
+        "family_comfortable_usd": 4933
+      },
+      "tax_treaty": {
+        "irs_income_tax_treaty": "No",
+        "treaty_in_force_date": null,
+        "ssa_totalization": "No",
+        "totalization_in_force_date": null,
+        "tax_system": "Territorial",
+        "special_expat_regimes": [
+          "Zero Personal Income Tax (Abolished 2016): Antigua and Barbuda levies 0% personal income tax, 0% capital gains tax, and 0% inheritance tax on all residents, including NDR visa holders.",
+          "Permanent Tax Residency Scheme: Residents maintaining local property, 30+ days physical presence, and USD 100,000+ income can obtain an Antiguan tax residency certificate for a flat USD 20,000 annual levy."
+        ]
+      },
+      "visa": {
+        "lowest_monthly_income_usd": 4167,
+        "digital_nomad": {
+          "name": "Nomad Digital Residence (NDR) Visa",
+          "status": "Active",
+          "min_monthly_income_usd": 4167
+        },
+        "retirement_passive": {
+          "name": null,
+          "status": "Not offered",
+          "min_monthly_income_usd": null
+        }
+      },
+      "social_security": {
+        "solo_monthly_cost_usd": 1856,
+        "single_monthly_surplus_usd": 314,
+        "single_pct_of_ssa_required": 85.5,
+        "single_ssa_covers_100pct": true,
+        "couple_monthly_surplus_usd": 11,
+        "single_ssa_qualifies_retirement_visa": "No Visa Track",
+        "local_tax_category": "Exempt Locally (0% Income Tax)"
+      },
+      "citizenship_clock": {
+        "years_to_permanent_residency": 4,
+        "years_to_citizenship": 7,
+        "physical_presence_days_per_year": 183,
+        "language_level_required": "English",
+        "dual_citizenship_allowed": "Yes",
+        "citizenship_test_required": "No"
+      },
+      "healthcare": {
+        "public_healthcare_system": "Sir Lester Bird Medical Centre & Private Clinics (St. John's)",
+        "public_access_tier": "Private Required / Limited Public",
+        "public_eligibility_wait_label": "Immediate private clinic access in St. John's; complex cases evacuate to Miami or San Juan",
+        "private_insurance_monthly_usd_age_40": [
+          200,
+          440
+        ],
+        "private_insurance_monthly_usd_age_60": [
+          420,
+          900
+        ],
+        "visa_private_insurance_mandate": "Yes"
+      },
+      "banking_fatca": {
+        "fatca_iga_status": "Model 1A IGA (Reciprocal)",
+        "fatca_friction_tier": "Moderate",
+        "non_resident_account_possible": false,
+        "local_tax_id_required": "Yes",
+        "local_tax_id_name": "Passport + NDR or residency letter + local address + 2 references + Form W-9",
+        "eu_basic_payment_account_right": true,
+        "typical_days_to_open": "14-30 days",
+        "investment_brokerage_friction": "High"
+      },
+      "paperwork": {
+        "hague_apostille_member": "Yes",
+        "fbi_background_check_required": "Yes",
+        "sworn_translation_required": "No",
+        "consular_filing_required": "In-Country Allowed",
+        "us_license_exchange": "Partial",
+        "paperwork_friction_tier": "Moderate",
+        "paperwork_friction_score": 2.5
+      },
+      "family_schools": {
+        "school_hub_city": "St. John's",
+        "intl_school_tuition_median_usd": 11800,
+        "childcare_monthly_usd": 500,
+        "public_school_access": "Private / International Standard",
+        "public_school_language": "English",
+        "family_4_monthly_cost_no_school_usd": 4933,
+        "family_4_monthly_cost_with_2_intl_schools_usd": 6900,
         "family_affordability_tier": "Premium"
       }
     },
@@ -2511,6 +2609,201 @@
       }
     },
     {
+      "slug": "egypt",
+      "name": "Egypt",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/egypt",
+      "affordability": {
+        "benchmark_cities": "Cairo / Hurghada",
+        "price_level_index_us_100": 15.7,
+        "solo_modest_usd": 332,
+        "couple_comfortable_usd": 604,
+        "couple_pct_vs_us_baseline": -85.5,
+        "family_comfortable_usd": 888
+      },
+      "tax_treaty": {
+        "irs_income_tax_treaty": "Yes",
+        "treaty_in_force_date": "1981-12-31",
+        "ssa_totalization": "No",
+        "totalization_in_force_date": null,
+        "tax_system": "Worldwide",
+        "special_expat_regimes": [
+          "Progressive Income Tax Cap (27.5%): Egyptian personal income tax tops out at 27.5% on Egypt-sourced and Egypt-centered resident income, coordinated with US Foreign Tax Credits under the 1981 treaty."
+        ]
+      },
+      "visa": {
+        "lowest_monthly_income_usd": null,
+        "digital_nomad": {
+          "name": "Lease-Backed Non-Tourist Residency Extension",
+          "status": "Active",
+          "min_monthly_income_usd": null
+        },
+        "retirement_passive": {
+          "name": null,
+          "status": "Not offered",
+          "min_monthly_income_usd": null
+        }
+      },
+      "social_security": {
+        "solo_monthly_cost_usd": 332,
+        "single_monthly_surplus_usd": 1838,
+        "single_pct_of_ssa_required": 15.3,
+        "single_ssa_covers_100pct": true,
+        "couple_monthly_surplus_usd": 2751,
+        "single_ssa_qualifies_retirement_visa": "No Visa Track",
+        "local_tax_category": "Treaty-Coordinated (US-Egypt Tax Treaty Art. 19)"
+      },
+      "citizenship_clock": {
+        "years_to_permanent_residency": 5,
+        "years_to_citizenship": 10,
+        "physical_presence_days_per_year": 183,
+        "language_level_required": "Arabic",
+        "dual_citizenship_allowed": "Yes",
+        "citizenship_test_required": "No"
+      },
+      "healthcare": {
+        "public_healthcare_system": "As-Salam International, Dar Al Fouad (Cairo) & El Gouna Hospital",
+        "public_access_tier": "Private Required / Limited Public",
+        "public_eligibility_wait_label": "Immediate private hospital access in Cairo (Maadi) and El Gouna at very low USD prices",
+        "private_insurance_monthly_usd_age_40": [
+          115,
+          260
+        ],
+        "private_insurance_monthly_usd_age_60": [
+          250,
+          560
+        ],
+        "visa_private_insurance_mandate": "No"
+      },
+      "banking_fatca": {
+        "fatca_iga_status": "Direct FFI Reporting (Non-IGA)",
+        "fatca_friction_tier": "Moderate",
+        "non_resident_account_possible": false,
+        "local_tax_id_required": "Yes",
+        "local_tax_id_name": "US passport + valid 6+ month Residency Card + notarized lease + proof of income + Form W-9",
+        "eu_basic_payment_account_right": true,
+        "typical_days_to_open": "14-30 days",
+        "investment_brokerage_friction": "High"
+      },
+      "paperwork": {
+        "hague_apostille_member": "No",
+        "fbi_background_check_required": "No",
+        "sworn_translation_required": "Yes",
+        "consular_filing_required": "In-Country Allowed",
+        "us_license_exchange": "No Exchange",
+        "paperwork_friction_tier": "Moderate",
+        "paperwork_friction_score": 3.0
+      },
+      "family_schools": {
+        "school_hub_city": "Cairo (Maadi)",
+        "intl_school_tuition_median_usd": 25500,
+        "childcare_monthly_usd": 240,
+        "public_school_access": "Private / International Standard",
+        "public_school_language": "English",
+        "family_4_monthly_cost_no_school_usd": 888,
+        "family_4_monthly_cost_with_2_intl_schools_usd": 5138,
+        "family_affordability_tier": "Moderate"
+      }
+    },
+    {
+      "slug": "el-salvador",
+      "name": "El Salvador",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/el-salvador",
+      "affordability": {
+        "benchmark_cities": "San Salvador / El Tunco",
+        "price_level_index_us_100": 46.9,
+        "solo_modest_usd": 1048,
+        "couple_comfortable_usd": 1892,
+        "couple_pct_vs_us_baseline": -54.6,
+        "family_comfortable_usd": 2786
+      },
+      "tax_treaty": {
+        "irs_income_tax_treaty": "No",
+        "treaty_in_force_date": null,
+        "ssa_totalization": "No",
+        "totalization_in_force_date": null,
+        "tax_system": "Territorial",
+        "special_expat_regimes": [
+          "Foreign-Source Income & Capital Inflow Exemption (2024 Reform): Foreign-source income, pensions, dividends, and international capital inflows are exempt from Salvadoran income tax; local-source income is taxed progressively up to 30%.",
+          "Innovation and Technology Manufacturing Law: Approved software, AI, cloud, and hardware manufacturing firms can access up to 15 years of local income, property, and municipal tax exemptions."
+        ]
+      },
+      "visa": {
+        "lowest_monthly_income_usd": 1460,
+        "digital_nomad": {
+          "name": "Temporary Residency - Rentista (Passive / Remote Income)",
+          "status": "Active",
+          "min_monthly_income_usd": 1460
+        },
+        "retirement_passive": {
+          "name": null,
+          "status": "Not offered",
+          "min_monthly_income_usd": null
+        }
+      },
+      "social_security": {
+        "solo_monthly_cost_usd": 1048,
+        "single_monthly_surplus_usd": 1122,
+        "single_pct_of_ssa_required": 48.3,
+        "single_ssa_covers_100pct": true,
+        "couple_monthly_surplus_usd": 1463,
+        "single_ssa_qualifies_retirement_visa": "No Visa Track",
+        "local_tax_category": "Exempt Locally (Territorial Tax)"
+      },
+      "citizenship_clock": {
+        "years_to_permanent_residency": 3,
+        "years_to_citizenship": 5,
+        "physical_presence_days_per_year": 183,
+        "language_level_required": "Spanish",
+        "dual_citizenship_allowed": "Yes",
+        "citizenship_test_required": "No"
+      },
+      "healthcare": {
+        "public_healthcare_system": "Hospital de Diagnostico & Hospital de la Mujer (San Salvador)",
+        "public_access_tier": "Private Required / Limited Public",
+        "public_eligibility_wait_label": "Immediate private access in San Salvador at low USD fees; ISSS public system for local payroll workers",
+        "private_insurance_monthly_usd_age_40": [
+          130,
+          290
+        ],
+        "private_insurance_monthly_usd_age_60": [
+          280,
+          620
+        ],
+        "visa_private_insurance_mandate": "No"
+      },
+      "banking_fatca": {
+        "fatca_iga_status": "Direct FFI Reporting (Non-IGA)",
+        "fatca_friction_tier": "Low",
+        "non_resident_account_possible": false,
+        "local_tax_id_required": "Yes",
+        "local_tax_id_name": "Carnet de Residencia + NIT tax ID + US passport + local utility bill + Form W-9",
+        "eu_basic_payment_account_right": true,
+        "typical_days_to_open": "7-14 days",
+        "investment_brokerage_friction": "Moderate"
+      },
+      "paperwork": {
+        "hague_apostille_member": "Yes",
+        "fbi_background_check_required": "Yes",
+        "sworn_translation_required": "Yes",
+        "consular_filing_required": "In-Country Allowed",
+        "us_license_exchange": "Partial",
+        "paperwork_friction_tier": "High",
+        "paperwork_friction_score": 4.0
+      },
+      "family_schools": {
+        "school_hub_city": "San Salvador",
+        "intl_school_tuition_median_usd": 12200,
+        "childcare_monthly_usd": 380,
+        "public_school_access": "Private / International Standard",
+        "public_school_language": "English / Spanish",
+        "family_4_monthly_cost_no_school_usd": 2786,
+        "family_4_monthly_cost_with_2_intl_schools_usd": 4819,
+        "family_affordability_tier": "Moderate"
+      }
+    },
+    {
       "slug": "england",
       "name": "England",
       "region": "Europe",
@@ -4448,6 +4741,103 @@
       }
     },
     {
+      "slug": "kenya",
+      "name": "Kenya",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/kenya",
+      "affordability": {
+        "benchmark_cities": "Nairobi / Mombasa",
+        "price_level_index_us_100": 34.8,
+        "solo_modest_usd": 761,
+        "couple_comfortable_usd": 1380,
+        "couple_pct_vs_us_baseline": -66.9,
+        "family_comfortable_usd": 2029
+      },
+      "tax_treaty": {
+        "irs_income_tax_treaty": "No",
+        "treaty_in_force_date": null,
+        "ssa_totalization": "No",
+        "totalization_in_force_date": null,
+        "tax_system": "Territorial",
+        "special_expat_regimes": [
+          "Source-Based Foreign Passive Income Treatment: Kenya primarily taxes income derived from or accrued in Kenya (including work physically performed in Kenya); foreign passive income kept offshore faces limited local tax exposure, though KRA compliance review is required."
+        ]
+      },
+      "visa": {
+        "lowest_monthly_income_usd": 4583,
+        "digital_nomad": {
+          "name": "Class N Digital Nomad Permit",
+          "status": "Active",
+          "min_monthly_income_usd": 4583
+        },
+        "retirement_passive": {
+          "name": null,
+          "status": "Not offered",
+          "min_monthly_income_usd": null
+        }
+      },
+      "social_security": {
+        "solo_monthly_cost_usd": 761,
+        "single_monthly_surplus_usd": 1409,
+        "single_pct_of_ssa_required": 35.1,
+        "single_ssa_covers_100pct": true,
+        "couple_monthly_surplus_usd": 1975,
+        "single_ssa_qualifies_retirement_visa": "No Visa Track",
+        "local_tax_category": "Generally Exempt Locally (Source-Based)"
+      },
+      "citizenship_clock": {
+        "years_to_permanent_residency": 7,
+        "years_to_citizenship": 7,
+        "physical_presence_days_per_year": 183,
+        "language_level_required": "English / Swahili",
+        "dual_citizenship_allowed": "Yes",
+        "citizenship_test_required": "No"
+      },
+      "healthcare": {
+        "public_healthcare_system": "Aga Khan University Hospital & The Nairobi Hospital",
+        "public_access_tier": "Private Required / Limited Public",
+        "public_eligibility_wait_label": "Immediate regional-leading private hospital access in Nairobi; limited rural/coastal trauma care",
+        "private_insurance_monthly_usd_age_40": [
+          145,
+          330
+        ],
+        "private_insurance_monthly_usd_age_60": [
+          320,
+          690
+        ],
+        "visa_private_insurance_mandate": "Yes"
+      },
+      "banking_fatca": {
+        "fatca_iga_status": "Direct FFI Reporting (Non-IGA)",
+        "fatca_friction_tier": "Low",
+        "non_resident_account_possible": false,
+        "local_tax_id_required": "Yes",
+        "local_tax_id_name": "US passport + Alien Card + KRA PIN + proof of address/lease + Form W-9",
+        "eu_basic_payment_account_right": true,
+        "typical_days_to_open": "7-14 days",
+        "investment_brokerage_friction": "Moderate"
+      },
+      "paperwork": {
+        "hague_apostille_member": "No",
+        "fbi_background_check_required": "Yes",
+        "sworn_translation_required": "No",
+        "consular_filing_required": "In-Country Allowed",
+        "us_license_exchange": "Partial",
+        "paperwork_friction_tier": "Moderate",
+        "paperwork_friction_score": 2.5
+      },
+      "family_schools": {
+        "school_hub_city": "Nairobi",
+        "intl_school_tuition_median_usd": 26500,
+        "childcare_monthly_usd": 360,
+        "public_school_access": "Private / International Standard",
+        "public_school_language": "English",
+        "family_4_monthly_cost_no_school_usd": 2029,
+        "family_4_monthly_cost_with_2_intl_schools_usd": 6446,
+        "family_affordability_tier": "Premium"
+      }
+    },
+    {
       "slug": "laos",
       "name": "Laos",
       "region": "Asia",
@@ -5405,6 +5795,103 @@
         "public_school_language": "Montenegrin",
         "family_4_monthly_cost_no_school_usd": 2948,
         "family_4_monthly_cost_with_2_intl_schools_usd": 5352,
+        "family_affordability_tier": "Moderate"
+      }
+    },
+    {
+      "slug": "morocco",
+      "name": "Morocco",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/morocco",
+      "affordability": {
+        "benchmark_cities": "Marrakech / Casablanca",
+        "price_level_index_us_100": 42.3,
+        "solo_modest_usd": 940,
+        "couple_comfortable_usd": 1697,
+        "couple_pct_vs_us_baseline": -59.2,
+        "family_comfortable_usd": 2500
+      },
+      "tax_treaty": {
+        "irs_income_tax_treaty": "Yes",
+        "treaty_in_force_date": "1981-12-30",
+        "ssa_totalization": "No",
+        "totalization_in_force_date": null,
+        "tax_system": "Worldwide",
+        "special_expat_regimes": [
+          "80% Foreign Pension Tax Rebate: Foreign-source pensions transferred permanently into a non-convertible Moroccan Dirham account qualify for an 80% reduction in Moroccan income tax."
+        ]
+      },
+      "visa": {
+        "lowest_monthly_income_usd": 1159,
+        "digital_nomad": {
+          "name": "Carte de Sejour - Financially Independent / Visitor",
+          "status": "Active",
+          "min_monthly_income_usd": 1159
+        },
+        "retirement_passive": {
+          "name": null,
+          "status": "Not offered",
+          "min_monthly_income_usd": null
+        }
+      },
+      "social_security": {
+        "solo_monthly_cost_usd": 940,
+        "single_monthly_surplus_usd": 1230,
+        "single_pct_of_ssa_required": 43.3,
+        "single_ssa_covers_100pct": true,
+        "couple_monthly_surplus_usd": 1658,
+        "single_ssa_qualifies_retirement_visa": "No Visa Track",
+        "local_tax_category": "80% Local Rebate (Transfer to Non-Convertible MAD)"
+      },
+      "citizenship_clock": {
+        "years_to_permanent_residency": 4,
+        "years_to_citizenship": 5,
+        "physical_presence_days_per_year": 183,
+        "language_level_required": "Arabic",
+        "dual_citizenship_allowed": "Yes",
+        "citizenship_test_required": "No"
+      },
+      "healthcare": {
+        "public_healthcare_system": "Clinique Internationale de Casablanca & Hopital Universitaire Cheikh Khalifa",
+        "public_access_tier": "Private Required / Limited Public",
+        "public_eligibility_wait_label": "Immediate private clinic access in Casablanca, Rabat, Tangier, and Marrakech; public hospitals are basic",
+        "private_insurance_monthly_usd_age_40": [
+          125,
+          280
+        ],
+        "private_insurance_monthly_usd_age_60": [
+          270,
+          590
+        ],
+        "visa_private_insurance_mandate": "No"
+      },
+      "banking_fatca": {
+        "fatca_iga_status": "Direct FFI Reporting (Non-IGA)",
+        "fatca_friction_tier": "Moderate",
+        "non_resident_account_possible": false,
+        "local_tax_id_required": "Yes",
+        "local_tax_id_name": "US passport + legalized lease + Carte de Sejour (or Recepisse) + Form W-9",
+        "eu_basic_payment_account_right": true,
+        "typical_days_to_open": "7-21 days",
+        "investment_brokerage_friction": "Moderate"
+      },
+      "paperwork": {
+        "hague_apostille_member": "Yes",
+        "fbi_background_check_required": "Yes",
+        "sworn_translation_required": "Yes",
+        "consular_filing_required": "In-Country Allowed",
+        "us_license_exchange": "No Exchange",
+        "paperwork_friction_tier": "High",
+        "paperwork_friction_score": 4.5
+      },
+      "family_schools": {
+        "school_hub_city": "Casablanca / Rabat",
+        "intl_school_tuition_median_usd": 19200,
+        "childcare_monthly_usd": 380,
+        "public_school_access": "Private / International Standard",
+        "public_school_language": "English / French",
+        "family_4_monthly_cost_no_school_usd": 2500,
+        "family_4_monthly_cost_with_2_intl_schools_usd": 5700,
         "family_affordability_tier": "Moderate"
       }
     },
@@ -7431,6 +7918,103 @@
         "family_4_monthly_cost_no_school_usd": 4044,
         "family_4_monthly_cost_with_2_intl_schools_usd": 8050,
         "family_affordability_tier": "Premium"
+      }
+    },
+    {
+      "slug": "south-africa",
+      "name": "South Africa",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/south-africa",
+      "affordability": {
+        "benchmark_cities": "Cape Town / Johannesburg",
+        "price_level_index_us_100": 43.3,
+        "solo_modest_usd": 962,
+        "couple_comfortable_usd": 1737,
+        "couple_pct_vs_us_baseline": -58.3,
+        "family_comfortable_usd": 2562
+      },
+      "tax_treaty": {
+        "irs_income_tax_treaty": "Yes",
+        "treaty_in_force_date": "1998-01-01",
+        "ssa_totalization": "No",
+        "totalization_in_force_date": null,
+        "tax_system": "Worldwide",
+        "special_expat_regimes": [
+          "Remote Work Visa SARS Registration Exemption (<183 Days): Foreign remote workers on a Remote Work Visitor Visa spending fewer than 183 days in a 12-month period are exempt from registering as taxpayers with SARS."
+        ]
+      },
+      "visa": {
+        "lowest_monthly_income_usd": 3052,
+        "digital_nomad": {
+          "name": "Remote Work Visitor Visa (Section 11(1)(b))",
+          "status": "Active",
+          "min_monthly_income_usd": 3052
+        },
+        "retirement_passive": {
+          "name": null,
+          "status": "Not offered",
+          "min_monthly_income_usd": null
+        }
+      },
+      "social_security": {
+        "solo_monthly_cost_usd": 962,
+        "single_monthly_surplus_usd": 1208,
+        "single_pct_of_ssa_required": 44.3,
+        "single_ssa_covers_100pct": true,
+        "couple_monthly_surplus_usd": 1618,
+        "single_ssa_qualifies_retirement_visa": "No Visa Track",
+        "local_tax_category": "Exempt Locally (US-SA Tax Treaty Art. 18)"
+      },
+      "citizenship_clock": {
+        "years_to_permanent_residency": 5,
+        "years_to_citizenship": 10,
+        "physical_presence_days_per_year": 183,
+        "language_level_required": "English (or official SA language)",
+        "dual_citizenship_allowed": "Yes",
+        "citizenship_test_required": "No"
+      },
+      "healthcare": {
+        "public_healthcare_system": "Mediclinic, Netcare & Life Healthcare Private Hospital Networks",
+        "public_access_tier": "Private Required / Limited Public",
+        "public_eligibility_wait_label": "Immediate world-class private hospital access in Cape Town and Johannesburg; public hospitals face long waits",
+        "private_insurance_monthly_usd_age_40": [
+          150,
+          340
+        ],
+        "private_insurance_monthly_usd_age_60": [
+          340,
+          740
+        ],
+        "visa_private_insurance_mandate": "Yes"
+      },
+      "banking_fatca": {
+        "fatca_iga_status": "Model 1A IGA (Reciprocal)",
+        "fatca_friction_tier": "Low",
+        "non_resident_account_possible": true,
+        "local_tax_id_required": "Yes",
+        "local_tax_id_name": "Passport + valid SA visa/permit + FICA proof of address + SARS tax number (if resident) + Form W-9",
+        "eu_basic_payment_account_right": true,
+        "typical_days_to_open": "5-14 days",
+        "investment_brokerage_friction": "Moderate"
+      },
+      "paperwork": {
+        "hague_apostille_member": "Yes",
+        "fbi_background_check_required": "Yes",
+        "sworn_translation_required": "No",
+        "consular_filing_required": "Consular Required",
+        "us_license_exchange": "No Exchange",
+        "paperwork_friction_tier": "High",
+        "paperwork_friction_score": 3.5
+      },
+      "family_schools": {
+        "school_hub_city": "Cape Town",
+        "intl_school_tuition_median_usd": 19800,
+        "childcare_monthly_usd": 420,
+        "public_school_access": "Private / International Standard",
+        "public_school_language": "English",
+        "family_4_monthly_cost_no_school_usd": 2562,
+        "family_4_monthly_cost_with_2_intl_schools_usd": 5862,
+        "family_affordability_tier": "Moderate"
       }
     },
     {

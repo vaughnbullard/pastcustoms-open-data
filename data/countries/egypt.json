@@ -1,0 +1,105 @@
+{
+  "slug": "egypt",
+  "name": "Egypt",
+  "iso2": "EG",
+  "region": "Africa",
+  "hub_url": "https://pastcustoms.com/expat/egypt",
+  "last_verified": "2026-12-21",
+  "summary": {
+    "slug": "egypt",
+    "name": "Egypt",
+    "region": "Africa",
+    "hub_url": "https://pastcustoms.com/expat/egypt",
+    "affordability": {
+      "benchmark_cities": "Cairo / Hurghada",
+      "price_level_index_us_100": 15.7,
+      "solo_modest_usd": 332,
+      "couple_comfortable_usd": 604,
+      "couple_pct_vs_us_baseline": -85.5,
+      "family_comfortable_usd": 888
+    },
+    "tax_treaty": {
+      "irs_income_tax_treaty": "Yes",
+      "treaty_in_force_date": "1981-12-31",
+      "ssa_totalization": "No",
+      "totalization_in_force_date": null,
+      "tax_system": "Worldwide",
+      "special_expat_regimes": [
+        "Progressive Income Tax Cap (27.5%): Egyptian personal income tax tops out at 27.5% on Egypt-sourced and Egypt-centered resident income, coordinated with US Foreign Tax Credits under the 1981 treaty."
+      ]
+    },
+    "visa": {
+      "lowest_monthly_income_usd": null,
+      "digital_nomad": {
+        "name": "Lease-Backed Non-Tourist Residency Extension",
+        "status": "Active",
+        "min_monthly_income_usd": null
+      },
+      "retirement_passive": {
+        "name": null,
+        "status": "Not offered",
+        "min_monthly_income_usd": null
+      }
+    },
+    "social_security": {
+      "solo_monthly_cost_usd": 332,
+      "single_monthly_surplus_usd": 1838,
+      "single_pct_of_ssa_required": 15.3,
+      "single_ssa_covers_100pct": true,
+      "couple_monthly_surplus_usd": 2751,
+      "single_ssa_qualifies_retirement_visa": "No Visa Track",
+      "local_tax_category": "Treaty-Coordinated (US-Egypt Tax Treaty Art. 19)"
+    },
+    "citizenship_clock": {
+      "years_to_permanent_residency": 5,
+      "years_to_citizenship": 10,
+      "physical_presence_days_per_year": 183,
+      "language_level_required": "Arabic",
+      "dual_citizenship_allowed": "Yes",
+      "citizenship_test_required": "No"
+    },
+    "healthcare": {
+      "public_healthcare_system": "As-Salam International, Dar Al Fouad (Cairo) & El Gouna Hospital",
+      "public_access_tier": "Private Required / Limited Public",
+      "public_eligibility_wait_label": "Immediate private hospital access in Cairo (Maadi) and El Gouna at very low USD prices",
+      "private_insurance_monthly_usd_age_40": [
+        115,
+        260
+      ],
+      "private_insurance_monthly_usd_age_60": [
+        250,
+        560
+      ],
+      "visa_private_insurance_mandate": "No"
+    },
+    "banking_fatca": {
+      "fatca_iga_status": "Direct FFI Reporting (Non-IGA)",
+      "fatca_friction_tier": "Moderate",
+      "non_resident_account_possible": false,
+      "local_tax_id_required": "Yes",
+      "local_tax_id_name": "US passport + valid 6+ month Residency Card + notarized lease + proof of income + Form W-9",
+      "eu_basic_payment_account_right": true,
+      "typical_days_to_open": "14-30 days",
+      "investment_brokerage_friction": "High"
+    },
+    "paperwork": {
+      "hague_apostille_member": "No",
+      "fbi_background_check_required": "No",
+      "sworn_translation_required": "Yes",
+      "consular_filing_required": "In-Country Allowed",
+      "us_license_exchange": "No Exchange",
+      "paperwork_friction_tier": "Moderate",
+      "paperwork_friction_score": 3.0
+    },
+    "family_schools": {
+      "school_hub_city": "Cairo (Maadi)",
+      "intl_school_tuition_median_usd": 25500,
+      "childcare_monthly_usd": 240,
+      "public_school_access": "Private / International Standard",
+      "public_school_language": "English",
+      "family_4_monthly_cost_no_school_usd": 888,
+      "family_4_monthly_cost_with_2_intl_schools_usd": 5138,
+      "family_affordability_tier": "Moderate"
+    }
+  }
+}

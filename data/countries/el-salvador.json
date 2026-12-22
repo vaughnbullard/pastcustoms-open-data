@@ -1,0 +1,106 @@
+{
+  "slug": "el-salvador",
+  "name": "El Salvador",
+  "iso2": "SV",
+  "region": "Central America & Caribbean",
+  "hub_url": "https://pastcustoms.com/expat/el-salvador",
+  "last_verified": "2026-12-21",
+  "summary": {
+    "slug": "el-salvador",
+    "name": "El Salvador",
+    "region": "Central America & Caribbean",
+    "hub_url": "https://pastcustoms.com/expat/el-salvador",
+    "affordability": {
+      "benchmark_cities": "San Salvador / El Tunco",
+      "price_level_index_us_100": 46.9,
+      "solo_modest_usd": 1048,
+      "couple_comfortable_usd": 1892,
+      "couple_pct_vs_us_baseline": -54.6,
+      "family_comfortable_usd": 2786
+    },
+    "tax_treaty": {
+      "irs_income_tax_treaty": "No",
+      "treaty_in_force_date": null,
+      "ssa_totalization": "No",
+      "totalization_in_force_date": null,
+      "tax_system": "Territorial",
+      "special_expat_regimes": [
+        "Foreign-Source Income & Capital Inflow Exemption (2024 Reform): Foreign-source income, pensions, dividends, and international capital inflows are exempt from Salvadoran income tax; local-source income is taxed progressively up to 30%.",
+        "Innovation and Technology Manufacturing Law: Approved software, AI, cloud, and hardware manufacturing firms can access up to 15 years of local income, property, and municipal tax exemptions."
+      ]
+    },
+    "visa": {
+      "lowest_monthly_income_usd": 1460,
+      "digital_nomad": {
+        "name": "Temporary Residency - Rentista (Passive / Remote Income)",
+        "status": "Active",
+        "min_monthly_income_usd": 1460
+      },
+      "retirement_passive": {
+        "name": null,
+        "status": "Not offered",
+        "min_monthly_income_usd": null
+      }
+    },
+    "social_security": {
+      "solo_monthly_cost_usd": 1048,
+      "single_monthly_surplus_usd": 1122,
+      "single_pct_of_ssa_required": 48.3,
+      "single_ssa_covers_100pct": true,
+      "couple_monthly_surplus_usd": 1463,
+      "single_ssa_qualifies_retirement_visa": "No Visa Track",
+      "local_tax_category": "Exempt Locally (Territorial Tax)"
+    },
+    "citizenship_clock": {
+      "years_to_permanent_residency": 3,
+      "years_to_citizenship": 5,
+      "physical_presence_days_per_year": 183,
+      "language_level_required": "Spanish",
+      "dual_citizenship_allowed": "Yes",
+      "citizenship_test_required": "No"
+    },
+    "healthcare": {
+      "public_healthcare_system": "Hospital de Diagnostico & Hospital de la Mujer (San Salvador)",
+      "public_access_tier": "Private Required / Limited Public",
+      "public_eligibility_wait_label": "Immediate private access in San Salvador at low USD fees; ISSS public system for local payroll workers",
+      "private_insurance_monthly_usd_age_40": [
+        130,
+        290
+      ],
+      "private_insurance_monthly_usd_age_60": [
+        280,
+        620
+      ],
+      "visa_private_insurance_mandate": "No"
+    },
+    "banking_fatca": {
+      "fatca_iga_status": "Direct FFI Reporting (Non-IGA)",
+      "fatca_friction_tier": "Low",
+      "non_resident_account_possible": false,
+      "local_tax_id_required": "Yes",
+      "local_tax_id_name": "Carnet de Residencia + NIT tax ID + US passport + local utility bill + Form W-9",
+      "eu_basic_payment_account_right": true,
+      "typical_days_to_open": "7-14 days",
+      "investment_brokerage_friction": "Moderate"
+    },
+    "paperwork": {
+      "hague_apostille_member": "Yes",
+      "fbi_background_check_required": "Yes",
+      "sworn_translation_required": "Yes",
+      "consular_filing_required": "In-Country Allowed",
+      "us_license_exchange": "Partial",
+      "paperwork_friction_tier": "High",
+      "paperwork_friction_score": 4.0
+    },
+    "family_schools": {
+      "school_hub_city": "San Salvador",
+      "intl_school_tuition_median_usd": 12200,
+      "childcare_monthly_usd": 380,
+      "public_school_access": "Private / International Standard",
+      "public_school_language": "English / Spanish",
+      "family_4_monthly_cost_no_school_usd": 2786,
+      "family_4_monthly_cost_with_2_intl_schools_usd": 4819,
+      "family_affordability_tier": "Moderate"
+    }
+  }
+}
