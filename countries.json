@@ -1,7 +1,7 @@
 {
   "registry": "Past Customs US Expat Open Data: canonical 60-country registry",
   "source": "Live /var/www/pastcustoms/expat/*.html and /assets/data/2027-us-expat-affordability-index.csv",
-  "count": 106,
+  "count": 113,
   "countries": [
     {
       "slug": "albania",
@@ -109,6 +109,13 @@
       "hub_url": "https://pastcustoms.com/expat/bolivia"
     },
     {
+      "slug": "bosnia-and-herzegovina",
+      "name": "Bosnia and Herzegovina",
+      "iso2": "BA",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/bosnia-and-herzegovina"
+    },
+    {
       "slug": "brazil",
       "name": "Brazil",
       "iso2": "BR",
@@ -135,6 +142,13 @@
       "iso2": "CA",
       "region": "North America",
       "hub_url": "https://pastcustoms.com/expat/canada"
+    },
+    {
+      "slug": "cape-verde",
+      "name": "Cape Verde",
+      "iso2": "CV",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/cape-verde"
     },
     {
       "slug": "cayman-islands",
@@ -199,6 +213,13 @@
       "iso2": "DK",
       "region": "Europe",
       "hub_url": "https://pastcustoms.com/expat/denmark"
+    },
+    {
+      "slug": "dominica",
+      "name": "Dominica",
+      "iso2": "DM",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/dominica"
     },
     {
       "slug": "dominican-republic",
@@ -291,6 +312,13 @@
       "iso2": "GR",
       "region": "Europe",
       "hub_url": "https://pastcustoms.com/expat/greece"
+    },
+    {
+      "slug": "grenada",
+      "name": "Grenada",
+      "iso2": "GD",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/grenada"
     },
     {
       "slug": "guatemala",
@@ -510,6 +538,13 @@
       "hub_url": "https://pastcustoms.com/expat/nicaragua"
     },
     {
+      "slug": "north-macedonia",
+      "name": "North Macedonia",
+      "iso2": "MK",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/north-macedonia"
+    },
+    {
       "slug": "northern-ireland",
       "name": "Northern Ireland",
       "iso2": "GB",
@@ -592,6 +627,13 @@
       "iso2": "RW",
       "region": "Africa",
       "hub_url": "https://pastcustoms.com/expat/rwanda"
+    },
+    {
+      "slug": "saint-kitts-and-nevis",
+      "name": "Saint Kitts and Nevis",
+      "iso2": "KN",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/saint-kitts-and-nevis"
     },
     {
       "slug": "saint-lucia",
@@ -691,6 +733,13 @@
       "iso2": "TW",
       "region": "Asia",
       "hub_url": "https://pastcustoms.com/expat/taiwan"
+    },
+    {
+      "slug": "tanzania",
+      "name": "Tanzania",
+      "iso2": "TZ",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/tanzania"
     },
     {
       "slug": "thailand",

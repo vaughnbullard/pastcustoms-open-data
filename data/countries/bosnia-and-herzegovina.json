@@ -1,0 +1,530 @@
+{
+  "slug": "bosnia-and-herzegovina",
+  "name": "Bosnia and Herzegovina",
+  "iso2": "BA",
+  "region": "Europe",
+  "hub_url": "https://pastcustoms.com/expat/bosnia-and-herzegovina",
+  "last_verified": "2026-12-20",
+  "datasets": {
+    "tax_treaty": {
+      "irs_income_tax_treaty": "No",
+      "treaty_in_force_date": null,
+      "saving_clause_notes": "No US-Bosnia and Herzegovina income tax treaty or SSA totalization agreement is in force. Both FBiH and Republika Srpska levy a flat 10% personal and corporate income tax (17% VAT); US citizens file Form 1040 worldwide and coordinate FEIE (Form 2555) or Foreign Tax Credits (Form 1116).",
+      "ssa_totalization": "No",
+      "totalization_in_force_date": null,
+      "tax_system": "Worldwide",
+      "special_expat_regimes": [
+        {
+          "name": "Flat 10% Personal & Corporate Income Tax",
+          "summary": "Both Federation of BiH and Republika Srpska maintain one of Europe's simplest flat 10% income tax regimes alongside a EUR-pegged currency board (BAM)."
+        }
+      ],
+      "roth_ira_treatment": "No bilateral treaty; foreign retirement distributions are reviewed under entity-level flat 10% income tax rules once tax resident (183+ days).",
+      "sources": [
+        {
+          "authority": "Bosnia and Herzegovina",
+          "title": "Service for Foreigners' Affairs (SPS)",
+          "url": "https://sps.gov.ba/",
+          "verified_date": "2026-12-21"
+        },
+        {
+          "authority": "U.S. Department of State",
+          "title": "Bosnia and Herzegovina Travel Information",
+          "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/BosniaandHerzegovina.html",
+          "verified_date": "2026-12-21"
+        },
+        {
+          "authority": "SSA",
+          "title": "Status of International Social Security Agreements",
+          "url": "https://www.ssa.gov/international/status.html",
+          "verified_date": "2026-12-21"
+        }
+      ]
+    },
+    "visa_thresholds": {
+      "fx_rate_date": "2026-12-20",
+      "has_digital_nomad_visa": false,
+      "has_passive_retirement_visa": true,
+      "has_active_investor_visa": false,
+      "lowest_monthly_income_usd": null,
+      "yoy_change_note": "No standalone digital nomad visa; US citizens use 90/180 non-Schengen entry or renewable 1-year SPS Temporary Residence via residential property ownership or d.o.o. company formation.",
+      "pathways": [
+        {
+          "visa_name": "Property-Owner Temporary Residence",
+          "category": "retirement_passive",
+          "status": "Active",
+          "min_monthly_income_local": null,
+          "min_annual_income_local": null,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": "BAM",
+          "min_monthly_income_usd": null,
+          "min_annual_income_usd": null,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": "2026-12-20",
+          "dependent_addon_notes": null,
+          "max_duration_notes": "1 year (renewable; PR after 5 yrs)",
+          "effective_date": "2015-11-01",
+          "yoy_change_pct": null,
+          "notes": "Habitable residential property ownership (confirm US state reciprocity), proof of living funds, and health insurance."
+        },
+        {
+          "visa_name": "d.o.o. Company & Work Permit Residency",
+          "category": "business_entrepreneur",
+          "status": "Active",
+          "min_monthly_income_local": null,
+          "min_annual_income_local": null,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": "BAM",
+          "min_monthly_income_usd": null,
+          "min_annual_income_usd": null,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": "2026-12-20",
+          "dependent_addon_notes": null,
+          "max_duration_notes": "1 year (renewable; PR after 5 yrs)",
+          "effective_date": "2015-11-01",
+          "yoy_change_pct": null,
+          "notes": "Local d.o.o. company (BAM 1,000 FBiH / BAM 1 RS capital) plus cantonal/entity work permit and SPS residence card."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://sps.gov.ba/",
+          "authority": "Bosnia and Herzegovina",
+          "title": "Service for Foreigners' Affairs (SPS)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/BosniaandHerzegovina.html",
+          "authority": "U.S. Department of State",
+          "title": "Bosnia and Herzegovina Entry Info",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "citizenship_clock": {
+      "years_to_permanent_residency": 5,
+      "pr_notes": "Permanent Residence (stalni boravak) available after 5 continuous years of SPS Temporary Residence.",
+      "years_to_citizenship": 8,
+      "citizenship_clock_notes": "8 years of continuous permanent/legal residence (3 years if married to a BiH citizen) under the Law on Citizenship of BiH.",
+      "physical_presence_days_per_year": 183,
+      "physical_presence_rule": "Maintain continuous temporary residence with total absences generally capped at 10 months over 5 years.",
+      "language_level_required": "Bosnian / Croatian / Serbian",
+      "language_cefr_tier": "Basic knowledge of one of the official languages (Bosnian, Croatian, or Serbian)",
+      "dual_citizenship_allowed": "Restricted",
+      "dual_citizenship_notes": "BiH requires a bilateral dual-citizenship agreement for ordinary naturalization (no US-BiH dual citizenship agreement exists; verify renunciation rules with counsel).",
+      "citizenship_by_descent": "BiH citizen parent (jus sanguinis).",
+      "citizenship_test_required": "No",
+      "recent_law_change_2024_2026": "Property ownership grants renewable temporary residency, not citizenship by investment.",
+      "sources": [
+        {
+          "title": "Service for Foreigners' Affairs (SPS)",
+          "authority": "Bosnia and Herzegovina",
+          "url": "https://sps.gov.ba/",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "banking_fatca": {
+      "fatca_iga_model": "No IGA",
+      "fatca_iga_status": "No IGA",
+      "fatca_iga_date": null,
+      "fatca_iga_notes": "Bosnia and Herzegovina has no bilateral FATCA IGA; major European-owned banks (UniCredit Bank, Raiffeisen Bank BiH, Intesa Sanpaolo Banka) operate as FATCA-compliant FFIs and require a residence permit or d.o.o. registration plus Form W-9.",
+      "eu_basic_payment_account_right": true,
+      "local_tax_id_required": "Yes",
+      "local_tax_id_name": "US passport + SPS residence permit (or d.o.o. docs) + JIB/ID + bijeli karton + Form W-9",
+      "residency_card_required": "Yes (Resident Only)",
+      "non_resident_account_possible": false,
+      "w9_or_fatca_self_cert_required": "Yes",
+      "fatca_friction_tier": "Moderate",
+      "retail_checking_friction": "Moderate",
+      "investment_brokerage_friction": "Moderate",
+      "typical_days_to_open": "5-14 days",
+      "typical_days_to_open_min": 5,
+      "typical_days_to_open_max": 14,
+      "fbar_and_8938_applicable": true,
+      "us_citizen_friction_notes": "BAM is pegged to EUR (1 EUR = 1.95583 BAM); UniCredit and Raiffeisen support BAM/EUR accounts cleanly once resident.",
+      "friction_score": 3,
+      "sources": [
+        {
+          "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
+          "authority": "U.S. Department of the Treasury",
+          "title": "Foreign Account Tax Compliance Act (FATCA) Intergovernmental Agreement (IGA) Archive",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://eur-lex.europa.eu/eli/dir/2014/92/oj",
+          "authority": "European Union (EUR-Lex)",
+          "title": "Directive 2014/92/EU on Payment Accounts (Basic Payment Account Right for Legal Residents)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.fincen.gov/report-foreign-bank-and-financial-accounts",
+          "authority": "Financial Crimes Enforcement Network (FinCEN)",
+          "title": "Report of Foreign Bank and Financial Accounts (FBAR, FinCEN Form 114 - $10,000 Aggregate Threshold)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.irs.gov/businesses/corporations/summary-of-fatca-reporting-for-us-taxpayers",
+          "authority": "Internal Revenue Service (IRS)",
+          "title": "Summary of FATCA Reporting for U.S. Taxpayers (Form 8938 Thresholds & Comparison to FBAR)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://sps.gov.ba/",
+          "authority": "Bosnia and Herzegovina",
+          "title": "Resident Registration & Banking",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "healthcare": {
+      "public_healthcare_system": "ASA Hospital, Eurofarm Private Clinics & Cantonal Public Health Funds",
+      "public_access_tier": "Contributory / Buy-In",
+      "public_eligibility_wait_label": "Immediate affordable private clinic access in Sarajevo, Mostar, and Banja Luka; public funds cover employed residents",
+      "public_eligibility_wait_months": 60,
+      "public_eligibility_notes": "Private clinics in Sarajevo (ASA Hospital, Eurofarm) offer English-speaking care at modest European out-of-pocket costs; SPS requires 12-month health insurance for residency.",
+      "statutory_buy_in_type": "Private BiH or International Expat Health Insurance",
+      "statutory_buy_in_local": "Mandatory for SPS Temporary Residence Permits",
+      "statutory_buy_in_usd_monthly": 150,
+      "private_insurance_monthly_usd_age_40": [
+        115,
+        260
+      ],
+      "private_insurance_monthly_usd_age_60": [
+        240,
+        520
+      ],
+      "private_insurance_notes": "Private health plans accepted by SPS run roughly $115-$260/mo at age 40 and $240-$520/mo at age 60.",
+      "visa_private_insurance_mandate": "Yes",
+      "visa_insurance_notes": "Valid health insurance covering Bosnia and Herzegovina is mandatory for SPS residency.",
+      "medicare_abroad_covered": false,
+      "sources": [
+        {
+          "title": "U.S. Department of State: Bosnia and Herzegovina Medical Info",
+          "authority": "U.S. Department of State",
+          "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/BosniaandHerzegovina.html",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "paperwork_apostille": {
+      "hague_apostille_member": "Yes",
+      "hague_apostille_party": "Yes",
+      "hague_apostille_date": true,
+      "hague_status_note": "Hague Apostille Convention member; US civil and FBI records require apostilles plus sworn local translation (sudski tumac).",
+      "fbi_background_check_required": "Yes",
+      "fbi_check_validity_days": 180,
+      "fbi_background_check_validity_days": 180,
+      "fbi_check_validity_note": "Apostilled FBI Identity History Summary issued within 6 months required for SPS Temporary Residence.",
+      "fbi_federal_apostille_required": "Yes: FBI Identity History Summary is a federal document and needs a U.S. Department of State apostille (not a state apostille)",
+      "fbi_check_notes": "Hague Apostille (US State Dept.)",
+      "sworn_translation_required": "Yes",
+      "sworn_translator_term": "Bosnian, Croatian, and Serbian are official",
+      "translation_notes": "All English documents must be translated by a court-certified translator (sudski tumac) in BiH.",
+      "consular_filing_required": "In-Country Allowed",
+      "consular_filing_notes": "US citizens can apply in-country at SPS field offices at least 15 days before their 90-day visa-free stay ends.",
+      "post_arrival_registration_days": 2,
+      "post_arrival_registration_note": "Mandatory 48-hour address registration (prijava boravka / bijeli karton) at SPS or police if staying outside a hotel.",
+      "biometrics_card_wait_weeks": "SPS Temporary Residence Permit",
+      "us_license_exchange": "Partial",
+      "us_license_exchange_notes": "US license + IDP accepted for short stays; residents exchange or test locally per cantonal rules.",
+      "paperwork_friction_tier": "High",
+      "paperwork_friction_score": 3.5,
+      "friction_score_breakdown": {
+        "fbi_background_check": 1.0,
+        "tight_validity_window": 0.0,
+        "sworn_translation": 1.0,
+        "consular_filing": 0.0,
+        "us_license_exchange": 0.5
+      },
+      "sources": [
+        {
+          "url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+          "authority": "HCCH (Hague Conference on Private International Law)",
+          "title": "Status Table: Convention of 5 October 1961 Abolishing the Requirement of Legalisation for Foreign Public Documents (Apostille Convention)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.fbi.gov/services/cjis/identity-history-summary-checks",
+          "authority": "FBI, Criminal Justice Information Services (CJIS)",
+          "title": "Identity History Summary Checks (FBI Background Check)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/office-of-authentications.html",
+          "authority": "U.S. Department of State, Office of Authentications",
+          "title": "Office of Authentications: Federal Apostilles for FBI and Other Federal Documents",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://sps.gov.ba/",
+          "authority": "Bosnia and Herzegovina",
+          "title": "SPS Temporary Residence Requirements",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "pet_import": {
+      "iso_microchip_required": "Yes",
+      "microchip_notes": "ISO 11784/11785 15-digit microchip mandatory prior to rabies vaccination.",
+      "rabies_vaccine_wait_days": 21,
+      "rabies_vaccine_notes": "Valid rabies vaccination administered at least 21 days before arrival.",
+      "rabies_titer_test_required": "No",
+      "rabies_titer_notes": "No rabies titer test required for direct arrivals from the United States.",
+      "usda_aphis_endorsement_required": "Yes",
+      "usda_endorsement_notes": "USDA APHIS-endorsed International Health Certificate required.",
+      "usda_certificate_validity_days": 10,
+      "certificate_validity_notes": "Endorsed within 10 days of arrival.",
+      "mandatory_quarantine": "No",
+      "quarantine_notes": "No quarantine for compliant US pets.",
+      "tapeworm_treatment_dogs": "No",
+      "import_permit_required": "No",
+      "extra_requirements": "If transiting through EU/Schengen airports (e.g., Vienna, Frankfurt, Zagreb), carry EU non-commercial Annex IV certificate as well.",
+      "banned_or_restricted_breeds": "No blanket national ban; local municipal muzzle/leash ordinances apply to large guardian breeds.",
+      "breed_import_ban": "No",
+      "regulatory_framework": "BiH Veterinary Office (EU-Aligned Non-Commercial Health Certificate)",
+      "pet_friction_score": 1.75,
+      "pet_friction_tier": "Low",
+      "friction_score_breakdown": {
+        "base": 1.0,
+        "microchip": 0.25,
+        "rabies_wait": 0.0,
+        "rabies_titer": 0.0,
+        "usda_endorsement": 0.25,
+        "short_certificate_window": 0.25,
+        "quarantine": 0.0,
+        "tapeworm": 0.0,
+        "breed_ban": 0.0,
+        "permit_or_consular": 0.0
+      },
+      "primary_source_url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-bosnia-and-herzegovina",
+      "primary_source_title": "Pet Travel From the United States to Bosnia and Herzegovina",
+      "primary_source_authority": "USDA APHIS, Pet Travel",
+      "verified_date": "2026-12-20",
+      "sources": [
+        {
+          "url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-bosnia-and-herzegovina",
+          "authority": "USDA APHIS, Pet Travel",
+          "title": "Pet Travel From the United States to Bosnia and Herzegovina",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "social_security": {
+      "ssa_year": 2027,
+      "ssa_cola_pct": 3.6,
+      "ssa_single_avg_usd": 2170,
+      "ssa_couple_avg_usd": 3355,
+      "benchmark_cities": "Sarajevo / Mostar",
+      "solo_monthly_cost_usd": 965,
+      "couple_monthly_cost_usd": 1750,
+      "single_monthly_surplus_usd": 1205,
+      "single_pct_of_ssa_required": 44.5,
+      "single_ssa_covers_100pct": true,
+      "couple_monthly_surplus_usd": 1605,
+      "couple_pct_of_ssa_required": 52.2,
+      "couple_ssa_covers_100pct": true,
+      "retirement_visa_program": "Property-Owner Temporary Residence",
+      "retirement_visa_floor_usd": null,
+      "retirement_visa_gap_usd": null,
+      "single_ssa_qualifies_retirement_visa": "Case-by-Case",
+      "ssa_payments_abroad_allowed": true,
+      "ssa_idd_available": true,
+      "local_tax_category": "Taxable (10% Flat Rate if Resident)",
+      "local_tax_exempt": true,
+      "local_tax_notes": "No US-BiH tax treaty; tax residents (183+ days) face a flat 10% income tax rate across FBiH and Republika Srpska, offsettable via US Foreign Tax Credits.",
+      "sources": [
+        {
+          "url": "https://www.ssa.gov/cola/factsheets/2027.html",
+          "authority": "Social Security Administration (SSA)",
+          "title": "2027 Cost-of-Living Adjustment (COLA) Fact Sheet (3.6% COLA; $2,170 Single / $3,355 Couple)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ssa.gov/international/countrylist6.htm",
+          "authority": "Social Security Administration (SSA)",
+          "title": "Country List 6: International Direct Deposit (IDD) Eligible Countries",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ssa.gov/pubs/EN-05-10137.pdf",
+          "authority": "Social Security Administration (SSA)",
+          "title": "Your Payments While You Are Outside the United States (Pub. EN-05-10137)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "authority": "Past Customs Research",
+          "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (World Bank PPP + BLS + BEA)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "family_schools": {
+      "school_hub_city": "Sarajevo",
+      "intl_school_tuition_low_usd": 15500,
+      "intl_school_tuition_median_usd": 18900,
+      "intl_school_tuition_high_usd": 21200,
+      "intl_school_tuition_bands": {
+        "band_1": 15500,
+        "band_2": 18900,
+        "band_3": 21200
+      },
+      "benchmark_school_examples": [
+        "Quality Schools International (QSI) Sarajevo"
+      ],
+      "tuition_school_year": "2026-2027",
+      "tuition_currency_original": "USD",
+      "public_school_access": "Private / International Standard",
+      "public_school_language": "Bosnian / Croatian / Serbian",
+      "public_school_notes": "Local schools teach in Bosnian/Croatian/Serbian; US families in Sarajevo use QSI Sarajevo or International School of Sarajevo (English).",
+      "childcare_monthly_usd": 260,
+      "childcare_monthly_usd_range": [
+        180,
+        420
+      ],
+      "childcare_subsidy_notes": "No national fee cap applied to the figure; reported private full-day preschool fees in the hub city.",
+      "family_4_baseline_source_usd": 2575,
+      "family_4_monthly_cost_no_school_usd": 2575,
+      "family_4_monthly_cost_with_2_intl_schools_usd": 5725,
+      "family_cost_formula": "family_comfortable_usd 2,575 (Past Customs 2027 Affordability Index) + 2 x median tuition 18,900 / 12 = 2,575 + 3,150 = 5,725",
+      "dependent_visa_addon_notes": "Spouses and minor children qualify for family reunification Temporary Residence linked to the principal property or d.o.o. permit.",
+      "family_affordability_tier": "Moderate",
+      "fx_rate_date": "2026-12-20",
+      "verified_date": "2026-12-20",
+      "intl_school_annual_tuition_usd_range": [
+        15500,
+        21200
+      ],
+      "dependent_income_addon_notes": "Spouses and minor children qualify for family reunification Temporary Residence linked to the principal property or d.o.o. permit.",
+      "sources": [
+        {
+          "url": "https://sarajevo.qsi.org/",
+          "authority": "QSI International School of Sarajevo",
+          "title": "Published Annual Tuition Schedule (US / AP / IB Curriculum)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Sarajevo",
+          "authority": "Numbeo Cost of Living (crowdsourced)",
+          "title": "Sarajevo: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "authority": "Past Customs",
+          "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (family_comfortable_usd)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    }
+  },
+  "sources": [
+    {
+      "authority": "Bosnia and Herzegovina",
+      "title": "Service for Foreigners' Affairs (SPS)",
+      "url": "https://sps.gov.ba/",
+      "verified_date": "2026-12-21"
+    },
+    {
+      "authority": "U.S. Department of State",
+      "title": "Bosnia and Herzegovina Travel Information",
+      "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/BosniaandHerzegovina.html",
+      "verified_date": "2026-12-21"
+    },
+    {
+      "authority": "SSA",
+      "title": "Status of International Social Security Agreements",
+      "url": "https://www.ssa.gov/international/status.html",
+      "verified_date": "2026-12-21"
+    },
+    {
+      "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
+      "authority": "U.S. Department of the Treasury",
+      "title": "Foreign Account Tax Compliance Act (FATCA) Intergovernmental Agreement (IGA) Archive",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://eur-lex.europa.eu/eli/dir/2014/92/oj",
+      "authority": "European Union (EUR-Lex)",
+      "title": "Directive 2014/92/EU on Payment Accounts (Basic Payment Account Right for Legal Residents)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.fincen.gov/report-foreign-bank-and-financial-accounts",
+      "authority": "Financial Crimes Enforcement Network (FinCEN)",
+      "title": "Report of Foreign Bank and Financial Accounts (FBAR, FinCEN Form 114 - $10,000 Aggregate Threshold)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.irs.gov/businesses/corporations/summary-of-fatca-reporting-for-us-taxpayers",
+      "authority": "Internal Revenue Service (IRS)",
+      "title": "Summary of FATCA Reporting for U.S. Taxpayers (Form 8938 Thresholds & Comparison to FBAR)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+      "authority": "HCCH (Hague Conference on Private International Law)",
+      "title": "Status Table: Convention of 5 October 1961 Abolishing the Requirement of Legalisation for Foreign Public Documents (Apostille Convention)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.fbi.gov/services/cjis/identity-history-summary-checks",
+      "authority": "FBI, Criminal Justice Information Services (CJIS)",
+      "title": "Identity History Summary Checks (FBI Background Check)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/office-of-authentications.html",
+      "authority": "U.S. Department of State, Office of Authentications",
+      "title": "Office of Authentications: Federal Apostilles for FBI and Other Federal Documents",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-bosnia-and-herzegovina",
+      "authority": "USDA APHIS, Pet Travel",
+      "title": "Pet Travel From the United States to Bosnia and Herzegovina",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/cola/factsheets/2027.html",
+      "authority": "Social Security Administration (SSA)",
+      "title": "2027 Cost-of-Living Adjustment (COLA) Fact Sheet (3.6% COLA; $2,170 Single / $3,355 Couple)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/international/countrylist6.htm",
+      "authority": "Social Security Administration (SSA)",
+      "title": "Country List 6: International Direct Deposit (IDD) Eligible Countries",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/pubs/EN-05-10137.pdf",
+      "authority": "Social Security Administration (SSA)",
+      "title": "Your Payments While You Are Outside the United States (Pub. EN-05-10137)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+      "authority": "Past Customs Research",
+      "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (World Bank PPP + BLS + BEA)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://sarajevo.qsi.org/",
+      "authority": "QSI International School of Sarajevo",
+      "title": "Published Annual Tuition Schedule (US / AP / IB Curriculum)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.numbeo.com/cost-of-living/in/Sarajevo",
+      "authority": "Numbeo Cost of Living (crowdsourced)",
+      "title": "Sarajevo: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+      "verified_date": "2026-12-20"
+    }
+  ]
+}

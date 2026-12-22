@@ -1,0 +1,544 @@
+{
+  "slug": "cape-verde",
+  "name": "Cape Verde",
+  "iso2": "CV",
+  "region": "Africa",
+  "hub_url": "https://pastcustoms.com/expat/cape-verde",
+  "last_verified": "2026-12-20",
+  "datasets": {
+    "tax_treaty": {
+      "irs_income_tax_treaty": "No",
+      "treaty_in_force_date": null,
+      "saving_clause_notes": "No US-Cape Verde income tax treaty or SSA totalization agreement is in force. Remote Working Cabo Verde visa holders pay 0% Cape Verdean income tax on foreign remote earnings, while ordinary residents (183+ days) pay progressive IRPS up to 27.5%; US citizens file Form 1040 worldwide.",
+      "ssa_totalization": "No",
+      "totalization_in_force_date": null,
+      "tax_system": "Worldwide",
+      "special_expat_regimes": [
+        {
+          "name": "Remote Working Cabo Verde Foreign Income Exemption",
+          "summary": "Remote Working Program participants (6 to 12 months) are statutorily exempt from Cape Verdean personal income tax on foreign-sourced remote work earnings."
+        }
+      ],
+      "roth_ira_treatment": "No bilateral treaty; verify IRPS treatment of US retirement distributions with a local DNRE advisor if establishing permanent residence.",
+      "sources": [
+        {
+          "authority": "Government of Cabo Verde",
+          "title": "EASE Pre-Registration Portal",
+          "url": "https://www.ease.gov.cv/",
+          "verified_date": "2026-12-21"
+        },
+        {
+          "authority": "U.S. Department of State",
+          "title": "Cabo Verde Travel Information",
+          "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/CaboVerde.html",
+          "verified_date": "2026-12-21"
+        },
+        {
+          "authority": "SSA",
+          "title": "Status of International Social Security Agreements",
+          "url": "https://www.ssa.gov/international/status.html",
+          "verified_date": "2026-12-21"
+        }
+      ]
+    },
+    "visa_thresholds": {
+      "fx_rate_date": "2026-12-20",
+      "has_digital_nomad_visa": true,
+      "has_passive_retirement_visa": true,
+      "has_active_investor_visa": true,
+      "lowest_monthly_income_usd": null,
+      "yoy_change_note": "Remote Working Cabo Verde requires EUR 1,500 avg 6-mo bank balance (EUR 2,700 family) with 0% CV tax on foreign remote earnings; Green Card real estate starts at EUR 80,000-120,000 by island.",
+      "pathways": [
+        {
+          "visa_name": "Remote Working Cabo Verde",
+          "category": "digital_nomad",
+          "status": "Active",
+          "min_monthly_income_local": null,
+          "min_annual_income_local": null,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": "EUR",
+          "min_monthly_income_usd": null,
+          "min_annual_income_usd": null,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": "2026-12-20",
+          "dependent_addon_notes": "EUR 2,700 avg 6-mo bank balance for families",
+          "max_duration_notes": "6 months (renewable once to 12 mo)",
+          "effective_date": "2020-12-01",
+          "yoy_change_pct": null,
+          "notes": "EUR 1,500 avg bank balance over prior 6 months; 0% Cape Verdean tax on foreign remote earnings."
+        },
+        {
+          "visa_name": "DEF Temporary Residence (Retiree / Passive)",
+          "category": "retirement_passive",
+          "status": "Active",
+          "min_monthly_income_local": null,
+          "min_annual_income_local": null,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": "EUR",
+          "min_monthly_income_usd": null,
+          "min_annual_income_usd": null,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": "2026-12-20",
+          "dependent_addon_notes": null,
+          "max_duration_notes": "1 year (renewable; PR after 5 yrs)",
+          "effective_date": "2019-01-01",
+          "yoy_change_pct": null,
+          "notes": "Proof of stable pension/passive income, local NIF, lease, and apostilled FBI check."
+        },
+        {
+          "visa_name": "Cabo Verde Green Card (Real Estate)",
+          "category": "investor",
+          "status": "Active",
+          "min_monthly_income_local": null,
+          "min_annual_income_local": null,
+          "min_savings_local": null,
+          "min_investment_local": null,
+          "local_currency": "EUR",
+          "min_monthly_income_usd": null,
+          "min_annual_income_usd": null,
+          "min_savings_usd": null,
+          "min_investment_usd": null,
+          "fx_rate_date": "2026-12-20",
+          "dependent_addon_notes": null,
+          "max_duration_notes": "Permanent residence card",
+          "effective_date": "2018-01-01",
+          "yoy_change_pct": null,
+          "notes": "EUR 80,000+ residential property on lower-GDP islands or EUR 120,000+ on Sal, Boa Vista, Santiago, or Sao Vicente."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.ease.gov.cv/",
+          "authority": "Government of Cabo Verde",
+          "title": "EASE Pre-Registration Portal",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/CaboVerde.html",
+          "authority": "U.S. Department of State",
+          "title": "Cabo Verde Entry Info",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "citizenship_clock": {
+      "years_to_permanent_residency": 5,
+      "pr_notes": "Permanent Residence available after 5 years of DEF Temporary Residence (or immediately via Cabo Verde Green Card real estate).",
+      "years_to_citizenship": 5,
+      "citizenship_clock_notes": "5 years of legal residence in Cape Verde under the Nationality Law (shorter for spouses of Cape Verdean citizens).",
+      "physical_presence_days_per_year": 183,
+      "physical_presence_rule": "Maintain legal residence and clean criminal record over 5 years.",
+      "language_level_required": "Portuguese",
+      "language_cefr_tier": "Basic Portuguese language proficiency and civic integration",
+      "dual_citizenship_allowed": "Yes",
+      "dual_citizenship_notes": "Cape Verde permits dual citizenship for US citizens.",
+      "citizenship_by_descent": "Cape Verdean citizen parent or grandparent.",
+      "citizenship_test_required": "No",
+      "recent_law_change_2024_2026": "Real estate (EUR 80k-120k+) grants permanent Green Card residency, not instant citizenship.",
+      "sources": [
+        {
+          "title": "U.S. Department of State - Cabo Verde",
+          "authority": "U.S. Department of State",
+          "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/CaboVerde.html",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "banking_fatca": {
+      "fatca_iga_model": "Model 1",
+      "fatca_iga_status": "Model 1 - In Force",
+      "fatca_iga_date": "2018-09-20",
+      "fatca_iga_notes": "Cape Verde has a FATCA Model 1 IGA with the US; Banco Comercial do Atlantico (BCA), Caixa Economica de Cabo Verde, and Banco Interatlantico open CVE/EUR accounts with a local NIF and Form W-9.",
+      "eu_basic_payment_account_right": true,
+      "local_tax_id_required": "Yes",
+      "local_tax_id_name": "US passport + Cape Verde NIF + proof of address + income proof + Form W-9",
+      "residency_card_required": "Yes (Resident Only)",
+      "non_resident_account_possible": false,
+      "w9_or_fatca_self_cert_required": "Yes",
+      "fatca_friction_tier": "Low",
+      "retail_checking_friction": "Low",
+      "investment_brokerage_friction": "Low",
+      "typical_days_to_open": "3-10 days",
+      "typical_days_to_open_min": 3,
+      "typical_days_to_open_max": 10,
+      "fbar_and_8938_applicable": true,
+      "us_citizen_friction_notes": "CVE is pegged to EUR (1 EUR = 110.265 CVE); getting a NIF at Casa do Cidadao takes 1-2 days.",
+      "friction_score": 4,
+      "sources": [
+        {
+          "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
+          "authority": "U.S. Department of the Treasury",
+          "title": "Foreign Account Tax Compliance Act (FATCA) Intergovernmental Agreement (IGA) Archive",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://eur-lex.europa.eu/eli/dir/2014/92/oj",
+          "authority": "European Union (EUR-Lex)",
+          "title": "Directive 2014/92/EU on Payment Accounts (Basic Payment Account Right for Legal Residents)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.fincen.gov/report-foreign-bank-and-financial-accounts",
+          "authority": "Financial Crimes Enforcement Network (FinCEN)",
+          "title": "Report of Foreign Bank and Financial Accounts (FBAR, FinCEN Form 114 - $10,000 Aggregate Threshold)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.irs.gov/businesses/corporations/summary-of-fatca-reporting-for-us-taxpayers",
+          "authority": "Internal Revenue Service (IRS)",
+          "title": "Summary of FATCA Reporting for U.S. Taxpayers (Form 8938 Thresholds & Comparison to FBAR)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ease.gov.cv/",
+          "authority": "Government of Cabo Verde",
+          "title": "Visitor & Resident Services",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "healthcare": {
+      "public_healthcare_system": "Hospital Agostinho Neto (Praia), Hospital Baptista de Sousa (Mindelo) & Private Clinics",
+      "public_access_tier": "Private Required / Limited Public",
+      "public_eligibility_wait_label": "Main-island hospital care in Praia and Mindelo; tertiary evacuation routes to Lisbon or Canary Islands",
+      "public_eligibility_wait_months": 0,
+      "public_eligibility_notes": "Praia and Mindelo provide core hospital care and private clinics serve Sal and Boa Vista; US expats maintain international health coverage with evacuation to Lisbon or Spain.",
+      "statutory_buy_in_type": "Private International Health + Medevac Insurance",
+      "statutory_buy_in_local": "Mandatory for Remote Working Cabo Verde Visa",
+      "statutory_buy_in_usd_monthly": 185,
+      "private_insurance_monthly_usd_age_40": [
+        140,
+        320
+      ],
+      "private_insurance_monthly_usd_age_60": [
+        300,
+        650
+      ],
+      "private_insurance_notes": "International expat plans with Lisbon/Europe evacuation run roughly $140-$320/mo at age 40 and $300-$650/mo at age 60.",
+      "visa_private_insurance_mandate": "Yes",
+      "visa_insurance_notes": "Health insurance covering Cape Verde is mandatory for Remote Working Cabo Verde approval.",
+      "medicare_abroad_covered": false,
+      "sources": [
+        {
+          "title": "U.S. Department of State: Cabo Verde Medical Info",
+          "authority": "U.S. Department of State",
+          "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/CaboVerde.html",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "pet_import": {
+      "iso_microchip_required": "Yes",
+      "microchip_notes": "ISO 15-digit microchip mandatory prior to rabies vaccination.",
+      "rabies_vaccine_wait_days": 30,
+      "rabies_vaccine_notes": "Valid rabies vaccination administered at least 30 days before arrival.",
+      "rabies_titer_test_required": "No",
+      "rabies_titer_notes": "No rabies titer test required for US arrivals.",
+      "usda_aphis_endorsement_required": "Yes",
+      "usda_endorsement_notes": "USDA APHIS-endorsed International Health Certificate required.",
+      "usda_certificate_validity_days": 10,
+      "certificate_validity_notes": "Endorsed within 10 days of travel; Portuguese translation recommended.",
+      "mandatory_quarantine": "No",
+      "quarantine_notes": "No quarantine for healthy, fully documented US pets.",
+      "tapeworm_treatment_dogs": "No",
+      "import_permit_required": "No",
+      "extra_requirements": "If transiting via Lisbon (TAP Air Portugal), carry an EU Annex IV transit certificate.",
+      "banned_or_restricted_breeds": "No blanket national breed ban; verify TAP Air Portugal / carrier breed rules.",
+      "breed_import_ban": "No",
+      "regulatory_framework": "Cape Verde DGASP Veterinary Health Certificate",
+      "pet_friction_score": 2.0,
+      "pet_friction_tier": "Moderate",
+      "friction_score_breakdown": {
+        "base": 1.0,
+        "microchip": 0.25,
+        "rabies_wait": 0.25,
+        "rabies_titer": 0.0,
+        "usda_endorsement": 0.25,
+        "short_certificate_window": 0.25,
+        "quarantine": 0.0,
+        "tapeworm": 0.0,
+        "breed_ban": 0.0,
+        "permit_or_consular": 0.0
+      },
+      "primary_source_url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-cabo-verde",
+      "primary_source_title": "Pet Travel From the United States to Cape Verde",
+      "primary_source_authority": "USDA APHIS, Pet Travel",
+      "verified_date": "2026-12-20",
+      "sources": [
+        {
+          "url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-cabo-verde",
+          "authority": "USDA APHIS, Pet Travel",
+          "title": "Pet Travel From the United States to Cape Verde",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "paperwork_apostille": {
+      "hague_apostille_member": "Yes",
+      "hague_apostille_party": "Yes",
+      "hague_apostille_date": true,
+      "hague_status_note": "Hague Apostille Convention member since 2010; US civil and FBI records require standard apostilles plus Portuguese translation for DEF filings.",
+      "fbi_background_check_required": "Yes",
+      "fbi_check_validity_days": 180,
+      "fbi_background_check_validity_days": 180,
+      "fbi_check_validity_note": "Clean FBI or state police record required for Remote Working Cabo Verde (apostilled for multi-year DEF residency).",
+      "fbi_federal_apostille_required": "Yes: FBI Identity History Summary is a federal document and needs a U.S. Department of State apostille (not a state apostille)",
+      "fbi_check_notes": "Hague Apostille (US State Dept.)",
+      "sworn_translation_required": "Yes",
+      "sworn_translator_term": "Portuguese is the official language",
+      "translation_notes": "DEF multi-year residency dossiers require certified Portuguese translations; Remote Working accepts English/Portuguese.",
+      "consular_filing_required": "Both",
+      "consular_filing_notes": "Remote Working Cabo Verde is filed online (2-3 weeks); DEF Temporary Residence filed in-country after obtaining a NIF.",
+      "post_arrival_registration_days": 30,
+      "post_arrival_registration_note": "Complete EASE pre-registration 5 days before travel; obtain local NIF at Casa do Cidadao and DEF card for multi-year stays.",
+      "biometrics_card_wait_weeks": "Remote Working Stamp / DEF Autorizacao de Residencia + NIF",
+      "us_license_exchange": "Partial",
+      "us_license_exchange_notes": "US license + IDP accepted for short stays; long-term residents exchange via DGTR.",
+      "paperwork_friction_tier": "High",
+      "paperwork_friction_score": 3.75,
+      "friction_score_breakdown": {
+        "fbi_background_check": 1.0,
+        "tight_validity_window": 0.0,
+        "sworn_translation": 1.0,
+        "consular_filing": 0.25,
+        "us_license_exchange": 0.5
+      },
+      "sources": [
+        {
+          "url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+          "authority": "HCCH (Hague Conference on Private International Law)",
+          "title": "Status Table: Convention of 5 October 1961 Abolishing the Requirement of Legalisation for Foreign Public Documents (Apostille Convention)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.fbi.gov/services/cjis/identity-history-summary-checks",
+          "authority": "FBI, Criminal Justice Information Services (CJIS)",
+          "title": "Identity History Summary Checks (FBI Background Check)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/office-of-authentications.html",
+          "authority": "U.S. Department of State, Office of Authentications",
+          "title": "Office of Authentications: Federal Apostilles for FBI and Other Federal Documents",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ease.gov.cv/",
+          "authority": "Government of Cabo Verde",
+          "title": "EASE & Arrival Procedures",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "social_security": {
+      "ssa_year": 2027,
+      "ssa_cola_pct": 3.6,
+      "ssa_single_avg_usd": 2170,
+      "ssa_couple_avg_usd": 3355,
+      "benchmark_cities": "Praia / Mindelo / Sal",
+      "solo_monthly_cost_usd": 1138,
+      "couple_monthly_cost_usd": 2071,
+      "single_monthly_surplus_usd": 1032,
+      "single_pct_of_ssa_required": 52.4,
+      "single_ssa_covers_100pct": true,
+      "couple_monthly_surplus_usd": 1284,
+      "couple_pct_of_ssa_required": 61.7,
+      "couple_ssa_covers_100pct": true,
+      "retirement_visa_program": "DEF Temporary Residence (Retiree / Passive)",
+      "retirement_visa_floor_usd": null,
+      "retirement_visa_gap_usd": null,
+      "single_ssa_qualifies_retirement_visa": "Case-by-Case",
+      "ssa_payments_abroad_allowed": true,
+      "ssa_idd_available": true,
+      "local_tax_category": "Taxable (Progressive IRPS if Regular Resident)",
+      "local_tax_exempt": true,
+      "local_tax_notes": "No US-Cape Verde tax treaty; Remote Working holders are exempt on foreign remote work, while regular residents (183+ days) pay progressive IRPS up to 27.5%.",
+      "sources": [
+        {
+          "url": "https://www.ssa.gov/cola/factsheets/2027.html",
+          "authority": "Social Security Administration (SSA)",
+          "title": "2027 Cost-of-Living Adjustment (COLA) Fact Sheet (3.6% COLA; $2,170 Single / $3,355 Couple)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ssa.gov/international/countrylist6.htm",
+          "authority": "Social Security Administration (SSA)",
+          "title": "Country List 6: International Direct Deposit (IDD) Eligible Countries",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.ssa.gov/pubs/EN-05-10137.pdf",
+          "authority": "Social Security Administration (SSA)",
+          "title": "Your Payments While You Are Outside the United States (Pub. EN-05-10137)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "authority": "Past Customs Research",
+          "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (World Bank PPP + BLS + BEA)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    },
+    "family_schools": {
+      "school_hub_city": "Praia / Mindelo / Sal",
+      "intl_school_tuition_low_usd": 5800,
+      "intl_school_tuition_median_usd": 7600,
+      "intl_school_tuition_high_usd": 9500,
+      "intl_school_tuition_bands": {
+        "band_1": 5800,
+        "band_2": 7600,
+        "band_3": 9500
+      },
+      "benchmark_school_examples": [
+        "Les Alizes French/International School & Private Academies"
+      ],
+      "tuition_school_year": "2026-2027",
+      "tuition_currency_original": "USD",
+      "public_school_access": "Portuguese Local & International Options",
+      "public_school_language": "Portuguese",
+      "public_school_notes": "Local schools teach in Portuguese; expat families in Praia, Mindelo, and Sal combine private bilingual academies or US accredited online schooling.",
+      "childcare_monthly_usd": 290,
+      "childcare_monthly_usd_range": [
+        200,
+        460
+      ],
+      "childcare_subsidy_notes": "No national fee cap applied to the figure; reported private full-day preschool fees in the hub city.",
+      "family_4_baseline_source_usd": 3042,
+      "family_4_monthly_cost_no_school_usd": 3042,
+      "family_4_monthly_cost_with_2_intl_schools_usd": 4309,
+      "family_cost_formula": "family_comfortable_usd 3,042 (Past Customs 2027 Affordability Index) + 2 x median tuition 7,600 / 12 = 3,042 + 1,267 = 4,309",
+      "dependent_visa_addon_notes": "Remote Working Cabo Verde raises the required 6-month average bank balance from EUR 1,500 (single) to EUR 2,700 for families.",
+      "family_affordability_tier": "Moderate",
+      "fx_rate_date": "2026-12-20",
+      "verified_date": "2026-12-20",
+      "intl_school_annual_tuition_usd_range": [
+        5800,
+        9500
+      ],
+      "dependent_income_addon_notes": "Remote Working Cabo Verde raises the required 6-month average bank balance from EUR 1,500 (single) to EUR 2,700 for families.",
+      "sources": [
+        {
+          "url": "https://www.ease.gov.cv/",
+          "authority": "Cape Verde Private / International Schools",
+          "title": "Published Private / International Tuition Benchmarks",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Praia",
+          "authority": "Numbeo Cost of Living (crowdsourced)",
+          "title": "Praia: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "authority": "Past Customs",
+          "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (family_comfortable_usd)",
+          "verified_date": "2026-12-20"
+        }
+      ]
+    }
+  },
+  "sources": [
+    {
+      "authority": "Government of Cabo Verde",
+      "title": "EASE Pre-Registration Portal",
+      "url": "https://www.ease.gov.cv/",
+      "verified_date": "2026-12-21"
+    },
+    {
+      "authority": "U.S. Department of State",
+      "title": "Cabo Verde Travel Information",
+      "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/CaboVerde.html",
+      "verified_date": "2026-12-21"
+    },
+    {
+      "authority": "SSA",
+      "title": "Status of International Social Security Agreements",
+      "url": "https://www.ssa.gov/international/status.html",
+      "verified_date": "2026-12-21"
+    },
+    {
+      "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
+      "authority": "U.S. Department of the Treasury",
+      "title": "Foreign Account Tax Compliance Act (FATCA) Intergovernmental Agreement (IGA) Archive",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://eur-lex.europa.eu/eli/dir/2014/92/oj",
+      "authority": "European Union (EUR-Lex)",
+      "title": "Directive 2014/92/EU on Payment Accounts (Basic Payment Account Right for Legal Residents)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.fincen.gov/report-foreign-bank-and-financial-accounts",
+      "authority": "Financial Crimes Enforcement Network (FinCEN)",
+      "title": "Report of Foreign Bank and Financial Accounts (FBAR, FinCEN Form 114 - $10,000 Aggregate Threshold)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.irs.gov/businesses/corporations/summary-of-fatca-reporting-for-us-taxpayers",
+      "authority": "Internal Revenue Service (IRS)",
+      "title": "Summary of FATCA Reporting for U.S. Taxpayers (Form 8938 Thresholds & Comparison to FBAR)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-cabo-verde",
+      "authority": "USDA APHIS, Pet Travel",
+      "title": "Pet Travel From the United States to Cape Verde",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+      "authority": "HCCH (Hague Conference on Private International Law)",
+      "title": "Status Table: Convention of 5 October 1961 Abolishing the Requirement of Legalisation for Foreign Public Documents (Apostille Convention)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.fbi.gov/services/cjis/identity-history-summary-checks",
+      "authority": "FBI, Criminal Justice Information Services (CJIS)",
+      "title": "Identity History Summary Checks (FBI Background Check)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/office-of-authentications.html",
+      "authority": "U.S. Department of State, Office of Authentications",
+      "title": "Office of Authentications: Federal Apostilles for FBI and Other Federal Documents",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/cola/factsheets/2027.html",
+      "authority": "Social Security Administration (SSA)",
+      "title": "2027 Cost-of-Living Adjustment (COLA) Fact Sheet (3.6% COLA; $2,170 Single / $3,355 Couple)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/international/countrylist6.htm",
+      "authority": "Social Security Administration (SSA)",
+      "title": "Country List 6: International Direct Deposit (IDD) Eligible Countries",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.ssa.gov/pubs/EN-05-10137.pdf",
+      "authority": "Social Security Administration (SSA)",
+      "title": "Your Payments While You Are Outside the United States (Pub. EN-05-10137)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+      "authority": "Past Customs Research",
+      "title": "2027 Past Customs US Expat Cost & Visa Affordability Index (World Bank PPP + BLS + BEA)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "url": "https://www.numbeo.com/cost-of-living/in/Praia",
+      "authority": "Numbeo Cost of Living (crowdsourced)",
+      "title": "Praia: Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",
+      "verified_date": "2026-12-20"
+    }
+  ]
+}
