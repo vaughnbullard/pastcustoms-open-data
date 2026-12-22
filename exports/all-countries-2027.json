@@ -1,8 +1,8 @@
 {
-  "title": "Past Customs 2027 All-Countries US Expat Dataset (106 Countries)",
+  "title": "Past Customs 2027 All-Countries US Expat Dataset (113 Countries)",
   "publisher": "Past Customs",
   "license": "CC BY 4.0",
-  "country_count": 106,
+  "country_count": 113,
   "updated": "2026-12-22",
   "countries": [
     {
@@ -1459,6 +1459,103 @@
       }
     },
     {
+      "slug": "bosnia-and-herzegovina",
+      "name": "Bosnia and Herzegovina",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/bosnia-and-herzegovina",
+      "affordability": {
+        "benchmark_cities": "Sarajevo / Mostar",
+        "price_level_index_us_100": 44.3,
+        "solo_modest_usd": 965,
+        "couple_comfortable_usd": 1750,
+        "couple_pct_vs_us_baseline": -58.0,
+        "family_comfortable_usd": 2575
+      },
+      "tax_treaty": {
+        "irs_income_tax_treaty": "No",
+        "treaty_in_force_date": null,
+        "ssa_totalization": "No",
+        "totalization_in_force_date": null,
+        "tax_system": "Worldwide",
+        "special_expat_regimes": [
+          "Flat 10% Personal & Corporate Income Tax: Both Federation of BiH and Republika Srpska maintain one of Europe's simplest flat 10% income tax regimes alongside a EUR-pegged currency board (BAM)."
+        ]
+      },
+      "visa": {
+        "lowest_monthly_income_usd": null,
+        "digital_nomad": {
+          "name": null,
+          "status": "Not offered",
+          "min_monthly_income_usd": null
+        },
+        "retirement_passive": {
+          "name": "Property-Owner Temporary Residence",
+          "status": "Active",
+          "min_monthly_income_usd": null
+        }
+      },
+      "social_security": {
+        "solo_monthly_cost_usd": 965,
+        "single_monthly_surplus_usd": 1205,
+        "single_pct_of_ssa_required": 44.5,
+        "single_ssa_covers_100pct": true,
+        "couple_monthly_surplus_usd": 1605,
+        "single_ssa_qualifies_retirement_visa": "Case-by-Case",
+        "local_tax_category": "Taxable (10% Flat Rate if Resident)"
+      },
+      "citizenship_clock": {
+        "years_to_permanent_residency": 5,
+        "years_to_citizenship": 8,
+        "physical_presence_days_per_year": 183,
+        "language_level_required": "Bosnian / Croatian / Serbian",
+        "dual_citizenship_allowed": "Restricted",
+        "citizenship_test_required": "No"
+      },
+      "healthcare": {
+        "public_healthcare_system": "ASA Hospital, Eurofarm Private Clinics & Cantonal Public Health Funds",
+        "public_access_tier": "Contributory / Buy-In",
+        "public_eligibility_wait_label": "Immediate affordable private clinic access in Sarajevo, Mostar, and Banja Luka; public funds cover employed residents",
+        "private_insurance_monthly_usd_age_40": [
+          115,
+          260
+        ],
+        "private_insurance_monthly_usd_age_60": [
+          240,
+          520
+        ],
+        "visa_private_insurance_mandate": "Yes"
+      },
+      "banking_fatca": {
+        "fatca_iga_status": "No IGA",
+        "fatca_friction_tier": "Moderate",
+        "non_resident_account_possible": false,
+        "local_tax_id_required": "Yes",
+        "local_tax_id_name": "US passport + SPS residence permit (or d.o.o. docs) + JIB/ID + bijeli karton + Form W-9",
+        "eu_basic_payment_account_right": true,
+        "typical_days_to_open": "5-14 days",
+        "investment_brokerage_friction": "Moderate"
+      },
+      "paperwork": {
+        "hague_apostille_member": "Yes",
+        "fbi_background_check_required": "Yes",
+        "sworn_translation_required": "Yes",
+        "consular_filing_required": "In-Country Allowed",
+        "us_license_exchange": "Partial",
+        "paperwork_friction_tier": "High",
+        "paperwork_friction_score": 3.5
+      },
+      "family_schools": {
+        "school_hub_city": "Sarajevo",
+        "intl_school_tuition_median_usd": 18900,
+        "childcare_monthly_usd": 260,
+        "public_school_access": "Private / International Standard",
+        "public_school_language": "Bosnian / Croatian / Serbian",
+        "family_4_monthly_cost_no_school_usd": 2575,
+        "family_4_monthly_cost_with_2_intl_schools_usd": 5725,
+        "family_affordability_tier": "Moderate"
+      }
+    },
+    {
       "slug": "brazil",
       "name": "Brazil",
       "region": "South America",
@@ -1838,6 +1935,103 @@
         "family_4_monthly_cost_no_school_usd": 5495,
         "family_4_monthly_cost_with_2_intl_schools_usd": 10293,
         "family_affordability_tier": "Ultra-Premium"
+      }
+    },
+    {
+      "slug": "cape-verde",
+      "name": "Cape Verde",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/cape-verde",
+      "affordability": {
+        "benchmark_cities": "Praia / Mindelo / Sal",
+        "price_level_index_us_100": 54.1,
+        "solo_modest_usd": 1138,
+        "couple_comfortable_usd": 2071,
+        "couple_pct_vs_us_baseline": -50.3,
+        "family_comfortable_usd": 3042
+      },
+      "tax_treaty": {
+        "irs_income_tax_treaty": "No",
+        "treaty_in_force_date": null,
+        "ssa_totalization": "No",
+        "totalization_in_force_date": null,
+        "tax_system": "Worldwide",
+        "special_expat_regimes": [
+          "Remote Working Cabo Verde Foreign Income Exemption: Remote Working Program participants (6 to 12 months) are statutorily exempt from Cape Verdean personal income tax on foreign-sourced remote work earnings."
+        ]
+      },
+      "visa": {
+        "lowest_monthly_income_usd": null,
+        "digital_nomad": {
+          "name": "Remote Working Cabo Verde",
+          "status": "Active",
+          "min_monthly_income_usd": null
+        },
+        "retirement_passive": {
+          "name": "DEF Temporary Residence (Retiree / Passive)",
+          "status": "Active",
+          "min_monthly_income_usd": null
+        }
+      },
+      "social_security": {
+        "solo_monthly_cost_usd": 1138,
+        "single_monthly_surplus_usd": 1032,
+        "single_pct_of_ssa_required": 52.4,
+        "single_ssa_covers_100pct": true,
+        "couple_monthly_surplus_usd": 1284,
+        "single_ssa_qualifies_retirement_visa": "Case-by-Case",
+        "local_tax_category": "Taxable (Progressive IRPS if Regular Resident)"
+      },
+      "citizenship_clock": {
+        "years_to_permanent_residency": 5,
+        "years_to_citizenship": 5,
+        "physical_presence_days_per_year": 183,
+        "language_level_required": "Portuguese",
+        "dual_citizenship_allowed": "Yes",
+        "citizenship_test_required": "No"
+      },
+      "healthcare": {
+        "public_healthcare_system": "Hospital Agostinho Neto (Praia), Hospital Baptista de Sousa (Mindelo) & Private Clinics",
+        "public_access_tier": "Private Required / Limited Public",
+        "public_eligibility_wait_label": "Main-island hospital care in Praia and Mindelo; tertiary evacuation routes to Lisbon or Canary Islands",
+        "private_insurance_monthly_usd_age_40": [
+          140,
+          320
+        ],
+        "private_insurance_monthly_usd_age_60": [
+          300,
+          650
+        ],
+        "visa_private_insurance_mandate": "Yes"
+      },
+      "banking_fatca": {
+        "fatca_iga_status": "Model 1 - In Force",
+        "fatca_friction_tier": "Low",
+        "non_resident_account_possible": false,
+        "local_tax_id_required": "Yes",
+        "local_tax_id_name": "US passport + Cape Verde NIF + proof of address + income proof + Form W-9",
+        "eu_basic_payment_account_right": true,
+        "typical_days_to_open": "3-10 days",
+        "investment_brokerage_friction": "Low"
+      },
+      "paperwork": {
+        "hague_apostille_member": "Yes",
+        "fbi_background_check_required": "Yes",
+        "sworn_translation_required": "Yes",
+        "consular_filing_required": "Both",
+        "us_license_exchange": "Partial",
+        "paperwork_friction_tier": "High",
+        "paperwork_friction_score": 3.75
+      },
+      "family_schools": {
+        "school_hub_city": "Praia / Mindelo / Sal",
+        "intl_school_tuition_median_usd": 7600,
+        "childcare_monthly_usd": 290,
+        "public_school_access": "Portuguese Local & International Options",
+        "public_school_language": "Portuguese",
+        "family_4_monthly_cost_no_school_usd": 3042,
+        "family_4_monthly_cost_with_2_intl_schools_usd": 4309,
+        "family_affordability_tier": "Moderate"
       }
     },
     {
@@ -2705,6 +2899,103 @@
         "family_4_monthly_cost_no_school_usd": 6367,
         "family_4_monthly_cost_with_2_intl_schools_usd": 10867,
         "family_affordability_tier": "Ultra-Premium"
+      }
+    },
+    {
+      "slug": "dominica",
+      "name": "Dominica",
+      "region": "Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/dominica",
+      "affordability": {
+        "benchmark_cities": "Roseau / Portsmouth",
+        "price_level_index_us_100": 57.7,
+        "solo_modest_usd": 1223,
+        "couple_comfortable_usd": 2223,
+        "couple_pct_vs_us_baseline": -46.6,
+        "family_comfortable_usd": 3265
+      },
+      "tax_treaty": {
+        "irs_income_tax_treaty": "No",
+        "treaty_in_force_date": null,
+        "ssa_totalization": "No",
+        "totalization_in_force_date": null,
+        "tax_system": "Remittance",
+        "special_expat_regimes": [
+          "Work in Nature (WIN) Foreign Income Exemption: 18-month WIN visa holders pay 0% Dominican personal income tax on foreign-sourced remote work earnings and receive duty-free personal goods entry."
+        ]
+      },
+      "visa": {
+        "lowest_monthly_income_usd": 4167,
+        "digital_nomad": {
+          "name": "Work in Nature (WIN) Visa",
+          "status": "Active",
+          "min_monthly_income_usd": 4167
+        },
+        "retirement_passive": {
+          "name": null,
+          "status": "Not offered",
+          "min_monthly_income_usd": null
+        }
+      },
+      "social_security": {
+        "solo_monthly_cost_usd": 1223,
+        "single_monthly_surplus_usd": 947,
+        "single_pct_of_ssa_required": 56.4,
+        "single_ssa_covers_100pct": true,
+        "couple_monthly_surplus_usd": 1132,
+        "single_ssa_qualifies_retirement_visa": "No Visa Track",
+        "local_tax_category": "Exempt (WIN / Non-Dom Unremitted)"
+      },
+      "citizenship_clock": {
+        "years_to_permanent_residency": 5,
+        "years_to_citizenship": 7,
+        "physical_presence_days_per_year": 0,
+        "language_level_required": "English",
+        "dual_citizenship_allowed": "Yes",
+        "citizenship_test_required": "Yes"
+      },
+      "healthcare": {
+        "public_healthcare_system": "Dominica China Friendship Hospital (Roseau) & Private Clinics",
+        "public_access_tier": "Private Required / Limited Public",
+        "public_eligibility_wait_label": "Modern primary and acute care in Roseau; tertiary procedures require air evacuation to Martinique, Barbados, or Miami",
+        "private_insurance_monthly_usd_age_40": [
+          165,
+          370
+        ],
+        "private_insurance_monthly_usd_age_60": [
+          350,
+          740
+        ],
+        "visa_private_insurance_mandate": "Yes"
+      },
+      "banking_fatca": {
+        "fatca_iga_status": "Model 1 - In Force",
+        "fatca_friction_tier": "Moderate",
+        "non_resident_account_possible": false,
+        "local_tax_id_required": "Yes",
+        "local_tax_id_name": "US passport + WIN visa or residence permit + utility bill + 2 references + Form W-9",
+        "eu_basic_payment_account_right": true,
+        "typical_days_to_open": "7-14 days",
+        "investment_brokerage_friction": "Low"
+      },
+      "paperwork": {
+        "hague_apostille_member": "Yes",
+        "fbi_background_check_required": "Yes",
+        "sworn_translation_required": "No",
+        "consular_filing_required": "Both",
+        "us_license_exchange": "Partial",
+        "paperwork_friction_tier": "Moderate",
+        "paperwork_friction_score": 2.75
+      },
+      "family_schools": {
+        "school_hub_city": "Roseau / Portsmouth",
+        "intl_school_tuition_median_usd": 6800,
+        "childcare_monthly_usd": 320,
+        "public_school_access": "English Public & Private Options",
+        "public_school_language": "English",
+        "family_4_monthly_cost_no_school_usd": 3265,
+        "family_4_monthly_cost_with_2_intl_schools_usd": 4398,
+        "family_affordability_tier": "Moderate"
       }
     },
     {
@@ -3961,6 +4252,103 @@
         "family_4_monthly_cost_no_school_usd": 3950,
         "family_4_monthly_cost_with_2_intl_schools_usd": 6781,
         "family_affordability_tier": "Premium"
+      }
+    },
+    {
+      "slug": "grenada",
+      "name": "Grenada",
+      "region": "Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/grenada",
+      "affordability": {
+        "benchmark_cities": "St. George's / Grand Anse",
+        "price_level_index_us_100": 61.8,
+        "solo_modest_usd": 1308,
+        "couple_comfortable_usd": 2378,
+        "couple_pct_vs_us_baseline": -42.9,
+        "family_comfortable_usd": 3493
+      },
+      "tax_treaty": {
+        "irs_income_tax_treaty": "No",
+        "treaty_in_force_date": null,
+        "ssa_totalization": "No",
+        "totalization_in_force_date": null,
+        "tax_system": "Remittance",
+        "special_expat_regimes": [
+          "Remittance-Basis Non-Dom & 0% Capital Gains: Grenada levies 0% capital gains, inheritance, or wealth tax, and resident non-domiciles are generally taxed on Grenadian-sourced income and foreign income remitted to Grenada."
+        ]
+      },
+      "visa": {
+        "lowest_monthly_income_usd": null,
+        "digital_nomad": {
+          "name": null,
+          "status": "Not offered",
+          "min_monthly_income_usd": null
+        },
+        "retirement_passive": {
+          "name": null,
+          "status": "Not offered",
+          "min_monthly_income_usd": null
+        }
+      },
+      "social_security": {
+        "solo_monthly_cost_usd": 1308,
+        "single_monthly_surplus_usd": 862,
+        "single_pct_of_ssa_required": 60.3,
+        "single_ssa_covers_100pct": true,
+        "couple_monthly_surplus_usd": 977,
+        "single_ssa_qualifies_retirement_visa": "No Visa Track",
+        "local_tax_category": "Exempt (Unremitted Foreign Pension)"
+      },
+      "citizenship_clock": {
+        "years_to_permanent_residency": 2,
+        "years_to_citizenship": 7,
+        "physical_presence_days_per_year": 0,
+        "language_level_required": "English",
+        "dual_citizenship_allowed": "Yes",
+        "citizenship_test_required": "Yes"
+      },
+      "healthcare": {
+        "public_healthcare_system": "St. George's General Hospital & Grand Anse Private Clinics",
+        "public_access_tier": "Private Required / Limited Public",
+        "public_eligibility_wait_label": "Immediate private clinic access in St. George's and Grand Anse; tertiary surgery requires evacuation to Barbados or Miami",
+        "private_insurance_monthly_usd_age_40": [
+          170,
+          380
+        ],
+        "private_insurance_monthly_usd_age_60": [
+          360,
+          760
+        ],
+        "visa_private_insurance_mandate": "No"
+      },
+      "banking_fatca": {
+        "fatca_iga_status": "Model 1 - In Force",
+        "fatca_friction_tier": "Low",
+        "non_resident_account_possible": false,
+        "local_tax_id_required": "Yes",
+        "local_tax_id_name": "US passport + permit/CBI cert + utility proof + 2 bank/professional references + Form W-9",
+        "eu_basic_payment_account_right": true,
+        "typical_days_to_open": "7-14 days",
+        "investment_brokerage_friction": "Low"
+      },
+      "paperwork": {
+        "hague_apostille_member": "Yes",
+        "fbi_background_check_required": "Yes",
+        "sworn_translation_required": "No",
+        "consular_filing_required": "Both",
+        "us_license_exchange": "Partial",
+        "paperwork_friction_tier": "Moderate",
+        "paperwork_friction_score": 2.75
+      },
+      "family_schools": {
+        "school_hub_city": "St. George's / Grand Anse",
+        "intl_school_tuition_median_usd": 8600,
+        "childcare_monthly_usd": 380,
+        "public_school_access": "English Public & Private Options",
+        "public_school_language": "English",
+        "family_4_monthly_cost_no_school_usd": 3493,
+        "family_4_monthly_cost_with_2_intl_schools_usd": 4926,
+        "family_affordability_tier": "Moderate"
       }
     },
     {
@@ -6961,6 +7349,103 @@
       }
     },
     {
+      "slug": "north-macedonia",
+      "name": "North Macedonia",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/north-macedonia",
+      "affordability": {
+        "benchmark_cities": "Skopje / Ohrid",
+        "price_level_index_us_100": 41.0,
+        "solo_modest_usd": 893,
+        "couple_comfortable_usd": 1619,
+        "couple_pct_vs_us_baseline": -61.1,
+        "family_comfortable_usd": 2379
+      },
+      "tax_treaty": {
+        "irs_income_tax_treaty": "No",
+        "treaty_in_force_date": null,
+        "ssa_totalization": "No",
+        "totalization_in_force_date": null,
+        "tax_system": "Worldwide",
+        "special_expat_regimes": [
+          "Flat 10% UJP Personal & Corporate Tax: North Macedonia taxes residents (183+ days) at a flat 10% personal income tax rate and DOOEL companies at a flat 10% corporate profit tax."
+        ]
+      },
+      "visa": {
+        "lowest_monthly_income_usd": null,
+        "digital_nomad": {
+          "name": null,
+          "status": "Not offered",
+          "min_monthly_income_usd": null
+        },
+        "retirement_passive": {
+          "name": null,
+          "status": "Not offered",
+          "min_monthly_income_usd": null
+        }
+      },
+      "social_security": {
+        "solo_monthly_cost_usd": 893,
+        "single_monthly_surplus_usd": 1277,
+        "single_pct_of_ssa_required": 41.2,
+        "single_ssa_covers_100pct": true,
+        "couple_monthly_surplus_usd": 1736,
+        "single_ssa_qualifies_retirement_visa": "No Visa Track",
+        "local_tax_category": "Taxable (10% Flat Rate if Resident)"
+      },
+      "citizenship_clock": {
+        "years_to_permanent_residency": 5,
+        "years_to_citizenship": 8,
+        "physical_presence_days_per_year": 183,
+        "language_level_required": "Macedonian",
+        "dual_citizenship_allowed": "Restricted",
+        "citizenship_test_required": "No"
+      },
+      "healthcare": {
+        "public_healthcare_system": "Acibadem Sistina, Zhan Mitrev Clinic & Public FZO Health Fund",
+        "public_access_tier": "Contributory / Buy-In",
+        "public_eligibility_wait_label": "Immediate English-speaking private hospital care in Skopje (Acibadem Sistina); FZO public fund covers DOOEL/employed residents",
+        "private_insurance_monthly_usd_age_40": [
+          110,
+          250
+        ],
+        "private_insurance_monthly_usd_age_60": [
+          230,
+          500
+        ],
+        "visa_private_insurance_mandate": "Yes"
+      },
+      "banking_fatca": {
+        "fatca_iga_status": "No IGA",
+        "fatca_friction_tier": "Moderate",
+        "non_resident_account_possible": false,
+        "local_tax_id_required": "Yes",
+        "local_tax_id_name": "US passport + MVR residence card or DOOEL registration + notarized lease + Form W-9",
+        "eu_basic_payment_account_right": true,
+        "typical_days_to_open": "3-10 days",
+        "investment_brokerage_friction": "Low"
+      },
+      "paperwork": {
+        "hague_apostille_member": "Yes",
+        "fbi_background_check_required": "Yes",
+        "sworn_translation_required": "Yes",
+        "consular_filing_required": "Consular Required",
+        "us_license_exchange": "Partial",
+        "paperwork_friction_tier": "High",
+        "paperwork_friction_score": 4.0
+      },
+      "family_schools": {
+        "school_hub_city": "Skopje",
+        "intl_school_tuition_median_usd": 16800,
+        "childcare_monthly_usd": 240,
+        "public_school_access": "Private / International Standard",
+        "public_school_language": "Macedonian",
+        "family_4_monthly_cost_no_school_usd": 2379,
+        "family_4_monthly_cost_with_2_intl_schools_usd": 5179,
+        "family_affordability_tier": "Moderate"
+      }
+    },
+    {
       "slug": "northern-ireland",
       "name": "Northern Ireland",
       "region": "Europe",
@@ -8118,6 +8603,103 @@
         "family_4_monthly_cost_no_school_usd": 1485,
         "family_4_monthly_cost_with_2_intl_schools_usd": 4568,
         "family_affordability_tier": "Moderate"
+      }
+    },
+    {
+      "slug": "saint-kitts-and-nevis",
+      "name": "Saint Kitts and Nevis",
+      "region": "Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/saint-kitts-and-nevis",
+      "affordability": {
+        "benchmark_cities": "Basseterre / Charlestown",
+        "price_level_index_us_100": 79.5,
+        "solo_modest_usd": 1699,
+        "couple_comfortable_usd": 3084,
+        "couple_pct_vs_us_baseline": -25.9,
+        "family_comfortable_usd": 4534
+      },
+      "tax_treaty": {
+        "irs_income_tax_treaty": "No",
+        "treaty_in_force_date": null,
+        "ssa_totalization": "No",
+        "totalization_in_force_date": null,
+        "tax_system": "Territorial",
+        "special_expat_regimes": [
+          "0% Personal Income, Capital Gains & Inheritance Tax: Saint Kitts and Nevis imposes zero personal income tax on residents, CBI citizens, and Annual Residence Permit holders (17% standard VAT)."
+        ]
+      },
+      "visa": {
+        "lowest_monthly_income_usd": null,
+        "digital_nomad": {
+          "name": null,
+          "status": "Not offered",
+          "min_monthly_income_usd": null
+        },
+        "retirement_passive": {
+          "name": "Annual Residence Permit",
+          "status": "Active",
+          "min_monthly_income_usd": null
+        }
+      },
+      "social_security": {
+        "solo_monthly_cost_usd": 1699,
+        "single_monthly_surplus_usd": 471,
+        "single_pct_of_ssa_required": 78.3,
+        "single_ssa_covers_100pct": true,
+        "couple_monthly_surplus_usd": 271,
+        "single_ssa_qualifies_retirement_visa": "Case-by-Case",
+        "local_tax_category": "Exempt (0% Income Tax)"
+      },
+      "citizenship_clock": {
+        "years_to_permanent_residency": 5,
+        "years_to_citizenship": 14,
+        "physical_presence_days_per_year": 0,
+        "language_level_required": "English",
+        "dual_citizenship_allowed": "Yes",
+        "citizenship_test_required": "Yes"
+      },
+      "healthcare": {
+        "public_healthcare_system": "Joseph N. France General Hospital (SK) & Alexandra Hospital (Nevis)",
+        "public_access_tier": "Private Required / Limited Public",
+        "public_eligibility_wait_label": "Primary and acute stabilization on both islands; tertiary care requires medical evacuation to Puerto Rico or Miami",
+        "private_insurance_monthly_usd_age_40": [
+          185,
+          410
+        ],
+        "private_insurance_monthly_usd_age_60": [
+          390,
+          820
+        ],
+        "visa_private_insurance_mandate": "Yes"
+      },
+      "banking_fatca": {
+        "fatca_iga_status": "Model 1 - In Force",
+        "fatca_friction_tier": "Moderate",
+        "non_resident_account_possible": false,
+        "local_tax_id_required": "Yes",
+        "local_tax_id_name": "US passport + residence permit/CBI + 2 reference letters + source-of-funds + Form W-9",
+        "eu_basic_payment_account_right": true,
+        "typical_days_to_open": "10-21 days",
+        "investment_brokerage_friction": "Low"
+      },
+      "paperwork": {
+        "hague_apostille_member": "Yes",
+        "fbi_background_check_required": "Yes",
+        "sworn_translation_required": "No",
+        "consular_filing_required": "Both",
+        "us_license_exchange": "Partial",
+        "paperwork_friction_tier": "Moderate",
+        "paperwork_friction_score": 2.75
+      },
+      "family_schools": {
+        "school_hub_city": "Basseterre / Nevis",
+        "intl_school_tuition_median_usd": 9600,
+        "childcare_monthly_usd": 450,
+        "public_school_access": "English Public & Private Options",
+        "public_school_language": "English",
+        "family_4_monthly_cost_no_school_usd": 4534,
+        "family_4_monthly_cost_with_2_intl_schools_usd": 6134,
+        "family_affordability_tier": "Premium"
       }
     },
     {
@@ -9470,6 +10052,103 @@
         "family_4_monthly_cost_no_school_usd": null,
         "family_4_monthly_cost_with_2_intl_schools_usd": null,
         "family_affordability_tier": null
+      }
+    },
+    {
+      "slug": "tanzania",
+      "name": "Tanzania",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/tanzania",
+      "affordability": {
+        "benchmark_cities": "Dar es Salaam / Zanzibar / Arusha",
+        "price_level_index_us_100": 25.3,
+        "solo_modest_usd": 556,
+        "couple_comfortable_usd": 1005,
+        "couple_pct_vs_us_baseline": -75.9,
+        "family_comfortable_usd": 1480
+      },
+      "tax_treaty": {
+        "irs_income_tax_treaty": "No",
+        "treaty_in_force_date": null,
+        "ssa_totalization": "No",
+        "totalization_in_force_date": null,
+        "tax_system": "Worldwide",
+        "special_expat_regimes": [
+          "Short-Term Resident (First 2 Years) Foreign-Source Rule: Individuals who have been resident in Tanzania for two years or less in aggregate may be taxed primarily on Tanzanian-sourced income under the Income Tax Act."
+        ]
+      },
+      "visa": {
+        "lowest_monthly_income_usd": null,
+        "digital_nomad": {
+          "name": null,
+          "status": "Not offered",
+          "min_monthly_income_usd": null
+        },
+        "retirement_passive": {
+          "name": "Class C Residence Permit (Retiree / NGO)",
+          "status": "Active",
+          "min_monthly_income_usd": null
+        }
+      },
+      "social_security": {
+        "solo_monthly_cost_usd": 556,
+        "single_monthly_surplus_usd": 1614,
+        "single_pct_of_ssa_required": 25.6,
+        "single_ssa_covers_100pct": true,
+        "couple_monthly_surplus_usd": 2350,
+        "single_ssa_qualifies_retirement_visa": "Case-by-Case",
+        "local_tax_category": "Taxable (Progressive up to 30% After 2 Yrs)"
+      },
+      "citizenship_clock": {
+        "years_to_permanent_residency": 5,
+        "years_to_citizenship": 10,
+        "physical_presence_days_per_year": 183,
+        "language_level_required": "Swahili / English",
+        "dual_citizenship_allowed": "No",
+        "citizenship_test_required": "No"
+      },
+      "healthcare": {
+        "public_healthcare_system": "Aga Khan Hospital (JCI, Dar es Salaam) & Regency Medical Centre",
+        "public_access_tier": "Private Required / Limited Public",
+        "public_eligibility_wait_label": "Immediate JCI-accredited private care in Dar es Salaam (Aga Khan); complex trauma evacuated to Nairobi or Johannesburg",
+        "private_insurance_monthly_usd_age_40": [
+          160,
+          360
+        ],
+        "private_insurance_monthly_usd_age_60": [
+          340,
+          720
+        ],
+        "visa_private_insurance_mandate": "Yes"
+      },
+      "banking_fatca": {
+        "fatca_iga_status": "No IGA",
+        "fatca_friction_tier": "Moderate",
+        "non_resident_account_possible": false,
+        "local_tax_id_required": "Yes",
+        "local_tax_id_name": "US passport + Class A/B/C Residence Permit + TRA TIN + lease + Form W-9",
+        "eu_basic_payment_account_right": true,
+        "typical_days_to_open": "5-14 days",
+        "investment_brokerage_friction": "Moderate"
+      },
+      "paperwork": {
+        "hague_apostille_member": "No",
+        "fbi_background_check_required": "Yes",
+        "sworn_translation_required": "No",
+        "consular_filing_required": "Both",
+        "us_license_exchange": "Partial",
+        "paperwork_friction_tier": "Moderate",
+        "paperwork_friction_score": 2.75
+      },
+      "family_schools": {
+        "school_hub_city": "Dar es Salaam / Arusha",
+        "intl_school_tuition_median_usd": 23800,
+        "childcare_monthly_usd": 280,
+        "public_school_access": "Private / International Standard",
+        "public_school_language": "Swahili / English",
+        "family_4_monthly_cost_no_school_usd": 1480,
+        "family_4_monthly_cost_with_2_intl_schools_usd": 5447,
+        "family_affordability_tier": "Moderate"
       }
     },
     {
