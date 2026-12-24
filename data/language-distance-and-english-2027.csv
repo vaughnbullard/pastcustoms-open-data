@@ -1,0 +1,114 @@
+slug,country,iso2,iso3,iso3_unit,region,hub_url,language_distance_rank,language_ease_score,fsi_linguistic_distance_cat,official_languages,english_proficiency_epi,citizenship_cefr_tier,public_school_language,external_geo_level,uk_national_proxy,receipts_count,oldest_verified_date
+albania,Albania,AL,ALB,ALB,Europe,https://pastcustoms.com/expat/albania,93,38.75,3,Albanian,532.0,A2-B1,Albanian,country,false,6,2026-12-20
+andorra,Andorra,AD,AND,AND,Europe,https://pastcustoms.com/expat/andorra,77,48.75,1,Catalan,,B1-B2,"Catalan, Spanish, or French (3 free public systems)",country,false,6,2026-12-20
+antigua-and-barbuda,Antigua and Barbuda,AG,ATG,ATG,Central America & Caribbean,https://pastcustoms.com/expat/antigua-and-barbuda,25,80.0,0,English,,Native / Fluent,English,country,false,6,2026-12-20
+argentina,Argentina,AR,ARG,ARG,South America,https://pastcustoms.com/expat/argentina,37,74.03,1,"Guaraní, Spanish",575.0,Oral / Basic,Spanish,country,false,7,2026-12-20
+armenia,Armenia,AM,ARM,ARM,Europe,https://pastcustoms.com/expat/armenia,85,42.06,3,Armenian,515.0,Basic-A2,Armenian,country,false,6,2026-12-20
+aruba,Aruba,AW,ABW,ABW,Central America & Caribbean,https://pastcustoms.com/expat/aruba,43,71.5,1,"Dutch, Papiamento",,A2 civic integration exam (Dutch & Papiamento),Dutch / Papiamento,country,false,6,2026-12-20
+australia,Australia,AU,AUS,AUS,Oceania,https://pastcustoms.com/expat/australia,1,100.0,0,English,,None / English,English,country,false,6,2026-12-20
+austria,Austria,AT,AUT,AUT,Europe,https://pastcustoms.com/expat/austria,58,63.24,2,Austro-Bavarian German,616.0,B1+,German,country,false,7,2026-12-20
+bahamas,Bahamas,BS,BHS,BHS,Central America & Caribbean,https://pastcustoms.com/expat/bahamas,25,80.0,0,English,,Native / Fluent,English,country,false,6,2026-12-20
+bahrain,Bahrain,BH,BHR,BHR,Middle East,https://pastcustoms.com/expat/bahrain,113,0.0,4,Arabic,,Fluent Arabic required for naturalization,Arabic,country,false,6,2026-12-20
+barbados,Barbados,BB,BRB,BRB,Central America & Caribbean,https://pastcustoms.com/expat/barbados,25,80.0,0,English,,Native / Fluent,English,country,false,6,2026-12-20
+belgium,Belgium,BE,BEL,BEL,Europe,https://pastcustoms.com/expat/belgium,35,79.23,1,"German, French, Dutch",608.0,A1-A2,French or Dutch (German in East Belgium),country,false,6,2026-12-20
+belize,Belize,BZ,BLZ,BLZ,Central America & Caribbean,https://pastcustoms.com/expat/belize,1,100.0,0,"Belizean Creole, English, Spanish",,None / English,English,country,false,7,2026-12-20
+bermuda,Bermuda,BM,BMU,BMU,Central America & Caribbean,https://pastcustoms.com/expat/bermuda,25,80.0,0,English,,Native / Fluent,English,country,false,6,2026-12-20
+bolivia,Bolivia,BO,BOL,BOL,South America,https://pastcustoms.com/expat/bolivia,51,65.51,1,"Aymara, Guaraní, Quechua",521.0,Oral / Basic,Spanish,country,false,7,2026-12-20
+bosnia-and-herzegovina,Bosnia and Herzegovina,BA,BIH,BIH,Europe,https://pastcustoms.com/expat/bosnia-and-herzegovina,90,39.0,3,"Bosnian, Croatian, Serbian",,"Basic knowledge of one of the official languages (Bosnian, Croatian, or Serbian)",Bosnian / Croatian / Serbian,country,false,6,2026-12-20
+brazil,Brazil,BR,BRA,BRA,South America,https://pastcustoms.com/expat/brazil,71,53.36,1,Portuguese,482.0,B1+,Portuguese,country,false,7,2026-12-20
+bulgaria,Bulgaria,BG,BGR,BGR,Europe,https://pastcustoms.com/expat/bulgaria,70,54.52,3,Bulgarian,594.0,A1-A2,Bulgarian,country,false,6,2026-12-20
+cambodia,Cambodia,KH,KHM,KHM,Asia,https://pastcustoms.com/expat/cambodia,104,21.25,3,Khmer,421.0,Functional,Khmer,country,false,6,2026-12-20
+canada,Canada,CA,CAN,CAN,North America,https://pastcustoms.com/expat/canada,1,100.0,0,"English, French",,None / English,English or French,country,false,6,2026-12-20
+cape-verde,Cape Verde,CV,CPV,CPV,Africa,https://pastcustoms.com/expat/cape-verde,43,71.5,1,Portuguese,,Basic Portuguese language proficiency and civic integration,Portuguese,country,false,6,2026-12-20
+cayman-islands,Cayman Islands,KY,CYM,CYM,Central America & Caribbean,https://pastcustoms.com/expat/cayman-islands,25,80.0,0,English,,Native / Fluent,English,country,false,6,2026-12-20
+chile,Chile,CL,CHL,CHL,South America,https://pastcustoms.com/expat/chile,53,64.88,1,Spanish,517.0,Oral / Basic,Spanish,country,false,7,2026-12-20
+colombia,Colombia,CO,COL,COL,South America,https://pastcustoms.com/expat/colombia,66,59.05,1,Spanish,480.0,Oral / Basic,Spanish,country,false,7,2026-12-20
+costa-rica,Costa Rica,CR,CRI,CRI,Central America & Caribbean,https://pastcustoms.com/expat/costa-rica,54,64.72,1,Spanish,516.0,Oral / Basic,Spanish,country,false,7,2026-12-20
+croatia,Croatia,HR,HRV,HRV,Europe,https://pastcustoms.com/expat/croatia,73,52.15,3,Croatian,617.0,B1+,Croatian,country,false,6,2026-12-20
+curacao,Curacao,CW,CUW,CUW,Central America & Caribbean,https://pastcustoms.com/expat/curacao,16,93.0,0,"English, Dutch, Papiamento",,A2 civic integration exam (Dutch & Papiamentu),Dutch / Papiamentu,country,false,6,2026-12-20
+cyprus,Cyprus,CY,CYP,CYP,Europe,https://pastcustoms.com/expat/cyprus,89,39.53,3,"Greek, Turkish",537.0,B1+,Greek,country,false,6,2026-12-20
+czech-republic,Czech Republic,CZ,CZE,CZE,Europe,https://pastcustoms.com/expat/czech-republic,82,46.63,3,"Czech, Slovak",582.0,B1+,Czech,country,false,7,2026-12-20
+denmark,Denmark,DK,DNK,DNK,Europe,https://pastcustoms.com/expat/denmark,39,73.7,1,Danish,611.0,B1+,Danish,country,false,7,2026-12-20
+dominica,Dominica,DM,DMA,DMA,Central America & Caribbean,https://pastcustoms.com/expat/dominica,1,100.0,0,English,,English is the official language,English,country,false,6,2026-12-20
+dominican-republic,Dominican Republic,DO,DOM,DOM,Central America & Caribbean,https://pastcustoms.com/expat/dominican-republic,60,62.67,1,Spanish,503.0,Oral / Basic,Spanish,country,false,7,2026-12-20
+ecuador,Ecuador,EC,ECU,ECU,South America,https://pastcustoms.com/expat/ecuador,69,56.84,1,Spanish,466.0,Oral / Basic,Spanish,country,false,7,2026-12-20
+egypt,Egypt,EG,EGY,EGY,Africa,https://pastcustoms.com/expat/egypt,108,15.83,4,Arabic,458.0,Conversational / Reading,English,country,false,6,2026-12-20
+el-salvador,El Salvador,SV,SLV,SLV,Central America & Caribbean,https://pastcustoms.com/expat/el-salvador,65,59.83,1,Spanish,523.0,Basic / Conversational (Civics),English / Spanish,country,false,6,2026-12-20
+england,England,GB,GBR,GBR-ENG,Europe,https://pastcustoms.com/expat/england,1,100.0,0,English,,None / English,English,sovereign (UK-wide),true,7,2026-12-20
+estonia,Estonia,EE,EST,EST,Europe,https://pastcustoms.com/expat/estonia,84,43.32,3,Estonian,561.0,B1+,Estonian,country,false,7,2026-12-20
+fiji,Fiji,FJ,FJI,FJI,Oceania,https://pastcustoms.com/expat/fiji,19,87.0,0,"English, Fijian, Fiji Hindi",,English proficiency (official language),English,country,false,6,2026-12-20
+finland,Finland,FI,FIN,FIN,Europe,https://pastcustoms.com/expat/finland,42,72.44,1,"Finnish, Swedish",603.0,B1+,Finnish or Swedish,country,false,7,2026-12-20
+france,France,FR,FRA,FRA,Europe,https://pastcustoms.com/expat/france,61,62.35,1,French,539.0,B1+,French,country,false,7,2026-12-20
+georgia,Georgia,GE,GEO,GEO,Europe,https://pastcustoms.com/expat/georgia,88,40.16,3,Georgian,541.0,B1+,Georgian,country,false,6,2026-12-20
+germany,Germany,DE,DEU,DEU,Europe,https://pastcustoms.com/expat/germany,59,63.08,2,German,615.0,B1+,German,country,false,7,2026-12-20
+ghana,Ghana,GH,GHA,GHA,Africa,https://pastcustoms.com/expat/ghana,34,79.76,0,English,540.0,Basic Ghanaian language or English,English,country,false,6,2026-12-20
+greece,Greece,GR,GRC,GRC,Europe,https://pastcustoms.com/expat/greece,80,48.21,3,Greek,592.0,B1+,Greek,country,false,6,2026-12-20
+grenada,Grenada,GD,GRD,GRD,Central America & Caribbean,https://pastcustoms.com/expat/grenada,1,100.0,0,English,,English is the official language (no foreign language exam),English,country,false,6,2026-12-20
+guatemala,Guatemala,GT,GTM,GTM,Central America & Caribbean,https://pastcustoms.com/expat/guatemala,57,63.78,1,Spanish,510.0,Oral / Basic,Spanish,country,false,7,2026-12-20
+honduras,Honduras,HN,HND,HND,Central America & Caribbean,https://pastcustoms.com/expat/honduras,45,70.56,1,Spanish,553.0,Oral / Basic,Spanish,country,false,7,2026-12-20
+hong-kong,Hong Kong,HK,HKG,HKG,Asia,https://pastcustoms.com/expat/hong-kong,1,100.0,0,"English, Chinese",,None,Cantonese & English,country,false,6,2026-12-20
+hungary,Hungary,HU,HUN,HUN,Europe,https://pastcustoms.com/expat/hungary,81,47.89,3,Hungarian,590.0,B1+,Hungarian,country,false,7,2026-12-20
+iceland,Iceland,IS,ISL,ISL,Europe,https://pastcustoms.com/expat/iceland,98,28.5,3,Icelandic,,A2 / B1,Icelandic,country,false,6,2026-12-20
+india,India,IN,IND,IND,Asia,https://pastcustoms.com/expat/india,50,65.87,0,"English, Hindi, Tamil",490.0,Functional,English / Local State Languages,country,false,6,2026-12-20
+indonesia,Indonesia,ID,IDN,IDN,Asia,https://pastcustoms.com/expat/indonesia,83,46.38,2,Indonesian,471.0,Oral / Basic,Indonesian (Bahasa Indonesia),country,false,6,2026-12-20
+ireland,Ireland,IE,IRL,IRL,Europe,https://pastcustoms.com/expat/ireland,1,100.0,0,"English, Irish",,None / English,English (Irish taught),country,false,7,2026-12-20
+israel,Israel,IL,ISR,ISR,Middle East,https://pastcustoms.com/expat/israel,95,37.48,3,"Arabic, Hebrew",524.0,Basic conversational (waived for Aliyah),Hebrew / English,country,false,6,2026-12-20
+italy,Italy,IT,ITA,ITA,Europe,https://pastcustoms.com/expat/italy,68,58.25,1,Italian,513.0,B1+,Italian,country,false,7,2026-12-20
+jamaica,Jamaica,JM,JAM,JAM,Central America & Caribbean,https://pastcustoms.com/expat/jamaica,25,80.0,0,"English, Jamaican Patois",,Native / Fluent,English,country,false,6,2026-12-20
+japan,Japan,JP,JPN,JPN,Asia,https://pastcustoms.com/expat/japan,106,19.94,4,Japanese,446.0,A1-A2,Japanese,country,false,6,2026-12-20
+jordan,Jordan,JO,JOR,JOR,Middle East,https://pastcustoms.com/expat/jordan,109,10.63,4,Arabic,425.0,Conversational (naturalization; waived for CBI),English (American/IB),country,false,6,2026-12-20
+kenya,Kenya,KE,KEN,KEN,Africa,https://pastcustoms.com/expat/kenya,18,88.11,0,"English, Swahili",593.0,Basic Swahili or English,English,country,false,6,2026-12-20
+laos,Laos,LA,LAO,LAO,Asia,https://pastcustoms.com/expat/laos,107,19.82,3,Lao,412.0,Functional,Lao,country,false,6,2026-12-20
+latvia,Latvia,LV,LVA,LVA,Europe,https://pastcustoms.com/expat/latvia,76,49.15,3,Latvian,598.0,B1+,Latvian,country,false,7,2026-12-20
+lithuania,Lithuania,LT,LTU,LTU,Europe,https://pastcustoms.com/expat/lithuania,87,40.48,3,Lithuanian,543.0,B1+,Lithuanian,country,false,7,2026-12-20
+luxembourg,Luxembourg,LU,LUX,LUX,Europe,https://pastcustoms.com/expat/luxembourg,62,61.0,1,"German, French, Luxembourgish",,A2 / B1,English / French / German / Luxembourgish,country,false,6,2026-12-20
+malaysia,Malaysia,MY,MYS,MYS,Asia,https://pastcustoms.com/expat/malaysia,22,86.22,0,"English, Malay",581.0,Oral / Basic,Malay (Bahasa Melayu),country,false,6,2026-12-20
+malta,Malta,MT,MLT,MLT,Europe,https://pastcustoms.com/expat/malta,1,100.0,0,"English, Maltese",,None / English,Maltese and English,country,false,7,2026-12-20
+mauritius,Mauritius,MU,MUS,MUS,Africa,https://pastcustoms.com/expat/mauritius,19,87.0,0,"English, French, Mauritian Creole",,Conversational English or French,English / French,country,false,6,2026-12-20
+mexico,Mexico,MX,MEX,MEX,Central America & Caribbean,https://pastcustoms.com/expat/mexico,72,52.74,1,Spanish,440.0,Oral / Basic,Spanish,country,false,7,2026-12-20
+monaco,Monaco,MC,MCO,MCO,Europe,https://pastcustoms.com/expat/monaco,77,48.75,1,French,,B1-B2,French (strong English track),country,false,6,2026-12-20
+mongolia,Mongolia,MN,MNG,MNG,Asia,https://pastcustoms.com/expat/mongolia,100,26.6,3,Mongolian,455.0,Functional,Mongolian,country,false,6,2026-12-20
+montenegro,Montenegro,ME,MNE,MNE,Europe,https://pastcustoms.com/expat/montenegro,90,39.0,3,Montenegrin,,A2,Montenegrin,country,false,6,2026-12-20
+morocco,Morocco,MA,MAR,MAR,Africa,https://pastcustoms.com/expat/morocco,97,32.44,3,"Arabic, Berber",492.0,Conversational / Sufficient,English / French,country,false,6,2026-12-20
+namibia,Namibia,NA,NAM,NAM,Africa,https://pastcustoms.com/expat/namibia,16,93.0,0,"Afrikaans, German, English",,Basic English & civic knowledge,English,country,false,6,2026-12-20
+nepal,Nepal,NP,NPL,NPL,Asia,https://pastcustoms.com/expat/nepal,99,27.49,3,Nepali,505.0,Fluent,Nepali / English,country,false,6,2026-12-20
+netherlands,Netherlands,NL,NLD,NLD,Europe,https://pastcustoms.com/expat/netherlands,24,81.75,1,Dutch,624.0,A1-A2,Dutch,country,false,7,2026-12-20
+new-zealand,New Zealand,NZ,NZL,NZL,Oceania,https://pastcustoms.com/expat/new-zealand,1,100.0,0,"English, Māori, New Zealand Sign Language",,None / English,English,country,false,6,2026-12-20
+nicaragua,Nicaragua,NI,NIC,NIC,Central America & Caribbean,https://pastcustoms.com/expat/nicaragua,56,64.09,1,Spanish,512.0,Spanish language and Nicaraguan history/civics interview,Spanish,country,false,6,2026-12-20
+north-macedonia,North Macedonia,MK,MKD,MKD,Europe,https://pastcustoms.com/expat/north-macedonia,79,48.68,3,Macedonian,595.0,Conversational Macedonian language proficiency exam required for naturalization,Macedonian,country,false,6,2026-12-20
+northern-ireland,Northern Ireland,GB,GBR,GBR-NIR,Europe,https://pastcustoms.com/expat/northern-ireland,1,100.0,0,English,,None / English,English,sovereign (UK-wide),true,6,2026-12-20
+norway,Norway,NO,NOR,NOR,Europe,https://pastcustoms.com/expat/norway,38,74.02,1,"Norwegian Nynorsk, Norwegian Bokmål, Sami",613.0,B1+,Norwegian,country,false,7,2026-12-20
+oman,Oman,OM,OMN,OMN,Middle East,https://pastcustoms.com/expat/oman,111,0.79,4,Arabic,407.0,Fluent (citizenship only),English (American/IB/British),country,false,6,2026-12-20
+panama,Panama,PA,PAN,PAN,Central America & Caribbean,https://pastcustoms.com/expat/panama,63,60.78,1,Spanish,491.0,Oral / Basic,Spanish,country,false,7,2026-12-20
+paraguay,Paraguay,PY,PRY,PRY,South America,https://pastcustoms.com/expat/paraguay,48,67.09,1,"Guaraní, Spanish",531.0,Oral / Basic,Spanish,country,false,7,2026-12-20
+peru,Peru,PE,PER,PER,South America,https://pastcustoms.com/expat/peru,52,65.19,1,"Aymara, Quechua, Spanish",519.0,Oral / Basic,Spanish,country,false,7,2026-12-20
+philippines,Philippines,PH,PHL,PHL,Asia,https://pastcustoms.com/expat/philippines,23,84.33,0,"English, Filipino",569.0,Oral / Basic,English & Filipino,country,false,6,2026-12-20
+poland,Poland,PL,POL,POL,Europe,https://pastcustoms.com/expat/poland,75,49.47,3,Polish,600.0,B1+,Polish,country,false,7,2026-12-20
+portugal,Portugal,PT,PRT,PRT,Europe,https://pastcustoms.com/expat/portugal,33,79.86,1,Portuguese,612.0,A1-A2,Portuguese,country,false,7,2026-12-20
+qatar,Qatar,QA,QAT,QAT,Middle East,https://pastcustoms.com/expat/qatar,110,10.56,4,Arabic,469.0,Fluent (naturalization only),English (American/IB/British),country,false,6,2026-12-20
+romania,Romania,RO,ROU,ROU,Europe,https://pastcustoms.com/expat/romania,41,72.75,1,Romanian,605.0,B1+,Romanian,country,false,6,2026-12-20
+rwanda,Rwanda,RW,RWA,RWA,Africa,https://pastcustoms.com/expat/rwanda,64,60.37,0,"English, French, Kinyarwanda",417.0,Basic Kinyarwanda or official language & civic integration,English,country,false,6,2026-12-20
+saint-kitts-and-nevis,Saint Kitts and Nevis,KN,KNA,KNA,Central America & Caribbean,https://pastcustoms.com/expat/saint-kitts-and-nevis,1,100.0,0,English,,English is the official language,English,country,false,6,2026-12-20
+saint-lucia,Saint Lucia,LC,LCA,LCA,Central America & Caribbean,https://pastcustoms.com/expat/saint-lucia,25,80.0,0,English,,Native / Fluent,English,country,false,6,2026-12-20
+saudi-arabia,Saudi Arabia,SA,SAU,SAU,Middle East,https://pastcustoms.com/expat/saudi-arabia,112,0.32,4,Arabic,404.0,Fluent (citizenship only),English (American/IB),country,false,6,2026-12-20
+scotland,Scotland,GB,GBR,GBR-SCT,Europe,https://pastcustoms.com/expat/scotland,1,100.0,0,English,,None / English,English,sovereign (UK-wide),true,6,2026-12-20
+serbia,Serbia,RS,SRB,SRB,Europe,https://pastcustoms.com/expat/serbia,67,59.0,3,Serbian,578.0,None,Serbian,country,false,6,2026-12-20
+singapore,Singapore,SG,SGP,SGP,Asia,https://pastcustoms.com/expat/singapore,1,100.0,0,"English, Malay, Tamil",,None / English,English,country,false,6,2026-12-20
+slovakia,Slovakia,SK,SVK,SVK,Europe,https://pastcustoms.com/expat/slovakia,74,50.41,3,Slovak,606.0,B1,Slovak,country,false,6,2026-12-20
+slovenia,Slovenia,SI,SVN,SVN,Europe,https://pastcustoms.com/expat/slovenia,90,39.0,3,Slovene,,A1-A2,Slovenian (public Danila Kumar IB program offers subsidized English track),country,false,6,2026-12-20
+south-africa,South Africa,ZA,ZAF,ZAF,Africa,https://pastcustoms.com/expat/south-africa,36,76.53,0,"Afrikaans, English, Southern Ndebele",602.0,Fluent / Conversational,English,country,false,6,2026-12-20
+south-korea,South Korea,KR,KOR,KOR,Asia,https://pastcustoms.com/expat/south-korea,101,25.92,4,Korean,522.0,B1+,Korean,country,false,6,2026-12-20
+spain,Spain,ES,ESP,ESP,Europe,https://pastcustoms.com/expat/spain,47,68.51,1,Spanish,540.0,A1-A2,Spanish (regional languages in some regions),country,false,7,2026-12-20
+sri-lanka,Sri Lanka,LK,LKA,LKA,Asia,https://pastcustoms.com/expat/sri-lanka,86,41.18,3,"Sinhala, Tamil",465.0,Not applicable for Residence Visas,Sinhala / Tamil / English,country,false,6,2026-12-20
+sweden,Sweden,SE,SWE,SWE,Europe,https://pastcustoms.com/expat/sweden,40,73.38,1,Swedish,609.0,B1+,Swedish,country,false,7,2026-12-20
+switzerland,Switzerland,CH,CHE,CHE,Europe,https://pastcustoms.com/expat/switzerland,49,66.29,1,"French, Swiss German, Italian",564.0,B1+,"German, French, or Italian (canton)",country,false,7,2026-12-20
+taiwan,Taiwan,TW,TWN,TWN,Asia,https://pastcustoms.com/expat/taiwan,103,22.75,4,Chinese,,A1-A2,Mandarin Chinese,country,false,6,2026-12-20
+tanzania,Tanzania,TZ,TZA,TZA,Africa,https://pastcustoms.com/expat/tanzania,55,64.14,0,"English, Swahili",479.0,Working knowledge of Swahili or English required for naturalization,Swahili / English,country,false,6,2026-12-20
+thailand,Thailand,TH,THA,THA,Asia,https://pastcustoms.com/expat/thailand,102,24.25,3,Thai,402.0,Oral / Basic,Thai,country,false,6,2026-12-20
+trinidad-and-tobago,Trinidad and Tobago,TT,TTO,TTO,Central America & Caribbean,https://pastcustoms.com/expat/trinidad-and-tobago,25,80.0,0,English,,Native / Fluent,English,country,false,6,2026-12-20
+turkey,Turkey,TR,TUR,TUR,Europe,https://pastcustoms.com/expat/turkey,94,37.81,3,Turkish,488.0,Oral / Basic,Turkish,country,false,6,2026-12-20
+turks-and-caicos,Turks and Caicos,TC,TCA,TCA,Central America & Caribbean,https://pastcustoms.com/expat/turks-and-caicos,19,87.0,0,English,,English proficiency and Life in the UK / TCI civics,English,country,false,6,2026-12-20
+united-arab-emirates,United Arab Emirates,AE,ARE,ARE,Middle East,https://pastcustoms.com/expat/united-arab-emirates,105,20.4,4,Arabic,487.0,B1+,Arabic (UAE nationals),country,false,6,2026-12-20
+uruguay,Uruguay,UY,URY,URY,South America,https://pastcustoms.com/expat/uruguay,46,68.82,1,Spanish,542.0,Oral / Basic,Spanish,country,false,7,2026-12-20
+vietnam,Vietnam,VN,VNM,VNM,Asia,https://pastcustoms.com/expat/vietnam,96,33.7,3,Vietnamese,500.0,B1+,Vietnamese,country,false,6,2026-12-20
+wales,Wales,GB,GBR,GBR-WLS,Europe,https://pastcustoms.com/expat/wales,1,100.0,0,English,,None / English,English (and Welsh-medium option),sovereign (UK-wide),true,6,2026-12-20

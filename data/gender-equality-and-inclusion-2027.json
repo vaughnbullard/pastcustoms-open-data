@@ -1,0 +1,5629 @@
+{
+  "_meta": {
+    "dataset_number": 61,
+    "slug": "gender-equality-and-inclusion-2027",
+    "title": "2027 Gender Equality and Legal Inclusion for Americans Abroad",
+    "group": "External World-Open-Data Pairings (Datasets 41 to 70)",
+    "description": "Pairs World Bank Women, Business and the Law legal equality scores and UNDP Gender Inequality Index values with parliamentary representation and UN HDI across 113 countries.",
+    "headline_press_angle": "Where legal gender equality and inclusion are strongest across 113 American expat destinations.",
+    "methodology_note": "inclusion_score weights World Bank WBL legal equality (50%, fixed 0 to 100) and inverse UNDP Gender Inequality Index (50%).",
+    "author": "Vaughn Bullard",
+    "publisher": "Past Customs",
+    "canonical_url": "https://pastcustoms.com/research/gender-equality-and-inclusion-2027",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "version": "1.0",
+    "formula_version": "1.0",
+    "generated_date": "2026-12-24",
+    "input_snapshot": "2026-12-24",
+    "country_count": 113,
+    "sources": [
+      {
+        "pillar": "QOL",
+        "name": "Past Customs Country Quality of Life Indicators",
+        "url": "https://pastcustoms.com/research",
+        "license": "CC BY 4.0"
+      },
+      {
+        "pillar": "CIT",
+        "name": "2027 Citizenship & Permanent Residency Clock Index",
+        "url": "https://pastcustoms.com/research/citizenship-residency-clock-2027",
+        "license": "CC BY 4.0"
+      },
+      {
+        "name": "World Bank Women, Business and the Law Index (via OWID)",
+        "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv",
+        "license": "CC BY 4.0"
+      },
+      {
+        "name": "UNDP Gender Inequality Index (via OWID)",
+        "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv",
+        "license": "CC BY 4.0"
+      }
+    ],
+    "licenses": [
+      "CC BY 4.0"
+    ],
+    "null_policy": "Null means not published or not applicable. Never imputed, never coerced to zero, and excluded from ranks and percentiles.",
+    "pli_dependent_columns": [],
+    "display_columns": [
+      "inclusion_rank",
+      "country",
+      "inclusion_score",
+      "wbl_score",
+      "gii_value",
+      "women_in_parliament_pct"
+    ],
+    "kpis": [
+      {
+        "value": "106 / 113",
+        "label": "Scored Destinations",
+        "sub": "WBL and/or UNDP GII covered"
+      },
+      {
+        "value": "28 / 113",
+        "label": "WBL Score >= 95",
+        "sub": "Near-full legal parity in business & work"
+      },
+      {
+        "value": "50 / 50",
+        "label": "Composite Weights",
+        "sub": "World Bank WBL + inverse UNDP GII"
+      },
+      {
+        "value": "CC BY 4.0",
+        "label": "Open Attribution",
+        "sub": "World Bank + UNDP via OWID"
+      }
+    ]
+  },
+  "columns": [
+    {
+      "key": "slug",
+      "label": "Slug",
+      "type": "string",
+      "unit": "",
+      "nullable": false,
+      "source": "REG",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "country",
+      "label": "Country",
+      "type": "string",
+      "unit": "",
+      "nullable": false,
+      "source": "REG",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "iso2",
+      "label": "ISO-2",
+      "type": "string",
+      "unit": "",
+      "nullable": false,
+      "source": "REG",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "iso3",
+      "label": "ISO-3",
+      "type": "string",
+      "unit": "",
+      "nullable": false,
+      "source": "QOL/CALC",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "iso3_unit",
+      "label": "ISO-3 Unit",
+      "type": "string",
+      "unit": "",
+      "nullable": false,
+      "source": "Crosswalk",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "region",
+      "label": "Region",
+      "type": "string",
+      "unit": "",
+      "nullable": false,
+      "source": "REG",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "hub_url",
+      "label": "Guide URL",
+      "type": "string",
+      "unit": "",
+      "nullable": false,
+      "source": "REG",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "inclusion_rank",
+      "label": "Inclusion Rank",
+      "type": "integer",
+      "unit": "rank",
+      "nullable": true,
+      "source": "Derived",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "inclusion_score",
+      "label": "Gender Inclusion Score (0-100)",
+      "type": "number",
+      "unit": "score_0_100",
+      "nullable": true,
+      "source": "Derived",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "wbl_score",
+      "label": "World Bank WBL Score (0-100)",
+      "type": "number",
+      "unit": "score_0_100",
+      "nullable": true,
+      "source": "WB WBL / OWID",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "gii_value",
+      "label": "UNDP Gender Inequality Index",
+      "type": "number",
+      "unit": "index",
+      "nullable": true,
+      "source": "UNDP / OWID",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "women_in_parliament_pct",
+      "label": "Women in Parliament (%)",
+      "type": "number",
+      "unit": "pct",
+      "nullable": true,
+      "source": "WB WDI / IPU",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "hdi_score",
+      "label": "UN HDI",
+      "type": "number",
+      "unit": "index",
+      "nullable": true,
+      "source": "QOL",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "dual_citizenship_allowed",
+      "label": "Dual Citizenship",
+      "type": "string",
+      "unit": "",
+      "nullable": false,
+      "source": "CIT",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "external_geo_level",
+      "label": "External Geo Level",
+      "type": "string",
+      "unit": "",
+      "nullable": false,
+      "source": "Crosswalk",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "uk_national_proxy",
+      "label": "UK Sovereign Proxy",
+      "type": "boolean",
+      "unit": "",
+      "nullable": false,
+      "source": "Crosswalk",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "receipts_count",
+      "label": "Source Receipts",
+      "type": "integer",
+      "unit": "count",
+      "nullable": false,
+      "source": "RCP",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "oldest_verified_date",
+      "label": "Oldest Verified",
+      "type": "string",
+      "unit": "date",
+      "nullable": false,
+      "source": "RCP",
+      "license": "CC BY 4.0"
+    }
+  ],
+  "rows": [
+    {
+      "slug": "albania",
+      "country": "Albania",
+      "iso2": "AL",
+      "iso3": "ALB",
+      "iso3_unit": "ALB",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/albania",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/albania",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://e-albania.al/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "UNDP via OWID",
+          "indicator": "gii",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv"
+        },
+        {
+          "source": "World Bank WBL via OWID",
+          "indicator": "sg_law_indx",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "inclusion_rank": 39,
+      "inclusion_score": 85.72,
+      "gii_value": 0.103,
+      "wbl_score": 91.2,
+      "women_in_parliament_pct": 35.0,
+      "hdi_score": 0.864,
+      "dual_citizenship_allowed": "Yes"
+    },
+    {
+      "slug": "andorra",
+      "country": "Andorra",
+      "iso2": "AD",
+      "iso3": "AND",
+      "iso3_unit": "AND",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/andorra",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/andorra",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.immigracio.ad/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "UNDP via OWID",
+          "indicator": "gii",
+          "year": "N/A",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv"
+        },
+        {
+          "source": "World Bank WBL via OWID",
+          "indicator": "sg_law_indx",
+          "year": "N/A",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "inclusion_rank": null,
+      "inclusion_score": null,
+      "gii_value": null,
+      "wbl_score": null,
+      "women_in_parliament_pct": 50.0,
+      "hdi_score": 0.923,
+      "dual_citizenship_allowed": "No"
+    },
+    {
+      "slug": "antigua-and-barbuda",
+      "country": "Antigua and Barbuda",
+      "iso2": "AG",
+      "iso3": "ATG",
+      "iso3_unit": "ATG",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/antigua-and-barbuda",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/antigua-and-barbuda",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://immigration.gov.ag/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "UNDP via OWID",
+          "indicator": "gii",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv"
+        },
+        {
+          "source": "World Bank WBL via OWID",
+          "indicator": "sg_law_indx",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "inclusion_rank": 76,
+      "inclusion_score": 58.5,
+      "gii_value": 0.277,
+      "wbl_score": 71.2,
+      "women_in_parliament_pct": 5.6,
+      "hdi_score": 0.857,
+      "dual_citizenship_allowed": "Yes"
+    },
+    {
+      "slug": "argentina",
+      "country": "Argentina",
+      "iso2": "AR",
+      "iso3": "ARG",
+      "iso3_unit": "ARG",
+      "region": "South America",
+      "hub_url": "https://pastcustoms.com/expat/argentina",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/argentina",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.argentina.gob.ar/normativa/nacional/norma-48854/actualizacion",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.argentina.gob.ar/servicio/obtener-ciudadania-argentina-por-naturalizacion",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "UNDP via OWID",
+          "indicator": "gii",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv"
+        },
+        {
+          "source": "World Bank WBL via OWID",
+          "indicator": "sg_law_indx",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "inclusion_rank": 58,
+      "inclusion_score": 68.18,
+      "gii_value": 0.236,
+      "wbl_score": 82.5,
+      "women_in_parliament_pct": 41.2,
+      "hdi_score": 0.861,
+      "dual_citizenship_allowed": "Yes"
+    },
+    {
+      "slug": "armenia",
+      "country": "Armenia",
+      "iso2": "AM",
+      "iso3": "ARM",
+      "iso3_unit": "ARM",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/armenia",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/armenia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://migration.mia.gov.am/en/acquiring-temporary-residence-status/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "UNDP via OWID",
+          "indicator": "gii",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv"
+        },
+        {
+          "source": "World Bank WBL via OWID",
+          "indicator": "sg_law_indx",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "inclusion_rank": 46,
+      "inclusion_score": 81.06,
+      "gii_value": 0.147,
+      "wbl_score": 90.6,
+      "women_in_parliament_pct": 38.3,
+      "hdi_score": 0.811,
+      "dual_citizenship_allowed": "Yes"
+    },
+    {
+      "slug": "aruba",
+      "country": "Aruba",
+      "iso2": "AW",
+      "iso3": "ABW",
+      "iso3_unit": "ABW",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/aruba",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/aruba",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.dimasaruba.aw/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "UNDP via OWID",
+          "indicator": "gii",
+          "year": "N/A",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv"
+        },
+        {
+          "source": "World Bank WBL via OWID",
+          "indicator": "sg_law_indx",
+          "year": "N/A",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "inclusion_rank": null,
+      "inclusion_score": null,
+      "gii_value": null,
+      "wbl_score": null,
+      "women_in_parliament_pct": null,
+      "hdi_score": null,
+      "dual_citizenship_allowed": "No"
+    },
+    {
+      "slug": "australia",
+      "country": "Australia",
+      "iso2": "AU",
+      "iso3": "AUS",
+      "iso3_unit": "AUS",
+      "region": "Oceania",
+      "hub_url": "https://pastcustoms.com/expat/australia",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/australia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://immi.homeaffairs.gov.au/citizenship/become-a-citizen/permanent-resident",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "UNDP via OWID",
+          "indicator": "gii",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv"
+        },
+        {
+          "source": "World Bank WBL via OWID",
+          "indicator": "sg_law_indx",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "inclusion_rank": 18,
+      "inclusion_score": 93.98,
+      "gii_value": 0.048,
+      "wbl_score": 96.9,
+      "women_in_parliament_pct": 46.0,
+      "hdi_score": 0.961,
+      "dual_citizenship_allowed": "Yes"
+    },
+    {
+      "slug": "austria",
+      "country": "Austria",
+      "iso2": "AT",
+      "iso3": "AUT",
+      "iso3_unit": "AUT",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/austria",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/austria",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.oesterreich.gv.at/en/themen/menschen_aus_anderen_staaten/staatsbuergerschaft/Seite.260421",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.bmeia.gv.at/en/travel-stay/living-abroad/citizenship-and-union-citizenship/citizenship-for-persecuted-persons-and-their-direct-descendants",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "UNDP via OWID",
+          "indicator": "gii",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv"
+        },
+        {
+          "source": "World Bank WBL via OWID",
+          "indicator": "sg_law_indx",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "inclusion_rank": 15,
+      "inclusion_score": 95.27,
+      "gii_value": 0.035,
+      "wbl_score": 96.9,
+      "women_in_parliament_pct": 35.5,
+      "hdi_score": 0.926,
+      "dual_citizenship_allowed": "Restricted"
+    },
+    {
+      "slug": "bahamas",
+      "country": "Bahamas",
+      "iso2": "BS",
+      "iso3": "BHS",
+      "iso3_unit": "BHS",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/bahamas",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/bahamas",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.immigration.gov.bs/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "UNDP via OWID",
+          "indicator": "gii",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv"
+        },
+        {
+          "source": "World Bank WBL via OWID",
+          "indicator": "sg_law_indx",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "inclusion_rank": 74,
+      "inclusion_score": 59.64,
+      "gii_value": 0.316,
+      "wbl_score": 81.2,
+      "women_in_parliament_pct": 18.4,
+      "hdi_score": 0.848,
+      "dual_citizenship_allowed": "No"
+    },
+    {
+      "slug": "bahrain",
+      "country": "Bahrain",
+      "iso2": "BH",
+      "iso3": "BHR",
+      "iso3_unit": "BHR",
+      "region": "Middle East",
+      "hub_url": "https://pastcustoms.com/expat/bahrain",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/bahrain",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.bahrain.bh/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "UNDP via OWID",
+          "indicator": "gii",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv"
+        },
+        {
+          "source": "World Bank WBL via OWID",
+          "indicator": "sg_law_indx",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "inclusion_rank": 60,
+      "inclusion_score": 67.06,
+      "gii_value": 0.159,
+      "wbl_score": 65.0,
+      "women_in_parliament_pct": 20.0,
+      "hdi_score": 0.911,
+      "dual_citizenship_allowed": "No"
+    },
+    {
+      "slug": "barbados",
+      "country": "Barbados",
+      "iso2": "BB",
+      "iso3": "BRB",
+      "iso3_unit": "BRB",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/barbados",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/barbados",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://immigration.gov.bb/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "UNDP via OWID",
+          "indicator": "gii",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv"
+        },
+        {
+          "source": "World Bank WBL via OWID",
+          "indicator": "sg_law_indx",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "inclusion_rank": 72,
+      "inclusion_score": 61.19,
+      "gii_value": 0.294,
+      "wbl_score": 80.0,
+      "women_in_parliament_pct": 26.7,
+      "hdi_score": 0.794,
+      "dual_citizenship_allowed": "Yes"
+    },
+    {
+      "slug": "belgium",
+      "country": "Belgium",
+      "iso2": "BE",
+      "iso3": "BEL",
+      "iso3_unit": "BEL",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/belgium",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/belgium",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://diplomatie.belgium.be/en/belgians-abroad/nationality",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "UNDP via OWID",
+          "indicator": "gii",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv"
+        },
+        {
+          "source": "World Bank WBL via OWID",
+          "indicator": "sg_law_indx",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "inclusion_rank": 5,
+      "inclusion_score": 97.42,
+      "gii_value": 0.029,
+      "wbl_score": 100.0,
+      "women_in_parliament_pct": 41.3,
+      "hdi_score": 0.956,
+      "dual_citizenship_allowed": "Yes"
+    },
+    {
+      "slug": "belize",
+      "country": "Belize",
+      "iso2": "BZ",
+      "iso3": "BLZ",
+      "iso3_unit": "BLZ",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/belize",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/belize",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://immigration.gov.bz/citizenship/citizenship-do-i-qualify/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://agm.gov.bz/uploads/laws/63976edf24469_CAP_161_Belizean_Nationality_Act.pdf",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "UNDP via OWID",
+          "indicator": "gii",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv"
+        },
+        {
+          "source": "World Bank WBL via OWID",
+          "indicator": "sg_law_indx",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "inclusion_rank": 90,
+      "inclusion_score": 51.38,
+      "gii_value": 0.393,
+      "wbl_score": 80.0,
+      "women_in_parliament_pct": 12.5,
+      "hdi_score": 0.721,
+      "dual_citizenship_allowed": "Yes"
+    },
+    {
+      "slug": "bermuda",
+      "country": "Bermuda",
+      "iso2": "BM",
+      "iso3": "BMU",
+      "iso3_unit": "BMU",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/bermuda",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/bermuda",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.gov.bm/department/immigration",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "UNDP via OWID",
+          "indicator": "gii",
+          "year": "N/A",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv"
+        },
+        {
+          "source": "World Bank WBL via OWID",
+          "indicator": "sg_law_indx",
+          "year": "N/A",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "inclusion_rank": null,
+      "inclusion_score": null,
+      "gii_value": null,
+      "wbl_score": null,
+      "women_in_parliament_pct": null,
+      "hdi_score": null,
+      "dual_citizenship_allowed": "Yes"
+    },
+    {
+      "slug": "bolivia",
+      "country": "Bolivia",
+      "iso2": "BO",
+      "iso3": "BOL",
+      "iso3_unit": "BOL",
+      "region": "South America",
+      "hub_url": "https://pastcustoms.com/expat/bolivia",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/bolivia",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://bolivia.infoleyes.com/articulo/9343",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.migracion.gob.bo/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "UNDP via OWID",
+          "indicator": "gii",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv"
+        },
+        {
+          "source": "World Bank WBL via OWID",
+          "indicator": "sg_law_indx",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "inclusion_rank": 86,
+      "inclusion_score": 54.58,
+      "gii_value": 0.405,
+      "wbl_score": 88.8,
+      "women_in_parliament_pct": 50.8,
+      "hdi_score": 0.742,
+      "dual_citizenship_allowed": "Yes"
+    },
+    {
+      "slug": "bosnia-and-herzegovina",
+      "country": "Bosnia and Herzegovina",
+      "iso2": "BA",
+      "iso3": "BIH",
+      "iso3_unit": "BIH",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/bosnia-and-herzegovina",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/bosnia-and-herzegovina",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://sps.gov.ba/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "UNDP via OWID",
+          "indicator": "gii",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv"
+        },
+        {
+          "source": "World Bank WBL via OWID",
+          "indicator": "sg_law_indx",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "inclusion_rank": 51,
+      "inclusion_score": 75.59,
+      "gii_value": 0.158,
+      "wbl_score": 81.9,
+      "women_in_parliament_pct": 19.0,
+      "hdi_score": 0.822,
+      "dual_citizenship_allowed": "Restricted"
+    },
+    {
+      "slug": "brazil",
+      "country": "Brazil",
+      "iso2": "BR",
+      "iso3": "BRA",
+      "iso3_unit": "BRA",
+      "region": "South America",
+      "hub_url": "https://pastcustoms.com/expat/brazil",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/brazil",
+          "verified_date": "Dec 5, 202"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.gov.br/pt-br/servicos/solicitar-naturalizacao-ordinaria",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc131.htm",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "UNDP via OWID",
+          "indicator": "gii",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv"
+        },
+        {
+          "source": "World Bank WBL via OWID",
+          "indicator": "sg_law_indx",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "inclusion_rank": 88,
+      "inclusion_score": 54.01,
+      "gii_value": 0.376,
+      "wbl_score": 81.9,
+      "women_in_parliament_pct": 18.1,
+      "hdi_score": 0.798,
+      "dual_citizenship_allowed": "Yes"
+    },
+    {
+      "slug": "bulgaria",
+      "country": "Bulgaria",
+      "iso2": "BG",
+      "iso3": "BGR",
+      "iso3_unit": "BGR",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/bulgaria",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/bulgaria",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.justice.government.bg/home/index/21b78290-9f5e-4e43-8a7f-f0024956108b",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "UNDP via OWID",
+          "indicator": "gii",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv"
+        },
+        {
+          "source": "World Bank WBL via OWID",
+          "indicator": "sg_law_indx",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "inclusion_rank": 50,
+      "inclusion_score": 75.61,
+      "gii_value": 0.202,
+      "wbl_score": 90.6,
+      "women_in_parliament_pct": 25.0,
+      "hdi_score": 0.848,
+      "dual_citizenship_allowed": "Restricted"
+    },
+    {
+      "slug": "cambodia",
+      "country": "Cambodia",
+      "iso2": "KH",
+      "iso3": "KHM",
+      "iso3_unit": "KHM",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/cambodia",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/cambodia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://immigration.gov.kh/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "UNDP via OWID",
+          "indicator": "gii",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv"
+        },
+        {
+          "source": "World Bank WBL via OWID",
+          "indicator": "sg_law_indx",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "inclusion_rank": 96,
+      "inclusion_score": 46.74,
+      "gii_value": 0.462,
+      "wbl_score": 84.4,
+      "women_in_parliament_pct": 13.6,
+      "hdi_score": 0.606,
+      "dual_citizenship_allowed": "Yes"
+    },
+    {
+      "slug": "canada",
+      "country": "Canada",
+      "iso2": "CA",
+      "iso3": "CAN",
+      "iso3_unit": "CAN",
+      "region": "North America",
+      "hub_url": "https://pastcustoms.com/expat/canada",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/canada",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/canadian-citizenship/become-canadian-citizen/eligibility.html",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "UNDP via OWID",
+          "indicator": "gii",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv"
+        },
+        {
+          "source": "World Bank WBL via OWID",
+          "indicator": "sg_law_indx",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "inclusion_rank": 14,
+      "inclusion_score": 95.34,
+      "gii_value": 0.05,
+      "wbl_score": 100.0,
+      "women_in_parliament_pct": 30.3,
+      "hdi_score": 0.938,
+      "dual_citizenship_allowed": "Yes"
+    },
+    {
+      "slug": "cape-verde",
+      "country": "Cape Verde",
+      "iso2": "CV",
+      "iso3": "CPV",
+      "iso3_unit": "CPV",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/cape-verde",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/cape-verde",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/CaboVerde.html",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "UNDP via OWID",
+          "indicator": "gii",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv"
+        },
+        {
+          "source": "World Bank WBL via OWID",
+          "indicator": "sg_law_indx",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "inclusion_rank": 62,
+      "inclusion_score": 65.89,
+      "gii_value": 0.278,
+      "wbl_score": 86.2,
+      "women_in_parliament_pct": 44.4,
+      "hdi_score": 0.703,
+      "dual_citizenship_allowed": "Yes"
+    },
+    {
+      "slug": "cayman-islands",
+      "country": "Cayman Islands",
+      "iso2": "KY",
+      "iso3": "CYM",
+      "iso3_unit": "CYM",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/cayman-islands",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/cayman-islands",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.worc.ky/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "UNDP via OWID",
+          "indicator": "gii",
+          "year": "N/A",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv"
+        },
+        {
+          "source": "World Bank WBL via OWID",
+          "indicator": "sg_law_indx",
+          "year": "N/A",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "inclusion_rank": null,
+      "inclusion_score": null,
+      "gii_value": null,
+      "wbl_score": null,
+      "women_in_parliament_pct": null,
+      "hdi_score": null,
+      "dual_citizenship_allowed": "Yes"
+    },
+    {
+      "slug": "chile",
+      "country": "Chile",
+      "iso2": "CL",
+      "iso3": "CHL",
+      "iso3_unit": "CHL",
+      "region": "South America",
+      "hub_url": "https://pastcustoms.com/expat/chile",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/chile",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://serviciomigraciones.cl/nacionalidad/carta-de-nacionalizacion/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://serviciomigraciones.cl/residencia-definitiva/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "UNDP via OWID",
+          "indicator": "gii",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv"
+        },
+        {
+          "source": "World Bank WBL via OWID",
+          "indicator": "sg_law_indx",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "inclusion_rank": 41,
+      "inclusion_score": 84.16,
+      "gii_value": 0.062,
+      "wbl_score": 80.0,
+      "women_in_parliament_pct": 33.5,
+      "hdi_score": 0.897,
+      "dual_citizenship_allowed": "Yes"
+    },
+    {
+      "slug": "colombia",
+      "country": "Colombia",
+      "iso2": "CO",
+      "iso3": "COL",
+      "iso3_unit": "COL",
+      "region": "South America",
+      "hub_url": "https://pastcustoms.com/expat/colombia",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/colombia",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.cancilleria.gov.co/tramites_servicios/nacionalidad/adquisicion",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.cancilleria.gov.co/tramites_servicios/visa",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "UNDP via OWID",
+          "indicator": "gii",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv"
+        },
+        {
+          "source": "World Bank WBL via OWID",
+          "indicator": "sg_law_indx",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "inclusion_rank": 83,
+      "inclusion_score": 55.66,
+      "gii_value": 0.372,
+      "wbl_score": 84.4,
+      "women_in_parliament_pct": 29.4,
+      "hdi_score": 0.798,
+      "dual_citizenship_allowed": "Yes"
+    },
+    {
+      "slug": "costa-rica",
+      "country": "Costa Rica",
+      "iso2": "CR",
+      "iso3": "CRI",
+      "iso3_unit": "CRI",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/costa-rica",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/costa-rica",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.tse.go.cr/servicios_naturalizaciones.htm",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.migracion.go.cr/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "UNDP via OWID",
+          "indicator": "gii",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv"
+        },
+        {
+          "source": "World Bank WBL via OWID",
+          "indicator": "sg_law_indx",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "inclusion_rank": 52,
+      "inclusion_score": 75.44,
+      "gii_value": 0.21,
+      "wbl_score": 91.9,
+      "women_in_parliament_pct": 49.1,
+      "hdi_score": 0.838,
+      "dual_citizenship_allowed": "Yes"
+    },
+    {
+      "slug": "croatia",
+      "country": "Croatia",
+      "iso2": "HR",
+      "iso3": "HRV",
+      "iso3_unit": "HRV",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/croatia",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/croatia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://mup.gov.hr/citizenship-281598/281598",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "UNDP via OWID",
+          "indicator": "gii",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv"
+        },
+        {
+          "source": "World Bank WBL via OWID",
+          "indicator": "sg_law_indx",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "inclusion_rank": 30,
+      "inclusion_score": 90.63,
+      "gii_value": 0.066,
+      "wbl_score": 93.8,
+      "women_in_parliament_pct": 33.1,
+      "hdi_score": 0.893,
+      "dual_citizenship_allowed": "Restricted"
+    },
+    {
+      "slug": "curacao",
+      "country": "Curacao",
+      "iso2": "CW",
+      "iso3": "CUW",
+      "iso3_unit": "CUW",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/curacao",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/curacao",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.gobiernu.cw/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "UNDP via OWID",
+          "indicator": "gii",
+          "year": "N/A",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv"
+        },
+        {
+          "source": "World Bank WBL via OWID",
+          "indicator": "sg_law_indx",
+          "year": "N/A",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "inclusion_rank": null,
+      "inclusion_score": null,
+      "gii_value": null,
+      "wbl_score": null,
+      "women_in_parliament_pct": null,
+      "hdi_score": null,
+      "dual_citizenship_allowed": "No"
+    },
+    {
+      "slug": "cyprus",
+      "country": "Cyprus",
+      "iso2": "CY",
+      "iso3": "CYP",
+      "iso3_unit": "CYP",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/cyprus",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/cyprus",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.mip.gov.cy/dmm/md.nsf/home_en/home_en",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "UNDP via OWID",
+          "indicator": "gii",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv"
+        },
+        {
+          "source": "World Bank WBL via OWID",
+          "indicator": "sg_law_indx",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "inclusion_rank": 40,
+      "inclusion_score": 84.97,
+      "gii_value": 0.139,
+      "wbl_score": 96.9,
+      "women_in_parliament_pct": 14.3,
+      "hdi_score": 0.935,
+      "dual_citizenship_allowed": "Yes"
+    },
+    {
+      "slug": "czech-republic",
+      "country": "Czech Republic",
+      "iso2": "CZ",
+      "iso3": "CZE",
+      "iso3_unit": "CZE",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/czech-republic",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/czech-republic",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://mv.gov.cz/mvcren/article/granting-of-citizenship-of-the-czech-republic.aspx",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://ipc.gov.cz/en/visa-and-residence-permit-types/third-country-nationals/permanent-residence-permit/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "UNDP via OWID",
+          "indicator": "gii",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv"
+        },
+        {
+          "source": "World Bank WBL via OWID",
+          "indicator": "sg_law_indx",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "inclusion_rank": 31,
+      "inclusion_score": 90.54,
+      "gii_value": 0.067,
+      "wbl_score": 93.8,
+      "women_in_parliament_pct": 33.5,
+      "hdi_score": 0.91,
+      "dual_citizenship_allowed": "Yes"
+    },
+    {
+      "slug": "denmark",
+      "country": "Denmark",
+      "iso2": "DK",
+      "iso3": "DNK",
+      "iso3_unit": "DNK",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/denmark",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/denmark",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://uim.dk/arbejdsomraader/statsborgerskab/in-english/conditions-for-foreign-citizens-acquisition-of-danish-citizenship/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.nyidanmark.dk/en-GB/You-want-to-apply/Permanent-residence-permit",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "UNDP via OWID",
+          "indicator": "gii",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv"
+        },
+        {
+          "source": "World Bank WBL via OWID",
+          "indicator": "sg_law_indx",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "inclusion_rank": 1,
+      "inclusion_score": 100.0,
+      "gii_value": 0.003,
+      "wbl_score": 100.0,
+      "women_in_parliament_pct": 43.6,
+      "hdi_score": 0.964,
+      "dual_citizenship_allowed": "Yes"
+    },
+    {
+      "slug": "dominica",
+      "country": "Dominica",
+      "iso2": "DM",
+      "iso3": "DMA",
+      "iso3_unit": "DMA",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/dominica",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/dominica",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://cbiu.gov.dm/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "UNDP via OWID",
+          "indicator": "gii",
+          "year": "N/A",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv"
+        },
+        {
+          "source": "World Bank WBL via OWID",
+          "indicator": "sg_law_indx",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "inclusion_rank": 67,
+      "inclusion_score": 62.5,
+      "gii_value": null,
+      "wbl_score": 62.5,
+      "women_in_parliament_pct": 40.6,
+      "hdi_score": 0.769,
+      "dual_citizenship_allowed": "Yes"
+    },
+    {
+      "slug": "dominican-republic",
+      "country": "Dominican Republic",
+      "iso2": "DO",
+      "iso3": "DOM",
+      "iso3_unit": "DOM",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/dominican-republic",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/dominican-republic",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://mip.gob.do/wp-content/uploads/2026/02/Ley-No.1683-Sobre-Naturalizacion.pdf",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://mip.gob.do/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "UNDP via OWID",
+          "indicator": "gii",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv"
+        },
+        {
+          "source": "World Bank WBL via OWID",
+          "indicator": "sg_law_indx",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "inclusion_rank": 89,
+      "inclusion_score": 53.52,
+      "gii_value": 0.403,
+      "wbl_score": 86.2,
+      "women_in_parliament_pct": 37.4,
+      "hdi_score": 0.789,
+      "dual_citizenship_allowed": "Yes"
+    },
+    {
+      "slug": "ecuador",
+      "country": "Ecuador",
+      "iso2": "EC",
+      "iso3": "ECU",
+      "iso3_unit": "ECU",
+      "region": "South America",
+      "hub_url": "https://pastcustoms.com/expat/ecuador",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/ecuador",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.cancilleria.gob.ec/2020/06/29/carta-de-naturalizacion/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.cancilleria.gob.ec/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "UNDP via OWID",
+          "indicator": "gii",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv"
+        },
+        {
+          "source": "World Bank WBL via OWID",
+          "indicator": "sg_law_indx",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "inclusion_rank": 66,
+      "inclusion_score": 62.78,
+      "gii_value": 0.341,
+      "wbl_score": 92.5,
+      "women_in_parliament_pct": 45.0,
+      "hdi_score": 0.784,
+      "dual_citizenship_allowed": "Yes"
+    },
+    {
+      "slug": "egypt",
+      "country": "Egypt",
+      "iso2": "EG",
+      "iso3": "EGY",
+      "iso3_unit": "EGY",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/egypt",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/egypt",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.gafi.gov.eg/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "UNDP via OWID",
+          "indicator": "gii",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv"
+        },
+        {
+          "source": "World Bank WBL via OWID",
+          "indicator": "sg_law_indx",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "inclusion_rank": 97,
+      "inclusion_score": 46.59,
+      "gii_value": 0.35,
+      "wbl_score": 61.9,
+      "women_in_parliament_pct": 26.8,
+      "hdi_score": 0.741,
+      "dual_citizenship_allowed": "Yes"
+    },
+    {
+      "slug": "el-salvador",
+      "country": "El Salvador",
+      "iso2": "SV",
+      "iso3": "SLV",
+      "iso3_unit": "SLV",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/el-salvador",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/el-salvador",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.migracion.gob.sv/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "UNDP via OWID",
+          "indicator": "gii",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv"
+        },
+        {
+          "source": "World Bank WBL via OWID",
+          "indicator": "sg_law_indx",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "inclusion_rank": 73,
+      "inclusion_score": 60.41,
+      "gii_value": 0.346,
+      "wbl_score": 88.8,
+      "women_in_parliament_pct": 31.7,
+      "hdi_score": 0.681,
+      "dual_citizenship_allowed": "Yes"
+    },
+    {
+      "slug": "england",
+      "country": "England",
+      "iso2": "GB",
+      "iso3": "GBR",
+      "iso3_unit": "GBR-ENG",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/england",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/england",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.gov.uk/apply-citizenship-indefinite-leave-to-remain",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.gov.uk/government/consultations/earned-settlement",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "UNDP via OWID",
+          "indicator": "gii",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv"
+        },
+        {
+          "source": "World Bank WBL via OWID",
+          "indicator": "sg_law_indx",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "sovereign (UK-wide)",
+      "uk_national_proxy": true,
+      "inclusion_rank": 20,
+      "inclusion_score": 92.12,
+      "gii_value": 0.07,
+      "wbl_score": 97.5,
+      "women_in_parliament_pct": 40.5,
+      "hdi_score": 0.948,
+      "dual_citizenship_allowed": "Yes"
+    },
+    {
+      "slug": "estonia",
+      "country": "Estonia",
+      "iso2": "EE",
+      "iso3": "EST",
+      "iso3_unit": "EST",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/estonia",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/estonia",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.politsei.ee/en/instructions/estonian-citizenship-for-an-adult",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.politsei.ee/en/instructions/long-term-residents-residence-permit",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "UNDP via OWID",
+          "indicator": "gii",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv"
+        },
+        {
+          "source": "World Bank WBL via OWID",
+          "indicator": "sg_law_indx",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "inclusion_rank": 19,
+      "inclusion_score": 93.6,
+      "gii_value": 0.055,
+      "wbl_score": 97.5,
+      "women_in_parliament_pct": 28.7,
+      "hdi_score": 0.904,
+      "dual_citizenship_allowed": "Restricted"
+    },
+    {
+      "slug": "fiji",
+      "country": "Fiji",
+      "iso2": "FJ",
+      "iso3": "FJI",
+      "iso3_unit": "FJI",
+      "region": "Oceania",
+      "hub_url": "https://pastcustoms.com/expat/fiji",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/fiji",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.immigration.gov.fj/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "UNDP via OWID",
+          "indicator": "gii",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv"
+        },
+        {
+          "source": "World Bank WBL via OWID",
+          "indicator": "sg_law_indx",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "inclusion_rank": 77,
+      "inclusion_score": 58.39,
+      "gii_value": 0.338,
+      "wbl_score": 83.1,
+      "women_in_parliament_pct": 9.1,
+      "hdi_score": 0.764,
+      "dual_citizenship_allowed": "Yes"
+    },
+    {
+      "slug": "finland",
+      "country": "Finland",
+      "iso2": "FI",
+      "iso3": "FIN",
+      "iso3_unit": "FIN",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/finland",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/finland",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://migri.fi/en/period-of-residence",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://migri.fi/en/-/longer-period-of-residence-required-for-citizenship-as-of-1-october-2024",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "UNDP via OWID",
+          "indicator": "gii",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv"
+        },
+        {
+          "source": "World Bank WBL via OWID",
+          "indicator": "sg_law_indx",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "inclusion_rank": 8,
+      "inclusion_score": 97.06,
+      "gii_value": 0.02,
+      "wbl_score": 97.5,
+      "women_in_parliament_pct": 45.5,
+      "hdi_score": 0.95,
+      "dual_citizenship_allowed": "Yes"
+    },
+    {
+      "slug": "france",
+      "country": "France",
+      "iso2": "FR",
+      "iso3": "FRA",
+      "iso3_unit": "FRA",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/france",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/france",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F11926",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000053164463/2026-01-14",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "UNDP via OWID",
+          "indicator": "gii",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv"
+        },
+        {
+          "source": "World Bank WBL via OWID",
+          "indicator": "sg_law_indx",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "inclusion_rank": 6,
+      "inclusion_score": 97.23,
+      "gii_value": 0.031,
+      "wbl_score": 100.0,
+      "women_in_parliament_pct": 36.2,
+      "hdi_score": 0.924,
+      "dual_citizenship_allowed": "Yes"
+    },
+    {
+      "slug": "georgia",
+      "country": "Georgia",
+      "iso2": "GE",
+      "iso3": "GEO",
+      "iso3_unit": "GEO",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/georgia",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/georgia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://sda.gov.ge/?page_id=5046&lang=en",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "UNDP via OWID",
+          "indicator": "gii",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv"
+        },
+        {
+          "source": "World Bank WBL via OWID",
+          "indicator": "sg_law_indx",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "inclusion_rank": 54,
+      "inclusion_score": 72.18,
+      "gii_value": 0.224,
+      "wbl_score": 88.1,
+      "women_in_parliament_pct": 16.8,
+      "hdi_score": 0.854,
+      "dual_citizenship_allowed": "Conditional"
+    },
+    {
+      "slug": "germany",
+      "country": "Germany",
+      "iso2": "DE",
+      "iso3": "DEU",
+      "iso3_unit": "DEU",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/germany",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/germany",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.bmi.bund.de/SharedDocs/gesetzgebungsverfahren/DE/VII5/gesetz-6-aenderung-des-staatsangehoerigkeitsrechts.html",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.auswaertiges-amt.de/en/229970-229970",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "UNDP via OWID",
+          "indicator": "gii",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv"
+        },
+        {
+          "source": "World Bank WBL via OWID",
+          "indicator": "sg_law_indx",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "inclusion_rank": 17,
+      "inclusion_score": 94.75,
+      "gii_value": 0.056,
+      "wbl_score": 100.0,
+      "women_in_parliament_pct": 32.4,
+      "hdi_score": 0.963,
+      "dual_citizenship_allowed": "Yes"
+    },
+    {
+      "slug": "ghana",
+      "country": "Ghana",
+      "iso2": "GH",
+      "iso3": "GHA",
+      "iso3_unit": "GHA",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/ghana",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/ghana",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://home.gis.gov.gh/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "UNDP via OWID",
+          "indicator": "gii",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv"
+        },
+        {
+          "source": "World Bank WBL via OWID",
+          "indicator": "sg_law_indx",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "inclusion_rank": 105,
+      "inclusion_score": 41.1,
+      "gii_value": 0.5,
+      "wbl_score": 80.6,
+      "women_in_parliament_pct": 14.5,
+      "hdi_score": 0.64,
+      "dual_citizenship_allowed": "Yes"
+    },
+    {
+      "slug": "greece",
+      "country": "Greece",
+      "iso2": "GR",
+      "iso3": "GRC",
+      "iso3_unit": "GRC",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/greece",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/greece",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.ypes.gr/en/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "UNDP via OWID",
+          "indicator": "gii",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv"
+        },
+        {
+          "source": "World Bank WBL via OWID",
+          "indicator": "sg_law_indx",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "inclusion_rank": 32,
+      "inclusion_score": 90.4,
+      "gii_value": 0.1,
+      "wbl_score": 100.0,
+      "women_in_parliament_pct": 22.9,
+      "hdi_score": 0.917,
+      "dual_citizenship_allowed": "Yes"
+    },
+    {
+      "slug": "grenada",
+      "country": "Grenada",
+      "iso2": "GD",
+      "iso3": "GRD",
+      "iso3_unit": "GRD",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/grenada",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/grenada",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.gov.gd/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "UNDP via OWID",
+          "indicator": "gii",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv"
+        },
+        {
+          "source": "World Bank WBL via OWID",
+          "indicator": "sg_law_indx",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "inclusion_rank": 65,
+      "inclusion_score": 63.48,
+      "gii_value": 0.274,
+      "wbl_score": 80.6,
+      "women_in_parliament_pct": 31.2,
+      "hdi_score": 0.813,
+      "dual_citizenship_allowed": "Yes"
+    },
+    {
+      "slug": "guatemala",
+      "country": "Guatemala",
+      "iso2": "GT",
+      "iso3": "GTM",
+      "iso3_unit": "GTM",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/guatemala",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/guatemala",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.jurista.com.gt/laws/ley-nacionalidad/articulo-33",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://igm.gob.gt/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "UNDP via OWID",
+          "indicator": "gii",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv"
+        },
+        {
+          "source": "World Bank WBL via OWID",
+          "indicator": "sg_law_indx",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "inclusion_rank": 104,
+      "inclusion_score": 41.53,
+      "gii_value": 0.461,
+      "wbl_score": 73.8,
+      "women_in_parliament_pct": 20.0,
+      "hdi_score": 0.666,
+      "dual_citizenship_allowed": "Restricted"
+    },
+    {
+      "slug": "honduras",
+      "country": "Honduras",
+      "iso2": "HN",
+      "iso3": "HND",
+      "iso3_unit": "HND",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/honduras",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/honduras",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.se.gob.hn/media/files/archivoinstitucional/documentos/Constitucion_de_la_Republica_Honduras.pdf",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://inm.gob.hn/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "UNDP via OWID",
+          "indicator": "gii",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv"
+        },
+        {
+          "source": "World Bank WBL via OWID",
+          "indicator": "sg_law_indx",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "inclusion_rank": 94,
+      "inclusion_score": 48.88,
+      "gii_value": 0.393,
+      "wbl_score": 75.0,
+      "women_in_parliament_pct": 29.7,
+      "hdi_score": 0.632,
+      "dual_citizenship_allowed": "Conditional"
+    },
+    {
+      "slug": "hong-kong",
+      "country": "Hong Kong",
+      "iso2": "HK",
+      "iso3": "HKG",
+      "iso3_unit": "HKG",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/hong-kong",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/hong-kong",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.immd.gov.hk/eng/services/roa/eligible.html",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "UNDP via OWID",
+          "indicator": "gii",
+          "year": "N/A",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv"
+        },
+        {
+          "source": "World Bank WBL via OWID",
+          "indicator": "sg_law_indx",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "inclusion_rank": 25,
+      "inclusion_score": 91.88,
+      "gii_value": null,
+      "wbl_score": 91.9,
+      "women_in_parliament_pct": null,
+      "hdi_score": null,
+      "dual_citizenship_allowed": "No (for HKSAR Passport; Yes for PR Right of Abode)"
+    },
+    {
+      "slug": "hungary",
+      "country": "Hungary",
+      "iso2": "HU",
+      "iso3": "HUN",
+      "iso3_unit": "HUN",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/hungary",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/hungary",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://washington.mfa.gov.hu/eng/page/hungarian-citizenship",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://oif.gov.hu/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "UNDP via OWID",
+          "indicator": "gii",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv"
+        },
+        {
+          "source": "World Bank WBL via OWID",
+          "indicator": "sg_law_indx",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "inclusion_rank": 47,
+      "inclusion_score": 78.75,
+      "gii_value": 0.186,
+      "wbl_score": 93.8,
+      "women_in_parliament_pct": 15.6,
+      "hdi_score": 0.878,
+      "dual_citizenship_allowed": "Yes"
+    },
+    {
+      "slug": "iceland",
+      "country": "Iceland",
+      "iso2": "IS",
+      "iso3": "ISL",
+      "iso3_unit": "ISL",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/iceland",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/iceland",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://island.is/en/o/directorate-of-immigration",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "UNDP via OWID",
+          "indicator": "gii",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv"
+        },
+        {
+          "source": "World Bank WBL via OWID",
+          "indicator": "sg_law_indx",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "inclusion_rank": 7,
+      "inclusion_score": 97.16,
+      "gii_value": 0.019,
+      "wbl_score": 97.5,
+      "women_in_parliament_pct": 46.0,
+      "hdi_score": 0.975,
+      "dual_citizenship_allowed": "Yes"
+    },
+    {
+      "slug": "india",
+      "country": "India",
+      "iso2": "IN",
+      "iso3": "IND",
+      "iso3_unit": "IND",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/india",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/india",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://ociservices.gov.in/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "UNDP via OWID",
+          "indicator": "gii",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv"
+        },
+        {
+          "source": "World Bank WBL via OWID",
+          "indicator": "sg_law_indx",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "inclusion_rank": 95,
+      "inclusion_score": 48.3,
+      "gii_value": 0.38,
+      "wbl_score": 71.2,
+      "women_in_parliament_pct": 13.8,
+      "hdi_score": 0.685,
+      "dual_citizenship_allowed": "No"
+    },
+    {
+      "slug": "indonesia",
+      "country": "Indonesia",
+      "iso2": "ID",
+      "iso3": "IDN",
+      "iso3_unit": "IDN",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/indonesia",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/indonesia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://ahu.go.id/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "UNDP via OWID",
+          "indicator": "gii",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv"
+        },
+        {
+          "source": "World Bank WBL via OWID",
+          "indicator": "sg_law_indx",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "inclusion_rank": 99,
+      "inclusion_score": 45.91,
+      "gii_value": 0.401,
+      "wbl_score": 70.6,
+      "women_in_parliament_pct": 21.9,
+      "hdi_score": 0.756,
+      "dual_citizenship_allowed": "No"
+    },
+    {
+      "slug": "ireland",
+      "country": "Ireland",
+      "iso2": "IE",
+      "iso3": "IRL",
+      "iso3_unit": "IRL",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/ireland",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/ireland",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.irishimmigration.ie/how-to-become-a-citizen/become-an-irish-citizen-by-naturalisation/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.ireland.ie/en/dfa/citizenship/born-abroad/registering-a-foreign-birth/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "UNDP via OWID",
+          "indicator": "gii",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv"
+        },
+        {
+          "source": "World Bank WBL via OWID",
+          "indicator": "sg_law_indx",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "inclusion_rank": 12,
+      "inclusion_score": 95.55,
+      "gii_value": 0.048,
+      "wbl_score": 100.0,
+      "women_in_parliament_pct": 25.3,
+      "hdi_score": 0.956,
+      "dual_citizenship_allowed": "Yes"
+    },
+    {
+      "slug": "israel",
+      "country": "Israel",
+      "iso2": "IL",
+      "iso3": "ISR",
+      "iso3_unit": "ISR",
+      "region": "Middle East",
+      "hub_url": "https://pastcustoms.com/expat/israel",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/israel",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.gov.il/en/departments/population_and_immigration_authority/govil-landing-page",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "UNDP via OWID",
+          "indicator": "gii",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv"
+        },
+        {
+          "source": "World Bank WBL via OWID",
+          "indicator": "sg_law_indx",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "inclusion_rank": 44,
+      "inclusion_score": 83.48,
+      "gii_value": 0.072,
+      "wbl_score": 80.6,
+      "women_in_parliament_pct": 24.2,
+      "hdi_score": 0.912,
+      "dual_citizenship_allowed": "Yes"
+    },
+    {
+      "slug": "italy",
+      "country": "Italy",
+      "iso2": "IT",
+      "iso3": "ITA",
+      "iso3_unit": "ITA",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/italy",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/italy",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.normattiva.it/eli/id/2025/05/23/25G00082/ORIGINAL",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.interno.gov.it/it/temi/cittadinanza-e-altri-diritti-civili/cittadinanza",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "UNDP via OWID",
+          "indicator": "gii",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv"
+        },
+        {
+          "source": "World Bank WBL via OWID",
+          "indicator": "sg_law_indx",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "inclusion_rank": 16,
+      "inclusion_score": 94.79,
+      "gii_value": 0.043,
+      "wbl_score": 97.5,
+      "women_in_parliament_pct": 32.8,
+      "hdi_score": 0.921,
+      "dual_citizenship_allowed": "Yes"
+    },
+    {
+      "slug": "jamaica",
+      "country": "Jamaica",
+      "iso2": "JM",
+      "iso3": "JAM",
+      "iso3_unit": "JAM",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/jamaica",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/jamaica",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.pica.gov.jm/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "UNDP via OWID",
+          "indicator": "gii",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv"
+        },
+        {
+          "source": "World Bank WBL via OWID",
+          "indicator": "sg_law_indx",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "inclusion_rank": 93,
+      "inclusion_score": 50.26,
+      "gii_value": 0.376,
+      "wbl_score": 74.4,
+      "women_in_parliament_pct": 30.2,
+      "hdi_score": 0.73,
+      "dual_citizenship_allowed": "Yes"
+    },
+    {
+      "slug": "japan",
+      "country": "Japan",
+      "iso2": "JP",
+      "iso3": "JPN",
+      "iso3_unit": "JPN",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/japan",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/japan",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.moj.go.jp/ENGLISH/information/tnl-01.html",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "UNDP via OWID",
+          "indicator": "gii",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv"
+        },
+        {
+          "source": "World Bank WBL via OWID",
+          "indicator": "sg_law_indx",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "inclusion_rank": 36,
+      "inclusion_score": 86.87,
+      "gii_value": 0.041,
+      "wbl_score": 81.2,
+      "women_in_parliament_pct": 15.7,
+      "hdi_score": 0.93,
+      "dual_citizenship_allowed": "No"
+    },
+    {
+      "slug": "jordan",
+      "country": "Jordan",
+      "iso2": "JO",
+      "iso3": "JOR",
+      "iso3_unit": "JOR",
+      "region": "Middle East",
+      "hub_url": "https://pastcustoms.com/expat/jordan",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/jordan",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.moin.gov.jo/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "UNDP via OWID",
+          "indicator": "gii",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv"
+        },
+        {
+          "source": "World Bank WBL via OWID",
+          "indicator": "sg_law_indx",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "inclusion_rank": 101,
+      "inclusion_score": 45.5,
+      "gii_value": 0.361,
+      "wbl_score": 61.9,
+      "women_in_parliament_pct": 19.6,
+      "hdi_score": 0.76,
+      "dual_citizenship_allowed": "Yes"
+    },
+    {
+      "slug": "kenya",
+      "country": "Kenya",
+      "iso2": "KE",
+      "iso3": "KEN",
+      "iso3_unit": "KEN",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/kenya",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/kenya",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://fns.immigration.go.ke/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "UNDP via OWID",
+          "indicator": "gii",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv"
+        },
+        {
+          "source": "World Bank WBL via OWID",
+          "indicator": "sg_law_indx",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "inclusion_rank": 103,
+      "inclusion_score": 42.47,
+      "gii_value": 0.502,
+      "wbl_score": 83.8,
+      "women_in_parliament_pct": 23.4,
+      "hdi_score": 0.635,
+      "dual_citizenship_allowed": "Yes"
+    },
+    {
+      "slug": "laos",
+      "country": "Laos",
+      "iso2": "LA",
+      "iso3": "LAO",
+      "iso3_unit": "LAO",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/laos",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/laos",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.mofa.gov.la/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "UNDP via OWID",
+          "indicator": "gii",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv"
+        },
+        {
+          "source": "World Bank WBL via OWID",
+          "indicator": "sg_law_indx",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "inclusion_rank": 100,
+      "inclusion_score": 45.51,
+      "gii_value": 0.465,
+      "wbl_score": 82.5,
+      "women_in_parliament_pct": 22.0,
+      "hdi_score": 0.617,
+      "dual_citizenship_allowed": "No"
+    },
+    {
+      "slug": "latvia",
+      "country": "Latvia",
+      "iso2": "LV",
+      "iso3": "LVA",
+      "iso3_unit": "LVA",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/latvia",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/latvia",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.pmlp.gov.lv/en/naturalisation",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.pmlp.gov.lv/en/dual-citizenship",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "UNDP via OWID",
+          "indicator": "gii",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv"
+        },
+        {
+          "source": "World Bank WBL via OWID",
+          "indicator": "sg_law_indx",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "inclusion_rank": 34,
+      "inclusion_score": 89.01,
+      "gii_value": 0.114,
+      "wbl_score": 100.0,
+      "women_in_parliament_pct": 31.0,
+      "hdi_score": 0.887,
+      "dual_citizenship_allowed": "Yes"
+    },
+    {
+      "slug": "lithuania",
+      "country": "Lithuania",
+      "iso2": "LT",
+      "iso3": "LTU",
+      "iso3_unit": "LTU",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/lithuania",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/lithuania",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://usa.mfa.lt/en/travel-and-residence/consular-issues/citizenship-of-lithuania/123",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.migracija.lt/en/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "UNDP via OWID",
+          "indicator": "gii",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv"
+        },
+        {
+          "source": "World Bank WBL via OWID",
+          "indicator": "sg_law_indx",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "inclusion_rank": 29,
+      "inclusion_score": 90.84,
+      "gii_value": 0.064,
+      "wbl_score": 93.8,
+      "women_in_parliament_pct": 28.4,
+      "hdi_score": 0.895,
+      "dual_citizenship_allowed": "Restricted"
+    },
+    {
+      "slug": "luxembourg",
+      "country": "Luxembourg",
+      "iso2": "LU",
+      "iso3": "LUX",
+      "iso3_unit": "LUX",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/luxembourg",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/luxembourg",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://guichet.public.lu/en/citoyens/citoyennete/nationalite-luxembourgeoise/acquisition-recouvrement/naturalisation.html",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "UNDP via OWID",
+          "indicator": "gii",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv"
+        },
+        {
+          "source": "World Bank WBL via OWID",
+          "indicator": "sg_law_indx",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "inclusion_rank": 12,
+      "inclusion_score": 95.55,
+      "gii_value": 0.048,
+      "wbl_score": 100.0,
+      "women_in_parliament_pct": 35.0,
+      "hdi_score": 0.938,
+      "dual_citizenship_allowed": "Yes"
+    },
+    {
+      "slug": "malaysia",
+      "country": "Malaysia",
+      "iso2": "MY",
+      "iso3": "MYS",
+      "iso3_unit": "MYS",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/malaysia",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/malaysia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.jpn.gov.my/en/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "UNDP via OWID",
+          "indicator": "gii",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv"
+        },
+        {
+          "source": "World Bank WBL via OWID",
+          "indicator": "sg_law_indx",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "inclusion_rank": 69,
+      "inclusion_score": 62.29,
+      "gii_value": 0.185,
+      "wbl_score": 60.6,
+      "women_in_parliament_pct": 13.5,
+      "hdi_score": 0.819,
+      "dual_citizenship_allowed": "No"
+    },
+    {
+      "slug": "malta",
+      "country": "Malta",
+      "iso2": "MT",
+      "iso3": "MLT",
+      "iso3_unit": "MLT",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/malta",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/malta",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://legislation.mt/eli/cap/188/eng/pdf",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://komunita.gov.mt/en/services/acquisition-of-citizenship/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "UNDP via OWID",
+          "indicator": "gii",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv"
+        },
+        {
+          "source": "World Bank WBL via OWID",
+          "indicator": "sg_law_indx",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "inclusion_rank": 38,
+      "inclusion_score": 85.83,
+      "gii_value": 0.102,
+      "wbl_score": 91.2,
+      "women_in_parliament_pct": 29.1,
+      "hdi_score": 0.936,
+      "dual_citizenship_allowed": "Yes"
+    },
+    {
+      "slug": "mauritius",
+      "country": "Mauritius",
+      "iso2": "MU",
+      "iso3": "MUS",
+      "iso3_unit": "MUS",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/mauritius",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/mauritius",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://edbmauritius.org/work-and-live-in-mauritius",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "UNDP via OWID",
+          "indicator": "gii",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv"
+        },
+        {
+          "source": "World Bank WBL via OWID",
+          "indicator": "sg_law_indx",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "inclusion_rank": 68,
+      "inclusion_score": 62.31,
+      "gii_value": 0.33,
+      "wbl_score": 89.4,
+      "women_in_parliament_pct": 17.9,
+      "hdi_score": 0.822,
+      "dual_citizenship_allowed": "Yes"
+    },
+    {
+      "slug": "mexico",
+      "country": "Mexico",
+      "iso2": "MX",
+      "iso3": "MEX",
+      "iso3_unit": "MEX",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/mexico",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/mexico",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://sre.gob.mx/carta-de-naturalizacion-por-residencia",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.gob.mx/inm",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "UNDP via OWID",
+          "indicator": "gii",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv"
+        },
+        {
+          "source": "World Bank WBL via OWID",
+          "indicator": "sg_law_indx",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "inclusion_rank": 70,
+      "inclusion_score": 62.1,
+      "gii_value": 0.329,
+      "wbl_score": 88.8,
+      "women_in_parliament_pct": 50.2,
+      "hdi_score": 0.802,
+      "dual_citizenship_allowed": "Yes"
+    },
+    {
+      "slug": "monaco",
+      "country": "Monaco",
+      "iso2": "MC",
+      "iso3": "MCO",
+      "iso3_unit": "MCO",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/monaco",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/monaco",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://monservicepublic.gouv.mc/en/themes/nationality-and-residency/residency/new-entrants/how-to-apply-for-a-residence-permit",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "UNDP via OWID",
+          "indicator": "gii",
+          "year": "N/A",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv"
+        },
+        {
+          "source": "World Bank WBL via OWID",
+          "indicator": "sg_law_indx",
+          "year": "N/A",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "inclusion_rank": null,
+      "inclusion_score": null,
+      "gii_value": null,
+      "wbl_score": null,
+      "women_in_parliament_pct": 45.8,
+      "hdi_score": null,
+      "dual_citizenship_allowed": "No"
+    },
+    {
+      "slug": "mongolia",
+      "country": "Mongolia",
+      "iso2": "MN",
+      "iso3": "MNG",
+      "iso3_unit": "MNG",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/mongolia",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/mongolia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://immigration.gov.mn/en/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "UNDP via OWID",
+          "indicator": "gii",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv"
+        },
+        {
+          "source": "World Bank WBL via OWID",
+          "indicator": "sg_law_indx",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "inclusion_rank": 57,
+      "inclusion_score": 70.26,
+      "gii_value": 0.256,
+      "wbl_score": 90.6,
+      "women_in_parliament_pct": 25.4,
+      "hdi_score": 0.747,
+      "dual_citizenship_allowed": "No"
+    },
+    {
+      "slug": "montenegro",
+      "country": "Montenegro",
+      "iso2": "ME",
+      "iso3": "MNE",
+      "iso3_unit": "MNE",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/montenegro",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/montenegro",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://natlex.ilo.org/dyn/natlex2/natlex2/files/download/109229/MGO-109229%20CONSOLID%20(EN).pdf",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "UNDP via OWID",
+          "indicator": "gii",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv"
+        },
+        {
+          "source": "World Bank WBL via OWID",
+          "indicator": "sg_law_indx",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "inclusion_rank": 43,
+      "inclusion_score": 83.49,
+      "gii_value": 0.094,
+      "wbl_score": 85.0,
+      "women_in_parliament_pct": 27.2,
+      "hdi_score": 0.872,
+      "dual_citizenship_allowed": "No"
+    },
+    {
+      "slug": "morocco",
+      "country": "Morocco",
+      "iso2": "MA",
+      "iso3": "MAR",
+      "iso3_unit": "MAR",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/morocco",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/morocco",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://ma.usembassy.gov/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "UNDP via OWID",
+          "indicator": "gii",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv"
+        },
+        {
+          "source": "World Bank WBL via OWID",
+          "indicator": "sg_law_indx",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "inclusion_rank": 98,
+      "inclusion_score": 46.23,
+      "gii_value": 0.423,
+      "wbl_score": 75.6,
+      "women_in_parliament_pct": 24.3,
+      "hdi_score": 0.722,
+      "dual_citizenship_allowed": "Yes"
+    },
+    {
+      "slug": "namibia",
+      "country": "Namibia",
+      "iso2": "NA",
+      "iso3": "NAM",
+      "iso3_unit": "NAM",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/namibia",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/namibia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://eservices.mhaiss.gov.na/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "UNDP via OWID",
+          "indicator": "gii",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv"
+        },
+        {
+          "source": "World Bank WBL via OWID",
+          "indicator": "sg_law_indx",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "inclusion_rank": 92,
+      "inclusion_score": 51.07,
+      "gii_value": 0.412,
+      "wbl_score": 83.1,
+      "women_in_parliament_pct": 42.3,
+      "hdi_score": 0.738,
+      "dual_citizenship_allowed": "No"
+    },
+    {
+      "slug": "nepal",
+      "country": "Nepal",
+      "iso2": "NP",
+      "iso3": "NPL",
+      "iso3_unit": "NPL",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/nepal",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/nepal",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.immigration.gov.np/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "UNDP via OWID",
+          "indicator": "gii",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv"
+        },
+        {
+          "source": "World Bank WBL via OWID",
+          "indicator": "sg_law_indx",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "inclusion_rank": 102,
+      "inclusion_score": 42.56,
+      "gii_value": 0.46,
+      "wbl_score": 75.6,
+      "women_in_parliament_pct": 33.1,
+      "hdi_score": 0.622,
+      "dual_citizenship_allowed": "No"
+    },
+    {
+      "slug": "netherlands",
+      "country": "Netherlands",
+      "iso2": "NL",
+      "iso3": "NLD",
+      "iso3_unit": "NLD",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/netherlands",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/netherlands",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://ind.nl/en/dutch-citizenship/becoming-a-dutch-national-through-naturalisation",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://wetgevingskalender.overheid.nl/Regeling/WGK027351",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "UNDP via OWID",
+          "indicator": "gii",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv"
+        },
+        {
+          "source": "World Bank WBL via OWID",
+          "indicator": "sg_law_indx",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "inclusion_rank": 3,
+      "inclusion_score": 99.41,
+      "gii_value": 0.009,
+      "wbl_score": 100.0,
+      "women_in_parliament_pct": 43.3,
+      "hdi_score": 0.96,
+      "dual_citizenship_allowed": "Restricted"
+    },
+    {
+      "slug": "new-zealand",
+      "country": "New Zealand",
+      "iso2": "NZ",
+      "iso3": "NZL",
+      "iso3_unit": "NZL",
+      "region": "Oceania",
+      "hub_url": "https://pastcustoms.com/expat/new-zealand",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/new-zealand",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.govt.nz/browse/passports-citizenship-and-identity/nz-citizenship/requirements-for-nz-citizenship/presence-requirements/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "UNDP via OWID",
+          "indicator": "gii",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv"
+        },
+        {
+          "source": "World Bank WBL via OWID",
+          "indicator": "sg_law_indx",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "inclusion_rank": 26,
+      "inclusion_score": 91.72,
+      "gii_value": 0.074,
+      "wbl_score": 97.5,
+      "women_in_parliament_pct": 45.5,
+      "hdi_score": 0.941,
+      "dual_citizenship_allowed": "Yes"
+    },
+    {
+      "slug": "nicaragua",
+      "country": "Nicaragua",
+      "iso2": "NI",
+      "iso3": "NIC",
+      "iso3_unit": "NIC",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/nicaragua",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/nicaragua",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Nicaragua.html",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "UNDP via OWID",
+          "indicator": "gii",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv"
+        },
+        {
+          "source": "World Bank WBL via OWID",
+          "indicator": "sg_law_indx",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "inclusion_rank": 82,
+      "inclusion_score": 56.09,
+      "gii_value": 0.377,
+      "wbl_score": 86.2,
+      "women_in_parliament_pct": 54.9,
+      "hdi_score": 0.691,
+      "dual_citizenship_allowed": "Yes"
+    },
+    {
+      "slug": "north-macedonia",
+      "country": "North Macedonia",
+      "iso2": "MK",
+      "iso3": "MKD",
+      "iso3_unit": "MKD",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/north-macedonia",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/north-macedonia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.mfa.gov.mk/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "UNDP via OWID",
+          "indicator": "gii",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv"
+        },
+        {
+          "source": "World Bank WBL via OWID",
+          "indicator": "sg_law_indx",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "inclusion_rank": 45,
+      "inclusion_score": 81.61,
+      "gii_value": 0.113,
+      "wbl_score": 85.0,
+      "women_in_parliament_pct": 39.2,
+      "hdi_score": 0.826,
+      "dual_citizenship_allowed": "Restricted"
+    },
+    {
+      "slug": "northern-ireland",
+      "country": "Northern Ireland",
+      "iso2": "GB",
+      "iso3": "GBR",
+      "iso3_unit": "GBR-NIR",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/northern-ireland",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/northern-ireland",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.gov.uk/apply-citizenship-indefinite-leave-to-remain",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "UNDP via OWID",
+          "indicator": "gii",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv"
+        },
+        {
+          "source": "World Bank WBL via OWID",
+          "indicator": "sg_law_indx",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "sovereign (UK-wide)",
+      "uk_national_proxy": true,
+      "inclusion_rank": 20,
+      "inclusion_score": 92.12,
+      "gii_value": 0.07,
+      "wbl_score": 97.5,
+      "women_in_parliament_pct": 40.5,
+      "hdi_score": 0.948,
+      "dual_citizenship_allowed": "Yes"
+    },
+    {
+      "slug": "norway",
+      "country": "Norway",
+      "iso2": "NO",
+      "iso3": "NOR",
+      "iso3_unit": "NOR",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/norway",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/norway",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.udi.no/en/want-to-apply/citizenship/citizenship-for-people-who-hold-a-residence-permit-in-norway/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.udi.no/en/want-to-apply/permanent-residence/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "UNDP via OWID",
+          "indicator": "gii",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv"
+        },
+        {
+          "source": "World Bank WBL via OWID",
+          "indicator": "sg_law_indx",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "inclusion_rank": 4,
+      "inclusion_score": 98.24,
+      "gii_value": 0.005,
+      "wbl_score": 96.9,
+      "women_in_parliament_pct": 40.2,
+      "hdi_score": 0.973,
+      "dual_citizenship_allowed": "Yes"
+    },
+    {
+      "slug": "oman",
+      "country": "Oman",
+      "iso2": "OM",
+      "iso3": "OMN",
+      "iso3_unit": "OMN",
+      "region": "Middle East",
+      "hub_url": "https://pastcustoms.com/expat/oman",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/oman",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.rop.gov.om/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "UNDP via OWID",
+          "indicator": "gii",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv"
+        },
+        {
+          "source": "World Bank WBL via OWID",
+          "indicator": "sg_law_indx",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "inclusion_rank": 79,
+      "inclusion_score": 57.05,
+      "gii_value": 0.178,
+      "wbl_score": 48.8,
+      "women_in_parliament_pct": 0.0,
+      "hdi_score": 0.858,
+      "dual_citizenship_allowed": "No"
+    },
+    {
+      "slug": "panama",
+      "country": "Panama",
+      "iso2": "PA",
+      "iso3": "PAN",
+      "iso3_unit": "PAN",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/panama",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/panama",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.migracion.gob.pa/wp-content/uploads/2025/09/REQUISITOS-DE-NATURALIZACION-ACTUALIZADO.pdf",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.migracion.gob.pa/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "UNDP via OWID",
+          "indicator": "gii",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv"
+        },
+        {
+          "source": "World Bank WBL via OWID",
+          "indicator": "sg_law_indx",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "inclusion_rank": 84,
+      "inclusion_score": 55.63,
+      "gii_value": 0.347,
+      "wbl_score": 79.4,
+      "women_in_parliament_pct": 21.7,
+      "hdi_score": 0.842,
+      "dual_citizenship_allowed": "Conditional"
+    },
+    {
+      "slug": "paraguay",
+      "country": "Paraguay",
+      "iso2": "PY",
+      "iso3": "PRY",
+      "iso3_unit": "PRY",
+      "region": "South America",
+      "hub_url": "https://pastcustoms.com/expat/paraguay",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/paraguay",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.migraciones.gov.py/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.pj.gov.py/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "UNDP via OWID",
+          "indicator": "gii",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv"
+        },
+        {
+          "source": "World Bank WBL via OWID",
+          "indicator": "sg_law_indx",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "inclusion_rank": 78,
+      "inclusion_score": 58.28,
+      "gii_value": 0.396,
+      "wbl_score": 94.4,
+      "women_in_parliament_pct": 23.8,
+      "hdi_score": 0.767,
+      "dual_citizenship_allowed": "Restricted"
+    },
+    {
+      "slug": "peru",
+      "country": "Peru",
+      "iso2": "PE",
+      "iso3": "PER",
+      "iso3_unit": "PER",
+      "region": "South America",
+      "hub_url": "https://pastcustoms.com/expat/peru",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/peru",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.gob.pe/institucion/migraciones/noticias/1227835-conoce-los-principales-cambios-en-la-nueva-ley-de-nacionalidad",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://busquedas.elperuano.pe/dispositivo/NL/2428226-2",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "UNDP via OWID",
+          "indicator": "gii",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv"
+        },
+        {
+          "source": "World Bank WBL via OWID",
+          "indicator": "sg_law_indx",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "inclusion_rank": 61,
+      "inclusion_score": 66.61,
+      "gii_value": 0.315,
+      "wbl_score": 95.0,
+      "women_in_parliament_pct": 41.5,
+      "hdi_score": 0.802,
+      "dual_citizenship_allowed": "Yes"
+    },
+    {
+      "slug": "philippines",
+      "country": "Philippines",
+      "iso2": "PH",
+      "iso3": "PHL",
+      "iso3_unit": "PHL",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/philippines",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/philippines",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://immigration.gov.ph/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "UNDP via OWID",
+          "indicator": "gii",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv"
+        },
+        {
+          "source": "World Bank WBL via OWID",
+          "indicator": "sg_law_indx",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "inclusion_rank": 80,
+      "inclusion_score": 56.48,
+      "gii_value": 0.351,
+      "wbl_score": 81.9,
+      "women_in_parliament_pct": 28.3,
+      "hdi_score": 0.723,
+      "dual_citizenship_allowed": "Restricted"
+    },
+    {
+      "slug": "poland",
+      "country": "Poland",
+      "iso2": "PL",
+      "iso3": "POL",
+      "iso3_unit": "POL",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/poland",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/poland",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.gov.pl/web/mswia-en/apply-to-be-recognised-as-a-polish-citizen",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://sip.lex.pl/akty-prawne/dzu-dziennik-ustaw/obywatelstwo-polskie-17773790/art-30",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "UNDP via OWID",
+          "indicator": "gii",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv"
+        },
+        {
+          "source": "World Bank WBL via OWID",
+          "indicator": "sg_law_indx",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "inclusion_rank": 33,
+      "inclusion_score": 90.14,
+      "gii_value": 0.071,
+      "wbl_score": 93.8,
+      "women_in_parliament_pct": 31.3,
+      "hdi_score": 0.918,
+      "dual_citizenship_allowed": "Yes"
+    },
+    {
+      "slug": "portugal",
+      "country": "Portugal",
+      "iso2": "PT",
+      "iso3": "PRT",
+      "iso3_unit": "PRT",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/portugal",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/portugal",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2026-1123539996",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.gov.pt/servicos/pedir-a-nacionalidade-portuguesa",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "UNDP via OWID",
+          "indicator": "gii",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv"
+        },
+        {
+          "source": "World Bank WBL via OWID",
+          "indicator": "sg_law_indx",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "inclusion_rank": 24,
+      "inclusion_score": 92.08,
+      "gii_value": 0.083,
+      "wbl_score": 100.0,
+      "women_in_parliament_pct": 35.7,
+      "hdi_score": 0.892,
+      "dual_citizenship_allowed": "Yes"
+    },
+    {
+      "slug": "qatar",
+      "country": "Qatar",
+      "iso2": "QA",
+      "iso3": "QAT",
+      "iso3_unit": "QAT",
+      "region": "Middle East",
+      "hub_url": "https://pastcustoms.com/expat/qatar",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/qatar",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://portal.moi.gov.qa/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "UNDP via OWID",
+          "indicator": "gii",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv"
+        },
+        {
+          "source": "World Bank WBL via OWID",
+          "indicator": "sg_law_indx",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "inclusion_rank": 91,
+      "inclusion_score": 51.17,
+      "gii_value": 0.171,
+      "wbl_score": 35.6,
+      "women_in_parliament_pct": 6.1,
+      "hdi_score": 0.898,
+      "dual_citizenship_allowed": "No"
+    },
+    {
+      "slug": "romania",
+      "country": "Romania",
+      "iso2": "RO",
+      "iso3": "ROU",
+      "iso3_unit": "ROU",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/romania",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/romania",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://cetatenie.just.ro/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "UNDP via OWID",
+          "indicator": "gii",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv"
+        },
+        {
+          "source": "World Bank WBL via OWID",
+          "indicator": "sg_law_indx",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "inclusion_rank": 53,
+      "inclusion_score": 73.53,
+      "gii_value": 0.223,
+      "wbl_score": 90.6,
+      "women_in_parliament_pct": 22.4,
+      "hdi_score": 0.847,
+      "dual_citizenship_allowed": "Yes"
+    },
+    {
+      "slug": "rwanda",
+      "country": "Rwanda",
+      "iso2": "RW",
+      "iso3": "RWA",
+      "iso3_unit": "RWA",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/rwanda",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/rwanda",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.migration.gov.rw/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "UNDP via OWID",
+          "indicator": "gii",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv"
+        },
+        {
+          "source": "World Bank WBL via OWID",
+          "indicator": "sg_law_indx",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "inclusion_rank": 75,
+      "inclusion_score": 59.2,
+      "gii_value": 0.374,
+      "wbl_score": 91.9,
+      "women_in_parliament_pct": 63.8,
+      "hdi_score": 0.593,
+      "dual_citizenship_allowed": "Yes"
+    },
+    {
+      "slug": "saint-kitts-and-nevis",
+      "country": "Saint Kitts and Nevis",
+      "iso2": "KN",
+      "iso3": "KNA",
+      "iso3_unit": "KNA",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/saint-kitts-and-nevis",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/saint-kitts-and-nevis",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://ciu.gov.kn/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "UNDP via OWID",
+          "indicator": "gii",
+          "year": "N/A",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv"
+        },
+        {
+          "source": "World Bank WBL via OWID",
+          "indicator": "sg_law_indx",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "inclusion_rank": 56,
+      "inclusion_score": 71.25,
+      "gii_value": null,
+      "wbl_score": 71.2,
+      "women_in_parliament_pct": 31.2,
+      "hdi_score": 0.844,
+      "dual_citizenship_allowed": "Yes"
+    },
+    {
+      "slug": "saint-lucia",
+      "country": "Saint Lucia",
+      "iso2": "LC",
+      "iso3": "LCA",
+      "iso3_unit": "LCA",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/saint-lucia",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/saint-lucia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.cipsaintlucia.com/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "UNDP via OWID",
+          "indicator": "gii",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv"
+        },
+        {
+          "source": "World Bank WBL via OWID",
+          "indicator": "sg_law_indx",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "inclusion_rank": 63,
+      "inclusion_score": 64.75,
+      "gii_value": 0.277,
+      "wbl_score": 83.8,
+      "women_in_parliament_pct": 10.5,
+      "hdi_score": 0.753,
+      "dual_citizenship_allowed": "Yes"
+    },
+    {
+      "slug": "saudi-arabia",
+      "country": "Saudi Arabia",
+      "iso2": "SA",
+      "iso3": "SAU",
+      "iso3_unit": "SAU",
+      "region": "Middle East",
+      "hub_url": "https://pastcustoms.com/expat/saudi-arabia",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/saudi-arabia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://pr.gov.sa/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "UNDP via OWID",
+          "indicator": "gii",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv"
+        },
+        {
+          "source": "World Bank WBL via OWID",
+          "indicator": "sg_law_indx",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "inclusion_rank": 59,
+      "inclusion_score": 68.16,
+      "gii_value": 0.192,
+      "wbl_score": 73.8,
+      "women_in_parliament_pct": 19.9,
+      "hdi_score": 0.922,
+      "dual_citizenship_allowed": "No"
+    },
+    {
+      "slug": "scotland",
+      "country": "Scotland",
+      "iso2": "GB",
+      "iso3": "GBR",
+      "iso3_unit": "GBR-SCT",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/scotland",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/scotland",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.gov.uk/apply-citizenship-indefinite-leave-to-remain",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "UNDP via OWID",
+          "indicator": "gii",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv"
+        },
+        {
+          "source": "World Bank WBL via OWID",
+          "indicator": "sg_law_indx",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "sovereign (UK-wide)",
+      "uk_national_proxy": true,
+      "inclusion_rank": 20,
+      "inclusion_score": 92.12,
+      "gii_value": 0.07,
+      "wbl_score": 97.5,
+      "women_in_parliament_pct": 40.5,
+      "hdi_score": 0.948,
+      "dual_citizenship_allowed": "Yes"
+    },
+    {
+      "slug": "serbia",
+      "country": "Serbia",
+      "iso2": "RS",
+      "iso3": "SRB",
+      "iso3_unit": "SRB",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/serbia",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/serbia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://welcometoserbia.gov.rs/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "UNDP via OWID",
+          "indicator": "gii",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv"
+        },
+        {
+          "source": "World Bank WBL via OWID",
+          "indicator": "sg_law_indx",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "inclusion_rank": 37,
+      "inclusion_score": 86.28,
+      "gii_value": 0.11,
+      "wbl_score": 93.8,
+      "women_in_parliament_pct": 37.2,
+      "hdi_score": 0.842,
+      "dual_citizenship_allowed": "No (Renunciation Generally Required)"
+    },
+    {
+      "slug": "singapore",
+      "country": "Singapore",
+      "iso2": "SG",
+      "iso3": "SGP",
+      "iso3_unit": "SGP",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/singapore",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/singapore",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.ica.gov.sg/reside/citizenship/apply",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "UNDP via OWID",
+          "indicator": "gii",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv"
+        },
+        {
+          "source": "World Bank WBL via OWID",
+          "indicator": "sg_law_indx",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "inclusion_rank": 35,
+      "inclusion_score": 88.88,
+      "gii_value": 0.027,
+      "wbl_score": 82.5,
+      "women_in_parliament_pct": 32.3,
+      "hdi_score": 0.949,
+      "dual_citizenship_allowed": "No"
+    },
+    {
+      "slug": "slovakia",
+      "country": "Slovakia",
+      "iso2": "SK",
+      "iso3": "SVK",
+      "iso3_unit": "SVK",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/slovakia",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/slovakia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://mic.iom.sk/en/citizenship/conditions-for-granting-slovak-citizenship.html",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "UNDP via OWID",
+          "indicator": "gii",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv"
+        },
+        {
+          "source": "World Bank WBL via OWID",
+          "indicator": "sg_law_indx",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "inclusion_rank": 48,
+      "inclusion_score": 77.02,
+      "gii_value": 0.172,
+      "wbl_score": 87.5,
+      "women_in_parliament_pct": 23.3,
+      "hdi_score": 0.889,
+      "dual_citizenship_allowed": "Restricted"
+    },
+    {
+      "slug": "slovenia",
+      "country": "Slovenia",
+      "iso2": "SI",
+      "iso3": "SVN",
+      "iso3_unit": "SVN",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/slovenia",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/slovenia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.gov.si/en/topics/citizenship/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "UNDP via OWID",
+          "indicator": "gii",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv"
+        },
+        {
+          "source": "World Bank WBL via OWID",
+          "indicator": "sg_law_indx",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "inclusion_rank": 10,
+      "inclusion_score": 96.24,
+      "gii_value": 0.041,
+      "wbl_score": 100.0,
+      "women_in_parliament_pct": 35.6,
+      "hdi_score": 0.936,
+      "dual_citizenship_allowed": "Restricted"
+    },
+    {
+      "slug": "south-africa",
+      "country": "South Africa",
+      "iso2": "ZA",
+      "iso3": "ZAF",
+      "iso3_unit": "ZAF",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/south-africa",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/south-africa",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.dha.gov.za/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "UNDP via OWID",
+          "indicator": "gii",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv"
+        },
+        {
+          "source": "World Bank WBL via OWID",
+          "indicator": "sg_law_indx",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "inclusion_rank": 81,
+      "inclusion_score": 56.44,
+      "gii_value": 0.383,
+      "wbl_score": 88.1,
+      "women_in_parliament_pct": 44.9,
+      "hdi_score": 0.727,
+      "dual_citizenship_allowed": "Yes"
+    },
+    {
+      "slug": "south-korea",
+      "country": "South Korea",
+      "iso2": "KR",
+      "iso3": "KOR",
+      "iso3_unit": "KOR",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/south-korea",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/south-korea",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.hikorea.go.kr/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "UNDP via OWID",
+          "indicator": "gii",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv"
+        },
+        {
+          "source": "World Bank WBL via OWID",
+          "indicator": "sg_law_indx",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "inclusion_rank": 28,
+      "inclusion_score": 90.99,
+      "gii_value": 0.034,
+      "wbl_score": 88.1,
+      "women_in_parliament_pct": 20.3,
+      "hdi_score": 0.948,
+      "dual_citizenship_allowed": "Restricted"
+    },
+    {
+      "slug": "spain",
+      "country": "Spain",
+      "iso2": "ES",
+      "iso3": "ESP",
+      "iso3_unit": "ESP",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/spain",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/spain",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.mjusticia.gob.es/es/ciudadania/tramites/nacionalidad-residencia",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://examenes.cervantes.es/es/ccse/que-es",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "UNDP via OWID",
+          "indicator": "gii",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv"
+        },
+        {
+          "source": "World Bank WBL via OWID",
+          "indicator": "sg_law_indx",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "inclusion_rank": 11,
+      "inclusion_score": 95.94,
+      "gii_value": 0.044,
+      "wbl_score": 100.0,
+      "women_in_parliament_pct": 44.3,
+      "hdi_score": 0.926,
+      "dual_citizenship_allowed": "Restricted"
+    },
+    {
+      "slug": "sri-lanka",
+      "country": "Sri Lanka",
+      "iso2": "LK",
+      "iso3": "LKA",
+      "iso3_unit": "LKA",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/sri-lanka",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/sri-lanka",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.immigration.gov.lk/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "UNDP via OWID",
+          "indicator": "gii",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv"
+        },
+        {
+          "source": "World Bank WBL via OWID",
+          "indicator": "sg_law_indx",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "inclusion_rank": 87,
+      "inclusion_score": 54.09,
+      "gii_value": 0.293,
+      "wbl_score": 65.6,
+      "women_in_parliament_pct": 9.8,
+      "hdi_score": 0.776,
+      "dual_citizenship_allowed": "Yes (Restricted)"
+    },
+    {
+      "slug": "sweden",
+      "country": "Sweden",
+      "iso2": "SE",
+      "iso3": "SWE",
+      "iso3_unit": "SWE",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/sweden",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/sweden",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.migrationsverket.se/en/news/2026-05-06-new-rules-for-swedish-citizenship-from-6-june-2026.html",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.riksdagen.se/en/news/articles/2026/apr/29/more-stringent-requirements-for-swedish_cmsda89d1d5-5403-402f-9a7c-61b4ed37538den/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "UNDP via OWID",
+          "indicator": "gii",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv"
+        },
+        {
+          "source": "World Bank WBL via OWID",
+          "indicator": "sg_law_indx",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "inclusion_rank": 2,
+      "inclusion_score": 99.7,
+      "gii_value": 0.006,
+      "wbl_score": 100.0,
+      "women_in_parliament_pct": 45.0,
+      "hdi_score": 0.962,
+      "dual_citizenship_allowed": "Yes"
+    },
+    {
+      "slug": "switzerland",
+      "country": "Switzerland",
+      "iso2": "CH",
+      "iso3": "CHE",
+      "iso3_unit": "CHE",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/switzerland",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/switzerland",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.sem.admin.ch/sem/en/home/integration-einbuergerung/schweizer-werden/ordentlich.html",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.schweiz-vereinigtestaatenvonamerika.eda.admin.ch/en/dual-citizenship",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "UNDP via OWID",
+          "indicator": "gii",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv"
+        },
+        {
+          "source": "World Bank WBL via OWID",
+          "indicator": "sg_law_indx",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "inclusion_rank": 9,
+      "inclusion_score": 96.5,
+      "gii_value": 0.01,
+      "wbl_score": 94.4,
+      "women_in_parliament_pct": 39.0,
+      "hdi_score": 0.971,
+      "dual_citizenship_allowed": "Yes"
+    },
+    {
+      "slug": "taiwan",
+      "country": "Taiwan",
+      "iso2": "TW",
+      "iso3": "TWN",
+      "iso3_unit": "TWN",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/taiwan",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/taiwan",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.ris.gov.tw/app/en",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "UNDP via OWID",
+          "indicator": "gii",
+          "year": "N/A",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv"
+        },
+        {
+          "source": "World Bank WBL via OWID",
+          "indicator": "sg_law_indx",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "inclusion_rank": 27,
+      "inclusion_score": 91.25,
+      "gii_value": null,
+      "wbl_score": 91.2,
+      "women_in_parliament_pct": null,
+      "hdi_score": null,
+      "dual_citizenship_allowed": "Restricted"
+    },
+    {
+      "slug": "tanzania",
+      "country": "Tanzania",
+      "iso2": "TZ",
+      "iso3": "TZA",
+      "iso3_unit": "TZA",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/tanzania",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/tanzania",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Tanzania.html",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "UNDP via OWID",
+          "indicator": "gii",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv"
+        },
+        {
+          "source": "World Bank WBL via OWID",
+          "indicator": "sg_law_indx",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "inclusion_rank": 106,
+      "inclusion_score": 40.62,
+      "gii_value": 0.508,
+      "wbl_score": 81.2,
+      "women_in_parliament_pct": 39.5,
+      "hdi_score": null,
+      "dual_citizenship_allowed": "No"
+    },
+    {
+      "slug": "thailand",
+      "country": "Thailand",
+      "iso2": "TH",
+      "iso3": "THA",
+      "iso3_unit": "THA",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/thailand",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/thailand",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.immigration.go.th/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "UNDP via OWID",
+          "indicator": "gii",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv"
+        },
+        {
+          "source": "World Bank WBL via OWID",
+          "indicator": "sg_law_indx",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "inclusion_rank": 71,
+      "inclusion_score": 61.54,
+      "gii_value": 0.281,
+      "wbl_score": 78.1,
+      "women_in_parliament_pct": 19.6,
+      "hdi_score": 0.796,
+      "dual_citizenship_allowed": "Yes"
+    },
+    {
+      "slug": "trinidad-and-tobago",
+      "country": "Trinidad and Tobago",
+      "iso2": "TT",
+      "iso3": "TTO",
+      "iso3_unit": "TTO",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/trinidad-and-tobago",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/trinidad-and-tobago",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://nationalsecurity.gov.tt/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "UNDP via OWID",
+          "indicator": "gii",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv"
+        },
+        {
+          "source": "World Bank WBL via OWID",
+          "indicator": "sg_law_indx",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "inclusion_rank": 85,
+      "inclusion_score": 54.92,
+      "gii_value": 0.332,
+      "wbl_score": 75.0,
+      "women_in_parliament_pct": 23.8,
+      "hdi_score": 0.816,
+      "dual_citizenship_allowed": "Yes"
+    },
+    {
+      "slug": "turkey",
+      "country": "Turkey",
+      "iso2": "TR",
+      "iso3": "TUR",
+      "iso3_unit": "TUR",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/turkey",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/turkey",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.nvi.gov.tr/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "UNDP via OWID",
+          "indicator": "gii",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv"
+        },
+        {
+          "source": "World Bank WBL via OWID",
+          "indicator": "sg_law_indx",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "inclusion_rank": 55,
+      "inclusion_score": 71.45,
+      "gii_value": 0.203,
+      "wbl_score": 82.5,
+      "women_in_parliament_pct": 19.9,
+      "hdi_score": 0.864,
+      "dual_citizenship_allowed": "Yes"
+    },
+    {
+      "slug": "turks-and-caicos",
+      "country": "Turks and Caicos",
+      "iso2": "TC",
+      "iso3": "TCA",
+      "iso3_unit": "TCA",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/turks-and-caicos",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/turks-and-caicos",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.gov.tc/immigration/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "UNDP via OWID",
+          "indicator": "gii",
+          "year": "N/A",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv"
+        },
+        {
+          "source": "World Bank WBL via OWID",
+          "indicator": "sg_law_indx",
+          "year": "N/A",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "inclusion_rank": null,
+      "inclusion_score": null,
+      "gii_value": null,
+      "wbl_score": null,
+      "women_in_parliament_pct": null,
+      "hdi_score": null,
+      "dual_citizenship_allowed": "Yes"
+    },
+    {
+      "slug": "united-arab-emirates",
+      "country": "United Arab Emirates",
+      "iso2": "AE",
+      "iso3": "ARE",
+      "iso3_unit": "ARE",
+      "region": "Middle East",
+      "hub_url": "https://pastcustoms.com/expat/united-arab-emirates",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/united-arab-emirates",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://u.ae/en/information-and-services/passports-and-traveling/emirati-nationality",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "UNDP via OWID",
+          "indicator": "gii",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv"
+        },
+        {
+          "source": "World Bank WBL via OWID",
+          "indicator": "sg_law_indx",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "inclusion_rank": 42,
+      "inclusion_score": 83.91,
+      "gii_value": 0.033,
+      "wbl_score": 73.8,
+      "women_in_parliament_pct": 50.0,
+      "hdi_score": 0.95,
+      "dual_citizenship_allowed": "Conditional"
+    },
+    {
+      "slug": "uruguay",
+      "country": "Uruguay",
+      "iso2": "UY",
+      "iso3": "URY",
+      "iso3_unit": "URY",
+      "region": "South America",
+      "hub_url": "https://pastcustoms.com/expat/uruguay",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/uruguay",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.gub.uy/corte-electoral/tramites-y-servicios/tramites/carta-ciudadania",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.gub.uy/tramites/residencia-legal",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "UNDP via OWID",
+          "indicator": "gii",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv"
+        },
+        {
+          "source": "World Bank WBL via OWID",
+          "indicator": "sg_law_indx",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "inclusion_rank": 49,
+      "inclusion_score": 75.86,
+      "gii_value": 0.19,
+      "wbl_score": 88.8,
+      "women_in_parliament_pct": 31.3,
+      "hdi_score": 0.859,
+      "dual_citizenship_allowed": "Yes"
+    },
+    {
+      "slug": "vietnam",
+      "country": "Vietnam",
+      "iso2": "VN",
+      "iso3": "VNM",
+      "iso3_unit": "VNM",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/vietnam",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/vietnam",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://moj.gov.vn/en/Pages/home.aspx",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "UNDP via OWID",
+          "indicator": "gii",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv"
+        },
+        {
+          "source": "World Bank WBL via OWID",
+          "indicator": "sg_law_indx",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "inclusion_rank": 64,
+      "inclusion_score": 64.66,
+      "gii_value": 0.3,
+      "wbl_score": 88.1,
+      "women_in_parliament_pct": 31.4,
+      "hdi_score": 0.769,
+      "dual_citizenship_allowed": "Restricted"
+    },
+    {
+      "slug": "wales",
+      "country": "Wales",
+      "iso2": "GB",
+      "iso3": "GBR",
+      "iso3_unit": "GBR-WLS",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/wales",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/wales",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.gov.uk/apply-citizenship-indefinite-leave-to-remain",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "UNDP via OWID",
+          "indicator": "gii",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv"
+        },
+        {
+          "source": "World Bank WBL via OWID",
+          "indicator": "sg_law_indx",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "sovereign (UK-wide)",
+      "uk_national_proxy": true,
+      "inclusion_rank": 20,
+      "inclusion_score": 92.12,
+      "gii_value": 0.07,
+      "wbl_score": 97.5,
+      "women_in_parliament_pct": 40.5,
+      "hdi_score": 0.948,
+      "dual_citizenship_allowed": "Yes"
+    }
+  ]
+}
