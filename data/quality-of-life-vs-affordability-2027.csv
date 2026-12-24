@@ -1,0 +1,114 @@
+slug,country,iso2,iso3,iso3_unit,region,hub_url,qol_value_rank,value_score,qol_composite,affordability_score,price_level_index_us_100,life_expectancy_years,hdi_score,gpi_score,pm25_ug_m3,homicide_per_100k,single_ssa_covers_100pct,components_used,receipts_count,oldest_verified_date
+albania,Albania,AL,ALB,ALB,Europe,https://pastcustoms.com/expat/albania,21,73.77,77.6,69.94,54.3,79.8,0.864,1.725,15.5,1.39,Yes,"life_exp,hdi,gpi,pm25,homicide",7,2026-12-20
+andorra,Andorra,AD,AND,AND,Europe,https://pastcustoms.com/expat/andorra,30,72.1,90.85,53.35,75.6,84.2,0.923,,8.9,2.58,Yes,"life_exp,hdi,pm25,homicide",7,2026-12-20
+antigua-and-barbuda,Antigua and Barbuda,AG,ATG,ATG,Central America & Caribbean,https://pastcustoms.com/expat/antigua-and-barbuda,87,61.28,73.58,48.99,81.2,77.8,0.857,,8.4,10.72,Yes,"life_exp,hdi,pm25,homicide",7,2026-12-20
+argentina,Argentina,AR,ARG,ARG,South America,https://pastcustoms.com/expat/argentina,13,74.56,72.16,76.95,45.3,77.5,0.861,1.922,14.3,4.49,Yes,"life_exp,hdi,gpi,pm25,homicide",7,2026-12-20
+armenia,Armenia,AM,ARM,ARM,Europe,https://pastcustoms.com/expat/armenia,9,74.84,69.37,80.3,41.0,78.3,0.811,1.825,28.6,2.21,Yes,"life_exp,hdi,gpi,pm25,homicide",7,2026-12-20
+aruba,Aruba,AW,ABW,ABW,Central America & Caribbean,https://pastcustoms.com/expat/aruba,,,,46.42,84.5,76.5,,,,1.94,Yes,insufficient_coverage,7,2026-12-20
+australia,Australia,AU,AUS,AUS,Oceania,https://pastcustoms.com/expat/australia,72,64.5,90.3,38.71,94.4,83.1,0.961,1.602,6.4,0.85,Yes,"life_exp,hdi,gpi,pm25,homicide",7,2026-12-20
+austria,Austria,AT,AUT,AUT,Europe,https://pastcustoms.com/expat/austria,55,67.17,88.16,46.18,84.8,82.0,0.926,1.421,10.0,0.88,Yes,"life_exp,hdi,gpi,pm25,homicide",7,2026-12-20
+bahamas,Bahamas,BS,BHS,BHS,Central America & Caribbean,https://pastcustoms.com/expat/bahamas,103,44.19,61.03,27.34,109.0,74.7,0.848,,5.3,32.2,No,"life_exp,hdi,pm25,homicide",7,2026-12-20
+bahrain,Bahrain,BH,BHR,BHR,Middle East,https://pastcustoms.com/expat/bahrain,24,73.49,72.76,74.22,48.8,81.4,0.911,2.131,56.6,0.2,Yes,"life_exp,hdi,gpi,pm25,homicide",7,2026-12-20
+barbados,Barbados,BB,BRB,BRB,Central America & Caribbean,https://pastcustoms.com/expat/barbados,104,38.38,67.25,9.5,131.9,76.3,0.794,,10.9,7.44,No,"life_exp,hdi,pm25,homicide",7,2026-12-20
+belgium,Belgium,BE,BEL,BEL,Europe,https://pastcustoms.com/expat/belgium,63,66.52,88.72,44.31,87.2,82.3,0.956,1.608,8.4,1.08,Yes,"life_exp,hdi,gpi,pm25,homicide",7,2026-12-20
+belize,Belize,BZ,BLZ,BLZ,Central America & Caribbean,https://pastcustoms.com/expat/belize,92,59.33,48.8,69.86,54.4,73.7,0.721,,16.8,28.06,Yes,"life_exp,hdi,pm25,homicide",7,2026-12-20
+bermuda,Bermuda,BM,BMU,BMU,Central America & Caribbean,https://pastcustoms.com/expat/bermuda,,,,0.0,144.1,82.5,,,4.6,6.18,No,insufficient_coverage,7,2026-12-20
+bolivia,Bolivia,BO,BOL,BOL,South America,https://pastcustoms.com/expat/bolivia,62,66.56,51.34,81.78,39.1,68.7,0.742,2.054,28.1,4.42,Yes,"life_exp,hdi,gpi,pm25,homicide",7,2026-12-20
+bosnia-and-herzegovina,Bosnia and Herzegovina,BA,BIH,BIH,Europe,https://pastcustoms.com/expat/bosnia-and-herzegovina,12,74.62,71.5,77.73,44.3,78.0,0.822,,26.1,1.22,Yes,"life_exp,hdi,pm25,homicide",7,2026-12-20
+brazil,Brazil,BR,BRA,BRA,South America,https://pastcustoms.com/expat/brazil,57,67.03,57.82,76.25,46.2,76.0,0.798,2.333,13.4,19.27,Yes,"life_exp,hdi,gpi,pm25,homicide",7,2026-12-20
+bulgaria,Bulgaria,BG,BGR,BGR,Europe,https://pastcustoms.com/expat/bulgaria,1,83.1,72.6,93.61,23.9,75.8,0.848,1.628,19.7,1.09,Yes,"life_exp,hdi,gpi,pm25,homicide",7,2026-12-20
+cambodia,Cambodia,KH,KHM,KHM,Asia,https://pastcustoms.com/expat/cambodia,,,,83.64,36.7,,0.606,2.028,19.4,,Yes,insufficient_coverage,7,2026-12-20
+canada,Canada,CA,CAN,CAN,North America,https://pastcustoms.com/expat/canada,70,65.08,88.18,41.98,90.2,82.1,0.938,1.525,6.5,1.98,Yes,"life_exp,hdi,gpi,pm25,homicide",7,2026-12-20
+cape-verde,Cape Verde,CV,CPV,CPV,Africa,https://pastcustoms.com/expat/cape-verde,74,64.12,58.14,70.09,54.1,76.2,0.703,,20.2,7.0,Yes,"life_exp,hdi,pm25,homicide",7,2026-12-20
+cayman-islands,Cayman Islands,KY,CYM,CYM,Central America & Caribbean,https://pastcustoms.com/expat/cayman-islands,,,,3.12,140.1,80.5,,,,4.37,No,insufficient_coverage,7,2026-12-20
+chile,Chile,CL,CHL,CHL,South America,https://pastcustoms.com/expat/chile,7,75.11,77.87,72.35,51.2,81.4,0.897,1.826,23.1,6.35,Yes,"life_exp,hdi,gpi,pm25,homicide",7,2026-12-20
+colombia,Colombia,CO,COL,COL,South America,https://pastcustoms.com/expat/colombia,59,66.8,53.37,80.22,41.1,77.9,0.798,2.735,18.4,24.91,Yes,"life_exp,hdi,gpi,pm25,homicide",7,2026-12-20
+costa-rica,Costa Rica,CR,CRI,CRI,Central America & Caribbean,https://pastcustoms.com/expat/costa-rica,56,67.06,70.58,63.55,62.5,81.0,0.838,1.86,17.7,17.75,Yes,"life_exp,hdi,gpi,pm25,homicide",7,2026-12-20
+croatia,Croatia,HR,HRV,HRV,Europe,https://pastcustoms.com/expat/croatia,27,73.13,79.83,66.43,58.8,78.9,0.893,1.619,15.8,0.67,Yes,"life_exp,hdi,gpi,pm25,homicide",7,2026-12-20
+curacao,Curacao,CW,CUW,CUW,Central America & Caribbean,https://pastcustoms.com/expat/curacao,,,,50.93,78.7,77.0,,,,,Yes,insufficient_coverage,7,2026-12-20
+cyprus,Cyprus,CY,CYP,CYP,Europe,https://pastcustoms.com/expat/cyprus,36,71.12,82.13,60.12,66.9,81.8,0.935,1.967,16.1,0.82,Yes,"life_exp,hdi,gpi,pm25,homicide",7,2026-12-20
+czech-republic,Czech Republic,CZ,CZE,CZE,Europe,https://pastcustoms.com/expat/czech-republic,34,71.8,83.55,60.05,67.0,80.0,0.91,1.517,12.7,0.77,Yes,"life_exp,hdi,gpi,pm25,homicide",7,2026-12-20
+denmark,Denmark,DK,DNK,DNK,Europe,https://pastcustoms.com/expat/denmark,90,60.66,90.47,30.84,104.5,82.3,0.964,1.504,7.5,0.84,No,"life_exp,hdi,gpi,pm25,homicide",7,2026-12-20
+dominica,Dominica,DM,DMA,DMA,Central America & Caribbean,https://pastcustoms.com/expat/dominica,94,58.98,50.68,67.29,57.7,71.3,0.769,,11.5,27.06,Yes,"life_exp,hdi,pm25,homicide",7,2026-12-20
+dominican-republic,Dominican Republic,DO,DOM,DOM,Central America & Caribbean,https://pastcustoms.com/expat/dominican-republic,35,71.35,60.38,82.32,38.4,73.9,0.789,2.038,13.5,10.92,Yes,"life_exp,hdi,gpi,pm25,homicide",7,2026-12-20
+ecuador,Ecuador,EC,ECU,ECU,South America,https://pastcustoms.com/expat/ecuador,82,62.75,47.71,77.8,44.2,77.6,0.784,2.539,18.6,45.72,Yes,"life_exp,hdi,gpi,pm25,homicide",7,2026-12-20
+egypt,Egypt,EG,EGY,EGY,Africa,https://pastcustoms.com/expat/egypt,4,76.03,52.07,100.0,15.7,71.8,0.741,2.186,43.1,1.31,Yes,"life_exp,hdi,gpi,pm25,homicide",7,2026-12-20
+el-salvador,El Salvador,SV,SLV,SLV,Central America & Caribbean,https://pastcustoms.com/expat/el-salvador,85,61.78,47.86,75.7,46.9,72.3,0.681,2.264,29.6,7.9,Yes,"life_exp,hdi,gpi,pm25,homicide",7,2026-12-20
+england,England,GB,GBR,GBR-ENG,Europe,https://pastcustoms.com/expat/england,78,63.03,85.79,40.26,92.4,81.4,0.948,1.73,9.5,1.12,Yes,"life_exp,hdi,gpi,pm25,homicide",7,2026-12-20
+estonia,Estonia,EE,EST,EST,Europe,https://pastcustoms.com/expat/estonia,54,67.6,82.08,53.12,75.9,79.3,0.904,1.623,5.9,1.54,Yes,"life_exp,hdi,gpi,pm25,homicide",7,2026-12-20
+fiji,Fiji,FJ,FJI,FJI,Oceania,https://pastcustoms.com/expat/fiji,50,68.75,55.42,82.09,38.7,67.5,0.764,,6.4,2.06,Yes,"life_exp,hdi,pm25,homicide",7,2026-12-20
+finland,Finland,FI,FIN,FIN,Europe,https://pastcustoms.com/expat/finland,66,65.98,90.29,41.67,90.6,82.3,0.95,1.478,4.6,0.98,Yes,"life_exp,hdi,gpi,pm25,homicide",7,2026-12-20
+france,France,FR,FRA,FRA,Europe,https://pastcustoms.com/expat/france,69,65.11,82.49,47.74,82.8,83.0,0.924,2.083,8.2,1.33,Yes,"life_exp,hdi,gpi,pm25,homicide",7,2026-12-20
+georgia,Georgia,GE,GEO,GEO,Europe,https://pastcustoms.com/expat/georgia,15,74.25,67.19,81.31,39.7,74.7,0.854,2.066,18.6,2.03,Yes,"life_exp,hdi,gpi,pm25,homicide",7,2026-12-20
+germany,Germany,DE,DEU,DEU,Europe,https://pastcustoms.com/expat/germany,53,68.0,87.02,48.99,81.2,80.8,0.963,1.657,8.8,0.91,Yes,"life_exp,hdi,gpi,pm25,homicide",7,2026-12-20
+ghana,Ghana,GH,GHA,GHA,Africa,https://pastcustoms.com/expat/ghana,86,61.45,43.22,79.67,41.8,65.7,0.64,1.943,28.1,1.83,Yes,"life_exp,hdi,gpi,pm25,homicide",7,2026-12-20
+greece,Greece,GR,GRC,GRC,Europe,https://pastcustoms.com/expat/greece,33,71.94,82.67,61.21,65.5,81.8,0.917,1.828,14.1,0.84,Yes,"life_exp,hdi,gpi,pm25,homicide",7,2026-12-20
+grenada,Grenada,GD,GRD,GRD,Central America & Caribbean,https://pastcustoms.com/expat/grenada,71,64.59,65.08,64.1,61.8,75.4,0.813,,11.0,13.67,Yes,"life_exp,hdi,pm25,homicide",7,2026-12-20
+guatemala,Guatemala,GT,GTM,GTM,Central America & Caribbean,https://pastcustoms.com/expat/guatemala,88,61.25,45.09,77.41,44.7,72.7,0.666,2.025,29.7,23.37,Yes,"life_exp,hdi,gpi,pm25,homicide",7,2026-12-20
+honduras,Honduras,HN,HND,HND,Central America & Caribbean,https://pastcustoms.com/expat/honduras,95,57.23,40.08,74.38,48.6,73.0,0.632,2.075,30.7,31.44,Yes,"life_exp,hdi,gpi,pm25,homicide",7,2026-12-20
+hong-kong,Hong Kong,HK,HKG,HKG,Asia,https://pastcustoms.com/expat/hong-kong,,,,54.6,74.0,85.4,,,,0.38,Yes,insufficient_coverage,7,2026-12-20
+hungary,Hungary,HU,HUN,HUN,Europe,https://pastcustoms.com/expat/hungary,29,72.32,77.52,67.13,57.9,76.7,0.878,1.538,13.7,0.72,Yes,"life_exp,hdi,gpi,pm25,homicide",7,2026-12-20
+iceland,Iceland,IS,ISL,ISL,Europe,https://pastcustoms.com/expat/iceland,99,53.37,95.53,11.21,129.7,82.8,0.975,1.161,4.9,1.29,No,"life_exp,hdi,gpi,pm25,homicide",7,2026-12-20
+india,India,IN,IND,IND,Asia,https://pastcustoms.com/expat/india,48,69.97,45.48,94.47,22.8,72.2,0.685,2.319,54.1,2.81,Yes,"life_exp,hdi,gpi,pm25,homicide",7,2026-12-20
+indonesia,Indonesia,ID,IDN,IDN,Asia,https://pastcustoms.com/expat/indonesia,23,73.54,58.76,88.32,30.7,71.3,0.756,1.918,20.8,0.3,Yes,"life_exp,hdi,gpi,pm25,homicide",7,2026-12-20
+ireland,Ireland,IE,IRL,IRL,Europe,https://pastcustoms.com/expat/ireland,83,62.45,92.19,32.71,102.1,83.0,0.956,1.371,7.5,0.65,No,"life_exp,hdi,gpi,pm25,homicide",7,2026-12-20
+israel,Israel,IL,ISR,ISR,Middle East,https://pastcustoms.com/expat/israel,102,49.51,69.26,29.75,105.9,83.2,0.912,3.124,21.9,1.63,No,"life_exp,hdi,gpi,pm25,homicide",7,2026-12-20
+italy,Italy,IT,ITA,ITA,Europe,https://pastcustoms.com/expat/italy,40,70.97,86.5,55.45,72.9,84.0,0.921,1.712,14.3,0.57,Yes,"life_exp,hdi,gpi,pm25,homicide",7,2026-12-20
+jamaica,Jamaica,JM,JAM,JAM,Central America & Caribbean,https://pastcustoms.com/expat/jamaica,100,53.25,42.33,64.17,61.7,71.6,0.73,1.919,21.7,49.44,Yes,"life_exp,hdi,gpi,pm25,homicide",7,2026-12-20
+japan,Japan,JP,JPN,JPN,Asia,https://pastcustoms.com/expat/japan,16,74.23,89.97,58.49,69.0,84.0,0.93,1.489,11.5,0.23,Yes,"life_exp,hdi,gpi,pm25,homicide",7,2026-12-20
+jordan,Jordan,JO,JOR,JOR,Middle East,https://pastcustoms.com/expat/jordan,41,70.94,64.54,77.34,44.8,78.0,0.76,1.913,32.6,0.99,Yes,"life_exp,hdi,gpi,pm25,homicide",7,2026-12-20
+kenya,Kenya,KE,KEN,KEN,Africa,https://pastcustoms.com/expat/kenya,91,60.53,35.93,85.12,34.8,63.8,0.635,2.447,20.3,4.87,Yes,"life_exp,hdi,gpi,pm25,homicide",7,2026-12-20
+laos,Laos,LA,LAO,LAO,Asia,https://pastcustoms.com/expat/laos,75,63.92,37.97,89.88,28.7,69.2,0.617,1.861,26.0,,Yes,"life_exp,hdi,gpi,pm25",7,2026-12-20
+latvia,Latvia,LV,LVA,LVA,Europe,https://pastcustoms.com/expat/latvia,47,70.23,76.83,63.63,62.4,76.4,0.887,1.589,13.0,2.5,Yes,"life_exp,hdi,gpi,pm25,homicide",7,2026-12-20
+lithuania,Lithuania,LT,LTU,LTU,Europe,https://pastcustoms.com/expat/lithuania,38,71.02,78.17,63.86,62.1,77.2,0.895,1.62,10.7,2.63,Yes,"life_exp,hdi,gpi,pm25,homicide",7,2026-12-20
+luxembourg,Luxembourg,LU,LUX,LUX,Europe,https://pastcustoms.com/expat/luxembourg,77,63.41,91.37,35.44,98.6,83.2,0.938,,7.4,1.53,No,"life_exp,hdi,pm25,homicide",7,2026-12-20
+malaysia,Malaysia,MY,MYS,MYS,Asia,https://pastcustoms.com/expat/malaysia,2,79.95,73.7,86.21,33.4,76.8,0.819,1.513,15.9,0.73,Yes,"life_exp,hdi,gpi,pm25,homicide",7,2026-12-20
+malta,Malta,MT,MLT,MLT,Europe,https://pastcustoms.com/expat/malta,13,74.56,90.63,58.49,69.0,83.0,0.936,,10.8,0.56,Yes,"life_exp,hdi,pm25,homicide",7,2026-12-20
+mauritius,Mauritius,MU,MUS,MUS,Africa,https://pastcustoms.com/expat/mauritius,18,73.9,69.61,78.19,43.7,73.8,0.822,1.586,14.1,2.27,Yes,"life_exp,hdi,gpi,pm25,homicide",7,2026-12-20
+mexico,Mexico,MX,MEX,MEX,Central America & Caribbean,https://pastcustoms.com/expat/mexico,93,59.14,51.84,66.43,58.8,75.3,0.802,2.65,16.6,24.86,Yes,"life_exp,hdi,gpi,pm25,homicide",7,2026-12-20
+monaco,Monaco,MC,MCO,MCO,Europe,https://pastcustoms.com/expat/monaco,,,,,,86.5,,,11.4,,N/A,insufficient_coverage,7,2026-12-20
+mongolia,Mongolia,MN,MNG,MNG,Asia,https://pastcustoms.com/expat/mongolia,43,70.78,55.26,86.29,33.3,72.4,0.747,1.845,42.7,5.92,Yes,"life_exp,hdi,gpi,pm25,homicide",7,2026-12-20
+montenegro,Montenegro,ME,MNE,MNE,Europe,https://pastcustoms.com/expat/montenegro,8,75.01,76.34,73.68,49.5,77.9,0.872,1.672,18.5,0.79,Yes,"life_exp,hdi,gpi,pm25,homicide",7,2026-12-20
+morocco,Morocco,MA,MAR,MAR,Africa,https://pastcustoms.com/expat/morocco,46,70.33,61.37,79.28,42.3,75.5,0.722,1.887,18.7,1.71,Yes,"life_exp,hdi,gpi,pm25,homicide",7,2026-12-20
+namibia,Namibia,NA,NAM,NAM,Africa,https://pastcustoms.com/expat/namibia,67,65.8,51.54,80.06,41.3,67.5,0.738,1.872,14.2,11.21,Yes,"life_exp,hdi,gpi,pm25,homicide",7,2026-12-20
+nepal,Nepal,NP,NPL,NPL,Asia,https://pastcustoms.com/expat/nepal,64,66.21,42.47,89.95,28.6,70.6,0.622,2.069,53.2,2.13,Yes,"life_exp,hdi,gpi,pm25,homicide",7,2026-12-20
+netherlands,Netherlands,NL,NLD,NLD,Europe,https://pastcustoms.com/expat/netherlands,58,66.92,89.14,44.7,86.7,82.0,0.96,1.566,8.6,0.69,Yes,"life_exp,hdi,gpi,pm25,homicide",7,2026-12-20
+new-zealand,New Zealand,NZ,NZL,NZL,Oceania,https://pastcustoms.com/expat/new-zealand,60,66.61,90.23,42.99,88.9,82.0,0.941,1.343,6.9,1.46,Yes,"life_exp,hdi,gpi,pm25,homicide",7,2026-12-20
+nicaragua,Nicaragua,NI,NIC,NIC,Central America & Caribbean,https://pastcustoms.com/expat/nicaragua,51,68.45,53.49,83.41,37.0,75.1,0.691,2.107,20.4,11.35,Yes,"life_exp,hdi,gpi,pm25,homicide",7,2026-12-20
+north-macedonia,North Macedonia,MK,MKD,MKD,Europe,https://pastcustoms.com/expat/north-macedonia,5,75.14,69.99,80.3,41.0,76.6,0.826,1.792,21.8,1.53,Yes,"life_exp,hdi,gpi,pm25,homicide",7,2026-12-20
+northern-ireland,Northern Ireland,GB,GBR,GBR-NIR,Europe,https://pastcustoms.com/expat/northern-ireland,78,63.03,85.79,40.26,92.4,81.4,0.948,1.73,9.5,1.12,Yes,"life_exp,hdi,gpi,pm25,homicide",7,2026-12-20
+norway,Norway,NO,NOR,NOR,Europe,https://pastcustoms.com/expat/norway,76,63.91,90.5,37.31,96.2,83.2,0.973,1.688,5.5,0.72,No,"life_exp,hdi,gpi,pm25,homicide",7,2026-12-20
+oman,Oman,OM,OMN,OMN,Middle East,https://pastcustoms.com/expat/oman,19,73.84,72.28,75.39,47.3,80.2,0.858,1.85,46.9,0.14,Yes,"life_exp,hdi,gpi,pm25,homicide",7,2026-12-20
+panama,Panama,PA,PAN,PAN,Central America & Caribbean,https://pastcustoms.com/expat/panama,32,72.02,70.52,73.52,49.7,79.8,0.842,1.976,15.1,11.71,Yes,"life_exp,hdi,gpi,pm25,homicide",7,2026-12-20
+paraguay,Paraguay,PY,PRY,PRY,South America,https://pastcustoms.com/expat/paraguay,30,72.1,61.65,82.55,38.1,74.0,0.767,1.882,15.3,6.78,Yes,"life_exp,hdi,gpi,pm25,homicide",7,2026-12-20
+peru,Peru,PE,PER,PER,South America,https://pastcustoms.com/expat/peru,60,66.61,63.04,70.17,54.0,77.9,0.802,2.12,31.1,8.61,Yes,"life_exp,hdi,gpi,pm25,homicide",7,2026-12-20
+philippines,Philippines,PH,PHL,PHL,Asia,https://pastcustoms.com/expat/philippines,52,68.17,51.92,84.42,35.7,69.9,0.723,2.092,22.2,4.35,Yes,"life_exp,hdi,gpi,pm25,homicide",7,2026-12-20
+poland,Poland,PL,POL,POL,Europe,https://pastcustoms.com/expat/poland,6,75.12,80.78,69.47,54.9,78.4,0.918,1.615,16.5,0.8,Yes,"life_exp,hdi,gpi,pm25,homicide",7,2026-12-20
+portugal,Portugal,PT,PRT,PRT,Europe,https://pastcustoms.com/expat/portugal,17,74.11,86.53,61.68,64.9,82.4,0.892,1.427,8.8,0.72,Yes,"life_exp,hdi,gpi,pm25,homicide",7,2026-12-20
+qatar,Qatar,QA,QAT,QAT,Middle East,https://pastcustoms.com/expat/qatar,84,61.8,70.33,53.27,75.7,82.5,0.898,1.676,107.8,0.07,Yes,"life_exp,hdi,gpi,pm25,homicide",7,2026-12-20
+romania,Romania,RO,ROU,ROU,Europe,https://pastcustoms.com/expat/romania,26,73.21,72.2,74.22,48.8,76.5,0.847,1.788,16.0,1.11,Yes,"life_exp,hdi,gpi,pm25,homicide",7,2026-12-20
+rwanda,Rwanda,RW,RWA,RWA,Africa,https://pastcustoms.com/expat/rwanda,68,65.15,38.4,91.9,26.1,68.0,0.593,2.2,36.0,3.61,Yes,"life_exp,hdi,gpi,pm25,homicide",7,2026-12-20
+saint-kitts-and-nevis,Saint Kitts and Nevis,KN,KNA,KNA,Central America & Caribbean,https://pastcustoms.com/expat/saint-kitts-and-nevis,101,50.23,50.15,50.31,79.5,72.3,0.844,,8.9,64.16,Yes,"life_exp,hdi,pm25,homicide",7,2026-12-20
+saint-lucia,Saint Lucia,LC,LCA,LCA,Central America & Caribbean,https://pastcustoms.com/expat/saint-lucia,96,56.67,47.15,66.2,59.1,72.8,0.753,,10.4,39.04,Yes,"life_exp,hdi,pm25,homicide",7,2026-12-20
+saudi-arabia,Saudi Arabia,SA,SAU,SAU,Middle East,https://pastcustoms.com/expat/saudi-arabia,37,71.06,68.75,73.36,49.9,79.0,0.922,2.067,73.5,0.94,Yes,"life_exp,hdi,gpi,pm25,homicide",7,2026-12-20
+scotland,Scotland,GB,GBR,GBR-SCT,Europe,https://pastcustoms.com/expat/scotland,78,63.03,85.79,40.26,92.4,81.4,0.948,1.73,9.5,1.12,Yes,"life_exp,hdi,gpi,pm25,homicide",7,2026-12-20
+serbia,Serbia,RS,SRB,SRB,Europe,https://pastcustoms.com/expat/serbia,38,71.02,69.45,72.59,50.9,76.0,0.842,1.919,19.3,1.31,Yes,"life_exp,hdi,gpi,pm25,homicide",7,2026-12-20
+singapore,Singapore,SG,SGP,SGP,Asia,https://pastcustoms.com/expat/singapore,42,70.87,90.49,51.25,78.3,83.3,0.949,1.435,15.1,0.07,Yes,"life_exp,hdi,gpi,pm25,homicide",7,2026-12-20
+slovakia,Slovakia,SK,SVK,SVK,Europe,https://pastcustoms.com/expat/slovakia,44,70.57,78.68,62.46,63.9,78.4,0.889,1.661,13.7,1.12,Yes,"life_exp,hdi,gpi,pm25,homicide",7,2026-12-20
+slovenia,Slovenia,SI,SVN,SVN,Europe,https://pastcustoms.com/expat/slovenia,11,74.72,89.39,60.05,67.0,82.3,0.936,1.369,12.6,0.57,Yes,"life_exp,hdi,gpi,pm25,homicide",7,2026-12-20
+south-africa,South Africa,ZA,ZAF,ZAF,Africa,https://pastcustoms.com/expat/south-africa,97,55.84,33.19,78.5,43.3,66.3,0.727,2.308,27.7,43.72,Yes,"life_exp,hdi,gpi,pm25,homicide",7,2026-12-20
+south-korea,South Korea,KR,KOR,KOR,Asia,https://pastcustoms.com/expat/south-korea,10,74.78,85.54,64.02,61.9,83.6,0.948,1.839,21.9,0.48,Yes,"life_exp,hdi,gpi,pm25,homicide",7,2026-12-20
+spain,Spain,ES,ESP,ESP,Europe,https://pastcustoms.com/expat/spain,25,73.32,87.92,58.72,68.7,83.9,0.926,1.654,10.1,0.69,Yes,"life_exp,hdi,gpi,pm25,homicide",7,2026-12-20
+sri-lanka,Sri Lanka,LK,LKA,LKA,Asia,https://pastcustoms.com/expat/sri-lanka,3,77.5,63.8,91.2,27.0,,0.776,2.195,22.7,3.31,Yes,"hdi,gpi,pm25,homicide",7,2026-12-20
+sweden,Sweden,SE,SWE,SWE,Europe,https://pastcustoms.com/expat/sweden,65,65.99,90.24,41.74,90.5,84.1,0.962,1.732,5.3,1.15,Yes,"life_exp,hdi,gpi,pm25,homicide",7,2026-12-20
+switzerland,Switzerland,CH,CHE,CHE,Europe,https://pastcustoms.com/expat/switzerland,98,53.53,94.69,12.38,128.2,84.4,0.971,1.363,8.3,0.6,No,"life_exp,hdi,gpi,pm25,homicide",7,2026-12-20
+taiwan,Taiwan,TW,TWN,TWN,Asia,https://pastcustoms.com/expat/taiwan,,,,,,,,1.751,,,N/A,insufficient_coverage,7,2026-12-20
+tanzania,Tanzania,TZ,TZA,TZA,Africa,https://pastcustoms.com/expat/tanzania,22,73.59,54.66,92.52,25.3,67.2,,2.08,20.2,3.75,Yes,"life_exp,gpi,pm25,homicide",7,2026-12-20
+thailand,Thailand,TH,THA,THA,Asia,https://pastcustoms.com/expat/thailand,28,73.02,58.97,87.07,32.3,76.6,0.796,2.089,23.5,,Yes,"life_exp,hdi,gpi,pm25",7,2026-12-20
+trinidad-and-tobago,Trinidad and Tobago,TT,TTO,TTO,Central America & Caribbean,https://pastcustoms.com/expat/trinidad-and-tobago,89,60.78,53.66,67.91,56.9,73.6,0.816,1.959,13.8,40.44,Yes,"life_exp,hdi,gpi,pm25,homicide",7,2026-12-20
+turkey,Turkey,TR,TUR,TUR,Europe,https://pastcustoms.com/expat/turkey,45,70.54,63.9,77.18,45.0,77.4,0.864,2.605,26.4,3.23,Yes,"life_exp,hdi,gpi,pm25,homicide",7,2026-12-20
+turks-and-caicos,Turks and Caicos,TC,TCA,TCA,Central America & Caribbean,https://pastcustoms.com/expat/turks-and-caicos,,,,9.66,131.7,78.2,,,,76.34,No,insufficient_coverage,7,2026-12-20
+united-arab-emirates,United Arab Emirates,AE,ARE,ARE,Middle East,https://pastcustoms.com/expat/united-arab-emirates,49,68.8,78.96,58.64,68.8,83.1,0.95,1.927,57.2,0.69,Yes,"life_exp,hdi,gpi,pm25,homicide",7,2026-12-20
+uruguay,Uruguay,UY,URY,URY,South America,https://pastcustoms.com/expat/uruguay,73,64.39,73.02,55.76,72.5,78.3,0.859,1.754,10.9,11.24,Yes,"life_exp,hdi,gpi,pm25,homicide",7,2026-12-20
+vietnam,Vietnam,VN,VNM,VNM,Asia,https://pastcustoms.com/expat/vietnam,19,73.84,58.5,89.17,29.6,74.7,0.769,1.738,24.8,,Yes,"life_exp,hdi,gpi,pm25",7,2026-12-20
+wales,Wales,GB,GBR,GBR-WLS,Europe,https://pastcustoms.com/expat/wales,78,63.03,85.79,40.26,92.4,81.4,0.948,1.73,9.5,1.12,Yes,"life_exp,hdi,gpi,pm25,homicide",7,2026-12-20

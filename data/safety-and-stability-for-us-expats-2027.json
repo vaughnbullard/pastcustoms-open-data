@@ -1,0 +1,3978 @@
+{
+  "_meta": {
+    "dataset_number": 34,
+    "slug": "safety-and-stability-for-us-expats-2027",
+    "title": "2027 Safety and Stability for US Expats: Peace Index, Homicide Rates, and State Department Advisories",
+    "group": "Group 5: Remote Work and Lifestyle",
+    "description": "Combines Global Peace Index scores, UNODC homicide rates, and US State Department Travel Advisory levels (1 to 4) with cost of living across 113 countries.",
+    "headline_press_angle": "Where Americans abroad are safest in 2027, and which safe destinations are also cheaper than the US.",
+    "methodology_note": "safety_score = 50% inverse GPI + 30% inverse winsorized homicide + 20% US State Dept Advisory (Level 1=100, Level 2=66.7, Level 3=33.3, Level 4=0). safe_and_affordable_flag uses fixed cut safety_score >= 70 and couple_pct_vs_us_baseline < 0.",
+    "author": "Vaughn Bullard",
+    "publisher": "Past Customs",
+    "canonical_url": "https://pastcustoms.com/research/safety-and-stability-for-us-expats-2027",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "version": "1.0",
+    "formula_version": "1.0",
+    "generated_date": "2026-12-24",
+    "input_snapshot": "2026-12-24",
+    "country_count": 113,
+    "sources": [
+      {
+        "pillar": "QOL",
+        "name": "Past Customs Country Quality of Life Indicators",
+        "url": "https://pastcustoms.com/research",
+        "license": "CC BY 4.0"
+      },
+      {
+        "pillar": "AFF",
+        "name": "2027 US Expat Cost & Visa Affordability Index",
+        "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+        "license": "CC BY 4.0"
+      }
+    ],
+    "licenses": [
+      "CC BY 4.0"
+    ],
+    "null_policy": "Null means not published or not applicable. Never imputed, never coerced to zero, and excluded from ranks and percentiles.",
+    "pli_dependent_columns": [
+      "couple_pct_vs_us_baseline",
+      "safe_and_affordable_flag"
+    ],
+    "display_columns": [
+      "safety_rank",
+      "country",
+      "safety_score",
+      "advisory_level",
+      "gpi_score",
+      "homicide_per_100k",
+      "safe_and_affordable_flag"
+    ],
+    "kpis": [
+      {
+        "value": "48 / 113",
+        "label": "State Dept Level 1",
+        "sub": "Exercise normal precautions"
+      },
+      {
+        "value": "61 / 111",
+        "label": "Safe & Cheaper Than US",
+        "sub": "Safety score >=70 and below US cost"
+      },
+      {
+        "value": "108 / 113",
+        "label": "Scored Destinations",
+        "sub": "Nulls preserved where GPI/homicide absent"
+      },
+      {
+        "value": "50/30/20",
+        "label": "Composite Weights",
+        "sub": "GPI (50%) / homicide (30%) / advisory (20%)"
+      }
+    ]
+  },
+  "columns": [
+    {
+      "key": "slug",
+      "label": "Slug",
+      "type": "string",
+      "unit": "",
+      "nullable": false,
+      "source": "REG",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "country",
+      "label": "Country",
+      "type": "string",
+      "unit": "",
+      "nullable": false,
+      "source": "REG",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "iso2",
+      "label": "ISO-2",
+      "type": "string",
+      "unit": "",
+      "nullable": false,
+      "source": "REG",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "iso3",
+      "label": "ISO-3",
+      "type": "string",
+      "unit": "",
+      "nullable": false,
+      "source": "QOL/CALC",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "iso3_unit",
+      "label": "ISO-3 Unit",
+      "type": "string",
+      "unit": "",
+      "nullable": false,
+      "source": "Crosswalk",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "region",
+      "label": "Region",
+      "type": "string",
+      "unit": "",
+      "nullable": false,
+      "source": "REG",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "hub_url",
+      "label": "Guide URL",
+      "type": "string",
+      "unit": "",
+      "nullable": false,
+      "source": "REG",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "safety_rank",
+      "label": "Safety Rank",
+      "type": "integer",
+      "unit": "rank",
+      "nullable": true,
+      "source": "Derived",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "safety_score",
+      "label": "Safety Score (0-100)",
+      "type": "number",
+      "unit": "score_0_100",
+      "nullable": true,
+      "source": "Derived",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "gpi_score",
+      "label": "Global Peace Index",
+      "type": "number",
+      "unit": "index",
+      "nullable": true,
+      "source": "QOL",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "gpi_rank",
+      "label": "GPI Global Rank",
+      "type": "number",
+      "unit": "rank",
+      "nullable": true,
+      "source": "QOL",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "homicide_per_100k",
+      "label": "Homicide / 100k",
+      "type": "number",
+      "unit": "rate",
+      "nullable": true,
+      "source": "QOL",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "advisory_level",
+      "label": "US State Dept Advisory (1-4)",
+      "type": "integer",
+      "unit": "level",
+      "nullable": true,
+      "source": "QOL",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "advisory_date",
+      "label": "Advisory Date",
+      "type": "string",
+      "unit": "date",
+      "nullable": true,
+      "source": "QOL",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "couple_pct_vs_us_baseline",
+      "label": "Cost vs US Baseline (%)",
+      "type": "number",
+      "unit": "pct",
+      "nullable": true,
+      "source": "AFF",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "safe_and_affordable_flag",
+      "label": "Safe (>=70) & Cheaper Than US",
+      "type": "boolean",
+      "unit": "",
+      "nullable": true,
+      "source": "Derived",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "components_used",
+      "label": "Score Components Used",
+      "type": "string",
+      "unit": "",
+      "nullable": false,
+      "source": "Derived",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "receipts_count",
+      "label": "Source Receipts",
+      "type": "integer",
+      "unit": "count",
+      "nullable": false,
+      "source": "RCP",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "oldest_verified_date",
+      "label": "Oldest Verified",
+      "type": "string",
+      "unit": "date",
+      "nullable": false,
+      "source": "RCP",
+      "license": "CC BY 4.0"
+    }
+  ],
+  "rows": [
+    {
+      "slug": "albania",
+      "country": "Albania",
+      "iso2": "AL",
+      "iso3": "ALB",
+      "iso3_unit": "ALB",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/albania",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/albania",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "safety_rank": 54,
+      "safety_score": 78.21,
+      "gpi_score": 1.725,
+      "gpi_rank": 36,
+      "homicide_per_100k": 1.39,
+      "advisory_level": 2,
+      "advisory_date": "Aug 26, 2026",
+      "couple_pct_vs_us_baseline": -47,
+      "safe_and_affordable_flag": true,
+      "components_used": "gpi,hom,adv"
+    },
+    {
+      "slug": "andorra",
+      "country": "Andorra",
+      "iso2": "AD",
+      "iso3": "AND",
+      "iso3_unit": "AND",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/andorra",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/andorra",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "safety_rank": 6,
+      "safety_score": 97.02,
+      "gpi_score": null,
+      "gpi_rank": null,
+      "homicide_per_100k": 2.58,
+      "advisory_level": 1,
+      "advisory_date": "May 21, 2026",
+      "couple_pct_vs_us_baseline": -25.4,
+      "safe_and_affordable_flag": true,
+      "components_used": "hom,adv"
+    },
+    {
+      "slug": "antigua-and-barbuda",
+      "country": "Antigua and Barbuda",
+      "iso2": "AG",
+      "iso3": "ATG",
+      "iso3_unit": "ATG",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/antigua-and-barbuda",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/antigua-and-barbuda",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "safety_rank": 28,
+      "safety_score": 87.13,
+      "gpi_score": null,
+      "gpi_rank": null,
+      "homicide_per_100k": 10.72,
+      "advisory_level": 1,
+      "advisory_date": "Dec 2, 2026",
+      "couple_pct_vs_us_baseline": -19.7,
+      "safe_and_affordable_flag": true,
+      "components_used": "hom,adv"
+    },
+    {
+      "slug": "argentina",
+      "country": "Argentina",
+      "iso2": "AR",
+      "iso3": "ARG",
+      "iso3_unit": "ARG",
+      "region": "South America",
+      "hub_url": "https://pastcustoms.com/expat/argentina",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/argentina",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "safety_rank": 56,
+      "safety_score": 77.97,
+      "gpi_score": 1.922,
+      "gpi_rank": 72,
+      "homicide_per_100k": 4.49,
+      "advisory_level": 1,
+      "advisory_date": "Jul 10, 2026",
+      "couple_pct_vs_us_baseline": -55.8,
+      "safe_and_affordable_flag": true,
+      "components_used": "gpi,hom,adv"
+    },
+    {
+      "slug": "armenia",
+      "country": "Armenia",
+      "iso2": "AM",
+      "iso3": "ARM",
+      "iso3_unit": "ARM",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/armenia",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/armenia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "safety_rank": 60,
+      "safety_score": 75.16,
+      "gpi_score": 1.825,
+      "gpi_rank": 51,
+      "homicide_per_100k": 2.21,
+      "advisory_level": 2,
+      "advisory_date": "Sep 5, 2025",
+      "couple_pct_vs_us_baseline": -60.5,
+      "safe_and_affordable_flag": true,
+      "components_used": "gpi,hom,adv"
+    },
+    {
+      "slug": "aruba",
+      "country": "Aruba",
+      "iso2": "AW",
+      "iso3": "ABW",
+      "iso3_unit": "ABW",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/aruba",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/aruba",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "safety_rank": 4,
+      "safety_score": 97.82,
+      "gpi_score": null,
+      "gpi_rank": null,
+      "homicide_per_100k": 1.94,
+      "advisory_level": 1,
+      "advisory_date": "Aug 20, 2026",
+      "couple_pct_vs_us_baseline": -16.3,
+      "safe_and_affordable_flag": true,
+      "components_used": "hom,adv"
+    },
+    {
+      "slug": "australia",
+      "country": "Australia",
+      "iso2": "AU",
+      "iso3": "AUS",
+      "iso3_unit": "AUS",
+      "region": "Oceania",
+      "hub_url": "https://pastcustoms.com/expat/australia",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/australia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "safety_rank": 22,
+      "safety_score": 88.33,
+      "gpi_score": 1.602,
+      "gpi_rank": 20,
+      "homicide_per_100k": 0.85,
+      "advisory_level": 1,
+      "advisory_date": "Aug 18, 2026",
+      "couple_pct_vs_us_baseline": -6.2,
+      "safe_and_affordable_flag": true,
+      "components_used": "gpi,hom,adv"
+    },
+    {
+      "slug": "austria",
+      "country": "Austria",
+      "iso2": "AT",
+      "iso3": "AUT",
+      "iso3_unit": "AUT",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/austria",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/austria",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "safety_rank": 13,
+      "safety_score": 92.93,
+      "gpi_score": 1.421,
+      "gpi_rank": 6,
+      "homicide_per_100k": 0.88,
+      "advisory_level": 1,
+      "advisory_date": "Aug 21, 2026",
+      "couple_pct_vs_us_baseline": -15.2,
+      "safe_and_affordable_flag": true,
+      "components_used": "gpi,hom,adv"
+    },
+    {
+      "slug": "bahamas",
+      "country": "Bahamas",
+      "iso2": "BS",
+      "iso3": "BHS",
+      "iso3_unit": "BHS",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/bahamas",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/bahamas",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "safety_rank": null,
+      "safety_score": null,
+      "gpi_score": null,
+      "gpi_rank": null,
+      "homicide_per_100k": 32.2,
+      "advisory_level": null,
+      "advisory_date": null,
+      "couple_pct_vs_us_baseline": 8.6,
+      "safe_and_affordable_flag": false,
+      "components_used": "insufficient_coverage"
+    },
+    {
+      "slug": "bahrain",
+      "country": "Bahrain",
+      "iso2": "BH",
+      "iso3": "BHR",
+      "iso3_unit": "BHR",
+      "region": "Middle East",
+      "hub_url": "https://pastcustoms.com/expat/bahrain",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/bahrain",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "safety_rank": 90,
+      "safety_score": 61.92,
+      "gpi_score": 2.131,
+      "gpi_rank": 108,
+      "homicide_per_100k": 0.2,
+      "advisory_level": 3,
+      "advisory_date": "Oct 23, 2026",
+      "couple_pct_vs_us_baseline": -52.7,
+      "safe_and_affordable_flag": false,
+      "components_used": "gpi,hom,adv"
+    },
+    {
+      "slug": "barbados",
+      "country": "Barbados",
+      "iso2": "BB",
+      "iso3": "BRB",
+      "iso3_unit": "BRB",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/barbados",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/barbados",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "safety_rank": 57,
+      "safety_score": 77.79,
+      "gpi_score": null,
+      "gpi_rank": null,
+      "homicide_per_100k": 7.44,
+      "advisory_level": 2,
+      "advisory_date": "Dec 11, 2026",
+      "couple_pct_vs_us_baseline": 32,
+      "safe_and_affordable_flag": false,
+      "components_used": "hom,adv"
+    },
+    {
+      "slug": "belgium",
+      "country": "Belgium",
+      "iso2": "BE",
+      "iso3": "BEL",
+      "iso3_unit": "BEL",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/belgium",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/belgium",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "safety_rank": 42,
+      "safety_score": 81.38,
+      "gpi_score": 1.608,
+      "gpi_rank": 21,
+      "homicide_per_100k": 1.08,
+      "advisory_level": 2,
+      "advisory_date": "Jul 23, 2026",
+      "couple_pct_vs_us_baseline": -13.6,
+      "safe_and_affordable_flag": true,
+      "components_used": "gpi,hom,adv"
+    },
+    {
+      "slug": "belize",
+      "country": "Belize",
+      "iso2": "BZ",
+      "iso3": "BLZ",
+      "iso3_unit": "BLZ",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/belize",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/belize",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "safety_rank": 95,
+      "safety_score": 52.69,
+      "gpi_score": null,
+      "gpi_rank": null,
+      "homicide_per_100k": 28.06,
+      "advisory_level": 2,
+      "advisory_date": "Mar 12, 2026",
+      "couple_pct_vs_us_baseline": -47.6,
+      "safe_and_affordable_flag": false,
+      "components_used": "hom,adv"
+    },
+    {
+      "slug": "bermuda",
+      "country": "Bermuda",
+      "iso2": "BM",
+      "iso3": "BMU",
+      "iso3_unit": "BMU",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/bermuda",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/bermuda",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "safety_rank": 15,
+      "safety_score": 92.64,
+      "gpi_score": null,
+      "gpi_rank": null,
+      "homicide_per_100k": 6.18,
+      "advisory_level": 1,
+      "advisory_date": "Dec 1, 2026",
+      "couple_pct_vs_us_baseline": 44.4,
+      "safe_and_affordable_flag": false,
+      "components_used": "hom,adv"
+    },
+    {
+      "slug": "bolivia",
+      "country": "Bolivia",
+      "iso2": "BO",
+      "iso3": "BOL",
+      "iso3_unit": "BOL",
+      "region": "South America",
+      "hub_url": "https://pastcustoms.com/expat/bolivia",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/bolivia",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "safety_rank": 73,
+      "safety_score": 67.98,
+      "gpi_score": 2.054,
+      "gpi_rank": 92,
+      "homicide_per_100k": 4.42,
+      "advisory_level": 2,
+      "advisory_date": "Aug 18, 2026",
+      "couple_pct_vs_us_baseline": -62.1,
+      "safe_and_affordable_flag": false,
+      "components_used": "gpi,hom,adv"
+    },
+    {
+      "slug": "bosnia-and-herzegovina",
+      "country": "Bosnia and Herzegovina",
+      "iso2": "BA",
+      "iso3": "BIH",
+      "iso3_unit": "BIH",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/bosnia-and-herzegovina",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/bosnia-and-herzegovina",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "safety_rank": 34,
+      "safety_score": 85.35,
+      "gpi_score": null,
+      "gpi_rank": null,
+      "homicide_per_100k": 1.22,
+      "advisory_level": 2,
+      "advisory_date": "Aug 27, 2026",
+      "couple_pct_vs_us_baseline": -58,
+      "safe_and_affordable_flag": true,
+      "components_used": "hom,adv"
+    },
+    {
+      "slug": "brazil",
+      "country": "Brazil",
+      "iso2": "BR",
+      "iso3": "BRA",
+      "iso3_unit": "BRA",
+      "region": "South America",
+      "hub_url": "https://pastcustoms.com/expat/brazil",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/brazil",
+          "verified_date": "Dec 5, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "safety_rank": 96,
+      "safety_score": 51.84,
+      "gpi_score": 2.333,
+      "gpi_rank": 124,
+      "homicide_per_100k": 19.27,
+      "advisory_level": 2,
+      "advisory_date": "Aug 31, 2026",
+      "couple_pct_vs_us_baseline": -55.1,
+      "safe_and_affordable_flag": false,
+      "components_used": "gpi,hom,adv"
+    },
+    {
+      "slug": "bulgaria",
+      "country": "Bulgaria",
+      "iso2": "BG",
+      "iso3": "BGR",
+      "iso3_unit": "BGR",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/bulgaria",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/bulgaria",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "safety_rank": 26,
+      "safety_score": 87.53,
+      "gpi_score": 1.628,
+      "gpi_rank": 26,
+      "homicide_per_100k": 1.09,
+      "advisory_level": 1,
+      "advisory_date": "Oct 9, 2025",
+      "couple_pct_vs_us_baseline": -77.9,
+      "safe_and_affordable_flag": true,
+      "components_used": "gpi,hom,adv"
+    },
+    {
+      "slug": "cambodia",
+      "country": "Cambodia",
+      "iso2": "KH",
+      "iso3": "KHM",
+      "iso3_unit": "KHM",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/cambodia",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/cambodia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "safety_rank": 81,
+      "safety_score": 66.74,
+      "gpi_score": 2.075,
+      "gpi_rank": 96,
+      "homicide_per_100k": null,
+      "advisory_level": 1,
+      "advisory_date": "Dec 2026",
+      "couple_pct_vs_us_baseline": -64.9,
+      "safe_and_affordable_flag": false,
+      "components_used": "gpi,adv"
+    },
+    {
+      "slug": "canada",
+      "country": "Canada",
+      "iso2": "CA",
+      "iso3": "CAN",
+      "iso3_unit": "CAN",
+      "region": "North America",
+      "hub_url": "https://pastcustoms.com/expat/canada",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/canada",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "safety_rank": 21,
+      "safety_score": 89.61,
+      "gpi_score": 1.525,
+      "gpi_rank": 14,
+      "homicide_per_100k": 1.98,
+      "advisory_level": 1,
+      "advisory_date": "Jun 5, 2026",
+      "couple_pct_vs_us_baseline": -10.5,
+      "safe_and_affordable_flag": true,
+      "components_used": "gpi,hom,adv"
+    },
+    {
+      "slug": "cape-verde",
+      "country": "Cape Verde",
+      "iso2": "CV",
+      "iso3": "CPV",
+      "iso3_unit": "CPV",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/cape-verde",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/cape-verde",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "safety_rank": null,
+      "safety_score": null,
+      "gpi_score": null,
+      "gpi_rank": null,
+      "homicide_per_100k": 7,
+      "advisory_level": null,
+      "advisory_date": null,
+      "couple_pct_vs_us_baseline": -50.3,
+      "safe_and_affordable_flag": false,
+      "components_used": "insufficient_coverage"
+    },
+    {
+      "slug": "cayman-islands",
+      "country": "Cayman Islands",
+      "iso2": "KY",
+      "iso3": "CYM",
+      "iso3_unit": "CYM",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/cayman-islands",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/cayman-islands",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "safety_rank": 7,
+      "safety_score": 94.85,
+      "gpi_score": null,
+      "gpi_rank": null,
+      "homicide_per_100k": 4.37,
+      "advisory_level": 1,
+      "advisory_date": "May 21, 2026",
+      "couple_pct_vs_us_baseline": 40.3,
+      "safe_and_affordable_flag": false,
+      "components_used": "hom,adv"
+    },
+    {
+      "slug": "chile",
+      "country": "Chile",
+      "iso2": "CL",
+      "iso3": "CHL",
+      "iso3_unit": "CHL",
+      "region": "South America",
+      "hub_url": "https://pastcustoms.com/expat/chile",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/chile",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "safety_rank": 65,
+      "safety_score": 72.62,
+      "gpi_score": 1.826,
+      "gpi_rank": 52,
+      "homicide_per_100k": 6.35,
+      "advisory_level": 2,
+      "advisory_date": "Aug 19, 2026",
+      "couple_pct_vs_us_baseline": -49.9,
+      "safe_and_affordable_flag": true,
+      "components_used": "gpi,hom,adv"
+    },
+    {
+      "slug": "colombia",
+      "country": "Colombia",
+      "iso2": "CO",
+      "iso3": "COL",
+      "iso3_unit": "COL",
+      "region": "South America",
+      "hub_url": "https://pastcustoms.com/expat/colombia",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/colombia",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "safety_rank": 107,
+      "safety_score": 31.5,
+      "gpi_score": 2.735,
+      "gpi_rank": 141,
+      "homicide_per_100k": 24.91,
+      "advisory_level": 3,
+      "advisory_date": "Mar 31, 2026",
+      "couple_pct_vs_us_baseline": -60.2,
+      "safe_and_affordable_flag": false,
+      "components_used": "gpi,hom,adv"
+    },
+    {
+      "slug": "costa-rica",
+      "country": "Costa Rica",
+      "iso2": "CR",
+      "iso3": "CRI",
+      "iso3_unit": "CRI",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/costa-rica",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/costa-rica",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "safety_rank": 86,
+      "safety_score": 64.82,
+      "gpi_score": 1.86,
+      "gpi_rank": 62,
+      "homicide_per_100k": 17.75,
+      "advisory_level": 2,
+      "advisory_date": "Apr 2, 2026",
+      "couple_pct_vs_us_baseline": -39.4,
+      "safe_and_affordable_flag": false,
+      "components_used": "gpi,hom,adv"
+    },
+    {
+      "slug": "croatia",
+      "country": "Croatia",
+      "iso2": "HR",
+      "iso3": "HRV",
+      "iso3_unit": "HRV",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/croatia",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/croatia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "safety_rank": 24,
+      "safety_score": 88.01,
+      "gpi_score": 1.619,
+      "gpi_rank": 23,
+      "homicide_per_100k": 0.67,
+      "advisory_level": 1,
+      "advisory_date": "May 18, 2026",
+      "couple_pct_vs_us_baseline": -42.4,
+      "safe_and_affordable_flag": true,
+      "components_used": "gpi,hom,adv"
+    },
+    {
+      "slug": "curacao",
+      "country": "Curacao",
+      "iso2": "CW",
+      "iso3": "CUW",
+      "iso3_unit": "CUW",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/curacao",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/curacao",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "safety_rank": null,
+      "safety_score": null,
+      "gpi_score": null,
+      "gpi_rank": null,
+      "homicide_per_100k": null,
+      "advisory_level": null,
+      "advisory_date": null,
+      "couple_pct_vs_us_baseline": -22.2,
+      "safe_and_affordable_flag": false,
+      "components_used": "insufficient_coverage"
+    },
+    {
+      "slug": "cyprus",
+      "country": "Cyprus",
+      "iso2": "CY",
+      "iso3": "CYP",
+      "iso3_unit": "CYP",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/cyprus",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/cyprus",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "safety_rank": 46,
+      "safety_score": 79.06,
+      "gpi_score": 1.967,
+      "gpi_rank": 80,
+      "homicide_per_100k": 0.82,
+      "advisory_level": 1,
+      "advisory_date": "Jun 1, 2026",
+      "couple_pct_vs_us_baseline": -34.2,
+      "safe_and_affordable_flag": true,
+      "components_used": "gpi,hom,adv"
+    },
+    {
+      "slug": "czech-republic",
+      "country": "Czech Republic",
+      "iso2": "CZ",
+      "iso3": "CZE",
+      "iso3_unit": "CZE",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/czech-republic",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/czech-republic",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "safety_rank": 19,
+      "safety_score": 90.55,
+      "gpi_score": 1.517,
+      "gpi_rank": 13,
+      "homicide_per_100k": 0.77,
+      "advisory_level": 1,
+      "advisory_date": "Jan 8, 2026",
+      "couple_pct_vs_us_baseline": -34.3,
+      "safe_and_affordable_flag": true,
+      "components_used": "gpi,hom,adv"
+    },
+    {
+      "slug": "denmark",
+      "country": "Denmark",
+      "iso2": "DK",
+      "iso3": "DNK",
+      "iso3_unit": "DNK",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/denmark",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/denmark",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "safety_rank": 35,
+      "safety_score": 84.17,
+      "gpi_score": 1.504,
+      "gpi_rank": 11,
+      "homicide_per_100k": 0.84,
+      "advisory_level": 2,
+      "advisory_date": "Nov 23, 2026",
+      "couple_pct_vs_us_baseline": 3.7,
+      "safe_and_affordable_flag": false,
+      "components_used": "gpi,hom,adv"
+    },
+    {
+      "slug": "dominica",
+      "country": "Dominica",
+      "iso2": "DM",
+      "iso3": "DMA",
+      "iso3_unit": "DMA",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/dominica",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/dominica",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "safety_rank": 75,
+      "safety_score": 67.23,
+      "gpi_score": null,
+      "gpi_rank": null,
+      "homicide_per_100k": 27.06,
+      "advisory_level": 1,
+      "advisory_date": "May 20, 2026",
+      "couple_pct_vs_us_baseline": -46.6,
+      "safe_and_affordable_flag": false,
+      "components_used": "hom,adv"
+    },
+    {
+      "slug": "dominican-republic",
+      "country": "Dominican Republic",
+      "iso2": "DO",
+      "iso3": "DOM",
+      "iso3_unit": "DOM",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/dominican-republic",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/dominican-republic",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "safety_rank": 87,
+      "safety_score": 64.44,
+      "gpi_score": 2.038,
+      "gpi_rank": 89,
+      "homicide_per_100k": 10.92,
+      "advisory_level": 2,
+      "advisory_date": "Jun 12, 2025",
+      "couple_pct_vs_us_baseline": -62.8,
+      "safe_and_affordable_flag": false,
+      "components_used": "gpi,hom,adv"
+    },
+    {
+      "slug": "ecuador",
+      "country": "Ecuador",
+      "iso2": "EC",
+      "iso3": "ECU",
+      "iso3_unit": "ECU",
+      "region": "South America",
+      "hub_url": "https://pastcustoms.com/expat/ecuador",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/ecuador",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "safety_rank": 108,
+      "safety_score": 30.5,
+      "gpi_score": 2.539,
+      "gpi_rank": 135,
+      "homicide_per_100k": 45.72,
+      "advisory_level": 2,
+      "advisory_date": "Aug 18, 2026",
+      "couple_pct_vs_us_baseline": -57.3,
+      "safe_and_affordable_flag": false,
+      "components_used": "gpi,hom,adv"
+    },
+    {
+      "slug": "egypt",
+      "country": "Egypt",
+      "iso2": "EG",
+      "iso3": "EGY",
+      "iso3_unit": "EGY",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/egypt",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/egypt",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "safety_rank": 82,
+      "safety_score": 66.51,
+      "gpi_score": 2.186,
+      "gpi_rank": 113,
+      "homicide_per_100k": 1.31,
+      "advisory_level": 2,
+      "advisory_date": "Nov 24, 2026",
+      "couple_pct_vs_us_baseline": -85.5,
+      "safe_and_affordable_flag": false,
+      "components_used": "gpi,hom,adv"
+    },
+    {
+      "slug": "el-salvador",
+      "country": "El Salvador",
+      "iso2": "SV",
+      "iso3": "SLV",
+      "iso3_unit": "SLV",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/el-salvador",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/el-salvador",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "safety_rank": 76,
+      "safety_score": 67.18,
+      "gpi_score": 2.264,
+      "gpi_rank": 121,
+      "homicide_per_100k": 7.9,
+      "advisory_level": 1,
+      "advisory_date": "Jun 25, 2026",
+      "couple_pct_vs_us_baseline": -54.6,
+      "safe_and_affordable_flag": false,
+      "components_used": "gpi,hom,adv"
+    },
+    {
+      "slug": "england",
+      "country": "England",
+      "iso2": "GB",
+      "iso3": "GBR",
+      "iso3_unit": "GBR-ENG",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/england",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/england",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "safety_rank": 50,
+      "safety_score": 78.24,
+      "gpi_score": 1.73,
+      "gpi_rank": 39,
+      "homicide_per_100k": 1.12,
+      "advisory_level": 2,
+      "advisory_date": "Sep 9, 2026",
+      "couple_pct_vs_us_baseline": -8.4,
+      "safe_and_affordable_flag": true,
+      "components_used": "gpi,hom,adv"
+    },
+    {
+      "slug": "estonia",
+      "country": "Estonia",
+      "iso2": "EE",
+      "iso3": "EST",
+      "iso3_unit": "EST",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/estonia",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/estonia",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "safety_rank": 27,
+      "safety_score": 87.38,
+      "gpi_score": 1.623,
+      "gpi_rank": 25,
+      "homicide_per_100k": 1.54,
+      "advisory_level": 1,
+      "advisory_date": "Mar 31, 2026",
+      "couple_pct_vs_us_baseline": -25.9,
+      "safe_and_affordable_flag": true,
+      "components_used": "gpi,hom,adv"
+    },
+    {
+      "slug": "fiji",
+      "country": "Fiji",
+      "iso2": "FJ",
+      "iso3": "FJI",
+      "iso3_unit": "FJI",
+      "region": "Oceania",
+      "hub_url": "https://pastcustoms.com/expat/fiji",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/fiji",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "safety_rank": 5,
+      "safety_score": 97.67,
+      "gpi_score": null,
+      "gpi_rank": null,
+      "homicide_per_100k": 2.06,
+      "advisory_level": 1,
+      "advisory_date": "Dec 2, 2024",
+      "couple_pct_vs_us_baseline": -62.9,
+      "safe_and_affordable_flag": true,
+      "components_used": "hom,adv"
+    },
+    {
+      "slug": "finland",
+      "country": "Finland",
+      "iso2": "FI",
+      "iso3": "FIN",
+      "iso3_unit": "FIN",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/finland",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/finland",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "safety_rank": 17,
+      "safety_score": 91.41,
+      "gpi_score": 1.478,
+      "gpi_rank": 9,
+      "homicide_per_100k": 0.98,
+      "advisory_level": 1,
+      "advisory_date": "Mar 13, 2026",
+      "couple_pct_vs_us_baseline": -10.3,
+      "safe_and_affordable_flag": true,
+      "components_used": "gpi,hom,adv"
+    },
+    {
+      "slug": "france",
+      "country": "France",
+      "iso2": "FR",
+      "iso3": "FRA",
+      "iso3_unit": "FRA",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/france",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/france",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "safety_rank": 70,
+      "safety_score": 69.12,
+      "gpi_score": 2.083,
+      "gpi_rank": 99,
+      "homicide_per_100k": 1.33,
+      "advisory_level": 2,
+      "advisory_date": "Oct 21, 2026",
+      "couple_pct_vs_us_baseline": -17.8,
+      "safe_and_affordable_flag": false,
+      "components_used": "gpi,hom,adv"
+    },
+    {
+      "slug": "georgia",
+      "country": "Georgia",
+      "iso2": "GE",
+      "iso3": "GEO",
+      "iso3_unit": "GEO",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/georgia",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/georgia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "safety_rank": 59,
+      "safety_score": 75.8,
+      "gpi_score": 2.066,
+      "gpi_rank": 94,
+      "homicide_per_100k": 2.03,
+      "advisory_level": 1,
+      "advisory_date": "Mar 13, 2025",
+      "couple_pct_vs_us_baseline": -61.9,
+      "safe_and_affordable_flag": true,
+      "components_used": "gpi,hom,adv"
+    },
+    {
+      "slug": "germany",
+      "country": "Germany",
+      "iso2": "DE",
+      "iso3": "DEU",
+      "iso3_unit": "DEU",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/germany",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/germany",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "safety_rank": 45,
+      "safety_score": 80.23,
+      "gpi_score": 1.657,
+      "gpi_rank": 28,
+      "homicide_per_100k": 0.91,
+      "advisory_level": 2,
+      "advisory_date": "May 13, 2025",
+      "couple_pct_vs_us_baseline": -18.6,
+      "safe_and_affordable_flag": true,
+      "components_used": "gpi,hom,adv"
+    },
+    {
+      "slug": "ghana",
+      "country": "Ghana",
+      "iso2": "GH",
+      "iso3": "GHA",
+      "iso3_unit": "GHA",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/ghana",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/ghana",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "safety_rank": 66,
+      "safety_score": 72.38,
+      "gpi_score": 1.943,
+      "gpi_rank": 76,
+      "homicide_per_100k": 1.83,
+      "advisory_level": 2,
+      "advisory_date": "Jul 7, 2026",
+      "couple_pct_vs_us_baseline": -59.8,
+      "safe_and_affordable_flag": true,
+      "components_used": "gpi,hom,adv"
+    },
+    {
+      "slug": "greece",
+      "country": "Greece",
+      "iso2": "GR",
+      "iso3": "GRC",
+      "iso3_unit": "GRC",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/greece",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/greece",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "safety_rank": 40,
+      "safety_score": 82.58,
+      "gpi_score": 1.828,
+      "gpi_rank": 53,
+      "homicide_per_100k": 0.84,
+      "advisory_level": 1,
+      "advisory_date": "Oct 23, 2025",
+      "couple_pct_vs_us_baseline": -35.6,
+      "safe_and_affordable_flag": true,
+      "components_used": "gpi,hom,adv"
+    },
+    {
+      "slug": "grenada",
+      "country": "Grenada",
+      "iso2": "GD",
+      "iso3": "GRD",
+      "iso3_unit": "GRD",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/grenada",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/grenada",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "safety_rank": 69,
+      "safety_score": 70.2,
+      "gpi_score": null,
+      "gpi_rank": null,
+      "homicide_per_100k": 13.67,
+      "advisory_level": 2,
+      "advisory_date": "Jan 5, 2026",
+      "couple_pct_vs_us_baseline": -42.9,
+      "safe_and_affordable_flag": true,
+      "components_used": "hom,adv"
+    },
+    {
+      "slug": "guatemala",
+      "country": "Guatemala",
+      "iso2": "GT",
+      "iso3": "GTM",
+      "iso3_unit": "GTM",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/guatemala",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/guatemala",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "safety_rank": 98,
+      "safety_score": 50.53,
+      "gpi_score": 2.025,
+      "gpi_rank": 88,
+      "homicide_per_100k": 23.37,
+      "advisory_level": 3,
+      "advisory_date": "Dec 1, 2026",
+      "couple_pct_vs_us_baseline": -56.9,
+      "safe_and_affordable_flag": false,
+      "components_used": "gpi,hom,adv"
+    },
+    {
+      "slug": "honduras",
+      "country": "Honduras",
+      "iso2": "HN",
+      "iso3": "HND",
+      "iso3_unit": "HND",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/honduras",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/honduras",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "safety_rank": 100,
+      "safety_score": 44.34,
+      "gpi_score": 2.075,
+      "gpi_rank": 97,
+      "homicide_per_100k": 31.44,
+      "advisory_level": 3,
+      "advisory_date": "Aug 25, 2026",
+      "couple_pct_vs_us_baseline": -53.2,
+      "safe_and_affordable_flag": false,
+      "components_used": "gpi,hom,adv"
+    },
+    {
+      "slug": "hong-kong",
+      "country": "Hong Kong",
+      "iso2": "HK",
+      "iso3": "HKG",
+      "iso3_unit": "HKG",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/hong-kong",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/hong-kong",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "safety_rank": 32,
+      "safety_score": 86.38,
+      "gpi_score": null,
+      "gpi_rank": null,
+      "homicide_per_100k": 0.38,
+      "advisory_level": 2,
+      "advisory_date": "Sep 4, 2026",
+      "couple_pct_vs_us_baseline": -27,
+      "safe_and_affordable_flag": true,
+      "components_used": "hom,adv"
+    },
+    {
+      "slug": "hungary",
+      "country": "Hungary",
+      "iso2": "HU",
+      "iso3": "HUN",
+      "iso3_unit": "HUN",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/hungary",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/hungary",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "safety_rank": 20,
+      "safety_score": 90.04,
+      "gpi_score": 1.538,
+      "gpi_rank": 15,
+      "homicide_per_100k": 0.72,
+      "advisory_level": 1,
+      "advisory_date": "Apr 15, 2026",
+      "couple_pct_vs_us_baseline": -43.7,
+      "safe_and_affordable_flag": true,
+      "components_used": "gpi,hom,adv"
+    },
+    {
+      "slug": "iceland",
+      "country": "Iceland",
+      "iso2": "IS",
+      "iso3": "ISL",
+      "iso3_unit": "ISL",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/iceland",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/iceland",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "safety_rank": 2,
+      "safety_score": 99.3,
+      "gpi_score": 1.161,
+      "gpi_rank": 1,
+      "homicide_per_100k": 1.29,
+      "advisory_level": 1,
+      "advisory_date": "May 5, 2026",
+      "couple_pct_vs_us_baseline": 29.7,
+      "safe_and_affordable_flag": false,
+      "components_used": "gpi,hom,adv"
+    },
+    {
+      "slug": "india",
+      "country": "India",
+      "iso2": "IN",
+      "iso3": "IND",
+      "iso3_unit": "IND",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/india",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/india",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "safety_rank": 91,
+      "safety_score": 59.92,
+      "gpi_score": 2.409,
+      "gpi_rank": 127,
+      "homicide_per_100k": 2.81,
+      "advisory_level": 2,
+      "advisory_date": "Dec 2026",
+      "couple_pct_vs_us_baseline": -79.1,
+      "safe_and_affordable_flag": false,
+      "components_used": "gpi,hom,adv"
+    },
+    {
+      "slug": "indonesia",
+      "country": "Indonesia",
+      "iso2": "ID",
+      "iso3": "IDN",
+      "iso3_unit": "IDN",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/indonesia",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/indonesia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "safety_rank": 61,
+      "safety_score": 73.95,
+      "gpi_score": 1.918,
+      "gpi_rank": 69,
+      "homicide_per_100k": 0.3,
+      "advisory_level": 2,
+      "advisory_date": "Jul 7, 2026",
+      "couple_pct_vs_us_baseline": -71,
+      "safe_and_affordable_flag": true,
+      "components_used": "gpi,hom,adv"
+    },
+    {
+      "slug": "ireland",
+      "country": "Ireland",
+      "iso2": "IE",
+      "iso3": "IRL",
+      "iso3_unit": "IRL",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/ireland",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/ireland",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "safety_rank": 11,
+      "safety_score": 94.34,
+      "gpi_score": 1.371,
+      "gpi_rank": 5,
+      "homicide_per_100k": 0.65,
+      "advisory_level": 1,
+      "advisory_date": "Mar 20, 2026",
+      "couple_pct_vs_us_baseline": 1.7,
+      "safe_and_affordable_flag": false,
+      "components_used": "gpi,hom,adv"
+    },
+    {
+      "slug": "israel",
+      "country": "Israel",
+      "iso2": "IL",
+      "iso3": "ISR",
+      "iso3_unit": "ISR",
+      "region": "Middle East",
+      "hub_url": "https://pastcustoms.com/expat/israel",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/israel",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "safety_rank": 106,
+      "safety_score": 35.76,
+      "gpi_score": 3.124,
+      "gpi_rank": 159,
+      "homicide_per_100k": 1.63,
+      "advisory_level": 3,
+      "advisory_date": "Oct 23, 2026",
+      "couple_pct_vs_us_baseline": 5.5,
+      "safe_and_affordable_flag": false,
+      "components_used": "gpi,hom,adv"
+    },
+    {
+      "slug": "italy",
+      "country": "Italy",
+      "iso2": "IT",
+      "iso3": "ITA",
+      "iso3_unit": "ITA",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/italy",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/italy",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "safety_rank": 47,
+      "safety_score": 79.04,
+      "gpi_score": 1.712,
+      "gpi_rank": 35,
+      "homicide_per_100k": 0.57,
+      "advisory_level": 2,
+      "advisory_date": "Sep 10, 2026",
+      "couple_pct_vs_us_baseline": -28.3,
+      "safe_and_affordable_flag": true,
+      "components_used": "gpi,hom,adv"
+    },
+    {
+      "slug": "jamaica",
+      "country": "Jamaica",
+      "iso2": "JM",
+      "iso3": "JAM",
+      "iso3_unit": "JAM",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/jamaica",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/jamaica",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "safety_rank": 101,
+      "safety_score": 44.03,
+      "gpi_score": 1.919,
+      "gpi_rank": 70,
+      "homicide_per_100k": 49.44,
+      "advisory_level": 2,
+      "advisory_date": "Jun 23, 2026",
+      "couple_pct_vs_us_baseline": -39.5,
+      "safe_and_affordable_flag": false,
+      "components_used": "gpi,hom,adv"
+    },
+    {
+      "slug": "japan",
+      "country": "Japan",
+      "iso2": "JP",
+      "iso3": "JPN",
+      "iso3_unit": "JPN",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/japan",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/japan",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "safety_rank": 16,
+      "safety_score": 91.59,
+      "gpi_score": 1.489,
+      "gpi_rank": 10,
+      "homicide_per_100k": 0.23,
+      "advisory_level": 1,
+      "advisory_date": "Nov 30, 2026",
+      "couple_pct_vs_us_baseline": -32.1,
+      "safe_and_affordable_flag": true,
+      "components_used": "gpi,hom,adv"
+    },
+    {
+      "slug": "jordan",
+      "country": "Jordan",
+      "iso2": "JO",
+      "iso3": "JOR",
+      "iso3_unit": "JOR",
+      "region": "Middle East",
+      "hub_url": "https://pastcustoms.com/expat/jordan",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/jordan",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "safety_rank": 79,
+      "safety_score": 66.99,
+      "gpi_score": 1.913,
+      "gpi_rank": 68,
+      "homicide_per_100k": 0.99,
+      "advisory_level": 3,
+      "advisory_date": "Oct 23, 2026",
+      "couple_pct_vs_us_baseline": -56.7,
+      "safe_and_affordable_flag": false,
+      "components_used": "gpi,hom,adv"
+    },
+    {
+      "slug": "kenya",
+      "country": "Kenya",
+      "iso2": "KE",
+      "iso3": "KEN",
+      "iso3_unit": "KEN",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/kenya",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/kenya",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "safety_rank": 97,
+      "safety_score": 51.03,
+      "gpi_score": 2.447,
+      "gpi_rank": 132,
+      "homicide_per_100k": 4.87,
+      "advisory_level": 3,
+      "advisory_date": "Oct 19, 2026",
+      "couple_pct_vs_us_baseline": -66.9,
+      "safe_and_affordable_flag": false,
+      "components_used": "gpi,hom,adv"
+    },
+    {
+      "slug": "laos",
+      "country": "Laos",
+      "iso2": "LA",
+      "iso3": "LAO",
+      "iso3_unit": "LAO",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/laos",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/laos",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "safety_rank": 84,
+      "safety_score": 65.56,
+      "gpi_score": 1.846,
+      "gpi_rank": 58,
+      "homicide_per_100k": null,
+      "advisory_level": 2,
+      "advisory_date": "Dec 2026",
+      "couple_pct_vs_us_baseline": -73.1,
+      "safe_and_affordable_flag": false,
+      "components_used": "gpi,adv"
+    },
+    {
+      "slug": "latvia",
+      "country": "Latvia",
+      "iso2": "LV",
+      "iso3": "LVA",
+      "iso3_unit": "LVA",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/latvia",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/latvia",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "safety_rank": 25,
+      "safety_score": 87.67,
+      "gpi_score": 1.589,
+      "gpi_rank": 19,
+      "homicide_per_100k": 2.5,
+      "advisory_level": 1,
+      "advisory_date": "Apr 1, 2026",
+      "couple_pct_vs_us_baseline": -39.3,
+      "safe_and_affordable_flag": true,
+      "components_used": "gpi,hom,adv"
+    },
+    {
+      "slug": "lithuania",
+      "country": "Lithuania",
+      "iso2": "LT",
+      "iso3": "LTU",
+      "iso3_unit": "LTU",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/lithuania",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/lithuania",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "safety_rank": 29,
+      "safety_score": 86.8,
+      "gpi_score": 1.62,
+      "gpi_rank": 24,
+      "homicide_per_100k": 2.63,
+      "advisory_level": 1,
+      "advisory_date": "Apr 28, 2026",
+      "couple_pct_vs_us_baseline": -39.3,
+      "safe_and_affordable_flag": true,
+      "components_used": "gpi,hom,adv"
+    },
+    {
+      "slug": "luxembourg",
+      "country": "Luxembourg",
+      "iso2": "LU",
+      "iso3": "LUX",
+      "iso3_unit": "LUX",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/luxembourg",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/luxembourg",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "safety_rank": 3,
+      "safety_score": 98.31,
+      "gpi_score": null,
+      "gpi_rank": null,
+      "homicide_per_100k": 1.53,
+      "advisory_level": 1,
+      "advisory_date": "Apr 8, 2026",
+      "couple_pct_vs_us_baseline": -2,
+      "safe_and_affordable_flag": true,
+      "components_used": "hom,adv"
+    },
+    {
+      "slug": "malaysia",
+      "country": "Malaysia",
+      "iso2": "MY",
+      "iso3": "MYS",
+      "iso3_unit": "MYS",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/malaysia",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/malaysia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "safety_rank": 18,
+      "safety_score": 90.67,
+      "gpi_score": 1.513,
+      "gpi_rank": 12,
+      "homicide_per_100k": 0.73,
+      "advisory_level": 1,
+      "advisory_date": "Feb 22, 2026",
+      "couple_pct_vs_us_baseline": -68.3,
+      "safe_and_affordable_flag": true,
+      "components_used": "gpi,hom,adv"
+    },
+    {
+      "slug": "malta",
+      "country": "Malta",
+      "iso2": "MT",
+      "iso3": "MLT",
+      "iso3_unit": "MLT",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/malta",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/malta",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "safety_rank": 1,
+      "safety_score": 99.48,
+      "gpi_score": null,
+      "gpi_rank": null,
+      "homicide_per_100k": 0.56,
+      "advisory_level": 1,
+      "advisory_date": "Jul 9, 2026",
+      "couple_pct_vs_us_baseline": -31.9,
+      "safe_and_affordable_flag": true,
+      "components_used": "hom,adv"
+    },
+    {
+      "slug": "mauritius",
+      "country": "Mauritius",
+      "iso2": "MU",
+      "iso3": "MUS",
+      "iso3_unit": "MUS",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/mauritius",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/mauritius",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "safety_rank": 43,
+      "safety_score": 81.21,
+      "gpi_score": 1.586,
+      "gpi_rank": 18,
+      "homicide_per_100k": 2.27,
+      "advisory_level": 2,
+      "advisory_date": "Dec 8, 2025",
+      "couple_pct_vs_us_baseline": -57.8,
+      "safe_and_affordable_flag": true,
+      "components_used": "gpi,hom,adv"
+    },
+    {
+      "slug": "mexico",
+      "country": "Mexico",
+      "iso2": "MX",
+      "iso3": "MEX",
+      "iso3_unit": "MEX",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/mexico",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/mexico",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "safety_rank": 102,
+      "safety_score": 40.37,
+      "gpi_score": 2.65,
+      "gpi_rank": 139,
+      "homicide_per_100k": 24.86,
+      "advisory_level": 2,
+      "advisory_date": "May 29, 2026",
+      "couple_pct_vs_us_baseline": -43.1,
+      "safe_and_affordable_flag": false,
+      "components_used": "gpi,hom,adv"
+    },
+    {
+      "slug": "monaco",
+      "country": "Monaco",
+      "iso2": "MC",
+      "iso3": "MCO",
+      "iso3_unit": "MCO",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/monaco",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/monaco",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "safety_rank": null,
+      "safety_score": null,
+      "gpi_score": null,
+      "gpi_rank": null,
+      "homicide_per_100k": null,
+      "advisory_level": null,
+      "advisory_date": null,
+      "couple_pct_vs_us_baseline": null,
+      "safe_and_affordable_flag": null,
+      "components_used": "insufficient_coverage"
+    },
+    {
+      "slug": "mongolia",
+      "country": "Mongolia",
+      "iso2": "MN",
+      "iso3": "MNG",
+      "iso3_unit": "MNG",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/mongolia",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/mongolia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "safety_rank": 38,
+      "safety_score": 82.96,
+      "gpi_score": 1.692,
+      "gpi_rank": 34,
+      "homicide_per_100k": 5.92,
+      "advisory_level": 1,
+      "advisory_date": "Dec 2026",
+      "couple_pct_vs_us_baseline": -68.4,
+      "safe_and_affordable_flag": true,
+      "components_used": "gpi,hom,adv"
+    },
+    {
+      "slug": "montenegro",
+      "country": "Montenegro",
+      "iso2": "ME",
+      "iso3": "MNE",
+      "iso3_unit": "MNE",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/montenegro",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/montenegro",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "safety_rank": 31,
+      "safety_score": 86.59,
+      "gpi_score": 1.672,
+      "gpi_rank": 30,
+      "homicide_per_100k": 0.79,
+      "advisory_level": 1,
+      "advisory_date": "Aug 27, 2026",
+      "couple_pct_vs_us_baseline": -51.9,
+      "safe_and_affordable_flag": true,
+      "components_used": "gpi,hom,adv"
+    },
+    {
+      "slug": "morocco",
+      "country": "Morocco",
+      "iso2": "MA",
+      "iso3": "MAR",
+      "iso3_unit": "MAR",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/morocco",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/morocco",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "safety_rank": 62,
+      "safety_score": 73.89,
+      "gpi_score": 1.887,
+      "gpi_rank": 65,
+      "homicide_per_100k": 1.71,
+      "advisory_level": 2,
+      "advisory_date": "Sep 4, 2026",
+      "couple_pct_vs_us_baseline": -59.2,
+      "safe_and_affordable_flag": true,
+      "components_used": "gpi,hom,adv"
+    },
+    {
+      "slug": "namibia",
+      "country": "Namibia",
+      "iso2": "NA",
+      "iso3": "NAM",
+      "iso3_unit": "NAM",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/namibia",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/namibia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "safety_rank": 72,
+      "safety_score": 68.49,
+      "gpi_score": 1.872,
+      "gpi_rank": 63,
+      "homicide_per_100k": 11.21,
+      "advisory_level": 2,
+      "advisory_date": "May 15, 2026",
+      "couple_pct_vs_us_baseline": -60.3,
+      "safe_and_affordable_flag": false,
+      "components_used": "gpi,hom,adv"
+    },
+    {
+      "slug": "nepal",
+      "country": "Nepal",
+      "iso2": "NP",
+      "iso3": "NPL",
+      "iso3_unit": "NPL",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/nepal",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/nepal",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "safety_rank": 77,
+      "safety_score": 67.11,
+      "gpi_score": 2.143,
+      "gpi_rank": 111,
+      "homicide_per_100k": 2.13,
+      "advisory_level": 2,
+      "advisory_date": "Dec 2026",
+      "couple_pct_vs_us_baseline": -73.2,
+      "safe_and_affordable_flag": false,
+      "components_used": "gpi,hom,adv"
+    },
+    {
+      "slug": "netherlands",
+      "country": "Netherlands",
+      "iso2": "NL",
+      "iso3": "NLD",
+      "iso3_unit": "NLD",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/netherlands",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/netherlands",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "safety_rank": 39,
+      "safety_score": 82.68,
+      "gpi_score": 1.566,
+      "gpi_rank": 17,
+      "homicide_per_100k": 0.69,
+      "advisory_level": 2,
+      "advisory_date": "Aug 18, 2026",
+      "couple_pct_vs_us_baseline": -13.3,
+      "safe_and_affordable_flag": true,
+      "components_used": "gpi,hom,adv"
+    },
+    {
+      "slug": "new-zealand",
+      "country": "New Zealand",
+      "iso2": "NZ",
+      "iso3": "NZL",
+      "iso3_unit": "NZL",
+      "region": "Oceania",
+      "hub_url": "https://pastcustoms.com/expat/new-zealand",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/new-zealand",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "safety_rank": 9,
+      "safety_score": 94.56,
+      "gpi_score": 1.343,
+      "gpi_rank": 2,
+      "homicide_per_100k": 1.46,
+      "advisory_level": 1,
+      "advisory_date": "Apr 29, 2026",
+      "couple_pct_vs_us_baseline": -11.8,
+      "safe_and_affordable_flag": true,
+      "components_used": "gpi,hom,adv"
+    },
+    {
+      "slug": "nicaragua",
+      "country": "Nicaragua",
+      "iso2": "NI",
+      "iso3": "NIC",
+      "iso3_unit": "NIC",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/nicaragua",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/nicaragua",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "safety_rank": 93,
+      "safety_score": 55.75,
+      "gpi_score": 2.107,
+      "gpi_rank": 106,
+      "homicide_per_100k": 11.35,
+      "advisory_level": 3,
+      "advisory_date": "May 14, 2026",
+      "couple_pct_vs_us_baseline": -64.6,
+      "safe_and_affordable_flag": false,
+      "components_used": "gpi,hom,adv"
+    },
+    {
+      "slug": "north-macedonia",
+      "country": "North Macedonia",
+      "iso2": "MK",
+      "iso3": "MKD",
+      "iso3_unit": "MKD",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/north-macedonia",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/north-macedonia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "safety_rank": 37,
+      "safety_score": 83.08,
+      "gpi_score": 1.792,
+      "gpi_rank": 46,
+      "homicide_per_100k": 1.53,
+      "advisory_level": 1,
+      "advisory_date": "Sep 10, 2026",
+      "couple_pct_vs_us_baseline": -61.1,
+      "safe_and_affordable_flag": true,
+      "components_used": "gpi,hom,adv"
+    },
+    {
+      "slug": "northern-ireland",
+      "country": "Northern Ireland",
+      "iso2": "GB",
+      "iso3": "GBR",
+      "iso3_unit": "GBR-NIR",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/northern-ireland",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/northern-ireland",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "safety_rank": 50,
+      "safety_score": 78.24,
+      "gpi_score": 1.73,
+      "gpi_rank": 39,
+      "homicide_per_100k": 1.12,
+      "advisory_level": 2,
+      "advisory_date": "Sep 9, 2026",
+      "couple_pct_vs_us_baseline": -8.3,
+      "safe_and_affordable_flag": true,
+      "components_used": "gpi,hom,adv"
+    },
+    {
+      "slug": "norway",
+      "country": "Norway",
+      "iso2": "NO",
+      "iso3": "NOR",
+      "iso3_unit": "NOR",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/norway",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/norway",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "safety_rank": 33,
+      "safety_score": 86.22,
+      "gpi_score": 1.688,
+      "gpi_rank": 33,
+      "homicide_per_100k": 0.72,
+      "advisory_level": 1,
+      "advisory_date": "Jul 6, 2026",
+      "couple_pct_vs_us_baseline": -3.5,
+      "safe_and_affordable_flag": true,
+      "components_used": "gpi,hom,adv"
+    },
+    {
+      "slug": "oman",
+      "country": "Oman",
+      "iso2": "OM",
+      "iso3": "OMN",
+      "iso3_unit": "OMN",
+      "region": "Middle East",
+      "hub_url": "https://pastcustoms.com/expat/oman",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/oman",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "safety_rank": 70,
+      "safety_score": 69.12,
+      "gpi_score": 1.85,
+      "gpi_rank": 60,
+      "homicide_per_100k": 0.14,
+      "advisory_level": 3,
+      "advisory_date": "Dec 11, 2026",
+      "couple_pct_vs_us_baseline": -54.1,
+      "safe_and_affordable_flag": false,
+      "components_used": "gpi,hom,adv"
+    },
+    {
+      "slug": "panama",
+      "country": "Panama",
+      "iso2": "PA",
+      "iso3": "PAN",
+      "iso3_unit": "PAN",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/panama",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/panama",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "safety_rank": 85,
+      "safety_score": 65.54,
+      "gpi_score": 1.976,
+      "gpi_rank": 81,
+      "homicide_per_100k": 11.71,
+      "advisory_level": 2,
+      "advisory_date": "Aug 19, 2026",
+      "couple_pct_vs_us_baseline": -51.5,
+      "safe_and_affordable_flag": false,
+      "components_used": "gpi,hom,adv"
+    },
+    {
+      "slug": "paraguay",
+      "country": "Paraguay",
+      "iso2": "PY",
+      "iso3": "PRY",
+      "iso3_unit": "PRY",
+      "region": "South America",
+      "hub_url": "https://pastcustoms.com/expat/paraguay",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/paraguay",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "safety_rank": 58,
+      "safety_score": 77.59,
+      "gpi_score": 1.882,
+      "gpi_rank": 64,
+      "homicide_per_100k": 6.78,
+      "advisory_level": 1,
+      "advisory_date": "Aug 19, 2026",
+      "couple_pct_vs_us_baseline": -63.1,
+      "safe_and_affordable_flag": true,
+      "components_used": "gpi,hom,adv"
+    },
+    {
+      "slug": "peru",
+      "country": "Peru",
+      "iso2": "PE",
+      "iso3": "PER",
+      "iso3_unit": "PER",
+      "region": "South America",
+      "hub_url": "https://pastcustoms.com/expat/peru",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/peru",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "safety_rank": 88,
+      "safety_score": 63.76,
+      "gpi_score": 2.12,
+      "gpi_rank": 107,
+      "homicide_per_100k": 8.61,
+      "advisory_level": 2,
+      "advisory_date": "Sep 4, 2026",
+      "couple_pct_vs_us_baseline": -47.9,
+      "safe_and_affordable_flag": false,
+      "components_used": "gpi,hom,adv"
+    },
+    {
+      "slug": "philippines",
+      "country": "Philippines",
+      "iso2": "PH",
+      "iso3": "PHL",
+      "iso3_unit": "PHL",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/philippines",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/philippines",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "safety_rank": 78,
+      "safety_score": 67.06,
+      "gpi_score": 2.092,
+      "gpi_rank": 102,
+      "homicide_per_100k": 4.35,
+      "advisory_level": 2,
+      "advisory_date": "Sep 1, 2026",
+      "couple_pct_vs_us_baseline": -65.9,
+      "safe_and_affordable_flag": false,
+      "components_used": "gpi,hom,adv"
+    },
+    {
+      "slug": "poland",
+      "country": "Poland",
+      "iso2": "PL",
+      "iso3": "POL",
+      "iso3_unit": "POL",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/poland",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/poland",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "safety_rank": 23,
+      "safety_score": 88.03,
+      "gpi_score": 1.615,
+      "gpi_rank": 22,
+      "homicide_per_100k": 0.8,
+      "advisory_level": 1,
+      "advisory_date": "Jun 5, 2025",
+      "couple_pct_vs_us_baseline": -46.3,
+      "safe_and_affordable_flag": true,
+      "components_used": "gpi,hom,adv"
+    },
+    {
+      "slug": "portugal",
+      "country": "Portugal",
+      "iso2": "PT",
+      "iso3": "PRT",
+      "iso3_unit": "PRT",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/portugal",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/portugal",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "safety_rank": 14,
+      "safety_score": 92.87,
+      "gpi_score": 1.427,
+      "gpi_rank": 7,
+      "homicide_per_100k": 0.72,
+      "advisory_level": 1,
+      "advisory_date": "Dec 23, 2025",
+      "couple_pct_vs_us_baseline": -36.2,
+      "safe_and_affordable_flag": true,
+      "components_used": "gpi,hom,adv"
+    },
+    {
+      "slug": "qatar",
+      "country": "Qatar",
+      "iso2": "QA",
+      "iso3": "QAT",
+      "iso3_unit": "QAT",
+      "region": "Middle East",
+      "hub_url": "https://pastcustoms.com/expat/qatar",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/qatar",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "safety_rank": 63,
+      "safety_score": 73.55,
+      "gpi_score": 1.676,
+      "gpi_rank": 31,
+      "homicide_per_100k": 0.07,
+      "advisory_level": 3,
+      "advisory_date": "Oct 23, 2026",
+      "couple_pct_vs_us_baseline": -25.2,
+      "safe_and_affordable_flag": true,
+      "components_used": "gpi,hom,adv"
+    },
+    {
+      "slug": "romania",
+      "country": "Romania",
+      "iso2": "RO",
+      "iso3": "ROU",
+      "iso3_unit": "ROU",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/romania",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/romania",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "safety_rank": 36,
+      "safety_score": 83.44,
+      "gpi_score": 1.788,
+      "gpi_rank": 45,
+      "homicide_per_100k": 1.11,
+      "advisory_level": 1,
+      "advisory_date": "Oct 14, 2025",
+      "couple_pct_vs_us_baseline": -52.7,
+      "safe_and_affordable_flag": true,
+      "components_used": "gpi,hom,adv"
+    },
+    {
+      "slug": "rwanda",
+      "country": "Rwanda",
+      "iso2": "RW",
+      "iso3": "RWA",
+      "iso3_unit": "RWA",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/rwanda",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/rwanda",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "safety_rank": 92,
+      "safety_score": 58.09,
+      "gpi_score": 2.2,
+      "gpi_rank": 114,
+      "homicide_per_100k": 3.61,
+      "advisory_level": 3,
+      "advisory_date": "Jun 4, 2026",
+      "couple_pct_vs_us_baseline": -75.7,
+      "safe_and_affordable_flag": false,
+      "components_used": "gpi,hom,adv"
+    },
+    {
+      "slug": "saint-kitts-and-nevis",
+      "country": "Saint Kitts and Nevis",
+      "iso2": "KN",
+      "iso3": "KNA",
+      "iso3_unit": "KNA",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/saint-kitts-and-nevis",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/saint-kitts-and-nevis",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "safety_rank": 103,
+      "safety_score": 40,
+      "gpi_score": null,
+      "gpi_rank": null,
+      "homicide_per_100k": 64.16,
+      "advisory_level": 1,
+      "advisory_date": "Jul 7, 2026",
+      "couple_pct_vs_us_baseline": -25.9,
+      "safe_and_affordable_flag": false,
+      "components_used": "hom,adv"
+    },
+    {
+      "slug": "saint-lucia",
+      "country": "Saint Lucia",
+      "iso2": "LC",
+      "iso3": "LCA",
+      "iso3_unit": "LCA",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/saint-lucia",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/saint-lucia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "safety_rank": 104,
+      "safety_score": 39.32,
+      "gpi_score": null,
+      "gpi_rank": null,
+      "homicide_per_100k": 39.04,
+      "advisory_level": 2,
+      "advisory_date": "Jul 10, 2026",
+      "couple_pct_vs_us_baseline": -42.1,
+      "safe_and_affordable_flag": false,
+      "components_used": "hom,adv"
+    },
+    {
+      "slug": "saudi-arabia",
+      "country": "Saudi Arabia",
+      "iso2": "SA",
+      "iso3": "SAU",
+      "iso3_unit": "SAU",
+      "region": "Middle East",
+      "hub_url": "https://pastcustoms.com/expat/saudi-arabia",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/saudi-arabia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "safety_rank": 89,
+      "safety_score": 63.11,
+      "gpi_score": 2.067,
+      "gpi_rank": 95,
+      "homicide_per_100k": 0.94,
+      "advisory_level": 3,
+      "advisory_date": "Oct 23, 2026",
+      "couple_pct_vs_us_baseline": -51.5,
+      "safe_and_affordable_flag": false,
+      "components_used": "gpi,hom,adv"
+    },
+    {
+      "slug": "scotland",
+      "country": "Scotland",
+      "iso2": "GB",
+      "iso3": "GBR",
+      "iso3_unit": "GBR-SCT",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/scotland",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/scotland",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "safety_rank": 50,
+      "safety_score": 78.24,
+      "gpi_score": 1.73,
+      "gpi_rank": 39,
+      "homicide_per_100k": 1.12,
+      "advisory_level": 2,
+      "advisory_date": "Sep 9, 2026",
+      "couple_pct_vs_us_baseline": -8.3,
+      "safe_and_affordable_flag": true,
+      "components_used": "gpi,hom,adv"
+    },
+    {
+      "slug": "serbia",
+      "country": "Serbia",
+      "iso2": "RS",
+      "iso3": "SRB",
+      "iso3_unit": "SRB",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/serbia",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/serbia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "safety_rank": 64,
+      "safety_score": 73.31,
+      "gpi_score": 1.919,
+      "gpi_rank": 70,
+      "homicide_per_100k": 1.31,
+      "advisory_level": 2,
+      "advisory_date": "Aug 27, 2026",
+      "couple_pct_vs_us_baseline": -50.5,
+      "safe_and_affordable_flag": true,
+      "components_used": "gpi,hom,adv"
+    },
+    {
+      "slug": "singapore",
+      "country": "Singapore",
+      "iso2": "SG",
+      "iso3": "SGP",
+      "iso3_unit": "SGP",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/singapore",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/singapore",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "safety_rank": 12,
+      "safety_score": 93.02,
+      "gpi_score": 1.435,
+      "gpi_rank": 8,
+      "homicide_per_100k": 0.07,
+      "advisory_level": 1,
+      "advisory_date": "Mar 9, 2026",
+      "couple_pct_vs_us_baseline": -22.6,
+      "safe_and_affordable_flag": true,
+      "components_used": "gpi,hom,adv"
+    },
+    {
+      "slug": "slovakia",
+      "country": "Slovakia",
+      "iso2": "SK",
+      "iso3": "SVK",
+      "iso3_unit": "SVK",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/slovakia",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/slovakia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "safety_rank": 30,
+      "safety_score": 86.66,
+      "gpi_score": 1.661,
+      "gpi_rank": 29,
+      "homicide_per_100k": 1.12,
+      "advisory_level": 1,
+      "advisory_date": "Feb 12, 2026",
+      "couple_pct_vs_us_baseline": -37.3,
+      "safe_and_affordable_flag": true,
+      "components_used": "gpi,hom,adv"
+    },
+    {
+      "slug": "slovenia",
+      "country": "Slovenia",
+      "iso2": "SI",
+      "iso3": "SVN",
+      "iso3_unit": "SVN",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/slovenia",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/slovenia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "safety_rank": 10,
+      "safety_score": 94.44,
+      "gpi_score": 1.369,
+      "gpi_rank": 4,
+      "homicide_per_100k": 0.57,
+      "advisory_level": 1,
+      "advisory_date": "May 15, 2026",
+      "couple_pct_vs_us_baseline": -34.1,
+      "safe_and_affordable_flag": true,
+      "components_used": "gpi,hom,adv"
+    },
+    {
+      "slug": "south-africa",
+      "country": "South Africa",
+      "iso2": "ZA",
+      "iso3": "ZAF",
+      "iso3_unit": "ZAF",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/south-africa",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/south-africa",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "safety_rank": 105,
+      "safety_score": 37.6,
+      "gpi_score": 2.308,
+      "gpi_rank": 123,
+      "homicide_per_100k": 43.72,
+      "advisory_level": 2,
+      "advisory_date": "May 27, 2025",
+      "couple_pct_vs_us_baseline": -58.3,
+      "safe_and_affordable_flag": false,
+      "components_used": "gpi,hom,adv"
+    },
+    {
+      "slug": "south-korea",
+      "country": "South Korea",
+      "iso2": "KR",
+      "iso3": "KOR",
+      "iso3_unit": "KOR",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/south-korea",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/south-korea",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "safety_rank": 41,
+      "safety_score": 82.52,
+      "gpi_score": 1.839,
+      "gpi_rank": 57,
+      "homicide_per_100k": 0.48,
+      "advisory_level": 1,
+      "advisory_date": "May 28, 2025",
+      "couple_pct_vs_us_baseline": -39.3,
+      "safe_and_affordable_flag": true,
+      "components_used": "gpi,hom,adv"
+    },
+    {
+      "slug": "spain",
+      "country": "Spain",
+      "iso2": "ES",
+      "iso3": "ESP",
+      "iso3_unit": "ESP",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/spain",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/spain",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "safety_rank": 44,
+      "safety_score": 80.44,
+      "gpi_score": 1.654,
+      "gpi_rank": 27,
+      "homicide_per_100k": 0.69,
+      "advisory_level": 2,
+      "advisory_date": "Aug 1, 2026",
+      "couple_pct_vs_us_baseline": -32.5,
+      "safe_and_affordable_flag": true,
+      "components_used": "gpi,hom,adv"
+    },
+    {
+      "slug": "sri-lanka",
+      "country": "Sri Lanka",
+      "iso2": "LK",
+      "iso3": "LKA",
+      "iso3_unit": "LKA",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/sri-lanka",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/sri-lanka",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "safety_rank": 67,
+      "safety_score": 72.33,
+      "gpi_score": 1.91,
+      "gpi_rank": 67,
+      "homicide_per_100k": 3.31,
+      "advisory_level": 2,
+      "advisory_date": "Dec 2026",
+      "couple_pct_vs_us_baseline": -74.8,
+      "safe_and_affordable_flag": true,
+      "components_used": "gpi,hom,adv"
+    },
+    {
+      "slug": "sweden",
+      "country": "Sweden",
+      "iso2": "SE",
+      "iso3": "SWE",
+      "iso3_unit": "SWE",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/sweden",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/sweden",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "safety_rank": 55,
+      "safety_score": 78.18,
+      "gpi_score": 1.732,
+      "gpi_rank": 40,
+      "homicide_per_100k": 1.15,
+      "advisory_level": 2,
+      "advisory_date": "May 18, 2026",
+      "couple_pct_vs_us_baseline": -9.8,
+      "safe_and_affordable_flag": true,
+      "components_used": "gpi,hom,adv"
+    },
+    {
+      "slug": "switzerland",
+      "country": "Switzerland",
+      "iso2": "CH",
+      "iso3": "CHE",
+      "iso3_unit": "CHE",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/switzerland",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/switzerland",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "safety_rank": 8,
+      "safety_score": 94.58,
+      "gpi_score": 1.363,
+      "gpi_rank": 3,
+      "homicide_per_100k": 0.6,
+      "advisory_level": 1,
+      "advisory_date": "Aug 14, 2026",
+      "couple_pct_vs_us_baseline": 27.8,
+      "safe_and_affordable_flag": false,
+      "components_used": "gpi,hom,adv"
+    },
+    {
+      "slug": "taiwan",
+      "country": "Taiwan",
+      "iso2": "TW",
+      "iso3": "TWN",
+      "iso3_unit": "TWN",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/taiwan",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/taiwan",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "safety_rank": 49,
+      "safety_score": 78.53,
+      "gpi_score": 1.751,
+      "gpi_rank": 42,
+      "homicide_per_100k": null,
+      "advisory_level": 1,
+      "advisory_date": "Nov 25, 2025",
+      "couple_pct_vs_us_baseline": null,
+      "safe_and_affordable_flag": null,
+      "components_used": "gpi,adv"
+    },
+    {
+      "slug": "tanzania",
+      "country": "Tanzania",
+      "iso2": "TZ",
+      "iso3": "TZA",
+      "iso3_unit": "TZA",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/tanzania",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/tanzania",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "safety_rank": 74,
+      "safety_score": 67.73,
+      "gpi_score": 2.08,
+      "gpi_rank": 98,
+      "homicide_per_100k": 3.75,
+      "advisory_level": 2,
+      "advisory_date": "Oct 16, 2026",
+      "couple_pct_vs_us_baseline": -75.9,
+      "safe_and_affordable_flag": false,
+      "components_used": "gpi,hom,adv"
+    },
+    {
+      "slug": "thailand",
+      "country": "Thailand",
+      "iso2": "TH",
+      "iso3": "THA",
+      "iso3_unit": "THA",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/thailand",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/thailand",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "safety_rank": 83,
+      "safety_score": 66.24,
+      "gpi_score": 2.089,
+      "gpi_rank": 101,
+      "homicide_per_100k": null,
+      "advisory_level": 1,
+      "advisory_date": "Jul 7, 2026",
+      "couple_pct_vs_us_baseline": -69.4,
+      "safe_and_affordable_flag": false,
+      "components_used": "gpi,adv"
+    },
+    {
+      "slug": "trinidad-and-tobago",
+      "country": "Trinidad and Tobago",
+      "iso2": "TT",
+      "iso3": "TTO",
+      "iso3_unit": "TTO",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/trinidad-and-tobago",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/trinidad-and-tobago",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "safety_rank": 99,
+      "safety_score": 48.48,
+      "gpi_score": 1.959,
+      "gpi_rank": 79,
+      "homicide_per_100k": 40.44,
+      "advisory_level": 2,
+      "advisory_date": "Dec 18, 2026",
+      "couple_pct_vs_us_baseline": -44.4,
+      "safe_and_affordable_flag": false,
+      "components_used": "gpi,hom,adv"
+    },
+    {
+      "slug": "turkey",
+      "country": "Turkey",
+      "iso2": "TR",
+      "iso3": "TUR",
+      "iso3_unit": "TUR",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/turkey",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/turkey",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "safety_rank": 94,
+      "safety_score": 54.67,
+      "gpi_score": 2.605,
+      "gpi_rank": 136,
+      "homicide_per_100k": 3.23,
+      "advisory_level": 2,
+      "advisory_date": "Jun 9, 2026",
+      "couple_pct_vs_us_baseline": -56.5,
+      "safe_and_affordable_flag": false,
+      "components_used": "gpi,hom,adv"
+    },
+    {
+      "slug": "turks-and-caicos",
+      "country": "Turks and Caicos",
+      "iso2": "TC",
+      "iso3": "TCA",
+      "iso3_unit": "TCA",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/turks-and-caicos",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/turks-and-caicos",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "safety_rank": null,
+      "safety_score": null,
+      "gpi_score": null,
+      "gpi_rank": null,
+      "homicide_per_100k": 76.34,
+      "advisory_level": null,
+      "advisory_date": null,
+      "couple_pct_vs_us_baseline": 31.8,
+      "safe_and_affordable_flag": false,
+      "components_used": "insufficient_coverage"
+    },
+    {
+      "slug": "united-arab-emirates",
+      "country": "United Arab Emirates",
+      "iso2": "AE",
+      "iso3": "ARE",
+      "iso3_unit": "ARE",
+      "region": "Middle East",
+      "hub_url": "https://pastcustoms.com/expat/united-arab-emirates",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/united-arab-emirates",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "safety_rank": 80,
+      "safety_score": 66.82,
+      "gpi_score": 1.927,
+      "gpi_rank": 73,
+      "homicide_per_100k": 0.69,
+      "advisory_level": 3,
+      "advisory_date": "Oct 23, 2026",
+      "couple_pct_vs_us_baseline": -32.3,
+      "safe_and_affordable_flag": false,
+      "components_used": "gpi,hom,adv"
+    },
+    {
+      "slug": "uruguay",
+      "country": "Uruguay",
+      "iso2": "UY",
+      "iso3": "URY",
+      "iso3_unit": "URY",
+      "region": "South America",
+      "hub_url": "https://pastcustoms.com/expat/uruguay",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/uruguay",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "safety_rank": 68,
+      "safety_score": 71.47,
+      "gpi_score": 1.754,
+      "gpi_rank": 43,
+      "homicide_per_100k": 11.24,
+      "advisory_level": 2,
+      "advisory_date": "Jul 28, 2026",
+      "couple_pct_vs_us_baseline": -29.3,
+      "safe_and_affordable_flag": true,
+      "components_used": "gpi,hom,adv"
+    },
+    {
+      "slug": "vietnam",
+      "country": "Vietnam",
+      "iso2": "VN",
+      "iso3": "VNM",
+      "iso3_unit": "VNM",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/vietnam",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/vietnam",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "safety_rank": 48,
+      "safety_score": 79.01,
+      "gpi_score": 1.738,
+      "gpi_rank": 41,
+      "homicide_per_100k": null,
+      "advisory_level": 1,
+      "advisory_date": "Jun 24, 2026",
+      "couple_pct_vs_us_baseline": -72.1,
+      "safe_and_affordable_flag": true,
+      "components_used": "gpi,adv"
+    },
+    {
+      "slug": "wales",
+      "country": "Wales",
+      "iso2": "GB",
+      "iso3": "GBR",
+      "iso3_unit": "GBR-WLS",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/wales",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/wales",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "safety_rank": 50,
+      "safety_score": 78.24,
+      "gpi_score": 1.73,
+      "gpi_rank": 39,
+      "homicide_per_100k": 1.12,
+      "advisory_level": 2,
+      "advisory_date": "Sep 9, 2026",
+      "couple_pct_vs_us_baseline": -8.3,
+      "safe_and_affordable_flag": true,
+      "components_used": "gpi,hom,adv"
+    }
+  ]
+}

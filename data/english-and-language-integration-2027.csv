@@ -1,0 +1,114 @@
+slug,country,iso2,iso3,iso3_unit,region,hub_url,language_ease_rank,language_ease_score,english_proficiency,epi_rank,epi_status,citizenship_language_burden,language_cefr_tier,language_level_required,public_school_language,receipts_count,oldest_verified_date
+albania,Albania,AL,ALB,ALB,Europe,https://pastcustoms.com/expat/albania,78,49.14,532.0,42.0,ef_epi_reported,65.0,A2-B1,Albanian (language & constitution exam),Albanian,5,2026-12-20
+andorra,Andorra,AD,AND,AND,Europe,https://pastcustoms.com/expat/andorra,,,,,ef_epi_not_reported,100.0,B1-B2,Catalan (fluency & Andorran history/geography exam),"Catalan, Spanish, or French (3 free public systems)",5,2026-12-20
+antigua-and-barbuda,Antigua and Barbuda,AG,ATG,ATG,Central America & Caribbean,https://pastcustoms.com/expat/antigua-and-barbuda,51,60.0,,,english_official_not_in_ef_epi,100.0,Native / Fluent,English,English,5,2026-12-20
+argentina,Argentina,AR,ARG,ARG,South America,https://pastcustoms.com/expat/argentina,29,72.76,575.0,26.0,ef_epi_reported,35.0,Oral / Basic,Basic Spanish (Oral / Reading),Spanish,6,2026-12-20
+armenia,Armenia,AM,ARM,ARM,Europe,https://pastcustoms.com/expat/armenia,67,56.54,515.0,56.0,ef_epi_reported,35.0,Basic-A2,Armenian (Constitution test in Armenian),Armenian,5,2026-12-20
+aruba,Aruba,AW,ABW,ABW,Central America & Caribbean,https://pastcustoms.com/expat/aruba,,,,,ef_epi_not_reported,35.0,A2 civic integration exam (Dutch & Papiamento),Dutch / Papiamento,Dutch / Papiamento,5,2026-12-20
+australia,Australia,AU,AUS,AUS,Oceania,https://pastcustoms.com/expat/australia,1,100.0,,,english_official_not_in_ef_epi,0.0,None / English,Basic English (Citizenship Test),English,5,2026-12-20
+austria,Austria,AT,AUT,AUT,Europe,https://pastcustoms.com/expat/austria,31,71.84,616.0,3.0,ef_epi_reported,65.0,B1+,B1 (OSD / OIF; B2 for 6-yr track),German,6,2026-12-20
+bahamas,Bahamas,BS,BHS,BHS,Central America & Caribbean,https://pastcustoms.com/expat/bahamas,51,60.0,,,english_official_not_in_ef_epi,100.0,Native / Fluent,English,English,5,2026-12-20
+bahrain,Bahrain,BH,BHR,BHR,Middle East,https://pastcustoms.com/expat/bahrain,,,,,ef_epi_not_reported,100.0,Fluent Arabic required for naturalization,Arabic,Arabic,5,2026-12-20
+barbados,Barbados,BB,BRB,BRB,Central America & Caribbean,https://pastcustoms.com/expat/barbados,51,60.0,,,english_official_not_in_ef_epi,100.0,Native / Fluent,English,English,5,2026-12-20
+belgium,Belgium,BE,BEL,BEL,Europe,https://pastcustoms.com/expat/belgium,21,81.67,608.0,9.0,ef_epi_reported,35.0,A1-A2,"A2 (French, Dutch, or German)",French or Dutch (German in East Belgium),5,2026-12-20
+belize,Belize,BZ,BLZ,BLZ,Central America & Caribbean,https://pastcustoms.com/expat/belize,1,100.0,,,english_official_not_in_ef_epi,0.0,None / English,None (English-speaking),English,6,2026-12-20
+bermuda,Bermuda,BM,BMU,BMU,Central America & Caribbean,https://pastcustoms.com/expat/bermuda,51,60.0,,,english_official_not_in_ef_epi,100.0,Native / Fluent,English,English,5,2026-12-20
+bolivia,Bolivia,BO,BOL,BOL,South America,https://pastcustoms.com/expat/bolivia,60,58.16,521.0,49.0,ef_epi_reported,35.0,Oral / Basic,Basic Spanish (Oral / Constitution),Spanish,6,2026-12-20
+bosnia-and-herzegovina,Bosnia and Herzegovina,BA,BIH,BIH,Europe,https://pastcustoms.com/expat/bosnia-and-herzegovina,,,,,ef_epi_not_reported,35.0,"Basic knowledge of one of the official languages (Bosnian, Croatian, or Serbian)",Bosnian / Croatian / Serbian,Bosnian / Croatian / Serbian,5,2026-12-20
+brazil,Brazil,BR,BRA,BRA,South America,https://pastcustoms.com/expat/brazil,92,35.62,482.0,75.0,ef_epi_reported,65.0,B1+,B1+ (CELPE-Bras),Portuguese,6,2026-12-20
+bulgaria,Bulgaria,BG,BGR,BGR,Europe,https://pastcustoms.com/expat/bulgaria,22,77.89,594.0,18.0,ef_epi_reported,35.0,A1-A2,Bulgarian Language Exam (Ministry of Education),Bulgarian,5,2026-12-20
+cambodia,Cambodia,KH,KHM,KHM,Asia,https://pastcustoms.com/expat/cambodia,100,19.14,421.0,98.0,ef_epi_reported,65.0,Functional,"Khmer (speaking, reading, writing & Cambodian history)",Khmer,5,2026-12-20
+canada,Canada,CA,CAN,CAN,North America,https://pastcustoms.com/expat/canada,1,100.0,,,english_official_not_in_ef_epi,0.0,None / English,CLB 4 (English or French; ages 18-54),English or French,5,2026-12-20
+cape-verde,Cape Verde,CV,CPV,CPV,Africa,https://pastcustoms.com/expat/cape-verde,,,,,ef_epi_not_reported,35.0,Basic Portuguese language proficiency and civic integration,Portuguese,Portuguese,5,2026-12-20
+cayman-islands,Cayman Islands,KY,CYM,CYM,Central America & Caribbean,https://pastcustoms.com/expat/cayman-islands,51,60.0,,,english_official_not_in_ef_epi,100.0,Native / Fluent,English,English,5,2026-12-20
+chile,Chile,CL,CHL,CHL,South America,https://pastcustoms.com/expat/chile,63,57.08,517.0,54.0,ef_epi_reported,35.0,Oral / Basic,Basic Spanish (Interview),Spanish,6,2026-12-20
+colombia,Colombia,CO,COL,COL,South America,https://pastcustoms.com/expat/colombia,79,47.08,480.0,76.0,ef_epi_reported,35.0,Oral / Basic,Basic Spanish (Civics & Language Exam),Spanish,6,2026-12-20
+costa-rica,Costa Rica,CR,CRI,CRI,Central America & Caribbean,https://pastcustoms.com/expat/costa-rica,66,56.81,516.0,55.0,ef_epi_reported,35.0,Oral / Basic,Basic Spanish (MEP Exam),Spanish,6,2026-12-20
+croatia,Croatia,HR,HRV,HRV,Europe,https://pastcustoms.com/expat/croatia,30,72.11,617.0,2.0,ef_epi_reported,65.0,B1+,Croatian Language & Latin Script Exam,Croatian,5,2026-12-20
+curacao,Curacao,CW,CUW,CUW,Central America & Caribbean,https://pastcustoms.com/expat/curacao,,,,,ef_epi_not_reported,35.0,A2 civic integration exam (Dutch & Papiamentu),Dutch / Papiamentu,Dutch / Papiamentu,5,2026-12-20
+cyprus,Cyprus,CY,CYP,CYP,Europe,https://pastcustoms.com/expat/cyprus,75,50.49,537.0,40.0,ef_epi_reported,65.0,B1+,B1 Greek (A2 for 5-yr highly skilled track),Greek,5,2026-12-20
+czech-republic,Czech Republic,CZ,CZE,CZE,Europe,https://pastcustoms.com/expat/czech-republic,49,62.65,582.0,23.0,ef_epi_reported,65.0,B1+,B1 (Czech Language & Life Exam),Czech,6,2026-12-20
+denmark,Denmark,DK,DNK,DNK,Europe,https://pastcustoms.com/expat/denmark,35,70.48,611.0,7.0,ef_epi_reported,65.0,B1+,B2 (Prove i Dansk 3),Danish,6,2026-12-20
+dominica,Dominica,DM,DMA,DMA,Central America & Caribbean,https://pastcustoms.com/expat/dominica,1,100.0,,,english_official_not_in_ef_epi,0.0,English is the official language,English,English,5,2026-12-20
+dominican-republic,Dominican Republic,DO,DOM,DOM,Central America & Caribbean,https://pastcustoms.com/expat/dominican-republic,71,53.3,503.0,63.0,ef_epi_reported,35.0,Oral / Basic,Basic Spanish (Oral Interview),Spanish,6,2026-12-20
+ecuador,Ecuador,EC,ECU,ECU,South America,https://pastcustoms.com/expat/ecuador,85,43.3,466.0,83.0,ef_epi_reported,35.0,Oral / Basic,Basic Spanish (Civics Interview),Spanish,6,2026-12-20
+egypt,Egypt,EG,EGY,EGY,Africa,https://pastcustoms.com/expat/egypt,95,29.14,458.0,89.0,ef_epi_reported,65.0,Conversational / Reading,Arabic,English,5,2026-12-20
+el-salvador,El Salvador,SV,SLV,SLV,Central America & Caribbean,https://pastcustoms.com/expat/el-salvador,81,46.7,523.0,47.0,ef_epi_reported,65.0,Basic / Conversational (Civics),Spanish,English / Spanish,5,2026-12-20
+england,England,GB,GBR,GBR-ENG,Europe,https://pastcustoms.com/expat/england,1,100.0,,,english_official_not_in_ef_epi,0.0,None / English,None (English / Exempt for US Citizens),English,6,2026-12-20
+estonia,Estonia,EE,EST,EST,Europe,https://pastcustoms.com/expat/estonia,65,56.97,561.0,31.0,ef_epi_reported,65.0,B1+,B1 (Estonian State Exam),Estonian,6,2026-12-20
+fiji,Fiji,FJ,FJI,FJI,Oceania,https://pastcustoms.com/expat/fiji,25,74.0,,,english_official_not_in_ef_epi,65.0,English proficiency (official language),English,English,5,2026-12-20
+finland,Finland,FI,FIN,FIN,Europe,https://pastcustoms.com/expat/finland,39,68.32,603.0,12.0,ef_epi_reported,65.0,B1+,B1 (YKI Level 3 Finnish / Swedish),Finnish or Swedish,6,2026-12-20
+france,France,FR,FRA,FRA,Europe,https://pastcustoms.com/expat/france,74,51.03,539.0,38.0,ef_epi_reported,65.0,B1+,"B2 (DELF / TCF / TEF, raised Jan 2026)",French,6,2026-12-20
+georgia,Georgia,GE,GEO,GEO,Europe,https://pastcustoms.com/expat/georgia,73,51.57,541.0,35.0,ef_epi_reported,65.0,B1+,Georgian Language Exam,Georgian,5,2026-12-20
+germany,Germany,DE,DEU,DEU,Europe,https://pastcustoms.com/expat/germany,32,71.57,615.0,4.0,ef_epi_reported,65.0,B1+,B1 (Zertifikat Deutsch / DTZ),German,6,2026-12-20
+ghana,Ghana,GH,GHA,GHA,Africa,https://pastcustoms.com/expat/ghana,47,63.3,540.0,36.0,ef_epi_reported,35.0,Basic Ghanaian language or English,English,English,5,2026-12-20
+greece,Greece,GR,GRC,GRC,Europe,https://pastcustoms.com/expat/greece,44,65.35,592.0,20.0,ef_epi_reported,65.0,B1+,B1 Greek (PEGP National Exam),Greek,5,2026-12-20
+grenada,Grenada,GD,GRD,GRD,Central America & Caribbean,https://pastcustoms.com/expat/grenada,1,100.0,,,english_official_not_in_ef_epi,0.0,English is the official language (no foreign language exam),English,English,5,2026-12-20
+guatemala,Guatemala,GT,GTM,GTM,Central America & Caribbean,https://pastcustoms.com/expat/guatemala,69,55.19,510.0,61.0,ef_epi_reported,35.0,Oral / Basic,Basic Spanish (Oral / Civics),Spanish,6,2026-12-20
+honduras,Honduras,HN,HND,HND,Central America & Caribbean,https://pastcustoms.com/expat/honduras,42,66.81,553.0,32.0,ef_epi_reported,35.0,Oral / Basic,Basic Spanish (Oral / Civics),Spanish,6,2026-12-20
+hong-kong,Hong Kong,HK,HKG,HKG,Asia,https://pastcustoms.com/expat/hong-kong,1,100.0,,,english_official_not_in_ef_epi,0.0,None,None for 7-year Permanent Resident Right of Abode,Cantonese & English,5,2026-12-20
+hungary,Hungary,HU,HUN,HUN,Europe,https://pastcustoms.com/expat/hungary,45,64.81,590.0,22.0,ef_epi_reported,65.0,B1+,B1 (Hungarian Constitutional Exam),Hungarian,6,2026-12-20
+iceland,Iceland,IS,ISL,ISL,Europe,https://pastcustoms.com/expat/iceland,,,,,ef_epi_not_reported,65.0,A2 / B1,Icelandic (official Directorate of Education language test),Icelandic,5,2026-12-20
+india,India,IN,IND,IND,Asia,https://pastcustoms.com/expat/india,89,37.78,490.0,69.0,ef_epi_reported,65.0,Functional,"Eighth Schedule Indian Language (e.g., Hindi, Tamil, Kannada)",English / Local State Languages,5,2026-12-20
+indonesia,Indonesia,ID,IDN,IDN,Asia,https://pastcustoms.com/expat/indonesia,83,44.65,471.0,80.0,ef_epi_reported,35.0,Oral / Basic,Conversational Bahasa Indonesia,Indonesian (Bahasa Indonesia),5,2026-12-20
+ireland,Ireland,IE,IRL,IRL,Europe,https://pastcustoms.com/expat/ireland,1,100.0,,,english_official_not_in_ef_epi,0.0,None / English,None (English-speaking),English (Irish taught),6,2026-12-20
+israel,Israel,IL,ISR,ISR,Middle East,https://pastcustoms.com/expat/israel,80,46.97,524.0,46.0,ef_epi_reported,65.0,Basic conversational (waived for Aliyah),Hebrew,Hebrew / English,5,2026-12-20
+italy,Italy,IT,ITA,ITA,Europe,https://pastcustoms.com/expat/italy,84,44.0,513.0,59.0,ef_epi_reported,65.0,B1+,B1 (CILS / CELI / PLIDA / Cert.IT),Italian,6,2026-12-20
+jamaica,Jamaica,JM,JAM,JAM,Central America & Caribbean,https://pastcustoms.com/expat/jamaica,51,60.0,,,english_official_not_in_ef_epi,100.0,Native / Fluent,English,English,5,2026-12-20
+japan,Japan,JP,JPN,JPN,Asia,https://pastcustoms.com/expat/japan,88,37.89,446.0,96.0,ef_epi_reported,35.0,A1-A2,Elementary Japanese (approx. JLPT N4-N3),Japanese,5,2026-12-20
+jordan,Jordan,JO,JOR,JOR,Middle East,https://pastcustoms.com/expat/jordan,99,20.22,425.0,105.0,ef_epi_reported,65.0,Conversational (naturalization; waived for CBI),Arabic,English (American/IB),5,2026-12-20
+kenya,Kenya,KE,KEN,KEN,Africa,https://pastcustoms.com/expat/kenya,23,77.62,593.0,19.0,ef_epi_reported,35.0,Basic Swahili or English,English / Swahili,English,5,2026-12-20
+laos,Laos,LA,LAO,LAO,Asia,https://pastcustoms.com/expat/laos,102,16.7,412.0,102.0,ef_epi_reported,65.0,Functional,"Lao (speaking, reading, writing)",Lao,5,2026-12-20
+latvia,Latvia,LV,LVA,LVA,Europe,https://pastcustoms.com/expat/latvia,41,66.97,598.0,16.0,ef_epi_reported,65.0,B1+,B1 (Latvian Language & History Exam),Latvian,6,2026-12-20
+lithuania,Lithuania,LT,LTU,LTU,Europe,https://pastcustoms.com/expat/lithuania,72,52.11,543.0,33.0,ef_epi_reported,65.0,B1+,B1 (State Lithuanian & Constitution Exam),Lithuanian,6,2026-12-20
+luxembourg,Luxembourg,LU,LUX,LUX,Europe,https://pastcustoms.com/expat/luxembourg,25,74.0,,,english_official_not_in_ef_epi,65.0,A2 / B1,Luxembourgish (Sproochentest A2 speaking / B1 listening),English / French / German / Luxembourgish,5,2026-12-20
+malaysia,Malaysia,MY,MYS,MYS,Asia,https://pastcustoms.com/expat/malaysia,24,74.38,581.0,24.0,ef_epi_reported,35.0,Oral / Basic,Adequate Bahasa Melayu,Malay (Bahasa Melayu),5,2026-12-20
+malta,Malta,MT,MLT,MLT,Europe,https://pastcustoms.com/expat/malta,1,100.0,,,english_official_not_in_ef_epi,0.0,None / English,None (English is Official Language),Maltese and English,6,2026-12-20
+mauritius,Mauritius,MU,MUS,MUS,Africa,https://pastcustoms.com/expat/mauritius,25,74.0,,,english_official_not_in_ef_epi,65.0,Conversational English or French,English / French,English / French,5,2026-12-20
+mexico,Mexico,MX,MEX,MEX,Central America & Caribbean,https://pastcustoms.com/expat/mexico,91,36.27,440.0,103.0,ef_epi_reported,35.0,Oral / Basic,Basic Spanish (SRE Exam),Spanish,6,2026-12-20
+monaco,Monaco,MC,MCO,MCO,Europe,https://pastcustoms.com/expat/monaco,51,60.0,,,english_official_not_in_ef_epi,100.0,B1-B2,French (practical integration verified),French (strong English track),5,2026-12-20
+mongolia,Mongolia,MN,MNG,MNG,Asia,https://pastcustoms.com/expat/mongolia,96,28.32,455.0,82.0,ef_epi_reported,65.0,Functional,"Mongolian (language, customs, constitution)",Mongolian,5,2026-12-20
+montenegro,Montenegro,ME,MNE,MNE,Europe,https://pastcustoms.com/expat/montenegro,,,,,ef_epi_not_reported,35.0,A2,Montenegrin (basic language proficiency test),Montenegrin,5,2026-12-20
+morocco,Morocco,MA,MAR,MAR,Africa,https://pastcustoms.com/expat/morocco,87,38.32,492.0,68.0,ef_epi_reported,65.0,Conversational / Sufficient,Arabic,English / French,5,2026-12-20
+namibia,Namibia,NA,NAM,NAM,Africa,https://pastcustoms.com/expat/namibia,17,86.0,,,english_official_not_in_ef_epi,35.0,Basic English & civic knowledge,English,English,5,2026-12-20
+nepal,Nepal,NP,NPL,NPL,Asia,https://pastcustoms.com/expat/nepal,97,27.84,505.0,62.0,ef_epi_reported,100.0,Fluent,Nepali,Nepali / English,5,2026-12-20
+netherlands,Netherlands,NL,NLD,NLD,Europe,https://pastcustoms.com/expat/netherlands,17,86.0,624.0,1.0,ef_epi_reported,35.0,A1-A2,A2 (Inburgeringsexamen; B1 civic track),Dutch,6,2026-12-20
+new-zealand,New Zealand,NZ,NZL,NZL,Oceania,https://pastcustoms.com/expat/new-zealand,1,100.0,,,english_official_not_in_ef_epi,0.0,None / English,Conversational English,English,5,2026-12-20
+nicaragua,Nicaragua,NI,NIC,NIC,Central America & Caribbean,https://pastcustoms.com/expat/nicaragua,68,55.73,512.0,60.0,ef_epi_reported,35.0,Spanish language and Nicaraguan history/civics interview,Spanish,Spanish,5,2026-12-20
+north-macedonia,North Macedonia,MK,MKD,MKD,Europe,https://pastcustoms.com/expat/north-macedonia,43,66.16,595.0,17.0,ef_epi_reported,65.0,Conversational Macedonian language proficiency exam required for naturalization,Macedonian,Macedonian,5,2026-12-20
+northern-ireland,Northern Ireland,GB,GBR,GBR-NIR,Europe,https://pastcustoms.com/expat/northern-ireland,1,100.0,,,english_official_not_in_ef_epi,0.0,None / English,English (US citizens exempt from B1 test),English,5,2026-12-20
+norway,Norway,NO,NOR,NOR,Europe,https://pastcustoms.com/expat/norway,34,71.03,613.0,5.0,ef_epi_reported,65.0,B1+,B1 (Oral Norwegian B1 + Civics Test),Norwegian,6,2026-12-20
+oman,Oman,OM,OMN,OMN,Middle East,https://pastcustoms.com/expat/oman,103,1.35,407.0,112.0,ef_epi_reported,100.0,Fluent (citizenship only),Arabic,English (American/IB/British),5,2026-12-20
+panama,Panama,PA,PAN,PAN,Central America & Caribbean,https://pastcustoms.com/expat/panama,76,50.05,491.0,70.0,ef_epi_reported,35.0,Oral / Basic,Basic Spanish (Tribunal Electoral Exam),Spanish,6,2026-12-20
+paraguay,Paraguay,PY,PRY,PRY,South America,https://pastcustoms.com/expat/paraguay,50,60.87,531.0,43.0,ef_epi_reported,35.0,Oral / Basic,Basic Spanish (Oral / Constitution),Spanish,6,2026-12-20
+peru,Peru,PE,PER,PER,South America,https://pastcustoms.com/expat/peru,62,57.62,519.0,52.0,ef_epi_reported,35.0,Oral / Basic,Basic Spanish (Migraciones Exam),Spanish,6,2026-12-20
+philippines,Philippines,PH,PHL,PHL,Asia,https://pastcustoms.com/expat/philippines,33,71.14,569.0,28.0,ef_epi_reported,35.0,Oral / Basic,English or Spanish + one principal Philippine language,English & Filipino,5,2026-12-20
+poland,Poland,PL,POL,POL,Europe,https://pastcustoms.com/expat/poland,40,67.51,600.0,15.0,ef_epi_reported,65.0,B1+,B1 (State Polish Certificate),Polish,6,2026-12-20
+portugal,Portugal,PT,PRT,PRT,Europe,https://pastcustoms.com/expat/portugal,20,82.75,612.0,6.0,ef_epi_reported,35.0,A1-A2,A2 (CIPLE + Culture/Civics Test),Portuguese,6,2026-12-20
+qatar,Qatar,QA,QAT,QAT,Middle East,https://pastcustoms.com/expat/qatar,101,18.11,469.0,81.0,ef_epi_reported,100.0,Fluent (naturalization only),Arabic,English (American/IB/British),5,2026-12-20
+romania,Romania,RO,ROU,ROU,Europe,https://pastcustoms.com/expat/romania,38,68.86,605.0,11.0,ef_epi_reported,65.0,B1+,B1 Romanian (Language & Culture Exam),Romanian,5,2026-12-20
+rwanda,Rwanda,RW,RWA,RWA,Africa,https://pastcustoms.com/expat/rwanda,94,30.06,417.0,107.0,ef_epi_reported,35.0,Basic Kinyarwanda or official language & civic integration,English / Kinyarwanda / French,English,5,2026-12-20
+saint-kitts-and-nevis,Saint Kitts and Nevis,KN,KNA,KNA,Central America & Caribbean,https://pastcustoms.com/expat/saint-kitts-and-nevis,1,100.0,,,english_official_not_in_ef_epi,0.0,English is the official language,English,English,5,2026-12-20
+saint-lucia,Saint Lucia,LC,LCA,LCA,Central America & Caribbean,https://pastcustoms.com/expat/saint-lucia,51,60.0,,,english_official_not_in_ef_epi,100.0,Native / Fluent,English,English,5,2026-12-20
+saudi-arabia,Saudi Arabia,SA,SAU,SAU,Middle East,https://pastcustoms.com/expat/saudi-arabia,104,0.54,404.0,115.0,ef_epi_reported,100.0,Fluent (citizenship only),Arabic,English (American/IB),5,2026-12-20
+scotland,Scotland,GB,GBR,GBR-SCT,Europe,https://pastcustoms.com/expat/scotland,1,100.0,,,english_official_not_in_ef_epi,0.0,None / English,English (US citizens exempt from B1 test),English,5,2026-12-20
+serbia,Serbia,RS,SRB,SRB,Europe,https://pastcustoms.com/expat/serbia,16,87.57,578.0,25.0,ef_epi_reported,0.0,None,Written statement accepting Serbia (no formal language exam under standard adult route),Serbian,5,2026-12-20
+singapore,Singapore,SG,SGP,SGP,Asia,https://pastcustoms.com/expat/singapore,1,100.0,,,english_official_not_in_ef_epi,0.0,None / English,None (English is working language),English,5,2026-12-20
+slovakia,Slovakia,SK,SVK,SVK,Europe,https://pastcustoms.com/expat/slovakia,37,69.13,606.0,10.0,ef_epi_reported,65.0,B1,Slovak (language interview and written comprehension test),Slovak,5,2026-12-20
+slovenia,Slovenia,SI,SVN,SVN,Europe,https://pastcustoms.com/expat/slovenia,17,86.0,,,english_official_not_in_ef_epi,35.0,A1-A2,A2 Slovenian (Basic Level Exam),Slovenian (public Danila Kumar IB program offers subsidized English track),5,2026-12-20
+south-africa,South Africa,ZA,ZAF,ZAF,Africa,https://pastcustoms.com/expat/south-africa,70,54.05,602.0,13.0,ef_epi_reported,100.0,Fluent / Conversational,English (or official SA language),English,5,2026-12-20
+south-korea,South Korea,KR,KOR,KOR,Asia,https://pastcustoms.com/expat/south-korea,82,46.43,522.0,48.0,ef_epi_reported,65.0,B1+,KIIP Level 5 / TOPIK Korean Competence,Korean,5,2026-12-20
+spain,Spain,ES,ESP,ESP,Europe,https://pastcustoms.com/expat/spain,47,63.3,540.0,36.0,ef_epi_reported,35.0,A1-A2,A2 (DELE A2 + CCSE Civics),Spanish (regional languages in some regions),6,2026-12-20
+sri-lanka,Sri Lanka,LK,LKA,LKA,Asia,https://pastcustoms.com/expat/sri-lanka,64,57.03,465.0,78.0,ef_epi_reported,0.0,Not applicable for Residence Visas,Sinhala or Tamil (if applying under exceptional citizenship),Sinhala / Tamil / English,5,2026-12-20
+sweden,Sweden,SE,SWE,SWE,Europe,https://pastcustoms.com/expat/sweden,36,69.94,609.0,8.0,ef_epi_reported,65.0,B1+,B1 (SFI Course D / New Test),Swedish,6,2026-12-20
+switzerland,Switzerland,CH,CHE,CHE,Europe,https://pastcustoms.com/expat/switzerland,61,57.78,564.0,30.0,ef_epi_reported,65.0,B1+,B1 (Oral B1 / Written A2),"German, French, or Italian (canton)",6,2026-12-20
+taiwan,Taiwan,TW,TWN,TWN,Asia,https://pastcustoms.com/expat/taiwan,,,,,ef_epi_not_reported,35.0,A1-A2,Basic Mandarin (200-question civics/language test),Mandarin Chinese,5,2026-12-20
+tanzania,Tanzania,TZ,TZA,TZA,Africa,https://pastcustoms.com/expat/tanzania,93,34.81,479.0,77.0,ef_epi_reported,65.0,Working knowledge of Swahili or English required for naturalization,Swahili / English,Swahili / English,5,2026-12-20
+thailand,Thailand,TH,THA,THA,Asia,https://pastcustoms.com/expat/thailand,98,26.0,402.0,116.0,ef_epi_reported,35.0,Oral / Basic,Spoken & Basic Written Thai (MOI Interview),Thai,5,2026-12-20
+trinidad-and-tobago,Trinidad and Tobago,TT,TTO,TTO,Central America & Caribbean,https://pastcustoms.com/expat/trinidad-and-tobago,51,60.0,,,english_official_not_in_ef_epi,100.0,Native / Fluent,English,English,5,2026-12-20
+turkey,Turkey,TR,TUR,TUR,Europe,https://pastcustoms.com/expat/turkey,77,49.24,488.0,71.0,ef_epi_reported,35.0,Oral / Basic,Basic Conversational Turkish,Turkish,5,2026-12-20
+turks-and-caicos,Turks and Caicos,TC,TCA,TCA,Central America & Caribbean,https://pastcustoms.com/expat/turks-and-caicos,25,74.0,,,english_official_not_in_ef_epi,65.0,English proficiency and Life in the UK / TCI civics,English,English,5,2026-12-20
+united-arab-emirates,United Arab Emirates,AE,ARE,ARE,Middle East,https://pastcustoms.com/expat/united-arab-emirates,90,36.97,487.0,72.0,ef_epi_reported,65.0,B1+,Fluent Arabic,Arabic (UAE nationals),5,2026-12-20
+uruguay,Uruguay,UY,URY,URY,South America,https://pastcustoms.com/expat/uruguay,46,63.84,542.0,34.0,ef_epi_reported,35.0,Oral / Basic,Basic Spanish (Oral / Corte Electoral),Spanish,6,2026-12-20
+vietnam,Vietnam,VN,VNM,VNM,Asia,https://pastcustoms.com/expat/vietnam,86,40.48,500.0,64.0,ef_epi_reported,65.0,B1+,Fluent Vietnamese,Vietnamese,5,2026-12-20
+wales,Wales,GB,GBR,GBR-WLS,Europe,https://pastcustoms.com/expat/wales,1,100.0,,,english_official_not_in_ef_epi,0.0,None / English,English (US citizens exempt from B1 test),English (and Welsh-medium option),5,2026-12-20
