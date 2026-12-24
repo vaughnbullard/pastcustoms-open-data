@@ -1,0 +1,5548 @@
+{
+  "_meta": {
+    "dataset_number": 55,
+    "slug": "disaster-risk-history-2027",
+    "title": "2027 Natural Disaster Risk History for Americans Abroad",
+    "group": "External World-Open-Data Pairings (Datasets 41 to 70)",
+    "description": "Pairs EM-DAT decadal natural disaster mortality rates (all disasters, earthquakes, floods, extreme weather) with healthcare access and cost of living across 113 countries.",
+    "headline_press_angle": "Historical natural disaster mortality across 113 American expat destinations.",
+    "methodology_note": "Uses the latest decadal average death rate per 100,000 people from EM-DAT (via OWID, CC BY 4.0). Fixed tiers: Low (<0.2 per 100k), Moderate (0.2 to <1.0), Elevated (>=1.0).",
+    "author": "Vaughn Bullard",
+    "publisher": "Past Customs",
+    "canonical_url": "https://pastcustoms.com/research/disaster-risk-history-2027",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "version": "1.0",
+    "formula_version": "1.0",
+    "generated_date": "2026-12-24",
+    "input_snapshot": "2026-12-24",
+    "country_count": 113,
+    "sources": [
+      {
+        "pillar": "AFF",
+        "name": "2027 US Expat Cost & Visa Affordability Index",
+        "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+        "license": "CC BY 4.0"
+      },
+      {
+        "pillar": "QOL",
+        "name": "Past Customs Country Quality of Life Indicators",
+        "url": "https://pastcustoms.com/research",
+        "license": "CC BY 4.0"
+      },
+      {
+        "pillar": "HLT",
+        "name": "2027 Expat Healthcare Benchmark",
+        "url": "https://pastcustoms.com/research/expat-healthcare-benchmark-2027",
+        "license": "CC BY 4.0"
+      },
+      {
+        "name": "EM-DAT International Disaster Database Decadal Death Rates (via OWID)",
+        "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv",
+        "license": "CC BY 4.0"
+      }
+    ],
+    "licenses": [
+      "CC BY 4.0"
+    ],
+    "null_policy": "Null means not published or not applicable. Never imputed, never coerced to zero, and excluded from ranks and percentiles.",
+    "pli_dependent_columns": [
+      "price_level_index_us_100"
+    ],
+    "display_columns": [
+      "lowest_disaster_risk_rank",
+      "country",
+      "disaster_deaths_per_100k_decadal",
+      "disaster_risk_tier",
+      "earthquake_deaths_per_100k",
+      "flood_deaths_per_100k"
+    ],
+    "kpis": [
+      {
+        "value": "107 / 113",
+        "label": "EM-DAT Covered",
+        "sub": "Decadal average natural disaster mortality"
+      },
+      {
+        "value": "49 / 107",
+        "label": "Low Risk Tier (<0.2/100k)",
+        "sub": "Lowest historical mortality burden"
+      },
+      {
+        "value": "4 Hazards",
+        "label": "Hazard Breakdown",
+        "sub": "All disasters, earthquake, flood, extreme weather"
+      },
+      {
+        "value": "CC BY 4.0",
+        "label": "Open Attribution",
+        "sub": "CRED EM-DAT via OWID"
+      }
+    ]
+  },
+  "columns": [
+    {
+      "key": "slug",
+      "label": "Slug",
+      "type": "string",
+      "unit": "",
+      "nullable": false,
+      "source": "REG",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "country",
+      "label": "Country",
+      "type": "string",
+      "unit": "",
+      "nullable": false,
+      "source": "REG",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "iso2",
+      "label": "ISO-2",
+      "type": "string",
+      "unit": "",
+      "nullable": false,
+      "source": "REG",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "iso3",
+      "label": "ISO-3",
+      "type": "string",
+      "unit": "",
+      "nullable": false,
+      "source": "QOL/CALC",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "iso3_unit",
+      "label": "ISO-3 Unit",
+      "type": "string",
+      "unit": "",
+      "nullable": false,
+      "source": "Crosswalk",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "region",
+      "label": "Region",
+      "type": "string",
+      "unit": "",
+      "nullable": false,
+      "source": "REG",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "hub_url",
+      "label": "Guide URL",
+      "type": "string",
+      "unit": "",
+      "nullable": false,
+      "source": "REG",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "lowest_disaster_risk_rank",
+      "label": "Lowest Risk Rank",
+      "type": "integer",
+      "unit": "rank",
+      "nullable": true,
+      "source": "Derived",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "disaster_deaths_per_100k_decadal",
+      "label": "All-Disaster Deaths / 100k (Decadal)",
+      "type": "number",
+      "unit": "rate",
+      "nullable": true,
+      "source": "EM-DAT / OWID",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "earthquake_deaths_per_100k",
+      "label": "Earthquake Deaths / 100k",
+      "type": "number",
+      "unit": "rate",
+      "nullable": true,
+      "source": "EM-DAT / OWID",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "flood_deaths_per_100k",
+      "label": "Flood Deaths / 100k",
+      "type": "number",
+      "unit": "rate",
+      "nullable": true,
+      "source": "EM-DAT / OWID",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "extreme_weather_deaths_per_100k",
+      "label": "Extreme Weather Deaths / 100k",
+      "type": "number",
+      "unit": "rate",
+      "nullable": true,
+      "source": "EM-DAT / OWID",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "disaster_risk_tier",
+      "label": "Disaster Risk Tier",
+      "type": "string",
+      "unit": "",
+      "nullable": true,
+      "source": "Derived",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "public_access_tier",
+      "label": "Public Healthcare Access",
+      "type": "string",
+      "unit": "",
+      "nullable": false,
+      "source": "HLT",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "price_level_index_us_100",
+      "label": "World Bank PLI (US=100)",
+      "type": "number",
+      "unit": "index",
+      "nullable": true,
+      "source": "AFF",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "external_geo_level",
+      "label": "External Geo Level",
+      "type": "string",
+      "unit": "",
+      "nullable": false,
+      "source": "Crosswalk",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "uk_national_proxy",
+      "label": "UK Sovereign Proxy",
+      "type": "boolean",
+      "unit": "",
+      "nullable": false,
+      "source": "Crosswalk",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "receipts_count",
+      "label": "Source Receipts",
+      "type": "integer",
+      "unit": "count",
+      "nullable": false,
+      "source": "RCP",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "oldest_verified_date",
+      "label": "Oldest Verified",
+      "type": "string",
+      "unit": "date",
+      "nullable": false,
+      "source": "RCP",
+      "license": "CC BY 4.0"
+    }
+  ],
+  "rows": [
+    {
+      "slug": "albania",
+      "country": "Albania",
+      "iso2": "AL",
+      "iso3": "ALB",
+      "iso3_unit": "ALB",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/albania",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/albania",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://al.usembassy.gov/entering-and-residing/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "EM-DAT via OWID",
+          "indicator": "total_dead_per_100k_people_all_disasters_decadal",
+          "year": "2020",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "disaster_deaths_per_100k_decadal": 3.638,
+      "earthquake_deaths_per_100k": 0.0,
+      "flood_deaths_per_100k": 0.0,
+      "extreme_weather_deaths_per_100k": 0.016,
+      "disaster_risk_tier": "Elevated",
+      "public_access_tier": "Contributory / Buy-In",
+      "price_level_index_us_100": 54.3,
+      "lowest_disaster_risk_rank": 87
+    },
+    {
+      "slug": "andorra",
+      "country": "Andorra",
+      "iso2": "AD",
+      "iso3": "AND",
+      "iso3_unit": "AND",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/andorra",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/andorra",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://www.cass.ad/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "EM-DAT via OWID",
+          "indicator": "total_dead_per_100k_people_all_disasters_decadal",
+          "year": "N/A",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "disaster_deaths_per_100k_decadal": null,
+      "earthquake_deaths_per_100k": null,
+      "flood_deaths_per_100k": null,
+      "extreme_weather_deaths_per_100k": null,
+      "disaster_risk_tier": null,
+      "public_access_tier": "Contributory / Buy-In",
+      "price_level_index_us_100": 75.6,
+      "lowest_disaster_risk_rank": null
+    },
+    {
+      "slug": "antigua-and-barbuda",
+      "country": "Antigua and Barbuda",
+      "iso2": "AG",
+      "iso3": "ATG",
+      "iso3_unit": "ATG",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/antigua-and-barbuda",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/antigua-and-barbuda",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/AntiguaandBarbuda.html",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "EM-DAT via OWID",
+          "indicator": "total_dead_per_100k_people_all_disasters_decadal",
+          "year": "2020",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "disaster_deaths_per_100k_decadal": 0.0,
+      "earthquake_deaths_per_100k": 0.0,
+      "flood_deaths_per_100k": 0.0,
+      "extreme_weather_deaths_per_100k": 0.0,
+      "disaster_risk_tier": "Low",
+      "public_access_tier": "Private Required / Limited Public",
+      "price_level_index_us_100": 81.2,
+      "lowest_disaster_risk_rank": 1
+    },
+    {
+      "slug": "argentina",
+      "country": "Argentina",
+      "iso2": "AR",
+      "iso3": "ARG",
+      "iso3_unit": "ARG",
+      "region": "South America",
+      "hub_url": "https://pastcustoms.com/expat/argentina",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/argentina",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://www.argentina.gob.ar/salud",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://www.argentina.gob.ar/interior/migraciones",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "EM-DAT via OWID",
+          "indicator": "total_dead_per_100k_people_all_disasters_decadal",
+          "year": "2020",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "disaster_deaths_per_100k_decadal": 0.055,
+      "earthquake_deaths_per_100k": 0.0,
+      "flood_deaths_per_100k": 0.041,
+      "extreme_weather_deaths_per_100k": 0.007,
+      "disaster_risk_tier": "Low",
+      "public_access_tier": "Universal on Residency",
+      "price_level_index_us_100": 45.3,
+      "lowest_disaster_risk_rank": 27
+    },
+    {
+      "slug": "armenia",
+      "country": "Armenia",
+      "iso2": "AM",
+      "iso3": "ARM",
+      "iso3_unit": "ARM",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/armenia",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/armenia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://migration.mia.gov.am/en/acquiring-temporary-residence-status/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "EM-DAT via OWID",
+          "indicator": "total_dead_per_100k_people_all_disasters_decadal",
+          "year": "2020",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "disaster_deaths_per_100k_decadal": 0.039,
+      "earthquake_deaths_per_100k": 0.0,
+      "flood_deaths_per_100k": 0.019,
+      "extreme_weather_deaths_per_100k": 0.019,
+      "disaster_risk_tier": "Low",
+      "public_access_tier": "Private Required / Limited Public",
+      "price_level_index_us_100": 41.0,
+      "lowest_disaster_risk_rank": 23
+    },
+    {
+      "slug": "aruba",
+      "country": "Aruba",
+      "iso2": "AW",
+      "iso3": "ABW",
+      "iso3_unit": "ABW",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/aruba",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/aruba",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Aruba.html",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "EM-DAT via OWID",
+          "indicator": "total_dead_per_100k_people_all_disasters_decadal",
+          "year": "N/A",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "disaster_deaths_per_100k_decadal": null,
+      "earthquake_deaths_per_100k": null,
+      "flood_deaths_per_100k": null,
+      "extreme_weather_deaths_per_100k": null,
+      "disaster_risk_tier": null,
+      "public_access_tier": "Universal on Residency",
+      "price_level_index_us_100": 84.5,
+      "lowest_disaster_risk_rank": null
+    },
+    {
+      "slug": "australia",
+      "country": "Australia",
+      "iso2": "AU",
+      "iso3": "AUS",
+      "iso3_unit": "AUS",
+      "region": "Oceania",
+      "hub_url": "https://pastcustoms.com/expat/australia",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/australia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://www.servicesaustralia.gov.au/enrolling-medicare",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skills-in-demand-visa-subclass-482",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "EM-DAT via OWID",
+          "indicator": "total_dead_per_100k_people_all_disasters_decadal",
+          "year": "2020",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "disaster_deaths_per_100k_decadal": 0.04,
+      "earthquake_deaths_per_100k": 0.0,
+      "flood_deaths_per_100k": 0.023,
+      "extreme_weather_deaths_per_100k": 0.01,
+      "disaster_risk_tier": "Low",
+      "public_access_tier": "Wait Period Required",
+      "price_level_index_us_100": 94.4,
+      "lowest_disaster_risk_rank": 24
+    },
+    {
+      "slug": "austria",
+      "country": "Austria",
+      "iso2": "AT",
+      "iso3": "AUT",
+      "iso3_unit": "AUT",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/austria",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/austria",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://www.gesundheitskasse.at/cdscontent/?contentid=10007.867314",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://www.oesterreich.gv.at/en/themen/menschen_aus_anderen_staaten/aufenthalt.html",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "EM-DAT via OWID",
+          "indicator": "total_dead_per_100k_people_all_disasters_decadal",
+          "year": "2020",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "disaster_deaths_per_100k_decadal": 3.385,
+      "earthquake_deaths_per_100k": 0.0,
+      "flood_deaths_per_100k": 0.002,
+      "extreme_weather_deaths_per_100k": 0.016,
+      "disaster_risk_tier": "Elevated",
+      "public_access_tier": "Contributory / Buy-In",
+      "price_level_index_us_100": 84.8,
+      "lowest_disaster_risk_rank": 86
+    },
+    {
+      "slug": "bahamas",
+      "country": "Bahamas",
+      "iso2": "BS",
+      "iso3": "BHS",
+      "iso3_unit": "BHS",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/bahamas",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/bahamas",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://bs.usembassy.gov/u-s-citizen-services/medical-assistance/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "EM-DAT via OWID",
+          "indicator": "total_dead_per_100k_people_all_disasters_decadal",
+          "year": "2020",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "disaster_deaths_per_100k_decadal": 0.0,
+      "earthquake_deaths_per_100k": 0.0,
+      "flood_deaths_per_100k": 0.0,
+      "extreme_weather_deaths_per_100k": 0.0,
+      "disaster_risk_tier": "Low",
+      "public_access_tier": "Private Required / Limited Public",
+      "price_level_index_us_100": 109.0,
+      "lowest_disaster_risk_rank": 1
+    },
+    {
+      "slug": "bahrain",
+      "country": "Bahrain",
+      "iso2": "BH",
+      "iso3": "BHR",
+      "iso3_unit": "BHR",
+      "region": "Middle East",
+      "hub_url": "https://pastcustoms.com/expat/bahrain",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/bahrain",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Bahrain.html",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "EM-DAT via OWID",
+          "indicator": "total_dead_per_100k_people_all_disasters_decadal",
+          "year": "N/A",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "disaster_deaths_per_100k_decadal": null,
+      "earthquake_deaths_per_100k": null,
+      "flood_deaths_per_100k": null,
+      "extreme_weather_deaths_per_100k": null,
+      "disaster_risk_tier": null,
+      "public_access_tier": "Contributory / Buy-In",
+      "price_level_index_us_100": 48.8,
+      "lowest_disaster_risk_rank": null
+    },
+    {
+      "slug": "barbados",
+      "country": "Barbados",
+      "iso2": "BB",
+      "iso3": "BRB",
+      "iso3_unit": "BRB",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/barbados",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/barbados",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://bb.usembassy.gov/u-s-citizen-services/medical-assistance/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "EM-DAT via OWID",
+          "indicator": "total_dead_per_100k_people_all_disasters_decadal",
+          "year": "2020",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "disaster_deaths_per_100k_decadal": 0.0,
+      "earthquake_deaths_per_100k": 0.0,
+      "flood_deaths_per_100k": 0.0,
+      "extreme_weather_deaths_per_100k": 0.0,
+      "disaster_risk_tier": "Low",
+      "public_access_tier": "Private Required / Limited Public",
+      "price_level_index_us_100": 131.9,
+      "lowest_disaster_risk_rank": 1
+    },
+    {
+      "slug": "belgium",
+      "country": "Belgium",
+      "iso2": "BE",
+      "iso3": "BEL",
+      "iso3_unit": "BEL",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/belgium",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/belgium",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://www.riziv.fgov.be/en/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "EM-DAT via OWID",
+          "indicator": "total_dead_per_100k_people_all_disasters_decadal",
+          "year": "2020",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "disaster_deaths_per_100k_decadal": 3.699,
+      "earthquake_deaths_per_100k": 0.0,
+      "flood_deaths_per_100k": 0.048,
+      "extreme_weather_deaths_per_100k": 0.005,
+      "disaster_risk_tier": "Elevated",
+      "public_access_tier": "Contributory / Buy-In",
+      "price_level_index_us_100": 87.2,
+      "lowest_disaster_risk_rank": 88
+    },
+    {
+      "slug": "belize",
+      "country": "Belize",
+      "iso2": "BZ",
+      "iso3": "BLZ",
+      "iso3_unit": "BLZ",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/belize",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/belize",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://www.health.gov.bz/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://www.belizetourismboard.org/programs-events/retirement-program/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "EM-DAT via OWID",
+          "indicator": "total_dead_per_100k_people_all_disasters_decadal",
+          "year": "2020",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "disaster_deaths_per_100k_decadal": 0.0,
+      "earthquake_deaths_per_100k": 0.0,
+      "flood_deaths_per_100k": 0.0,
+      "extreme_weather_deaths_per_100k": 0.0,
+      "disaster_risk_tier": "Low",
+      "public_access_tier": "Private Required / Limited Public",
+      "price_level_index_us_100": 54.4,
+      "lowest_disaster_risk_rank": 1
+    },
+    {
+      "slug": "bermuda",
+      "country": "Bermuda",
+      "iso2": "BM",
+      "iso3": "BMU",
+      "iso3_unit": "BMU",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/bermuda",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/bermuda",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://www.bhec.bm/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "EM-DAT via OWID",
+          "indicator": "total_dead_per_100k_people_all_disasters_decadal",
+          "year": "2020",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "disaster_deaths_per_100k_decadal": 0.0,
+      "earthquake_deaths_per_100k": 0.0,
+      "flood_deaths_per_100k": 0.0,
+      "extreme_weather_deaths_per_100k": 0.0,
+      "disaster_risk_tier": "Low",
+      "public_access_tier": "Private Required / Limited Public",
+      "price_level_index_us_100": 144.1,
+      "lowest_disaster_risk_rank": 1
+    },
+    {
+      "slug": "bolivia",
+      "country": "Bolivia",
+      "iso2": "BO",
+      "iso3": "BOL",
+      "iso3_unit": "BOL",
+      "region": "South America",
+      "hub_url": "https://pastcustoms.com/expat/bolivia",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/bolivia",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://sus.minsalud.gob.bo/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://www.minsalud.gob.bo/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "EM-DAT via OWID",
+          "indicator": "total_dead_per_100k_people_all_disasters_decadal",
+          "year": "2020",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "disaster_deaths_per_100k_decadal": 0.364,
+      "earthquake_deaths_per_100k": 0.0,
+      "flood_deaths_per_100k": 0.304,
+      "extreme_weather_deaths_per_100k": 0.026,
+      "disaster_risk_tier": "Moderate",
+      "public_access_tier": "Universal on Residency",
+      "price_level_index_us_100": 39.1,
+      "lowest_disaster_risk_rank": 65
+    },
+    {
+      "slug": "bosnia-and-herzegovina",
+      "country": "Bosnia and Herzegovina",
+      "iso2": "BA",
+      "iso3": "BIH",
+      "iso3_unit": "BIH",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/bosnia-and-herzegovina",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/bosnia-and-herzegovina",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/BosniaandHerzegovina.html",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "EM-DAT via OWID",
+          "indicator": "total_dead_per_100k_people_all_disasters_decadal",
+          "year": "2020",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "disaster_deaths_per_100k_decadal": 4.248,
+      "earthquake_deaths_per_100k": 0.004,
+      "flood_deaths_per_100k": 0.126,
+      "extreme_weather_deaths_per_100k": 0.014,
+      "disaster_risk_tier": "Elevated",
+      "public_access_tier": "Contributory / Buy-In",
+      "price_level_index_us_100": 44.3,
+      "lowest_disaster_risk_rank": 94
+    },
+    {
+      "slug": "brazil",
+      "country": "Brazil",
+      "iso2": "BR",
+      "iso3": "BRA",
+      "iso3_unit": "BRA",
+      "region": "South America",
+      "hub_url": "https://pastcustoms.com/expat/brazil",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/brazil",
+          "verified_date": "Dec 5, 202"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://www.gov.br/saude/pt-br/sus",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://www.gov.br/ans/pt-br",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "EM-DAT via OWID",
+          "indicator": "total_dead_per_100k_people_all_disasters_decadal",
+          "year": "2020",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "disaster_deaths_per_100k_decadal": 0.089,
+      "earthquake_deaths_per_100k": 0.0,
+      "flood_deaths_per_100k": 0.077,
+      "extreme_weather_deaths_per_100k": 0.01,
+      "disaster_risk_tier": "Low",
+      "public_access_tier": "Universal on Residency",
+      "price_level_index_us_100": 46.2,
+      "lowest_disaster_risk_rank": 39
+    },
+    {
+      "slug": "bulgaria",
+      "country": "Bulgaria",
+      "iso2": "BG",
+      "iso3": "BGR",
+      "iso3_unit": "BGR",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/bulgaria",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/bulgaria",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://www.nhif.bg/en",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "EM-DAT via OWID",
+          "indicator": "total_dead_per_100k_people_all_disasters_decadal",
+          "year": "2020",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "disaster_deaths_per_100k_decadal": 15.268,
+      "earthquake_deaths_per_100k": 0.0,
+      "flood_deaths_per_100k": 0.017,
+      "extreme_weather_deaths_per_100k": 0.008,
+      "disaster_risk_tier": "Elevated",
+      "public_access_tier": "Wait Period Required",
+      "price_level_index_us_100": 23.9,
+      "lowest_disaster_risk_rank": 106
+    },
+    {
+      "slug": "cambodia",
+      "country": "Cambodia",
+      "iso2": "KH",
+      "iso3": "KHM",
+      "iso3_unit": "KHM",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/cambodia",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/cambodia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://kh.usembassy.gov/u-s-citizen-services/doctors/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "EM-DAT via OWID",
+          "indicator": "total_dead_per_100k_people_all_disasters_decadal",
+          "year": "2020",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "disaster_deaths_per_100k_decadal": 0.064,
+      "earthquake_deaths_per_100k": 0.0,
+      "flood_deaths_per_100k": 0.012,
+      "extreme_weather_deaths_per_100k": 0.052,
+      "disaster_risk_tier": "Low",
+      "public_access_tier": "Private Required / Limited Public",
+      "price_level_index_us_100": 36.7,
+      "lowest_disaster_risk_rank": 29
+    },
+    {
+      "slug": "canada",
+      "country": "Canada",
+      "iso2": "CA",
+      "iso3": "CAN",
+      "iso3_unit": "CAN",
+      "region": "North America",
+      "hub_url": "https://pastcustoms.com/expat/canada",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/canada",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://www.canada.ca/en/health-canada/services/health-care-system/reports-publications/health-care-system/canada.html",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "EM-DAT via OWID",
+          "indicator": "total_dead_per_100k_people_all_disasters_decadal",
+          "year": "2020",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "disaster_deaths_per_100k_decadal": 0.317,
+      "earthquake_deaths_per_100k": 0.0,
+      "flood_deaths_per_100k": 0.004,
+      "extreme_weather_deaths_per_100k": 0.007,
+      "disaster_risk_tier": "Moderate",
+      "public_access_tier": "Wait Period Required",
+      "price_level_index_us_100": 90.2,
+      "lowest_disaster_risk_rank": 59
+    },
+    {
+      "slug": "cape-verde",
+      "country": "Cape Verde",
+      "iso2": "CV",
+      "iso3": "CPV",
+      "iso3_unit": "CPV",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/cape-verde",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/cape-verde",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/CaboVerde.html",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "EM-DAT via OWID",
+          "indicator": "total_dead_per_100k_people_all_disasters_decadal",
+          "year": "2020",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "disaster_deaths_per_100k_decadal": 0.488,
+      "earthquake_deaths_per_100k": 0.0,
+      "flood_deaths_per_100k": 0.488,
+      "extreme_weather_deaths_per_100k": 0.0,
+      "disaster_risk_tier": "Moderate",
+      "public_access_tier": "Private Required / Limited Public",
+      "price_level_index_us_100": 54.1,
+      "lowest_disaster_risk_rank": 67
+    },
+    {
+      "slug": "cayman-islands",
+      "country": "Cayman Islands",
+      "iso2": "KY",
+      "iso3": "CYM",
+      "iso3_unit": "CYM",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/cayman-islands",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/cayman-islands",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://www.hic.ky/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "EM-DAT via OWID",
+          "indicator": "total_dead_per_100k_people_all_disasters_decadal",
+          "year": "2020",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "disaster_deaths_per_100k_decadal": 0.0,
+      "earthquake_deaths_per_100k": 0.0,
+      "flood_deaths_per_100k": 0.0,
+      "extreme_weather_deaths_per_100k": 0.0,
+      "disaster_risk_tier": "Low",
+      "public_access_tier": "Private Required / Limited Public",
+      "price_level_index_us_100": 140.1,
+      "lowest_disaster_risk_rank": 1
+    },
+    {
+      "slug": "chile",
+      "country": "Chile",
+      "iso2": "CL",
+      "iso3": "CHL",
+      "iso3_unit": "CHL",
+      "region": "South America",
+      "hub_url": "https://pastcustoms.com/expat/chile",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/chile",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://www.fonasa.cl/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://www.supersalud.gob.cl/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "EM-DAT via OWID",
+          "indicator": "total_dead_per_100k_people_all_disasters_decadal",
+          "year": "2020",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "disaster_deaths_per_100k_decadal": 0.158,
+      "earthquake_deaths_per_100k": 0.0,
+      "flood_deaths_per_100k": 0.006,
+      "extreme_weather_deaths_per_100k": 0.016,
+      "disaster_risk_tier": "Low",
+      "public_access_tier": "Contributory / Buy-In",
+      "price_level_index_us_100": 51.2,
+      "lowest_disaster_risk_rank": 47
+    },
+    {
+      "slug": "colombia",
+      "country": "Colombia",
+      "iso2": "CO",
+      "iso3": "COL",
+      "iso3_unit": "COL",
+      "region": "South America",
+      "hub_url": "https://pastcustoms.com/expat/colombia",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/colombia",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://www.minsalud.gov.co/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://www.cancilleria.gov.co/tramites_servicios/visa",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "EM-DAT via OWID",
+          "indicator": "total_dead_per_100k_people_all_disasters_decadal",
+          "year": "2020",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "disaster_deaths_per_100k_decadal": 0.238,
+      "earthquake_deaths_per_100k": 0.088,
+      "flood_deaths_per_100k": 0.082,
+      "extreme_weather_deaths_per_100k": 0.012,
+      "disaster_risk_tier": "Moderate",
+      "public_access_tier": "Contributory / Buy-In",
+      "price_level_index_us_100": 41.1,
+      "lowest_disaster_risk_rank": 53
+    },
+    {
+      "slug": "costa-rica",
+      "country": "Costa Rica",
+      "iso2": "CR",
+      "iso3": "CRI",
+      "iso3_unit": "CRI",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/costa-rica",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/costa-rica",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://www.ccss.sa.cr/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://www.migracion.go.cr/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "EM-DAT via OWID",
+          "indicator": "total_dead_per_100k_people_all_disasters_decadal",
+          "year": "2020",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "disaster_deaths_per_100k_decadal": 0.031,
+      "earthquake_deaths_per_100k": 0.0,
+      "flood_deaths_per_100k": 0.031,
+      "extreme_weather_deaths_per_100k": 0.0,
+      "disaster_risk_tier": "Low",
+      "public_access_tier": "Contributory / Buy-In",
+      "price_level_index_us_100": 62.5,
+      "lowest_disaster_risk_rank": 20
+    },
+    {
+      "slug": "croatia",
+      "country": "Croatia",
+      "iso2": "HR",
+      "iso3": "HRV",
+      "iso3_unit": "HRV",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/croatia",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/croatia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://hzzo.hr/en/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "EM-DAT via OWID",
+          "indicator": "total_dead_per_100k_people_all_disasters_decadal",
+          "year": "2020",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "disaster_deaths_per_100k_decadal": 10.859,
+      "earthquake_deaths_per_100k": 0.033,
+      "flood_deaths_per_100k": 0.0,
+      "extreme_weather_deaths_per_100k": 0.004,
+      "disaster_risk_tier": "Elevated",
+      "public_access_tier": "Contributory / Buy-In",
+      "price_level_index_us_100": 58.8,
+      "lowest_disaster_risk_rank": 104
+    },
+    {
+      "slug": "curacao",
+      "country": "Curacao",
+      "iso2": "CW",
+      "iso3": "CUW",
+      "iso3_unit": "CUW",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/curacao",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/curacao",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Curacao.html",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "EM-DAT via OWID",
+          "indicator": "total_dead_per_100k_people_all_disasters_decadal",
+          "year": "N/A",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "disaster_deaths_per_100k_decadal": null,
+      "earthquake_deaths_per_100k": null,
+      "flood_deaths_per_100k": null,
+      "extreme_weather_deaths_per_100k": null,
+      "disaster_risk_tier": null,
+      "public_access_tier": "Contributory / Buy-In",
+      "price_level_index_us_100": 78.7,
+      "lowest_disaster_risk_rank": null
+    },
+    {
+      "slug": "cyprus",
+      "country": "Cyprus",
+      "iso2": "CY",
+      "iso3": "CYP",
+      "iso3_unit": "CYP",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/cyprus",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/cyprus",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://www.gesy.org.cy/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "EM-DAT via OWID",
+          "indicator": "total_dead_per_100k_people_all_disasters_decadal",
+          "year": "2020",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "disaster_deaths_per_100k_decadal": 5.555,
+      "earthquake_deaths_per_100k": 0.0,
+      "flood_deaths_per_100k": 0.0,
+      "extreme_weather_deaths_per_100k": 0.0,
+      "disaster_risk_tier": "Elevated",
+      "public_access_tier": "Contributory / Buy-In",
+      "price_level_index_us_100": 66.9,
+      "lowest_disaster_risk_rank": 98
+    },
+    {
+      "slug": "czech-republic",
+      "country": "Czech Republic",
+      "iso2": "CZ",
+      "iso3": "CZE",
+      "iso3_unit": "CZE",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/czech-republic",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/czech-republic",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://ipc.gov.cz/en/life-in-czechia/health-insurance/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://www.vzp.cz/en",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "EM-DAT via OWID",
+          "indicator": "total_dead_per_100k_people_all_disasters_decadal",
+          "year": "2020",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "disaster_deaths_per_100k_decadal": 1.799,
+      "earthquake_deaths_per_100k": 0.0,
+      "flood_deaths_per_100k": 0.003,
+      "extreme_weather_deaths_per_100k": 0.028,
+      "disaster_risk_tier": "Elevated",
+      "public_access_tier": "Private Required / Limited Public",
+      "price_level_index_us_100": 67.0,
+      "lowest_disaster_risk_rank": 76
+    },
+    {
+      "slug": "denmark",
+      "country": "Denmark",
+      "iso2": "DK",
+      "iso3": "DNK",
+      "iso3_unit": "DNK",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/denmark",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/denmark",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://lifeindenmark.borger.dk/healthcare/healthcare-in-denmark",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://www.sundhed.dk/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "EM-DAT via OWID",
+          "indicator": "total_dead_per_100k_people_all_disasters_decadal",
+          "year": "2020",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "disaster_deaths_per_100k_decadal": 1.534,
+      "earthquake_deaths_per_100k": 0.0,
+      "flood_deaths_per_100k": 0.0,
+      "extreme_weather_deaths_per_100k": 0.002,
+      "disaster_risk_tier": "Elevated",
+      "public_access_tier": "Universal on Residency",
+      "price_level_index_us_100": 104.5,
+      "lowest_disaster_risk_rank": 74
+    },
+    {
+      "slug": "dominica",
+      "country": "Dominica",
+      "iso2": "DM",
+      "iso3": "DMA",
+      "iso3_unit": "DMA",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/dominica",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/dominica",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://windominica.gov.dm/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "EM-DAT via OWID",
+          "indicator": "total_dead_per_100k_people_all_disasters_decadal",
+          "year": "2020",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "disaster_deaths_per_100k_decadal": 0.0,
+      "earthquake_deaths_per_100k": 0.0,
+      "flood_deaths_per_100k": 0.0,
+      "extreme_weather_deaths_per_100k": 0.0,
+      "disaster_risk_tier": "Low",
+      "public_access_tier": "Private Required / Limited Public",
+      "price_level_index_us_100": 57.7,
+      "lowest_disaster_risk_rank": 1
+    },
+    {
+      "slug": "dominican-republic",
+      "country": "Dominican Republic",
+      "iso2": "DO",
+      "iso3": "DOM",
+      "iso3_unit": "DOM",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/dominican-republic",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/dominican-republic",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://www.sisalril.gob.do/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://www.arssenasa.gob.do/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "EM-DAT via OWID",
+          "indicator": "total_dead_per_100k_people_all_disasters_decadal",
+          "year": "2020",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "disaster_deaths_per_100k_decadal": 0.087,
+      "earthquake_deaths_per_100k": 0.0,
+      "flood_deaths_per_100k": 0.06,
+      "extreme_weather_deaths_per_100k": 0.027,
+      "disaster_risk_tier": "Low",
+      "public_access_tier": "Private Required / Limited Public",
+      "price_level_index_us_100": 38.4,
+      "lowest_disaster_risk_rank": 38
+    },
+    {
+      "slug": "ecuador",
+      "country": "Ecuador",
+      "iso2": "EC",
+      "iso3": "ECU",
+      "iso3_unit": "ECU",
+      "region": "South America",
+      "hub_url": "https://pastcustoms.com/expat/ecuador",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/ecuador",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://www.iess.gob.ec/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://www.cancilleria.gob.ec/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "EM-DAT via OWID",
+          "indicator": "total_dead_per_100k_people_all_disasters_decadal",
+          "year": "2020",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "disaster_deaths_per_100k_decadal": 0.249,
+      "earthquake_deaths_per_100k": 0.012,
+      "flood_deaths_per_100k": 0.108,
+      "extreme_weather_deaths_per_100k": 0.054,
+      "disaster_risk_tier": "Moderate",
+      "public_access_tier": "Contributory / Buy-In",
+      "price_level_index_us_100": 44.2,
+      "lowest_disaster_risk_rank": 54
+    },
+    {
+      "slug": "egypt",
+      "country": "Egypt",
+      "iso2": "EG",
+      "iso3": "EGY",
+      "iso3_unit": "EGY",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/egypt",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/egypt",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://eg.usembassy.gov/u-s-citizen-services/doctors/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "EM-DAT via OWID",
+          "indicator": "total_dead_per_100k_people_all_disasters_decadal",
+          "year": "2020",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "disaster_deaths_per_100k_decadal": 0.006,
+      "earthquake_deaths_per_100k": 0.0,
+      "flood_deaths_per_100k": 0.006,
+      "extreme_weather_deaths_per_100k": 0.0,
+      "disaster_risk_tier": "Low",
+      "public_access_tier": "Private Required / Limited Public",
+      "price_level_index_us_100": 15.7,
+      "lowest_disaster_risk_rank": 16
+    },
+    {
+      "slug": "el-salvador",
+      "country": "El Salvador",
+      "iso2": "SV",
+      "iso3": "SLV",
+      "iso3_unit": "SLV",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/el-salvador",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/el-salvador",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://sv.usembassy.gov/u-s-citizen-services/doctors/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "EM-DAT via OWID",
+          "indicator": "total_dead_per_100k_people_all_disasters_decadal",
+          "year": "2020",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "disaster_deaths_per_100k_decadal": 0.258,
+      "earthquake_deaths_per_100k": 0.0,
+      "flood_deaths_per_100k": 0.011,
+      "extreme_weather_deaths_per_100k": 0.15,
+      "disaster_risk_tier": "Moderate",
+      "public_access_tier": "Private Required / Limited Public",
+      "price_level_index_us_100": 46.9,
+      "lowest_disaster_risk_rank": 56
+    },
+    {
+      "slug": "england",
+      "country": "England",
+      "iso2": "GB",
+      "iso3": "GBR",
+      "iso3_unit": "GBR-ENG",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/england",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/england",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://www.gov.uk/healthcare-immigration-application/how-much-pay",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://www.nhs.uk/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "EM-DAT via OWID",
+          "indicator": "total_dead_per_100k_people_all_disasters_decadal",
+          "year": "2020",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "sovereign (UK-wide)",
+      "uk_national_proxy": true,
+      "disaster_deaths_per_100k_decadal": 2.122,
+      "earthquake_deaths_per_100k": 0.0,
+      "flood_deaths_per_100k": 0.0,
+      "extreme_weather_deaths_per_100k": 0.004,
+      "disaster_risk_tier": "Elevated",
+      "public_access_tier": "Contributory / Buy-In",
+      "price_level_index_us_100": 92.4,
+      "lowest_disaster_risk_rank": 78
+    },
+    {
+      "slug": "estonia",
+      "country": "Estonia",
+      "iso2": "EE",
+      "iso3": "EST",
+      "iso3_unit": "EST",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/estonia",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/estonia",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://www.tervisekassa.ee/en/people/health-insurance/voluntary-insurance",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://www.politsei.ee/en",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "EM-DAT via OWID",
+          "indicator": "total_dead_per_100k_people_all_disasters_decadal",
+          "year": "2020",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "disaster_deaths_per_100k_decadal": 3.991,
+      "earthquake_deaths_per_100k": 0.0,
+      "flood_deaths_per_100k": 0.0,
+      "extreme_weather_deaths_per_100k": 0.0,
+      "disaster_risk_tier": "Elevated",
+      "public_access_tier": "Contributory / Buy-In",
+      "price_level_index_us_100": 75.9,
+      "lowest_disaster_risk_rank": 92
+    },
+    {
+      "slug": "fiji",
+      "country": "Fiji",
+      "iso2": "FJ",
+      "iso3": "FJI",
+      "iso3_unit": "FJI",
+      "region": "Oceania",
+      "hub_url": "https://pastcustoms.com/expat/fiji",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/fiji",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Fiji.html",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "EM-DAT via OWID",
+          "indicator": "total_dead_per_100k_people_all_disasters_decadal",
+          "year": "2020",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "disaster_deaths_per_100k_decadal": 0.249,
+      "earthquake_deaths_per_100k": 0.0,
+      "flood_deaths_per_100k": 0.0,
+      "extreme_weather_deaths_per_100k": 0.249,
+      "disaster_risk_tier": "Moderate",
+      "public_access_tier": "Private Required / Limited Public",
+      "price_level_index_us_100": 38.7,
+      "lowest_disaster_risk_rank": 55
+    },
+    {
+      "slug": "finland",
+      "country": "Finland",
+      "iso2": "FI",
+      "iso3": "FIN",
+      "iso3_unit": "FIN",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/finland",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/finland",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://www.kela.fi/from-other-countries-to-finland-medical-care",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://migri.fi/en/insurance",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "EM-DAT via OWID",
+          "indicator": "total_dead_per_100k_people_all_disasters_decadal",
+          "year": "2020",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "disaster_deaths_per_100k_decadal": 1.582,
+      "earthquake_deaths_per_100k": 0.0,
+      "flood_deaths_per_100k": 0.0,
+      "extreme_weather_deaths_per_100k": 0.0,
+      "disaster_risk_tier": "Elevated",
+      "public_access_tier": "Universal on Residency",
+      "price_level_index_us_100": 90.6,
+      "lowest_disaster_risk_rank": 75
+    },
+    {
+      "slug": "france",
+      "country": "France",
+      "iso2": "FR",
+      "iso3": "FRA",
+      "iso3_unit": "FRA",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/france",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/france",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://www.urssaf.fr/accueil/particulier/beneficiaire-puma.html",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://www.ameli.fr/assure/droits-demarches/principes/protection-universelle-maladie",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "EM-DAT via OWID",
+          "indicator": "total_dead_per_100k_people_all_disasters_decadal",
+          "year": "2020",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "disaster_deaths_per_100k_decadal": 3.021,
+      "earthquake_deaths_per_100k": 0.0,
+      "flood_deaths_per_100k": 0.002,
+      "extreme_weather_deaths_per_100k": 0.01,
+      "disaster_risk_tier": "Elevated",
+      "public_access_tier": "Wait Period Required",
+      "price_level_index_us_100": 82.8,
+      "lowest_disaster_risk_rank": 84
+    },
+    {
+      "slug": "georgia",
+      "country": "Georgia",
+      "iso2": "GE",
+      "iso3": "GEO",
+      "iso3_unit": "GEO",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/georgia",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/georgia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://www.moh.gov.ge/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "EM-DAT via OWID",
+          "indicator": "total_dead_per_100k_people_all_disasters_decadal",
+          "year": "2020",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "disaster_deaths_per_100k_decadal": 0.079,
+      "earthquake_deaths_per_100k": 0.0,
+      "flood_deaths_per_100k": 0.0,
+      "extreme_weather_deaths_per_100k": 0.011,
+      "disaster_risk_tier": "Low",
+      "public_access_tier": "Private Required / Limited Public",
+      "price_level_index_us_100": 39.7,
+      "lowest_disaster_risk_rank": 36
+    },
+    {
+      "slug": "germany",
+      "country": "Germany",
+      "iso2": "DE",
+      "iso3": "DEU",
+      "iso3_unit": "DEU",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/germany",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/germany",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://www.bundesgesundheitsministerium.de/en/topics/health-guide-for-asylum-seekers/german-healthcare-system.html",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://www.make-it-in-germany.com/en/living-in-germany/money-insurance/health-insurance",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "EM-DAT via OWID",
+          "indicator": "total_dead_per_100k_people_all_disasters_decadal",
+          "year": "2020",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "disaster_deaths_per_100k_decadal": 3.987,
+      "earthquake_deaths_per_100k": 0.0,
+      "flood_deaths_per_100k": 0.041,
+      "extreme_weather_deaths_per_100k": 0.004,
+      "disaster_risk_tier": "Elevated",
+      "public_access_tier": "Contributory / Buy-In",
+      "price_level_index_us_100": 81.2,
+      "lowest_disaster_risk_rank": 91
+    },
+    {
+      "slug": "ghana",
+      "country": "Ghana",
+      "iso2": "GH",
+      "iso3": "GHA",
+      "iso3_unit": "GHA",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/ghana",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/ghana",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Ghana.html",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "EM-DAT via OWID",
+          "indicator": "total_dead_per_100k_people_all_disasters_decadal",
+          "year": "2020",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "disaster_deaths_per_100k_decadal": 0.01,
+      "earthquake_deaths_per_100k": 0.0,
+      "flood_deaths_per_100k": 0.01,
+      "extreme_weather_deaths_per_100k": 0.0,
+      "disaster_risk_tier": "Low",
+      "public_access_tier": "Private Required / Limited Public",
+      "price_level_index_us_100": 41.8,
+      "lowest_disaster_risk_rank": 18
+    },
+    {
+      "slug": "greece",
+      "country": "Greece",
+      "iso2": "GR",
+      "iso3": "GRC",
+      "iso3_unit": "GRC",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/greece",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/greece",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://www.eopyy.gov.gr/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "EM-DAT via OWID",
+          "indicator": "total_dead_per_100k_people_all_disasters_decadal",
+          "year": "2020",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "disaster_deaths_per_100k_decadal": 20.851,
+      "earthquake_deaths_per_100k": 0.004,
+      "flood_deaths_per_100k": 0.034,
+      "extreme_weather_deaths_per_100k": 0.005,
+      "disaster_risk_tier": "Elevated",
+      "public_access_tier": "Contributory / Buy-In",
+      "price_level_index_us_100": 65.5,
+      "lowest_disaster_risk_rank": 107
+    },
+    {
+      "slug": "grenada",
+      "country": "Grenada",
+      "iso2": "GD",
+      "iso3": "GRD",
+      "iso3_unit": "GRD",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/grenada",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/grenada",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Grenada.html",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "EM-DAT via OWID",
+          "indicator": "total_dead_per_100k_people_all_disasters_decadal",
+          "year": "2020",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "disaster_deaths_per_100k_decadal": 0.975,
+      "earthquake_deaths_per_100k": 0.0,
+      "flood_deaths_per_100k": 0.0,
+      "extreme_weather_deaths_per_100k": 0.975,
+      "disaster_risk_tier": "Moderate",
+      "public_access_tier": "Private Required / Limited Public",
+      "price_level_index_us_100": 61.8,
+      "lowest_disaster_risk_rank": 70
+    },
+    {
+      "slug": "guatemala",
+      "country": "Guatemala",
+      "iso2": "GT",
+      "iso3": "GTM",
+      "iso3_unit": "GTM",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/guatemala",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/guatemala",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://www.mspas.gob.gt/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://www.igssgt.org/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "EM-DAT via OWID",
+          "indicator": "total_dead_per_100k_people_all_disasters_decadal",
+          "year": "2020",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "disaster_deaths_per_100k_decadal": 0.36,
+      "earthquake_deaths_per_100k": 0.016,
+      "flood_deaths_per_100k": 0.118,
+      "extreme_weather_deaths_per_100k": 0.158,
+      "disaster_risk_tier": "Moderate",
+      "public_access_tier": "Private Required / Limited Public",
+      "price_level_index_us_100": 44.7,
+      "lowest_disaster_risk_rank": 64
+    },
+    {
+      "slug": "honduras",
+      "country": "Honduras",
+      "iso2": "HN",
+      "iso3": "HND",
+      "iso3_unit": "HND",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/honduras",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/honduras",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://www.salud.gob.hn/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://www.ihss.hn/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "EM-DAT via OWID",
+          "indicator": "total_dead_per_100k_people_all_disasters_decadal",
+          "year": "2020",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "disaster_deaths_per_100k_decadal": 0.238,
+      "earthquake_deaths_per_100k": 0.0,
+      "flood_deaths_per_100k": 0.037,
+      "extreme_weather_deaths_per_100k": 0.201,
+      "disaster_risk_tier": "Moderate",
+      "public_access_tier": "Private Required / Limited Public",
+      "price_level_index_us_100": 48.6,
+      "lowest_disaster_risk_rank": 52
+    },
+    {
+      "slug": "hong-kong",
+      "country": "Hong Kong",
+      "iso2": "HK",
+      "iso3": "HKG",
+      "iso3_unit": "HKG",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/hong-kong",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/hong-kong",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://www.ha.org.hk/visitor/ha_visitor_index.asp?Content_ID=10045&Lang=ENG",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "EM-DAT via OWID",
+          "indicator": "total_dead_per_100k_people_all_disasters_decadal",
+          "year": "2020",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "disaster_deaths_per_100k_decadal": 0.004,
+      "earthquake_deaths_per_100k": 0.0,
+      "flood_deaths_per_100k": 0.0,
+      "extreme_weather_deaths_per_100k": 0.004,
+      "disaster_risk_tier": "Low",
+      "public_access_tier": "Universal on Residency",
+      "price_level_index_us_100": 74.0,
+      "lowest_disaster_risk_rank": 14
+    },
+    {
+      "slug": "hungary",
+      "country": "Hungary",
+      "iso2": "HU",
+      "iso3": "HUN",
+      "iso3_unit": "HUN",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/hungary",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/hungary",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://www.neak.gov.hu/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://nav.gov.hu/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "EM-DAT via OWID",
+          "indicator": "total_dead_per_100k_people_all_disasters_decadal",
+          "year": "2020",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "disaster_deaths_per_100k_decadal": 3.858,
+      "earthquake_deaths_per_100k": 0.0,
+      "flood_deaths_per_100k": 0.0,
+      "extreme_weather_deaths_per_100k": 0.0,
+      "disaster_risk_tier": "Elevated",
+      "public_access_tier": "Contributory / Buy-In",
+      "price_level_index_us_100": 57.9,
+      "lowest_disaster_risk_rank": 90
+    },
+    {
+      "slug": "iceland",
+      "country": "Iceland",
+      "iso2": "IS",
+      "iso3": "ISL",
+      "iso3_unit": "ISL",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/iceland",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/iceland",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://island.is/en/o/icelandic-health-insurance",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "EM-DAT via OWID",
+          "indicator": "total_dead_per_100k_people_all_disasters_decadal",
+          "year": "2020",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "disaster_deaths_per_100k_decadal": 0.0,
+      "earthquake_deaths_per_100k": 0.0,
+      "flood_deaths_per_100k": 0.0,
+      "extreme_weather_deaths_per_100k": 0.0,
+      "disaster_risk_tier": "Low",
+      "public_access_tier": "Wait Period Required",
+      "price_level_index_us_100": 129.7,
+      "lowest_disaster_risk_rank": 1
+    },
+    {
+      "slug": "india",
+      "country": "India",
+      "iso2": "IN",
+      "iso3": "IND",
+      "iso3_unit": "IND",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/india",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/india",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://in.usembassy.gov/u-s-citizen-services/doctors/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "EM-DAT via OWID",
+          "indicator": "total_dead_per_100k_people_all_disasters_decadal",
+          "year": "2020",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "disaster_deaths_per_100k_decadal": 0.114,
+      "earthquake_deaths_per_100k": 0.0,
+      "flood_deaths_per_100k": 0.087,
+      "extreme_weather_deaths_per_100k": 0.008,
+      "disaster_risk_tier": "Low",
+      "public_access_tier": "Private Required / Limited Public",
+      "price_level_index_us_100": 22.8,
+      "lowest_disaster_risk_rank": 41
+    },
+    {
+      "slug": "indonesia",
+      "country": "Indonesia",
+      "iso2": "ID",
+      "iso3": "IDN",
+      "iso3_unit": "IDN",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/indonesia",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/indonesia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://www.bpjs-kesehatan.go.id/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "EM-DAT via OWID",
+          "indicator": "total_dead_per_100k_people_all_disasters_decadal",
+          "year": "2020",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "disaster_deaths_per_100k_decadal": 0.166,
+      "earthquake_deaths_per_100k": 0.03,
+      "flood_deaths_per_100k": 0.032,
+      "extreme_weather_deaths_per_100k": 0.08,
+      "disaster_risk_tier": "Low",
+      "public_access_tier": "Wait Period Required",
+      "price_level_index_us_100": 30.7,
+      "lowest_disaster_risk_rank": 48
+    },
+    {
+      "slug": "ireland",
+      "country": "Ireland",
+      "iso2": "IE",
+      "iso3": "IRL",
+      "iso3_unit": "IRL",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/ireland",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/ireland",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://www2.hse.ie/services/schemes-allowances/medical-cards/other-countries/moving-to-ireland/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://www.irishimmigration.ie/coming-to-live-in-ireland/i-want-to-retire-to-ireland/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "EM-DAT via OWID",
+          "indicator": "total_dead_per_100k_people_all_disasters_decadal",
+          "year": "2020",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "disaster_deaths_per_100k_decadal": 0.376,
+      "earthquake_deaths_per_100k": 0.0,
+      "flood_deaths_per_100k": 0.0,
+      "extreme_weather_deaths_per_100k": 0.003,
+      "disaster_risk_tier": "Moderate",
+      "public_access_tier": "Wait Period Required",
+      "price_level_index_us_100": 102.1,
+      "lowest_disaster_risk_rank": 66
+    },
+    {
+      "slug": "israel",
+      "country": "Israel",
+      "iso2": "IL",
+      "iso3": "ISR",
+      "iso3_unit": "ISR",
+      "region": "Middle East",
+      "hub_url": "https://pastcustoms.com/expat/israel",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/israel",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://www.gov.il/en/departments/ministry_of_health/govil-landing-page",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "EM-DAT via OWID",
+          "indicator": "total_dead_per_100k_people_all_disasters_decadal",
+          "year": "2020",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "disaster_deaths_per_100k_decadal": 0.011,
+      "earthquake_deaths_per_100k": 0.0,
+      "flood_deaths_per_100k": 0.011,
+      "extreme_weather_deaths_per_100k": 0.0,
+      "disaster_risk_tier": "Low",
+      "public_access_tier": "Universal on Residency",
+      "price_level_index_us_100": 105.9,
+      "lowest_disaster_risk_rank": 19
+    },
+    {
+      "slug": "italy",
+      "country": "Italy",
+      "iso2": "IT",
+      "iso3": "ITA",
+      "iso3_unit": "ITA",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/italy",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/italy",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://www.salute.gov.it/portale/assistenzaSanitaria/dettaglioContenutiAssistenzaSanitaria.jsp?id=1764",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://www.uslcentro.toscana.it/italiani-all-estero-e-stranieri/iscrizione-volontaria-al-s-s-r-assistenza-sanitaria-ai-cittadini-non-appartenenti-all-u-e",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "EM-DAT via OWID",
+          "indicator": "total_dead_per_100k_people_all_disasters_decadal",
+          "year": "2020",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "disaster_deaths_per_100k_decadal": 13.6,
+      "earthquake_deaths_per_100k": 0.0,
+      "flood_deaths_per_100k": 0.011,
+      "extreme_weather_deaths_per_100k": 0.007,
+      "disaster_risk_tier": "Elevated",
+      "public_access_tier": "Contributory / Buy-In",
+      "price_level_index_us_100": 72.9,
+      "lowest_disaster_risk_rank": 105
+    },
+    {
+      "slug": "jamaica",
+      "country": "Jamaica",
+      "iso2": "JM",
+      "iso3": "JAM",
+      "iso3_unit": "JAM",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/jamaica",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/jamaica",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://jm.usembassy.gov/u-s-citizen-services/medical-assistance/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "EM-DAT via OWID",
+          "indicator": "total_dead_per_100k_people_all_disasters_decadal",
+          "year": "2020",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "disaster_deaths_per_100k_decadal": 0.342,
+      "earthquake_deaths_per_100k": 0.0,
+      "flood_deaths_per_100k": 0.0,
+      "extreme_weather_deaths_per_100k": 0.342,
+      "disaster_risk_tier": "Moderate",
+      "public_access_tier": "Private Required / Limited Public",
+      "price_level_index_us_100": 61.7,
+      "lowest_disaster_risk_rank": 60
+    },
+    {
+      "slug": "japan",
+      "country": "Japan",
+      "iso2": "JP",
+      "iso3": "JPN",
+      "iso3_unit": "JPN",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/japan",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/japan",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://www.mhlw.go.jp/english/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "EM-DAT via OWID",
+          "indicator": "total_dead_per_100k_people_all_disasters_decadal",
+          "year": "2020",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "disaster_deaths_per_100k_decadal": 0.146,
+      "earthquake_deaths_per_100k": 0.086,
+      "flood_deaths_per_100k": 0.014,
+      "extreme_weather_deaths_per_100k": 0.019,
+      "disaster_risk_tier": "Low",
+      "public_access_tier": "Universal on Residency",
+      "price_level_index_us_100": 69.0,
+      "lowest_disaster_risk_rank": 44
+    },
+    {
+      "slug": "jordan",
+      "country": "Jordan",
+      "iso2": "JO",
+      "iso3": "JOR",
+      "iso3_unit": "JOR",
+      "region": "Middle East",
+      "hub_url": "https://pastcustoms.com/expat/jordan",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/jordan",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://jo.usembassy.gov/u-s-citizen-services/medical-assistance/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "EM-DAT via OWID",
+          "indicator": "total_dead_per_100k_people_all_disasters_decadal",
+          "year": "2020",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "disaster_deaths_per_100k_decadal": 0.0,
+      "earthquake_deaths_per_100k": 0.0,
+      "flood_deaths_per_100k": 0.0,
+      "extreme_weather_deaths_per_100k": 0.0,
+      "disaster_risk_tier": "Low",
+      "public_access_tier": "Private Required / Limited Public",
+      "price_level_index_us_100": 44.8,
+      "lowest_disaster_risk_rank": 1
+    },
+    {
+      "slug": "kenya",
+      "country": "Kenya",
+      "iso2": "KE",
+      "iso3": "KEN",
+      "iso3_unit": "KEN",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/kenya",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/kenya",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://ke.usembassy.gov/u-s-citizen-services/doctors/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "EM-DAT via OWID",
+          "indicator": "total_dead_per_100k_people_all_disasters_decadal",
+          "year": "2020",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "disaster_deaths_per_100k_decadal": 0.265,
+      "earthquake_deaths_per_100k": 0.0,
+      "flood_deaths_per_100k": 0.248,
+      "extreme_weather_deaths_per_100k": 0.004,
+      "disaster_risk_tier": "Moderate",
+      "public_access_tier": "Private Required / Limited Public",
+      "price_level_index_us_100": 34.8,
+      "lowest_disaster_risk_rank": 57
+    },
+    {
+      "slug": "laos",
+      "country": "Laos",
+      "iso2": "LA",
+      "iso3": "LAO",
+      "iso3_unit": "LAO",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/laos",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/laos",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://la.usembassy.gov/u-s-citizen-services/doctors/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "EM-DAT via OWID",
+          "indicator": "total_dead_per_100k_people_all_disasters_decadal",
+          "year": "2020",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "disaster_deaths_per_100k_decadal": 0.07,
+      "earthquake_deaths_per_100k": 0.0,
+      "flood_deaths_per_100k": 0.039,
+      "extreme_weather_deaths_per_100k": 0.031,
+      "disaster_risk_tier": "Low",
+      "public_access_tier": "Private Required / Limited Public",
+      "price_level_index_us_100": 28.7,
+      "lowest_disaster_risk_rank": 33
+    },
+    {
+      "slug": "latvia",
+      "country": "Latvia",
+      "iso2": "LV",
+      "iso3": "LVA",
+      "iso3_unit": "LVA",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/latvia",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/latvia",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://www.vmnvd.gov.lv/en/state-paid-health-care-services",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://www.pmlp.gov.lv/en/health-insurance",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "EM-DAT via OWID",
+          "indicator": "total_dead_per_100k_people_all_disasters_decadal",
+          "year": "2020",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "disaster_deaths_per_100k_decadal": 2.342,
+      "earthquake_deaths_per_100k": 0.0,
+      "flood_deaths_per_100k": 0.0,
+      "extreme_weather_deaths_per_100k": 0.0,
+      "disaster_risk_tier": "Elevated",
+      "public_access_tier": "Private Required / Limited Public",
+      "price_level_index_us_100": 62.4,
+      "lowest_disaster_risk_rank": 83
+    },
+    {
+      "slug": "lithuania",
+      "country": "Lithuania",
+      "iso2": "LT",
+      "iso3": "LTU",
+      "iso3_unit": "LTU",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/lithuania",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/lithuania",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://www.sodra.lt/en/situations/information-for-self-employed-persons/i-want-to-know-about-psd",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://ligoniukasa.lrv.lt/en/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "EM-DAT via OWID",
+          "indicator": "total_dead_per_100k_people_all_disasters_decadal",
+          "year": "2020",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "disaster_deaths_per_100k_decadal": 5.186,
+      "earthquake_deaths_per_100k": 0.0,
+      "flood_deaths_per_100k": 0.0,
+      "extreme_weather_deaths_per_100k": 0.0,
+      "disaster_risk_tier": "Elevated",
+      "public_access_tier": "Contributory / Buy-In",
+      "price_level_index_us_100": 62.1,
+      "lowest_disaster_risk_rank": 97
+    },
+    {
+      "slug": "luxembourg",
+      "country": "Luxembourg",
+      "iso2": "LU",
+      "iso3": "LUX",
+      "iso3_unit": "LUX",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/luxembourg",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/luxembourg",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://cns.public.lu/en.html",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "EM-DAT via OWID",
+          "indicator": "total_dead_per_100k_people_all_disasters_decadal",
+          "year": "2020",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "disaster_deaths_per_100k_decadal": 2.136,
+      "earthquake_deaths_per_100k": 0.0,
+      "flood_deaths_per_100k": 0.0,
+      "extreme_weather_deaths_per_100k": 0.0,
+      "disaster_risk_tier": "Elevated",
+      "public_access_tier": "Contributory / Buy-In",
+      "price_level_index_us_100": 98.6,
+      "lowest_disaster_risk_rank": 82
+    },
+    {
+      "slug": "malaysia",
+      "country": "Malaysia",
+      "iso2": "MY",
+      "iso3": "MYS",
+      "iso3_unit": "MYS",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/malaysia",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/malaysia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://www.moh.gov.my/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "EM-DAT via OWID",
+          "indicator": "total_dead_per_100k_people_all_disasters_decadal",
+          "year": "2020",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "disaster_deaths_per_100k_decadal": 0.064,
+      "earthquake_deaths_per_100k": 0.0,
+      "flood_deaths_per_100k": 0.051,
+      "extreme_weather_deaths_per_100k": 0.0,
+      "disaster_risk_tier": "Low",
+      "public_access_tier": "Private Required / Limited Public",
+      "price_level_index_us_100": 33.4,
+      "lowest_disaster_risk_rank": 30
+    },
+    {
+      "slug": "malta",
+      "country": "Malta",
+      "iso2": "MT",
+      "iso3": "MLT",
+      "iso3_unit": "MLT",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/malta",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/malta",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://residencymalta.gov.mt/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://health.gov.mt/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "EM-DAT via OWID",
+          "indicator": "total_dead_per_100k_people_all_disasters_decadal",
+          "year": "2020",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "disaster_deaths_per_100k_decadal": 4.875,
+      "earthquake_deaths_per_100k": 0.0,
+      "flood_deaths_per_100k": 0.0,
+      "extreme_weather_deaths_per_100k": 0.0,
+      "disaster_risk_tier": "Elevated",
+      "public_access_tier": "Private Required / Limited Public",
+      "price_level_index_us_100": 69.0,
+      "lowest_disaster_risk_rank": 95
+    },
+    {
+      "slug": "mauritius",
+      "country": "Mauritius",
+      "iso2": "MU",
+      "iso3": "MUS",
+      "iso3_unit": "MUS",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/mauritius",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/mauritius",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Mauritius.html",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "EM-DAT via OWID",
+          "indicator": "total_dead_per_100k_people_all_disasters_decadal",
+          "year": "2020",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "disaster_deaths_per_100k_decadal": 0.045,
+      "earthquake_deaths_per_100k": 0.0,
+      "flood_deaths_per_100k": 0.0,
+      "extreme_weather_deaths_per_100k": 0.045,
+      "disaster_risk_tier": "Low",
+      "public_access_tier": "Universal on Residency",
+      "price_level_index_us_100": 43.7,
+      "lowest_disaster_risk_rank": 25
+    },
+    {
+      "slug": "mexico",
+      "country": "Mexico",
+      "iso2": "MX",
+      "iso3": "MEX",
+      "iso3_unit": "MEX",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/mexico",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/mexico",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://www.imss.gob.mx/derechoH/segurosalud-familia",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://www.gob.mx/sre",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "EM-DAT via OWID",
+          "indicator": "total_dead_per_100k_people_all_disasters_decadal",
+          "year": "2020",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "disaster_deaths_per_100k_decadal": 0.069,
+      "earthquake_deaths_per_100k": 0.002,
+      "flood_deaths_per_100k": 0.021,
+      "extreme_weather_deaths_per_100k": 0.027,
+      "disaster_risk_tier": "Low",
+      "public_access_tier": "Contributory / Buy-In",
+      "price_level_index_us_100": 58.8,
+      "lowest_disaster_risk_rank": 32
+    },
+    {
+      "slug": "monaco",
+      "country": "Monaco",
+      "iso2": "MC",
+      "iso3": "MCO",
+      "iso3_unit": "MCO",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/monaco",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/monaco",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://www.caisses-sociales.mc/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://monservicepublic.gouv.mc/en/themes/nationality-and-residency/residency/new-entrants/how-to-apply-for-a-residence-permit",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "EM-DAT via OWID",
+          "indicator": "total_dead_per_100k_people_all_disasters_decadal",
+          "year": "N/A",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "disaster_deaths_per_100k_decadal": null,
+      "earthquake_deaths_per_100k": null,
+      "flood_deaths_per_100k": null,
+      "extreme_weather_deaths_per_100k": null,
+      "disaster_risk_tier": null,
+      "public_access_tier": "Contributory / Buy-In",
+      "price_level_index_us_100": null,
+      "lowest_disaster_risk_rank": null
+    },
+    {
+      "slug": "mongolia",
+      "country": "Mongolia",
+      "iso2": "MN",
+      "iso3": "MNG",
+      "iso3_unit": "MNG",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/mongolia",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/mongolia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://mn.usembassy.gov/u-s-citizen-services/doctors/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "EM-DAT via OWID",
+          "indicator": "total_dead_per_100k_people_all_disasters_decadal",
+          "year": "2020",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "disaster_deaths_per_100k_decadal": 0.173,
+      "earthquake_deaths_per_100k": 0.0,
+      "flood_deaths_per_100k": 0.06,
+      "extreme_weather_deaths_per_100k": 0.104,
+      "disaster_risk_tier": "Low",
+      "public_access_tier": "Private Required / Limited Public",
+      "price_level_index_us_100": 33.3,
+      "lowest_disaster_risk_rank": 49
+    },
+    {
+      "slug": "montenegro",
+      "country": "Montenegro",
+      "iso2": "ME",
+      "iso3": "MNE",
+      "iso3_unit": "MNE",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/montenegro",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/montenegro",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://digitalnomads.gov.me/article/legal-status-for-nomads",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "EM-DAT via OWID",
+          "indicator": "total_dead_per_100k_people_all_disasters_decadal",
+          "year": "2020",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "disaster_deaths_per_100k_decadal": 5.107,
+      "earthquake_deaths_per_100k": 0.0,
+      "flood_deaths_per_100k": 0.0,
+      "extreme_weather_deaths_per_100k": 0.0,
+      "disaster_risk_tier": "Elevated",
+      "public_access_tier": "Private Required / Limited Public",
+      "price_level_index_us_100": 49.5,
+      "lowest_disaster_risk_rank": 96
+    },
+    {
+      "slug": "morocco",
+      "country": "Morocco",
+      "iso2": "MA",
+      "iso3": "MAR",
+      "iso3_unit": "MAR",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/morocco",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/morocco",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://ma.usembassy.gov/u-s-citizen-services/doctors/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "EM-DAT via OWID",
+          "indicator": "total_dead_per_100k_people_all_disasters_decadal",
+          "year": "2020",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "disaster_deaths_per_100k_decadal": 1.181,
+      "earthquake_deaths_per_100k": 1.116,
+      "flood_deaths_per_100k": 0.053,
+      "extreme_weather_deaths_per_100k": 0.004,
+      "disaster_risk_tier": "Elevated",
+      "public_access_tier": "Private Required / Limited Public",
+      "price_level_index_us_100": 42.3,
+      "lowest_disaster_risk_rank": 71
+    },
+    {
+      "slug": "namibia",
+      "country": "Namibia",
+      "iso2": "NA",
+      "iso3": "NAM",
+      "iso3_unit": "NAM",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/namibia",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/namibia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Namibia.html",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "EM-DAT via OWID",
+          "indicator": "total_dead_per_100k_people_all_disasters_decadal",
+          "year": "2020",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "disaster_deaths_per_100k_decadal": 0.074,
+      "earthquake_deaths_per_100k": 0.0,
+      "flood_deaths_per_100k": 0.074,
+      "extreme_weather_deaths_per_100k": 0.0,
+      "disaster_risk_tier": "Low",
+      "public_access_tier": "Private Required / Limited Public",
+      "price_level_index_us_100": 41.3,
+      "lowest_disaster_risk_rank": 35
+    },
+    {
+      "slug": "nepal",
+      "country": "Nepal",
+      "iso2": "NP",
+      "iso3": "NPL",
+      "iso3_unit": "NPL",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/nepal",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/nepal",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://np.usembassy.gov/u-s-citizen-services/doctors/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "EM-DAT via OWID",
+          "indicator": "total_dead_per_100k_people_all_disasters_decadal",
+          "year": "2020",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "disaster_deaths_per_100k_decadal": 3.789,
+      "earthquake_deaths_per_100k": 0.077,
+      "flood_deaths_per_100k": 3.643,
+      "extreme_weather_deaths_per_100k": 0.017,
+      "disaster_risk_tier": "Elevated",
+      "public_access_tier": "Private Required / Limited Public",
+      "price_level_index_us_100": 28.6,
+      "lowest_disaster_risk_rank": 89
+    },
+    {
+      "slug": "netherlands",
+      "country": "Netherlands",
+      "iso2": "NL",
+      "iso3": "NLD",
+      "iso3_unit": "NLD",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/netherlands",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/netherlands",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/zorgverzekering/premie-zorgverzekering",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://www.government.nl/topics/health-insurance",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "EM-DAT via OWID",
+          "indicator": "total_dead_per_100k_people_all_disasters_decadal",
+          "year": "2020",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "disaster_deaths_per_100k_decadal": 1.497,
+      "earthquake_deaths_per_100k": 0.0,
+      "flood_deaths_per_100k": 0.0,
+      "extreme_weather_deaths_per_100k": 0.005,
+      "disaster_risk_tier": "Elevated",
+      "public_access_tier": "Contributory / Buy-In",
+      "price_level_index_us_100": 86.7,
+      "lowest_disaster_risk_rank": 73
+    },
+    {
+      "slug": "new-zealand",
+      "country": "New Zealand",
+      "iso2": "NZ",
+      "iso3": "NZL",
+      "iso3_unit": "NZL",
+      "region": "Oceania",
+      "hub_url": "https://pastcustoms.com/expat/new-zealand",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/new-zealand",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://www.tewhatuora.govt.nz/corporate-information/our-health-system/eligibility-for-publicly-funded-health-services/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "EM-DAT via OWID",
+          "indicator": "total_dead_per_100k_people_all_disasters_decadal",
+          "year": "2020",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "disaster_deaths_per_100k_decadal": 0.047,
+      "earthquake_deaths_per_100k": 0.0,
+      "flood_deaths_per_100k": 0.011,
+      "extreme_weather_deaths_per_100k": 0.036,
+      "disaster_risk_tier": "Low",
+      "public_access_tier": "Wait Period Required",
+      "price_level_index_us_100": 88.9,
+      "lowest_disaster_risk_rank": 26
+    },
+    {
+      "slug": "nicaragua",
+      "country": "Nicaragua",
+      "iso2": "NI",
+      "iso3": "NIC",
+      "iso3_unit": "NIC",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/nicaragua",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/nicaragua",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Nicaragua.html",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "EM-DAT via OWID",
+          "indicator": "total_dead_per_100k_people_all_disasters_decadal",
+          "year": "2020",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "disaster_deaths_per_100k_decadal": 0.058,
+      "earthquake_deaths_per_100k": 0.0,
+      "flood_deaths_per_100k": 0.0,
+      "extreme_weather_deaths_per_100k": 0.058,
+      "disaster_risk_tier": "Low",
+      "public_access_tier": "Private Required / Limited Public",
+      "price_level_index_us_100": 37.0,
+      "lowest_disaster_risk_rank": 28
+    },
+    {
+      "slug": "north-macedonia",
+      "country": "North Macedonia",
+      "iso2": "MK",
+      "iso3": "MKD",
+      "iso3_unit": "MKD",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/north-macedonia",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/north-macedonia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/NorthMacedonia.html",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "EM-DAT via OWID",
+          "indicator": "total_dead_per_100k_people_all_disasters_decadal",
+          "year": "2020",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "disaster_deaths_per_100k_decadal": 0.008,
+      "earthquake_deaths_per_100k": 0.0,
+      "flood_deaths_per_100k": 0.0,
+      "extreme_weather_deaths_per_100k": 0.0,
+      "disaster_risk_tier": "Low",
+      "public_access_tier": "Contributory / Buy-In",
+      "price_level_index_us_100": 41.0,
+      "lowest_disaster_risk_rank": 17
+    },
+    {
+      "slug": "northern-ireland",
+      "country": "Northern Ireland",
+      "iso2": "GB",
+      "iso3": "GBR",
+      "iso3_unit": "GBR-NIR",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/northern-ireland",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/northern-ireland",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://www.gov.uk/healthcare-immigration-application",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://www.nidirect.gov.uk/information-and-services/health-and-wellbeing",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "EM-DAT via OWID",
+          "indicator": "total_dead_per_100k_people_all_disasters_decadal",
+          "year": "2020",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "sovereign (UK-wide)",
+      "uk_national_proxy": true,
+      "disaster_deaths_per_100k_decadal": 2.122,
+      "earthquake_deaths_per_100k": 0.0,
+      "flood_deaths_per_100k": 0.0,
+      "extreme_weather_deaths_per_100k": 0.004,
+      "disaster_risk_tier": "Elevated",
+      "public_access_tier": "Universal on Residency",
+      "price_level_index_us_100": 92.4,
+      "lowest_disaster_risk_rank": 78
+    },
+    {
+      "slug": "norway",
+      "country": "Norway",
+      "iso2": "NO",
+      "iso3": "NOR",
+      "iso3_unit": "NOR",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/norway",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/norway",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://www.helsenorge.no/en/foreigners-in-norway/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://www.nav.no/en/home/rules-and-regulations/membership-of-the-national-insurance-scheme",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "EM-DAT via OWID",
+          "indicator": "total_dead_per_100k_people_all_disasters_decadal",
+          "year": "2020",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "disaster_deaths_per_100k_decadal": 0.358,
+      "earthquake_deaths_per_100k": 0.0,
+      "flood_deaths_per_100k": 0.0,
+      "extreme_weather_deaths_per_100k": 0.0,
+      "disaster_risk_tier": "Moderate",
+      "public_access_tier": "Universal on Residency",
+      "price_level_index_us_100": 96.2,
+      "lowest_disaster_risk_rank": 63
+    },
+    {
+      "slug": "oman",
+      "country": "Oman",
+      "iso2": "OM",
+      "iso3": "OMN",
+      "iso3_unit": "OMN",
+      "region": "Middle East",
+      "hub_url": "https://pastcustoms.com/expat/oman",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/oman",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://www.moh.gov.om/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "EM-DAT via OWID",
+          "indicator": "total_dead_per_100k_people_all_disasters_decadal",
+          "year": "2020",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "disaster_deaths_per_100k_decadal": 0.146,
+      "earthquake_deaths_per_100k": 0.0,
+      "flood_deaths_per_100k": 0.083,
+      "extreme_weather_deaths_per_100k": 0.063,
+      "disaster_risk_tier": "Low",
+      "public_access_tier": "Private Required / Limited Public",
+      "price_level_index_us_100": 47.3,
+      "lowest_disaster_risk_rank": 45
+    },
+    {
+      "slug": "panama",
+      "country": "Panama",
+      "iso2": "PA",
+      "iso3": "PAN",
+      "iso3_unit": "PAN",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/panama",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/panama",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://www.minsa.gob.pa/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://www.migracion.gob.pa/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "EM-DAT via OWID",
+          "indicator": "total_dead_per_100k_people_all_disasters_decadal",
+          "year": "2020",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "disaster_deaths_per_100k_decadal": 0.348,
+      "earthquake_deaths_per_100k": 0.0,
+      "flood_deaths_per_100k": 0.04,
+      "extreme_weather_deaths_per_100k": 0.308,
+      "disaster_risk_tier": "Moderate",
+      "public_access_tier": "Private Required / Limited Public",
+      "price_level_index_us_100": 49.7,
+      "lowest_disaster_risk_rank": 61
+    },
+    {
+      "slug": "paraguay",
+      "country": "Paraguay",
+      "iso2": "PY",
+      "iso3": "PRY",
+      "iso3_unit": "PRY",
+      "region": "South America",
+      "hub_url": "https://pastcustoms.com/expat/paraguay",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/paraguay",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://www.mspbs.gov.py/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://www.ips.gov.py/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "EM-DAT via OWID",
+          "indicator": "total_dead_per_100k_people_all_disasters_decadal",
+          "year": "2020",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "disaster_deaths_per_100k_decadal": 0.034,
+      "earthquake_deaths_per_100k": 0.0,
+      "flood_deaths_per_100k": 0.034,
+      "extreme_weather_deaths_per_100k": 0.0,
+      "disaster_risk_tier": "Low",
+      "public_access_tier": "Private Required / Limited Public",
+      "price_level_index_us_100": 38.1,
+      "lowest_disaster_risk_rank": 21
+    },
+    {
+      "slug": "peru",
+      "country": "Peru",
+      "iso2": "PE",
+      "iso3": "PER",
+      "iso3_unit": "PER",
+      "region": "South America",
+      "hub_url": "https://pastcustoms.com/expat/peru",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/peru",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://www.gob.pe/sis",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://www.gob.pe/essalud",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "EM-DAT via OWID",
+          "indicator": "total_dead_per_100k_people_all_disasters_decadal",
+          "year": "2020",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "disaster_deaths_per_100k_decadal": 0.118,
+      "earthquake_deaths_per_100k": 0.004,
+      "flood_deaths_per_100k": 0.06,
+      "extreme_weather_deaths_per_100k": 0.003,
+      "disaster_risk_tier": "Low",
+      "public_access_tier": "Contributory / Buy-In",
+      "price_level_index_us_100": 54.0,
+      "lowest_disaster_risk_rank": 42
+    },
+    {
+      "slug": "philippines",
+      "country": "Philippines",
+      "iso2": "PH",
+      "iso3": "PHL",
+      "iso3_unit": "PHL",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/philippines",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/philippines",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://www.philhealth.gov.ph/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "EM-DAT via OWID",
+          "indicator": "total_dead_per_100k_people_all_disasters_decadal",
+          "year": "2020",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "disaster_deaths_per_100k_decadal": 0.353,
+      "earthquake_deaths_per_100k": 0.027,
+      "flood_deaths_per_100k": 0.026,
+      "extreme_weather_deaths_per_100k": 0.279,
+      "disaster_risk_tier": "Moderate",
+      "public_access_tier": "Contributory / Buy-In",
+      "price_level_index_us_100": 35.7,
+      "lowest_disaster_risk_rank": 62
+    },
+    {
+      "slug": "poland",
+      "country": "Poland",
+      "iso2": "PL",
+      "iso3": "POL",
+      "iso3_unit": "POL",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/poland",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/poland",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://www.nfz.gov.pl/dla-pacjenta/ubezpieczenia-w-nfz/ubezpieczenie-dobrowolne/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://www.gov.pl/web/zdrowie",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "EM-DAT via OWID",
+          "indicator": "total_dead_per_100k_people_all_disasters_decadal",
+          "year": "2020",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "disaster_deaths_per_100k_decadal": 1.439,
+      "earthquake_deaths_per_100k": 0.0,
+      "flood_deaths_per_100k": 0.0,
+      "extreme_weather_deaths_per_100k": 0.009,
+      "disaster_risk_tier": "Elevated",
+      "public_access_tier": "Contributory / Buy-In",
+      "price_level_index_us_100": 54.9,
+      "lowest_disaster_risk_rank": 72
+    },
+    {
+      "slug": "portugal",
+      "country": "Portugal",
+      "iso2": "PT",
+      "iso3": "PRT",
+      "iso3_unit": "PRT",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/portugal",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/portugal",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://www.sns24.gov.pt/guia/numero-de-utente-de-saude/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://aima.gov.pt/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "EM-DAT via OWID",
+          "indicator": "total_dead_per_100k_people_all_disasters_decadal",
+          "year": "2020",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "disaster_deaths_per_100k_decadal": 6.836,
+      "earthquake_deaths_per_100k": 0.0,
+      "flood_deaths_per_100k": 0.0,
+      "extreme_weather_deaths_per_100k": 0.005,
+      "disaster_risk_tier": "Elevated",
+      "public_access_tier": "Universal on Residency",
+      "price_level_index_us_100": 64.9,
+      "lowest_disaster_risk_rank": 99
+    },
+    {
+      "slug": "qatar",
+      "country": "Qatar",
+      "iso2": "QA",
+      "iso3": "QAT",
+      "iso3_unit": "QAT",
+      "region": "Middle East",
+      "hub_url": "https://pastcustoms.com/expat/qatar",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/qatar",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://www.moph.gov.qa/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "EM-DAT via OWID",
+          "indicator": "total_dead_per_100k_people_all_disasters_decadal",
+          "year": "2020",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "disaster_deaths_per_100k_decadal": 0.0,
+      "earthquake_deaths_per_100k": 0.0,
+      "flood_deaths_per_100k": 0.0,
+      "extreme_weather_deaths_per_100k": 0.0,
+      "disaster_risk_tier": "Low",
+      "public_access_tier": "Private Required / Limited Public",
+      "price_level_index_us_100": 75.7,
+      "lowest_disaster_risk_rank": 1
+    },
+    {
+      "slug": "romania",
+      "country": "Romania",
+      "iso2": "RO",
+      "iso3": "ROU",
+      "iso3_unit": "ROU",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/romania",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/romania",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://cnas.ro/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "EM-DAT via OWID",
+          "indicator": "total_dead_per_100k_people_all_disasters_decadal",
+          "year": "2020",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "disaster_deaths_per_100k_decadal": 8.61,
+      "earthquake_deaths_per_100k": 0.0,
+      "flood_deaths_per_100k": 0.005,
+      "extreme_weather_deaths_per_100k": 0.007,
+      "disaster_risk_tier": "Elevated",
+      "public_access_tier": "Contributory / Buy-In",
+      "price_level_index_us_100": 48.8,
+      "lowest_disaster_risk_rank": 101
+    },
+    {
+      "slug": "rwanda",
+      "country": "Rwanda",
+      "iso2": "RW",
+      "iso3": "RWA",
+      "iso3_unit": "RWA",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/rwanda",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/rwanda",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Rwanda.html",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "EM-DAT via OWID",
+          "indicator": "total_dead_per_100k_people_all_disasters_decadal",
+          "year": "2020",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "disaster_deaths_per_100k_decadal": 0.3,
+      "earthquake_deaths_per_100k": 0.0,
+      "flood_deaths_per_100k": 0.3,
+      "extreme_weather_deaths_per_100k": 0.0,
+      "disaster_risk_tier": "Moderate",
+      "public_access_tier": "Private Required / Limited Public",
+      "price_level_index_us_100": 26.1,
+      "lowest_disaster_risk_rank": 58
+    },
+    {
+      "slug": "saint-kitts-and-nevis",
+      "country": "Saint Kitts and Nevis",
+      "iso2": "KN",
+      "iso3": "KNA",
+      "iso3_unit": "KNA",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/saint-kitts-and-nevis",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/saint-kitts-and-nevis",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/SaintKittsandNevis.html",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "EM-DAT via OWID",
+          "indicator": "total_dead_per_100k_people_all_disasters_decadal",
+          "year": "2020",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "disaster_deaths_per_100k_decadal": 0.0,
+      "earthquake_deaths_per_100k": 0.0,
+      "flood_deaths_per_100k": 0.0,
+      "extreme_weather_deaths_per_100k": 0.0,
+      "disaster_risk_tier": "Low",
+      "public_access_tier": "Private Required / Limited Public",
+      "price_level_index_us_100": 79.5,
+      "lowest_disaster_risk_rank": 1
+    },
+    {
+      "slug": "saint-lucia",
+      "country": "Saint Lucia",
+      "iso2": "LC",
+      "iso3": "LCA",
+      "iso3_unit": "LCA",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/saint-lucia",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/saint-lucia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://bb.usembassy.gov/u-s-citizen-services/medical-assistance/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "EM-DAT via OWID",
+          "indicator": "total_dead_per_100k_people_all_disasters_decadal",
+          "year": "2020",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "disaster_deaths_per_100k_decadal": 0.08,
+      "earthquake_deaths_per_100k": 0.0,
+      "flood_deaths_per_100k": 0.0,
+      "extreme_weather_deaths_per_100k": 0.08,
+      "disaster_risk_tier": "Low",
+      "public_access_tier": "Private Required / Limited Public",
+      "price_level_index_us_100": 59.1,
+      "lowest_disaster_risk_rank": 37
+    },
+    {
+      "slug": "saudi-arabia",
+      "country": "Saudi Arabia",
+      "iso2": "SA",
+      "iso3": "SAU",
+      "iso3_unit": "SAU",
+      "region": "Middle East",
+      "hub_url": "https://pastcustoms.com/expat/saudi-arabia",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/saudi-arabia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://www.chi.gov.sa/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "EM-DAT via OWID",
+          "indicator": "total_dead_per_100k_people_all_disasters_decadal",
+          "year": "2020",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "disaster_deaths_per_100k_decadal": 0.549,
+      "earthquake_deaths_per_100k": 0.0,
+      "flood_deaths_per_100k": 0.001,
+      "extreme_weather_deaths_per_100k": 0.0,
+      "disaster_risk_tier": "Moderate",
+      "public_access_tier": "Private Required / Limited Public",
+      "price_level_index_us_100": 49.9,
+      "lowest_disaster_risk_rank": 68
+    },
+    {
+      "slug": "scotland",
+      "country": "Scotland",
+      "iso2": "GB",
+      "iso3": "GBR",
+      "iso3_unit": "GBR-SCT",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/scotland",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/scotland",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://www.gov.uk/healthcare-immigration-application",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "EM-DAT via OWID",
+          "indicator": "total_dead_per_100k_people_all_disasters_decadal",
+          "year": "2020",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "sovereign (UK-wide)",
+      "uk_national_proxy": true,
+      "disaster_deaths_per_100k_decadal": 2.122,
+      "earthquake_deaths_per_100k": 0.0,
+      "flood_deaths_per_100k": 0.0,
+      "extreme_weather_deaths_per_100k": 0.004,
+      "disaster_risk_tier": "Elevated",
+      "public_access_tier": "Universal on Residency",
+      "price_level_index_us_100": 92.4,
+      "lowest_disaster_risk_rank": 78
+    },
+    {
+      "slug": "serbia",
+      "country": "Serbia",
+      "iso2": "RS",
+      "iso3": "SRB",
+      "iso3_unit": "SRB",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/serbia",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/serbia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://welcometoserbia.gov.rs/healthcare-and-health-insurance",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "EM-DAT via OWID",
+          "indicator": "total_dead_per_100k_people_all_disasters_decadal",
+          "year": "2020",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "disaster_deaths_per_100k_decadal": 7.526,
+      "earthquake_deaths_per_100k": 0.0,
+      "flood_deaths_per_100k": 0.004,
+      "extreme_weather_deaths_per_100k": 0.002,
+      "disaster_risk_tier": "Elevated",
+      "public_access_tier": "Contributory / Buy-In",
+      "price_level_index_us_100": 50.9,
+      "lowest_disaster_risk_rank": 100
+    },
+    {
+      "slug": "singapore",
+      "country": "Singapore",
+      "iso2": "SG",
+      "iso3": "SGP",
+      "iso3_unit": "SGP",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/singapore",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/singapore",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://www.moh.gov.sg/managing-expenses/schemes-and-subsidies/medishield-life",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "EM-DAT via OWID",
+          "indicator": "total_dead_per_100k_people_all_disasters_decadal",
+          "year": "N/A",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "disaster_deaths_per_100k_decadal": null,
+      "earthquake_deaths_per_100k": null,
+      "flood_deaths_per_100k": null,
+      "extreme_weather_deaths_per_100k": null,
+      "disaster_risk_tier": null,
+      "public_access_tier": "Private Required / Limited Public",
+      "price_level_index_us_100": 78.3,
+      "lowest_disaster_risk_rank": null
+    },
+    {
+      "slug": "slovakia",
+      "country": "Slovakia",
+      "iso2": "SK",
+      "iso3": "SVK",
+      "iso3_unit": "SVK",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/slovakia",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/slovakia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://mic.iom.sk/en/social-issues/health-care.html",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "EM-DAT via OWID",
+          "indicator": "total_dead_per_100k_people_all_disasters_decadal",
+          "year": "2020",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "disaster_deaths_per_100k_decadal": 3.116,
+      "earthquake_deaths_per_100k": 0.0,
+      "flood_deaths_per_100k": 0.005,
+      "extreme_weather_deaths_per_100k": 0.003,
+      "disaster_risk_tier": "Elevated",
+      "public_access_tier": "Contributory / Buy-In",
+      "price_level_index_us_100": 63.9,
+      "lowest_disaster_risk_rank": 85
+    },
+    {
+      "slug": "slovenia",
+      "country": "Slovenia",
+      "iso2": "SI",
+      "iso3": "SVN",
+      "iso3_unit": "SVN",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/slovenia",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/slovenia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://www.zzzs.si/en/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "EM-DAT via OWID",
+          "indicator": "total_dead_per_100k_people_all_disasters_decadal",
+          "year": "2020",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "disaster_deaths_per_100k_decadal": 4.061,
+      "earthquake_deaths_per_100k": 0.0,
+      "flood_deaths_per_100k": 0.04,
+      "extreme_weather_deaths_per_100k": 0.014,
+      "disaster_risk_tier": "Elevated",
+      "public_access_tier": "Contributory / Buy-In",
+      "price_level_index_us_100": 67.0,
+      "lowest_disaster_risk_rank": 93
+    },
+    {
+      "slug": "south-africa",
+      "country": "South Africa",
+      "iso2": "ZA",
+      "iso3": "ZAF",
+      "iso3_unit": "ZAF",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/south-africa",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/south-africa",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://za.usembassy.gov/u-s-citizen-services/doctors/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "EM-DAT via OWID",
+          "indicator": "total_dead_per_100k_people_all_disasters_decadal",
+          "year": "2020",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "disaster_deaths_per_100k_decadal": 0.216,
+      "earthquake_deaths_per_100k": 0.0,
+      "flood_deaths_per_100k": 0.195,
+      "extreme_weather_deaths_per_100k": 0.021,
+      "disaster_risk_tier": "Moderate",
+      "public_access_tier": "Private Required / Limited Public",
+      "price_level_index_us_100": 43.3,
+      "lowest_disaster_risk_rank": 50
+    },
+    {
+      "slug": "south-korea",
+      "country": "South Korea",
+      "iso2": "KR",
+      "iso3": "KOR",
+      "iso3_unit": "KOR",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/south-korea",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/south-korea",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://www.nhis.or.kr/english/index.do",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "EM-DAT via OWID",
+          "indicator": "total_dead_per_100k_people_all_disasters_decadal",
+          "year": "2020",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "disaster_deaths_per_100k_decadal": 0.071,
+      "earthquake_deaths_per_100k": 0.0,
+      "flood_deaths_per_100k": 0.044,
+      "extreme_weather_deaths_per_100k": 0.012,
+      "disaster_risk_tier": "Low",
+      "public_access_tier": "Wait Period Required",
+      "price_level_index_us_100": 61.9,
+      "lowest_disaster_risk_rank": 34
+    },
+    {
+      "slug": "spain",
+      "country": "Spain",
+      "iso2": "ES",
+      "iso3": "ESP",
+      "iso3_unit": "ESP",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/spain",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/spain",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-8190",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://www.sanidad.gob.es/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "EM-DAT via OWID",
+          "indicator": "total_dead_per_100k_people_all_disasters_decadal",
+          "year": "2020",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "disaster_deaths_per_100k_decadal": 9.127,
+      "earthquake_deaths_per_100k": 0.0,
+      "flood_deaths_per_100k": 0.071,
+      "extreme_weather_deaths_per_100k": 0.01,
+      "disaster_risk_tier": "Elevated",
+      "public_access_tier": "Wait Period Required",
+      "price_level_index_us_100": 68.7,
+      "lowest_disaster_risk_rank": 103
+    },
+    {
+      "slug": "sri-lanka",
+      "country": "Sri Lanka",
+      "iso2": "LK",
+      "iso3": "LKA",
+      "iso3_unit": "LKA",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/sri-lanka",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/sri-lanka",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://www.immigration.gov.lk/pages_e.php?id=17",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "EM-DAT via OWID",
+          "indicator": "total_dead_per_100k_people_all_disasters_decadal",
+          "year": "2020",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "disaster_deaths_per_100k_decadal": 0.607,
+      "earthquake_deaths_per_100k": 0.0,
+      "flood_deaths_per_100k": 0.059,
+      "extreme_weather_deaths_per_100k": 0.529,
+      "disaster_risk_tier": "Moderate",
+      "public_access_tier": "Private Required / Limited Public",
+      "price_level_index_us_100": 27.0,
+      "lowest_disaster_risk_rank": 69
+    },
+    {
+      "slug": "sweden",
+      "country": "Sweden",
+      "iso2": "SE",
+      "iso3": "SWE",
+      "iso3_unit": "SWE",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/sweden",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/sweden",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://www.1177.se/en/other-languages/other-languages/soka-vard/vard-i-sverige-om-du-kommer-fran-ett-annat-land/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://www.skatteverket.se/servicelankar/otherlanguages/inenglishengelska/individualsandemployees/movingtosweden.4.7be5268414bea064694c40c.html",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "EM-DAT via OWID",
+          "indicator": "total_dead_per_100k_people_all_disasters_decadal",
+          "year": "2020",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "disaster_deaths_per_100k_decadal": 0.224,
+      "earthquake_deaths_per_100k": 0.0,
+      "flood_deaths_per_100k": 0.0,
+      "extreme_weather_deaths_per_100k": 0.001,
+      "disaster_risk_tier": "Moderate",
+      "public_access_tier": "Universal on Residency",
+      "price_level_index_us_100": 90.5,
+      "lowest_disaster_risk_rank": 51
+    },
+    {
+      "slug": "switzerland",
+      "country": "Switzerland",
+      "iso2": "CH",
+      "iso3": "CHE",
+      "iso3_unit": "CHE",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/switzerland",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/switzerland",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://www.bag.admin.ch/en/premiums-and-costs-answers-to-frequently-asked-questions",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://www.ch.ch/en/health/health-insurance/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "EM-DAT via OWID",
+          "indicator": "total_dead_per_100k_people_all_disasters_decadal",
+          "year": "2020",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "disaster_deaths_per_100k_decadal": 2.039,
+      "earthquake_deaths_per_100k": 0.0,
+      "flood_deaths_per_100k": 0.002,
+      "extreme_weather_deaths_per_100k": 0.014,
+      "disaster_risk_tier": "Elevated",
+      "public_access_tier": "Contributory / Buy-In",
+      "price_level_index_us_100": 128.2,
+      "lowest_disaster_risk_rank": 77
+    },
+    {
+      "slug": "taiwan",
+      "country": "Taiwan",
+      "iso2": "TW",
+      "iso3": "TWN",
+      "iso3_unit": "TWN",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/taiwan",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/taiwan",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://www.nhi.gov.tw/en/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "EM-DAT via OWID",
+          "indicator": "total_dead_per_100k_people_all_disasters_decadal",
+          "year": "2020",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "disaster_deaths_per_100k_decadal": 0.066,
+      "earthquake_deaths_per_100k": 0.013,
+      "flood_deaths_per_100k": 0.004,
+      "extreme_weather_deaths_per_100k": 0.049,
+      "disaster_risk_tier": "Low",
+      "public_access_tier": "Wait Period Required",
+      "price_level_index_us_100": null,
+      "lowest_disaster_risk_rank": 31
+    },
+    {
+      "slug": "tanzania",
+      "country": "Tanzania",
+      "iso2": "TZ",
+      "iso3": "TZA",
+      "iso3_unit": "TZA",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/tanzania",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/tanzania",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Tanzania.html",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "EM-DAT via OWID",
+          "indicator": "total_dead_per_100k_people_all_disasters_decadal",
+          "year": "2020",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "disaster_deaths_per_100k_decadal": 0.092,
+      "earthquake_deaths_per_100k": 0.0,
+      "flood_deaths_per_100k": 0.063,
+      "extreme_weather_deaths_per_100k": 0.001,
+      "disaster_risk_tier": "Low",
+      "public_access_tier": "Private Required / Limited Public",
+      "price_level_index_us_100": 25.3,
+      "lowest_disaster_risk_rank": 40
+    },
+    {
+      "slug": "thailand",
+      "country": "Thailand",
+      "iso2": "TH",
+      "iso3": "THA",
+      "iso3_unit": "THA",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/thailand",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/thailand",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://longstay.tgia.org/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "EM-DAT via OWID",
+          "indicator": "total_dead_per_100k_people_all_disasters_decadal",
+          "year": "2020",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "disaster_deaths_per_100k_decadal": 0.138,
+      "earthquake_deaths_per_100k": 0.011,
+      "flood_deaths_per_100k": 0.094,
+      "extreme_weather_deaths_per_100k": 0.022,
+      "disaster_risk_tier": "Low",
+      "public_access_tier": "Private Required / Limited Public",
+      "price_level_index_us_100": 32.3,
+      "lowest_disaster_risk_rank": 43
+    },
+    {
+      "slug": "trinidad-and-tobago",
+      "country": "Trinidad and Tobago",
+      "iso2": "TT",
+      "iso3": "TTO",
+      "iso3_unit": "TTO",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/trinidad-and-tobago",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/trinidad-and-tobago",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://tt.usembassy.gov/u-s-citizen-services/medical-assistance/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "EM-DAT via OWID",
+          "indicator": "total_dead_per_100k_people_all_disasters_decadal",
+          "year": "2020",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "disaster_deaths_per_100k_decadal": 0.0,
+      "earthquake_deaths_per_100k": 0.0,
+      "flood_deaths_per_100k": 0.0,
+      "extreme_weather_deaths_per_100k": 0.0,
+      "disaster_risk_tier": "Low",
+      "public_access_tier": "Private Required / Limited Public",
+      "price_level_index_us_100": 56.9,
+      "lowest_disaster_risk_rank": 1
+    },
+    {
+      "slug": "turkey",
+      "country": "Turkey",
+      "iso2": "TR",
+      "iso3": "TUR",
+      "iso3_unit": "TUR",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/turkey",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/turkey",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://www.sgk.gov.tr/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "EM-DAT via OWID",
+          "indicator": "total_dead_per_100k_people_all_disasters_decadal",
+          "year": "2020",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "disaster_deaths_per_100k_decadal": 8.745,
+      "earthquake_deaths_per_100k": 8.705,
+      "flood_deaths_per_100k": 0.023,
+      "extreme_weather_deaths_per_100k": 0.004,
+      "disaster_risk_tier": "Elevated",
+      "public_access_tier": "Wait Period Required",
+      "price_level_index_us_100": 45.0,
+      "lowest_disaster_risk_rank": 102
+    },
+    {
+      "slug": "turks-and-caicos",
+      "country": "Turks and Caicos",
+      "iso2": "TC",
+      "iso3": "TCA",
+      "iso3_unit": "TCA",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/turks-and-caicos",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/turks-and-caicos",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/TurksandCaicosIslands.html",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "EM-DAT via OWID",
+          "indicator": "total_dead_per_100k_people_all_disasters_decadal",
+          "year": "2020",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "disaster_deaths_per_100k_decadal": 0.0,
+      "earthquake_deaths_per_100k": 0.0,
+      "flood_deaths_per_100k": 0.0,
+      "extreme_weather_deaths_per_100k": 0.0,
+      "disaster_risk_tier": "Low",
+      "public_access_tier": "Private Required / Limited Public",
+      "price_level_index_us_100": 131.7,
+      "lowest_disaster_risk_rank": 1
+    },
+    {
+      "slug": "united-arab-emirates",
+      "country": "United Arab Emirates",
+      "iso2": "AE",
+      "iso3": "ARE",
+      "iso3_unit": "ARE",
+      "region": "Middle East",
+      "hub_url": "https://pastcustoms.com/expat/united-arab-emirates",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/united-arab-emirates",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://u.ae/en/information-and-services/health-and-fitness/health-insurance",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "EM-DAT via OWID",
+          "indicator": "total_dead_per_100k_people_all_disasters_decadal",
+          "year": "2020",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "disaster_deaths_per_100k_decadal": 0.005,
+      "earthquake_deaths_per_100k": 0.0,
+      "flood_deaths_per_100k": 0.005,
+      "extreme_weather_deaths_per_100k": 0.0,
+      "disaster_risk_tier": "Low",
+      "public_access_tier": "Private Required / Limited Public",
+      "price_level_index_us_100": 68.8,
+      "lowest_disaster_risk_rank": 15
+    },
+    {
+      "slug": "uruguay",
+      "country": "Uruguay",
+      "iso2": "UY",
+      "iso3": "URY",
+      "iso3_unit": "URY",
+      "region": "South America",
+      "hub_url": "https://pastcustoms.com/expat/uruguay",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/uruguay",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://www.gub.uy/ministerio-salud-publica/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://www.bps.gub.uy/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "EM-DAT via OWID",
+          "indicator": "total_dead_per_100k_people_all_disasters_decadal",
+          "year": "2020",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "disaster_deaths_per_100k_decadal": 0.038,
+      "earthquake_deaths_per_100k": 0.0,
+      "flood_deaths_per_100k": 0.0,
+      "extreme_weather_deaths_per_100k": 0.038,
+      "disaster_risk_tier": "Low",
+      "public_access_tier": "Contributory / Buy-In",
+      "price_level_index_us_100": 72.5,
+      "lowest_disaster_risk_rank": 22
+    },
+    {
+      "slug": "vietnam",
+      "country": "Vietnam",
+      "iso2": "VN",
+      "iso3": "VNM",
+      "iso3_unit": "VNM",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/vietnam",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/vietnam",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://vss.gov.vn/english/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "EM-DAT via OWID",
+          "indicator": "total_dead_per_100k_people_all_disasters_decadal",
+          "year": "2020",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "disaster_deaths_per_100k_decadal": 0.154,
+      "earthquake_deaths_per_100k": 0.0,
+      "flood_deaths_per_100k": 0.03,
+      "extreme_weather_deaths_per_100k": 0.122,
+      "disaster_risk_tier": "Low",
+      "public_access_tier": "Private Required / Limited Public",
+      "price_level_index_us_100": 29.6,
+      "lowest_disaster_risk_rank": 46
+    },
+    {
+      "slug": "wales",
+      "country": "Wales",
+      "iso2": "GB",
+      "iso3": "GBR",
+      "iso3_unit": "GBR-WLS",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/wales",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/wales",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://www.gov.uk/healthcare-immigration-application",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "HLT",
+          "url": "https://111.wales.nhs.uk/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "EM-DAT via OWID",
+          "indicator": "total_dead_per_100k_people_all_disasters_decadal",
+          "year": "2020",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "sovereign (UK-wide)",
+      "uk_national_proxy": true,
+      "disaster_deaths_per_100k_decadal": 2.122,
+      "earthquake_deaths_per_100k": 0.0,
+      "flood_deaths_per_100k": 0.0,
+      "extreme_weather_deaths_per_100k": 0.004,
+      "disaster_risk_tier": "Elevated",
+      "public_access_tier": "Universal on Residency",
+      "price_level_index_us_100": 92.4,
+      "lowest_disaster_risk_rank": 78
+    }
+  ]
+}

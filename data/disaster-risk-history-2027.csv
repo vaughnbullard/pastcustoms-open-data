@@ -1,0 +1,114 @@
+slug,country,iso2,iso3,iso3_unit,region,hub_url,lowest_disaster_risk_rank,disaster_deaths_per_100k_decadal,earthquake_deaths_per_100k,flood_deaths_per_100k,extreme_weather_deaths_per_100k,disaster_risk_tier,public_access_tier,price_level_index_us_100,external_geo_level,uk_national_proxy,receipts_count,oldest_verified_date
+albania,Albania,AL,ALB,ALB,Europe,https://pastcustoms.com/expat/albania,87,3.638,0.0,0.0,0.016,Elevated,Contributory / Buy-In,54.3,country,false,4,2026-12-20
+andorra,Andorra,AD,AND,AND,Europe,https://pastcustoms.com/expat/andorra,,,,,,,Contributory / Buy-In,75.6,country,false,4,2026-12-20
+antigua-and-barbuda,Antigua and Barbuda,AG,ATG,ATG,Central America & Caribbean,https://pastcustoms.com/expat/antigua-and-barbuda,1,0.0,0.0,0.0,0.0,Low,Private Required / Limited Public,81.2,country,false,4,2026-12-20
+argentina,Argentina,AR,ARG,ARG,South America,https://pastcustoms.com/expat/argentina,27,0.055,0.0,0.041,0.007,Low,Universal on Residency,45.3,country,false,5,2026-12-20
+armenia,Armenia,AM,ARM,ARM,Europe,https://pastcustoms.com/expat/armenia,23,0.039,0.0,0.019,0.019,Low,Private Required / Limited Public,41.0,country,false,4,2026-12-20
+aruba,Aruba,AW,ABW,ABW,Central America & Caribbean,https://pastcustoms.com/expat/aruba,,,,,,,Universal on Residency,84.5,country,false,4,2026-12-20
+australia,Australia,AU,AUS,AUS,Oceania,https://pastcustoms.com/expat/australia,24,0.04,0.0,0.023,0.01,Low,Wait Period Required,94.4,country,false,5,2026-12-20
+austria,Austria,AT,AUT,AUT,Europe,https://pastcustoms.com/expat/austria,86,3.385,0.0,0.002,0.016,Elevated,Contributory / Buy-In,84.8,country,false,5,2026-12-20
+bahamas,Bahamas,BS,BHS,BHS,Central America & Caribbean,https://pastcustoms.com/expat/bahamas,1,0.0,0.0,0.0,0.0,Low,Private Required / Limited Public,109.0,country,false,4,2026-12-20
+bahrain,Bahrain,BH,BHR,BHR,Middle East,https://pastcustoms.com/expat/bahrain,,,,,,,Contributory / Buy-In,48.8,country,false,4,2026-12-20
+barbados,Barbados,BB,BRB,BRB,Central America & Caribbean,https://pastcustoms.com/expat/barbados,1,0.0,0.0,0.0,0.0,Low,Private Required / Limited Public,131.9,country,false,4,2026-12-20
+belgium,Belgium,BE,BEL,BEL,Europe,https://pastcustoms.com/expat/belgium,88,3.699,0.0,0.048,0.005,Elevated,Contributory / Buy-In,87.2,country,false,4,2026-12-20
+belize,Belize,BZ,BLZ,BLZ,Central America & Caribbean,https://pastcustoms.com/expat/belize,1,0.0,0.0,0.0,0.0,Low,Private Required / Limited Public,54.4,country,false,5,2026-12-20
+bermuda,Bermuda,BM,BMU,BMU,Central America & Caribbean,https://pastcustoms.com/expat/bermuda,1,0.0,0.0,0.0,0.0,Low,Private Required / Limited Public,144.1,country,false,4,2026-12-20
+bolivia,Bolivia,BO,BOL,BOL,South America,https://pastcustoms.com/expat/bolivia,65,0.364,0.0,0.304,0.026,Moderate,Universal on Residency,39.1,country,false,5,2026-12-20
+bosnia-and-herzegovina,Bosnia and Herzegovina,BA,BIH,BIH,Europe,https://pastcustoms.com/expat/bosnia-and-herzegovina,94,4.248,0.004,0.126,0.014,Elevated,Contributory / Buy-In,44.3,country,false,4,2026-12-20
+brazil,Brazil,BR,BRA,BRA,South America,https://pastcustoms.com/expat/brazil,39,0.089,0.0,0.077,0.01,Low,Universal on Residency,46.2,country,false,5,2026-12-20
+bulgaria,Bulgaria,BG,BGR,BGR,Europe,https://pastcustoms.com/expat/bulgaria,106,15.268,0.0,0.017,0.008,Elevated,Wait Period Required,23.9,country,false,4,2026-12-20
+cambodia,Cambodia,KH,KHM,KHM,Asia,https://pastcustoms.com/expat/cambodia,29,0.064,0.0,0.012,0.052,Low,Private Required / Limited Public,36.7,country,false,4,2026-12-20
+canada,Canada,CA,CAN,CAN,North America,https://pastcustoms.com/expat/canada,59,0.317,0.0,0.004,0.007,Moderate,Wait Period Required,90.2,country,false,4,2026-12-20
+cape-verde,Cape Verde,CV,CPV,CPV,Africa,https://pastcustoms.com/expat/cape-verde,67,0.488,0.0,0.488,0.0,Moderate,Private Required / Limited Public,54.1,country,false,4,2026-12-20
+cayman-islands,Cayman Islands,KY,CYM,CYM,Central America & Caribbean,https://pastcustoms.com/expat/cayman-islands,1,0.0,0.0,0.0,0.0,Low,Private Required / Limited Public,140.1,country,false,4,2026-12-20
+chile,Chile,CL,CHL,CHL,South America,https://pastcustoms.com/expat/chile,47,0.158,0.0,0.006,0.016,Low,Contributory / Buy-In,51.2,country,false,5,2026-12-20
+colombia,Colombia,CO,COL,COL,South America,https://pastcustoms.com/expat/colombia,53,0.238,0.088,0.082,0.012,Moderate,Contributory / Buy-In,41.1,country,false,5,2026-12-20
+costa-rica,Costa Rica,CR,CRI,CRI,Central America & Caribbean,https://pastcustoms.com/expat/costa-rica,20,0.031,0.0,0.031,0.0,Low,Contributory / Buy-In,62.5,country,false,5,2026-12-20
+croatia,Croatia,HR,HRV,HRV,Europe,https://pastcustoms.com/expat/croatia,104,10.859,0.033,0.0,0.004,Elevated,Contributory / Buy-In,58.8,country,false,4,2026-12-20
+curacao,Curacao,CW,CUW,CUW,Central America & Caribbean,https://pastcustoms.com/expat/curacao,,,,,,,Contributory / Buy-In,78.7,country,false,4,2026-12-20
+cyprus,Cyprus,CY,CYP,CYP,Europe,https://pastcustoms.com/expat/cyprus,98,5.555,0.0,0.0,0.0,Elevated,Contributory / Buy-In,66.9,country,false,4,2026-12-20
+czech-republic,Czech Republic,CZ,CZE,CZE,Europe,https://pastcustoms.com/expat/czech-republic,76,1.799,0.0,0.003,0.028,Elevated,Private Required / Limited Public,67.0,country,false,5,2026-12-20
+denmark,Denmark,DK,DNK,DNK,Europe,https://pastcustoms.com/expat/denmark,74,1.534,0.0,0.0,0.002,Elevated,Universal on Residency,104.5,country,false,5,2026-12-20
+dominica,Dominica,DM,DMA,DMA,Central America & Caribbean,https://pastcustoms.com/expat/dominica,1,0.0,0.0,0.0,0.0,Low,Private Required / Limited Public,57.7,country,false,4,2026-12-20
+dominican-republic,Dominican Republic,DO,DOM,DOM,Central America & Caribbean,https://pastcustoms.com/expat/dominican-republic,38,0.087,0.0,0.06,0.027,Low,Private Required / Limited Public,38.4,country,false,5,2026-12-20
+ecuador,Ecuador,EC,ECU,ECU,South America,https://pastcustoms.com/expat/ecuador,54,0.249,0.012,0.108,0.054,Moderate,Contributory / Buy-In,44.2,country,false,5,2026-12-20
+egypt,Egypt,EG,EGY,EGY,Africa,https://pastcustoms.com/expat/egypt,16,0.006,0.0,0.006,0.0,Low,Private Required / Limited Public,15.7,country,false,4,2026-12-20
+el-salvador,El Salvador,SV,SLV,SLV,Central America & Caribbean,https://pastcustoms.com/expat/el-salvador,56,0.258,0.0,0.011,0.15,Moderate,Private Required / Limited Public,46.9,country,false,4,2026-12-20
+england,England,GB,GBR,GBR-ENG,Europe,https://pastcustoms.com/expat/england,78,2.122,0.0,0.0,0.004,Elevated,Contributory / Buy-In,92.4,sovereign (UK-wide),true,5,2026-12-20
+estonia,Estonia,EE,EST,EST,Europe,https://pastcustoms.com/expat/estonia,92,3.991,0.0,0.0,0.0,Elevated,Contributory / Buy-In,75.9,country,false,5,2026-12-20
+fiji,Fiji,FJ,FJI,FJI,Oceania,https://pastcustoms.com/expat/fiji,55,0.249,0.0,0.0,0.249,Moderate,Private Required / Limited Public,38.7,country,false,4,2026-12-20
+finland,Finland,FI,FIN,FIN,Europe,https://pastcustoms.com/expat/finland,75,1.582,0.0,0.0,0.0,Elevated,Universal on Residency,90.6,country,false,5,2026-12-20
+france,France,FR,FRA,FRA,Europe,https://pastcustoms.com/expat/france,84,3.021,0.0,0.002,0.01,Elevated,Wait Period Required,82.8,country,false,5,2026-12-20
+georgia,Georgia,GE,GEO,GEO,Europe,https://pastcustoms.com/expat/georgia,36,0.079,0.0,0.0,0.011,Low,Private Required / Limited Public,39.7,country,false,4,2026-12-20
+germany,Germany,DE,DEU,DEU,Europe,https://pastcustoms.com/expat/germany,91,3.987,0.0,0.041,0.004,Elevated,Contributory / Buy-In,81.2,country,false,5,2026-12-20
+ghana,Ghana,GH,GHA,GHA,Africa,https://pastcustoms.com/expat/ghana,18,0.01,0.0,0.01,0.0,Low,Private Required / Limited Public,41.8,country,false,4,2026-12-20
+greece,Greece,GR,GRC,GRC,Europe,https://pastcustoms.com/expat/greece,107,20.851,0.004,0.034,0.005,Elevated,Contributory / Buy-In,65.5,country,false,4,2026-12-20
+grenada,Grenada,GD,GRD,GRD,Central America & Caribbean,https://pastcustoms.com/expat/grenada,70,0.975,0.0,0.0,0.975,Moderate,Private Required / Limited Public,61.8,country,false,4,2026-12-20
+guatemala,Guatemala,GT,GTM,GTM,Central America & Caribbean,https://pastcustoms.com/expat/guatemala,64,0.36,0.016,0.118,0.158,Moderate,Private Required / Limited Public,44.7,country,false,5,2026-12-20
+honduras,Honduras,HN,HND,HND,Central America & Caribbean,https://pastcustoms.com/expat/honduras,52,0.238,0.0,0.037,0.201,Moderate,Private Required / Limited Public,48.6,country,false,5,2026-12-20
+hong-kong,Hong Kong,HK,HKG,HKG,Asia,https://pastcustoms.com/expat/hong-kong,14,0.004,0.0,0.0,0.004,Low,Universal on Residency,74.0,country,false,4,2026-12-20
+hungary,Hungary,HU,HUN,HUN,Europe,https://pastcustoms.com/expat/hungary,90,3.858,0.0,0.0,0.0,Elevated,Contributory / Buy-In,57.9,country,false,5,2026-12-20
+iceland,Iceland,IS,ISL,ISL,Europe,https://pastcustoms.com/expat/iceland,1,0.0,0.0,0.0,0.0,Low,Wait Period Required,129.7,country,false,4,2026-12-20
+india,India,IN,IND,IND,Asia,https://pastcustoms.com/expat/india,41,0.114,0.0,0.087,0.008,Low,Private Required / Limited Public,22.8,country,false,4,2026-12-20
+indonesia,Indonesia,ID,IDN,IDN,Asia,https://pastcustoms.com/expat/indonesia,48,0.166,0.03,0.032,0.08,Low,Wait Period Required,30.7,country,false,4,2026-12-20
+ireland,Ireland,IE,IRL,IRL,Europe,https://pastcustoms.com/expat/ireland,66,0.376,0.0,0.0,0.003,Moderate,Wait Period Required,102.1,country,false,5,2026-12-20
+israel,Israel,IL,ISR,ISR,Middle East,https://pastcustoms.com/expat/israel,19,0.011,0.0,0.011,0.0,Low,Universal on Residency,105.9,country,false,4,2026-12-20
+italy,Italy,IT,ITA,ITA,Europe,https://pastcustoms.com/expat/italy,105,13.6,0.0,0.011,0.007,Elevated,Contributory / Buy-In,72.9,country,false,5,2026-12-20
+jamaica,Jamaica,JM,JAM,JAM,Central America & Caribbean,https://pastcustoms.com/expat/jamaica,60,0.342,0.0,0.0,0.342,Moderate,Private Required / Limited Public,61.7,country,false,4,2026-12-20
+japan,Japan,JP,JPN,JPN,Asia,https://pastcustoms.com/expat/japan,44,0.146,0.086,0.014,0.019,Low,Universal on Residency,69.0,country,false,4,2026-12-20
+jordan,Jordan,JO,JOR,JOR,Middle East,https://pastcustoms.com/expat/jordan,1,0.0,0.0,0.0,0.0,Low,Private Required / Limited Public,44.8,country,false,4,2026-12-20
+kenya,Kenya,KE,KEN,KEN,Africa,https://pastcustoms.com/expat/kenya,57,0.265,0.0,0.248,0.004,Moderate,Private Required / Limited Public,34.8,country,false,4,2026-12-20
+laos,Laos,LA,LAO,LAO,Asia,https://pastcustoms.com/expat/laos,33,0.07,0.0,0.039,0.031,Low,Private Required / Limited Public,28.7,country,false,4,2026-12-20
+latvia,Latvia,LV,LVA,LVA,Europe,https://pastcustoms.com/expat/latvia,83,2.342,0.0,0.0,0.0,Elevated,Private Required / Limited Public,62.4,country,false,5,2026-12-20
+lithuania,Lithuania,LT,LTU,LTU,Europe,https://pastcustoms.com/expat/lithuania,97,5.186,0.0,0.0,0.0,Elevated,Contributory / Buy-In,62.1,country,false,5,2026-12-20
+luxembourg,Luxembourg,LU,LUX,LUX,Europe,https://pastcustoms.com/expat/luxembourg,82,2.136,0.0,0.0,0.0,Elevated,Contributory / Buy-In,98.6,country,false,4,2026-12-20
+malaysia,Malaysia,MY,MYS,MYS,Asia,https://pastcustoms.com/expat/malaysia,30,0.064,0.0,0.051,0.0,Low,Private Required / Limited Public,33.4,country,false,4,2026-12-20
+malta,Malta,MT,MLT,MLT,Europe,https://pastcustoms.com/expat/malta,95,4.875,0.0,0.0,0.0,Elevated,Private Required / Limited Public,69.0,country,false,5,2026-12-20
+mauritius,Mauritius,MU,MUS,MUS,Africa,https://pastcustoms.com/expat/mauritius,25,0.045,0.0,0.0,0.045,Low,Universal on Residency,43.7,country,false,4,2026-12-20
+mexico,Mexico,MX,MEX,MEX,Central America & Caribbean,https://pastcustoms.com/expat/mexico,32,0.069,0.002,0.021,0.027,Low,Contributory / Buy-In,58.8,country,false,5,2026-12-20
+monaco,Monaco,MC,MCO,MCO,Europe,https://pastcustoms.com/expat/monaco,,,,,,,Contributory / Buy-In,,country,false,5,2026-12-20
+mongolia,Mongolia,MN,MNG,MNG,Asia,https://pastcustoms.com/expat/mongolia,49,0.173,0.0,0.06,0.104,Low,Private Required / Limited Public,33.3,country,false,4,2026-12-20
+montenegro,Montenegro,ME,MNE,MNE,Europe,https://pastcustoms.com/expat/montenegro,96,5.107,0.0,0.0,0.0,Elevated,Private Required / Limited Public,49.5,country,false,4,2026-12-20
+morocco,Morocco,MA,MAR,MAR,Africa,https://pastcustoms.com/expat/morocco,71,1.181,1.116,0.053,0.004,Elevated,Private Required / Limited Public,42.3,country,false,4,2026-12-20
+namibia,Namibia,NA,NAM,NAM,Africa,https://pastcustoms.com/expat/namibia,35,0.074,0.0,0.074,0.0,Low,Private Required / Limited Public,41.3,country,false,4,2026-12-20
+nepal,Nepal,NP,NPL,NPL,Asia,https://pastcustoms.com/expat/nepal,89,3.789,0.077,3.643,0.017,Elevated,Private Required / Limited Public,28.6,country,false,4,2026-12-20
+netherlands,Netherlands,NL,NLD,NLD,Europe,https://pastcustoms.com/expat/netherlands,73,1.497,0.0,0.0,0.005,Elevated,Contributory / Buy-In,86.7,country,false,5,2026-12-20
+new-zealand,New Zealand,NZ,NZL,NZL,Oceania,https://pastcustoms.com/expat/new-zealand,26,0.047,0.0,0.011,0.036,Low,Wait Period Required,88.9,country,false,4,2026-12-20
+nicaragua,Nicaragua,NI,NIC,NIC,Central America & Caribbean,https://pastcustoms.com/expat/nicaragua,28,0.058,0.0,0.0,0.058,Low,Private Required / Limited Public,37.0,country,false,4,2026-12-20
+north-macedonia,North Macedonia,MK,MKD,MKD,Europe,https://pastcustoms.com/expat/north-macedonia,17,0.008,0.0,0.0,0.0,Low,Contributory / Buy-In,41.0,country,false,4,2026-12-20
+northern-ireland,Northern Ireland,GB,GBR,GBR-NIR,Europe,https://pastcustoms.com/expat/northern-ireland,78,2.122,0.0,0.0,0.004,Elevated,Universal on Residency,92.4,sovereign (UK-wide),true,5,2026-12-20
+norway,Norway,NO,NOR,NOR,Europe,https://pastcustoms.com/expat/norway,63,0.358,0.0,0.0,0.0,Moderate,Universal on Residency,96.2,country,false,5,2026-12-20
+oman,Oman,OM,OMN,OMN,Middle East,https://pastcustoms.com/expat/oman,45,0.146,0.0,0.083,0.063,Low,Private Required / Limited Public,47.3,country,false,4,2026-12-20
+panama,Panama,PA,PAN,PAN,Central America & Caribbean,https://pastcustoms.com/expat/panama,61,0.348,0.0,0.04,0.308,Moderate,Private Required / Limited Public,49.7,country,false,5,2026-12-20
+paraguay,Paraguay,PY,PRY,PRY,South America,https://pastcustoms.com/expat/paraguay,21,0.034,0.0,0.034,0.0,Low,Private Required / Limited Public,38.1,country,false,5,2026-12-20
+peru,Peru,PE,PER,PER,South America,https://pastcustoms.com/expat/peru,42,0.118,0.004,0.06,0.003,Low,Contributory / Buy-In,54.0,country,false,5,2026-12-20
+philippines,Philippines,PH,PHL,PHL,Asia,https://pastcustoms.com/expat/philippines,62,0.353,0.027,0.026,0.279,Moderate,Contributory / Buy-In,35.7,country,false,4,2026-12-20
+poland,Poland,PL,POL,POL,Europe,https://pastcustoms.com/expat/poland,72,1.439,0.0,0.0,0.009,Elevated,Contributory / Buy-In,54.9,country,false,5,2026-12-20
+portugal,Portugal,PT,PRT,PRT,Europe,https://pastcustoms.com/expat/portugal,99,6.836,0.0,0.0,0.005,Elevated,Universal on Residency,64.9,country,false,5,2026-12-20
+qatar,Qatar,QA,QAT,QAT,Middle East,https://pastcustoms.com/expat/qatar,1,0.0,0.0,0.0,0.0,Low,Private Required / Limited Public,75.7,country,false,4,2026-12-20
+romania,Romania,RO,ROU,ROU,Europe,https://pastcustoms.com/expat/romania,101,8.61,0.0,0.005,0.007,Elevated,Contributory / Buy-In,48.8,country,false,4,2026-12-20
+rwanda,Rwanda,RW,RWA,RWA,Africa,https://pastcustoms.com/expat/rwanda,58,0.3,0.0,0.3,0.0,Moderate,Private Required / Limited Public,26.1,country,false,4,2026-12-20
+saint-kitts-and-nevis,Saint Kitts and Nevis,KN,KNA,KNA,Central America & Caribbean,https://pastcustoms.com/expat/saint-kitts-and-nevis,1,0.0,0.0,0.0,0.0,Low,Private Required / Limited Public,79.5,country,false,4,2026-12-20
+saint-lucia,Saint Lucia,LC,LCA,LCA,Central America & Caribbean,https://pastcustoms.com/expat/saint-lucia,37,0.08,0.0,0.0,0.08,Low,Private Required / Limited Public,59.1,country,false,4,2026-12-20
+saudi-arabia,Saudi Arabia,SA,SAU,SAU,Middle East,https://pastcustoms.com/expat/saudi-arabia,68,0.549,0.0,0.001,0.0,Moderate,Private Required / Limited Public,49.9,country,false,4,2026-12-20
+scotland,Scotland,GB,GBR,GBR-SCT,Europe,https://pastcustoms.com/expat/scotland,78,2.122,0.0,0.0,0.004,Elevated,Universal on Residency,92.4,sovereign (UK-wide),true,4,2026-12-20
+serbia,Serbia,RS,SRB,SRB,Europe,https://pastcustoms.com/expat/serbia,100,7.526,0.0,0.004,0.002,Elevated,Contributory / Buy-In,50.9,country,false,4,2026-12-20
+singapore,Singapore,SG,SGP,SGP,Asia,https://pastcustoms.com/expat/singapore,,,,,,,Private Required / Limited Public,78.3,country,false,4,2026-12-20
+slovakia,Slovakia,SK,SVK,SVK,Europe,https://pastcustoms.com/expat/slovakia,85,3.116,0.0,0.005,0.003,Elevated,Contributory / Buy-In,63.9,country,false,4,2026-12-20
+slovenia,Slovenia,SI,SVN,SVN,Europe,https://pastcustoms.com/expat/slovenia,93,4.061,0.0,0.04,0.014,Elevated,Contributory / Buy-In,67.0,country,false,4,2026-12-20
+south-africa,South Africa,ZA,ZAF,ZAF,Africa,https://pastcustoms.com/expat/south-africa,50,0.216,0.0,0.195,0.021,Moderate,Private Required / Limited Public,43.3,country,false,4,2026-12-20
+south-korea,South Korea,KR,KOR,KOR,Asia,https://pastcustoms.com/expat/south-korea,34,0.071,0.0,0.044,0.012,Low,Wait Period Required,61.9,country,false,4,2026-12-20
+spain,Spain,ES,ESP,ESP,Europe,https://pastcustoms.com/expat/spain,103,9.127,0.0,0.071,0.01,Elevated,Wait Period Required,68.7,country,false,5,2026-12-20
+sri-lanka,Sri Lanka,LK,LKA,LKA,Asia,https://pastcustoms.com/expat/sri-lanka,69,0.607,0.0,0.059,0.529,Moderate,Private Required / Limited Public,27.0,country,false,4,2026-12-20
+sweden,Sweden,SE,SWE,SWE,Europe,https://pastcustoms.com/expat/sweden,51,0.224,0.0,0.0,0.001,Moderate,Universal on Residency,90.5,country,false,5,2026-12-20
+switzerland,Switzerland,CH,CHE,CHE,Europe,https://pastcustoms.com/expat/switzerland,77,2.039,0.0,0.002,0.014,Elevated,Contributory / Buy-In,128.2,country,false,5,2026-12-20
+taiwan,Taiwan,TW,TWN,TWN,Asia,https://pastcustoms.com/expat/taiwan,31,0.066,0.013,0.004,0.049,Low,Wait Period Required,,country,false,4,2026-12-20
+tanzania,Tanzania,TZ,TZA,TZA,Africa,https://pastcustoms.com/expat/tanzania,40,0.092,0.0,0.063,0.001,Low,Private Required / Limited Public,25.3,country,false,4,2026-12-20
+thailand,Thailand,TH,THA,THA,Asia,https://pastcustoms.com/expat/thailand,43,0.138,0.011,0.094,0.022,Low,Private Required / Limited Public,32.3,country,false,4,2026-12-20
+trinidad-and-tobago,Trinidad and Tobago,TT,TTO,TTO,Central America & Caribbean,https://pastcustoms.com/expat/trinidad-and-tobago,1,0.0,0.0,0.0,0.0,Low,Private Required / Limited Public,56.9,country,false,4,2026-12-20
+turkey,Turkey,TR,TUR,TUR,Europe,https://pastcustoms.com/expat/turkey,102,8.745,8.705,0.023,0.004,Elevated,Wait Period Required,45.0,country,false,4,2026-12-20
+turks-and-caicos,Turks and Caicos,TC,TCA,TCA,Central America & Caribbean,https://pastcustoms.com/expat/turks-and-caicos,1,0.0,0.0,0.0,0.0,Low,Private Required / Limited Public,131.7,country,false,4,2026-12-20
+united-arab-emirates,United Arab Emirates,AE,ARE,ARE,Middle East,https://pastcustoms.com/expat/united-arab-emirates,15,0.005,0.0,0.005,0.0,Low,Private Required / Limited Public,68.8,country,false,4,2026-12-20
+uruguay,Uruguay,UY,URY,URY,South America,https://pastcustoms.com/expat/uruguay,22,0.038,0.0,0.0,0.038,Low,Contributory / Buy-In,72.5,country,false,5,2026-12-20
+vietnam,Vietnam,VN,VNM,VNM,Asia,https://pastcustoms.com/expat/vietnam,46,0.154,0.0,0.03,0.122,Low,Private Required / Limited Public,29.6,country,false,4,2026-12-20
+wales,Wales,GB,GBR,GBR-WLS,Europe,https://pastcustoms.com/expat/wales,78,2.122,0.0,0.0,0.004,Elevated,Universal on Residency,92.4,sovereign (UK-wide),true,5,2026-12-20

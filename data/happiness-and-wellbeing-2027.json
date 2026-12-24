@@ -1,0 +1,4652 @@
+{
+  "_meta": {
+    "dataset_number": 58,
+    "slug": "happiness-and-wellbeing-2027",
+    "title": "2027 Happiness and Well-Being Versus Cost for Americans Abroad",
+    "group": "External World-Open-Data Pairings (Datasets 41 to 70)",
+    "description": "Pairs World Happiness Report Cantril Ladder life-evaluation scores with 2027 solo monthly living costs, UN HDI, and life expectancy across 113 countries.",
+    "headline_press_angle": "The happiest affordable countries for Americans in 2027.",
+    "methodology_note": "wellbeing_per_1000usd_mo = cantril_ladder_score / (solo_modest_usd / 1000). Countries absent from the World Happiness Report or World Bank PLI emit explicit null.",
+    "author": "Vaughn Bullard",
+    "publisher": "Past Customs",
+    "canonical_url": "https://pastcustoms.com/research/happiness-and-wellbeing-2027",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "version": "1.0",
+    "formula_version": "1.0",
+    "generated_date": "2026-12-24",
+    "input_snapshot": "2026-12-24",
+    "country_count": 113,
+    "sources": [
+      {
+        "pillar": "AFF",
+        "name": "2027 US Expat Cost & Visa Affordability Index",
+        "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+        "license": "CC BY 4.0"
+      },
+      {
+        "pillar": "QOL",
+        "name": "Past Customs Country Quality of Life Indicators",
+        "url": "https://pastcustoms.com/research",
+        "license": "CC BY 4.0"
+      },
+      {
+        "name": "World Happiness Report Cantril Ladder Life Evaluation (via OWID)",
+        "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv",
+        "license": "CC BY 4.0"
+      }
+    ],
+    "licenses": [
+      "CC BY 4.0"
+    ],
+    "null_policy": "Null means not published or not applicable. Never imputed, never coerced to zero, and excluded from ranks and percentiles.",
+    "pli_dependent_columns": [
+      "solo_modest_usd",
+      "wellbeing_per_1000usd_mo",
+      "wellbeing_value_rank"
+    ],
+    "display_columns": [
+      "wellbeing_value_rank",
+      "country",
+      "wellbeing_per_1000usd_mo",
+      "happiness_score",
+      "solo_modest_usd",
+      "hdi_score"
+    ],
+    "kpis": [
+      {
+        "value": "97 / 113",
+        "label": "WHR Cantril Covered",
+        "sub": "Life evaluation 0-10 scale"
+      },
+      {
+        "value": "CC BY 4.0",
+        "label": "Open Attribution",
+        "sub": "World Happiness Report via OWID"
+      },
+      {
+        "value": "111 / 113",
+        "label": "PLI Cost Paired",
+        "sub": "Monaco & Taiwan emit explicit null"
+      },
+      {
+        "value": "Value Ratio",
+        "label": "Points per $1k/mo",
+        "sub": "Balances life satisfaction & cost"
+      }
+    ]
+  },
+  "columns": [
+    {
+      "key": "slug",
+      "label": "Slug",
+      "type": "string",
+      "unit": "",
+      "nullable": false,
+      "source": "REG",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "country",
+      "label": "Country",
+      "type": "string",
+      "unit": "",
+      "nullable": false,
+      "source": "REG",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "iso2",
+      "label": "ISO-2",
+      "type": "string",
+      "unit": "",
+      "nullable": false,
+      "source": "REG",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "iso3",
+      "label": "ISO-3",
+      "type": "string",
+      "unit": "",
+      "nullable": false,
+      "source": "QOL/CALC",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "iso3_unit",
+      "label": "ISO-3 Unit",
+      "type": "string",
+      "unit": "",
+      "nullable": false,
+      "source": "Crosswalk",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "region",
+      "label": "Region",
+      "type": "string",
+      "unit": "",
+      "nullable": false,
+      "source": "REG",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "hub_url",
+      "label": "Guide URL",
+      "type": "string",
+      "unit": "",
+      "nullable": false,
+      "source": "REG",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "wellbeing_value_rank",
+      "label": "Well-Being Value Rank",
+      "type": "integer",
+      "unit": "rank",
+      "nullable": true,
+      "source": "Derived",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "wellbeing_per_1000usd_mo",
+      "label": "Happiness Points per $1k/mo Cost",
+      "type": "number",
+      "unit": "ratio",
+      "nullable": true,
+      "source": "Derived",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "happiness_score",
+      "label": "Cantril Ladder Score (0-10)",
+      "type": "number",
+      "unit": "score",
+      "nullable": true,
+      "source": "WHR / OWID",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "happiness_year",
+      "label": "WHR Data Year",
+      "type": "integer",
+      "unit": "year",
+      "nullable": true,
+      "source": "WHR / OWID",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "solo_modest_usd",
+      "label": "Solo Living Cost ($/mo)",
+      "type": "number",
+      "unit": "usd_monthly",
+      "nullable": true,
+      "source": "AFF",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "hdi_score",
+      "label": "UN HDI",
+      "type": "number",
+      "unit": "index",
+      "nullable": true,
+      "source": "QOL",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "life_expectancy_years",
+      "label": "Life Expectancy (yrs)",
+      "type": "number",
+      "unit": "years",
+      "nullable": true,
+      "source": "QOL",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "external_geo_level",
+      "label": "External Geo Level",
+      "type": "string",
+      "unit": "",
+      "nullable": false,
+      "source": "Crosswalk",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "uk_national_proxy",
+      "label": "UK Sovereign Proxy",
+      "type": "boolean",
+      "unit": "",
+      "nullable": false,
+      "source": "Crosswalk",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "receipts_count",
+      "label": "Source Receipts",
+      "type": "integer",
+      "unit": "count",
+      "nullable": false,
+      "source": "RCP",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "oldest_verified_date",
+      "label": "Oldest Verified",
+      "type": "string",
+      "unit": "date",
+      "nullable": false,
+      "source": "RCP",
+      "license": "CC BY 4.0"
+    }
+  ],
+  "rows": [
+    {
+      "slug": "albania",
+      "country": "Albania",
+      "iso2": "AL",
+      "iso3": "ALB",
+      "iso3_unit": "ALB",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/albania",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/albania",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Happiness Report via OWID",
+          "indicator": "cantril_ladder_score",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "happiness_score": 5.662,
+      "happiness_year": 2025,
+      "solo_modest_usd": 1223,
+      "wellbeing_per_1000usd_mo": 4.63,
+      "hdi_score": 0.864,
+      "life_expectancy_years": 79.8,
+      "wellbeing_value_rank": 52
+    },
+    {
+      "slug": "andorra",
+      "country": "Andorra",
+      "iso2": "AD",
+      "iso3": "AND",
+      "iso3_unit": "AND",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/andorra",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/andorra",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Happiness Report via OWID",
+          "indicator": "cantril_ladder_score",
+          "year": "N/A",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "happiness_score": null,
+      "happiness_year": null,
+      "solo_modest_usd": 1724,
+      "wellbeing_per_1000usd_mo": null,
+      "hdi_score": 0.923,
+      "life_expectancy_years": 84.2,
+      "wellbeing_value_rank": null
+    },
+    {
+      "slug": "antigua-and-barbuda",
+      "country": "Antigua and Barbuda",
+      "iso2": "AG",
+      "iso3": "ATG",
+      "iso3_unit": "ATG",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/antigua-and-barbuda",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/antigua-and-barbuda",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Happiness Report via OWID",
+          "indicator": "cantril_ladder_score",
+          "year": "N/A",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "happiness_score": null,
+      "happiness_year": null,
+      "solo_modest_usd": 1856,
+      "wellbeing_per_1000usd_mo": null,
+      "hdi_score": 0.857,
+      "life_expectancy_years": 77.8,
+      "wellbeing_value_rank": null
+    },
+    {
+      "slug": "argentina",
+      "country": "Argentina",
+      "iso2": "AR",
+      "iso3": "ARG",
+      "iso3_unit": "ARG",
+      "region": "South America",
+      "hub_url": "https://pastcustoms.com/expat/argentina",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/argentina",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "source": "World Happiness Report via OWID",
+          "indicator": "cantril_ladder_score",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "happiness_score": 6.43,
+      "happiness_year": 2025,
+      "solo_modest_usd": 1021,
+      "wellbeing_per_1000usd_mo": 6.3,
+      "hdi_score": 0.861,
+      "life_expectancy_years": 77.5,
+      "wellbeing_value_rank": 23
+    },
+    {
+      "slug": "armenia",
+      "country": "Armenia",
+      "iso2": "AM",
+      "iso3": "ARM",
+      "iso3_unit": "ARM",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/armenia",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/armenia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Happiness Report via OWID",
+          "indicator": "cantril_ladder_score",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "happiness_score": 5.584,
+      "happiness_year": 2025,
+      "solo_modest_usd": 908,
+      "wellbeing_per_1000usd_mo": 6.15,
+      "hdi_score": 0.811,
+      "life_expectancy_years": 78.3,
+      "wellbeing_value_rank": 27
+    },
+    {
+      "slug": "aruba",
+      "country": "Aruba",
+      "iso2": "AW",
+      "iso3": "ABW",
+      "iso3_unit": "ABW",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/aruba",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/aruba",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Happiness Report via OWID",
+          "indicator": "cantril_ladder_score",
+          "year": "N/A",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "happiness_score": null,
+      "happiness_year": null,
+      "solo_modest_usd": 1934,
+      "wellbeing_per_1000usd_mo": null,
+      "hdi_score": null,
+      "life_expectancy_years": 76.5,
+      "wellbeing_value_rank": null
+    },
+    {
+      "slug": "australia",
+      "country": "Australia",
+      "iso2": "AU",
+      "iso3": "AUS",
+      "iso3_unit": "AUS",
+      "region": "Oceania",
+      "hub_url": "https://pastcustoms.com/expat/australia",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/australia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Happiness Report via OWID",
+          "indicator": "cantril_ladder_score",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "happiness_score": 6.916,
+      "happiness_year": 2025,
+      "solo_modest_usd": 2168,
+      "wellbeing_per_1000usd_mo": 3.19,
+      "hdi_score": 0.961,
+      "life_expectancy_years": 83.1,
+      "wellbeing_value_rank": 86
+    },
+    {
+      "slug": "austria",
+      "country": "Austria",
+      "iso2": "AT",
+      "iso3": "AUT",
+      "iso3_unit": "AUT",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/austria",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/austria",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "source": "World Happiness Report via OWID",
+          "indicator": "cantril_ladder_score",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "happiness_score": 6.845,
+      "happiness_year": 2025,
+      "solo_modest_usd": 1963,
+      "wellbeing_per_1000usd_mo": 3.49,
+      "hdi_score": 0.926,
+      "life_expectancy_years": 82.0,
+      "wellbeing_value_rank": 78
+    },
+    {
+      "slug": "bahamas",
+      "country": "Bahamas",
+      "iso2": "BS",
+      "iso3": "BHS",
+      "iso3_unit": "BHS",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/bahamas",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/bahamas",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Happiness Report via OWID",
+          "indicator": "cantril_ladder_score",
+          "year": "N/A",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "happiness_score": null,
+      "happiness_year": null,
+      "solo_modest_usd": 2511,
+      "wellbeing_per_1000usd_mo": null,
+      "hdi_score": 0.848,
+      "life_expectancy_years": 74.7,
+      "wellbeing_value_rank": null
+    },
+    {
+      "slug": "bahrain",
+      "country": "Bahrain",
+      "iso2": "BH",
+      "iso3": "BHR",
+      "iso3_unit": "BHR",
+      "region": "Middle East",
+      "hub_url": "https://pastcustoms.com/expat/bahrain",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/bahrain",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Happiness Report via OWID",
+          "indicator": "cantril_ladder_score",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "happiness_score": 6.254,
+      "happiness_year": 2025,
+      "solo_modest_usd": 1092,
+      "wellbeing_per_1000usd_mo": 5.73,
+      "hdi_score": 0.911,
+      "life_expectancy_years": 81.4,
+      "wellbeing_value_rank": 36
+    },
+    {
+      "slug": "barbados",
+      "country": "Barbados",
+      "iso2": "BB",
+      "iso3": "BRB",
+      "iso3_unit": "BRB",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/barbados",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/barbados",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Happiness Report via OWID",
+          "indicator": "cantril_ladder_score",
+          "year": "N/A",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "happiness_score": null,
+      "happiness_year": null,
+      "solo_modest_usd": 3054,
+      "wellbeing_per_1000usd_mo": null,
+      "hdi_score": 0.794,
+      "life_expectancy_years": 76.3,
+      "wellbeing_value_rank": null
+    },
+    {
+      "slug": "belgium",
+      "country": "Belgium",
+      "iso2": "BE",
+      "iso3": "BEL",
+      "iso3_unit": "BEL",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/belgium",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/belgium",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Happiness Report via OWID",
+          "indicator": "cantril_ladder_score",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "happiness_score": 6.926,
+      "happiness_year": 2025,
+      "solo_modest_usd": 1999,
+      "wellbeing_per_1000usd_mo": 3.46,
+      "hdi_score": 0.956,
+      "life_expectancy_years": 82.3,
+      "wellbeing_value_rank": 81
+    },
+    {
+      "slug": "belize",
+      "country": "Belize",
+      "iso2": "BZ",
+      "iso3": "BLZ",
+      "iso3_unit": "BLZ",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/belize",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/belize",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "source": "World Happiness Report via OWID",
+          "indicator": "cantril_ladder_score",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "happiness_score": 6.711,
+      "happiness_year": 2025,
+      "solo_modest_usd": 1208,
+      "wellbeing_per_1000usd_mo": 5.56,
+      "hdi_score": 0.721,
+      "life_expectancy_years": 73.7,
+      "wellbeing_value_rank": 38
+    },
+    {
+      "slug": "bermuda",
+      "country": "Bermuda",
+      "iso2": "BM",
+      "iso3": "BMU",
+      "iso3_unit": "BMU",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/bermuda",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/bermuda",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Happiness Report via OWID",
+          "indicator": "cantril_ladder_score",
+          "year": "N/A",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "happiness_score": null,
+      "happiness_year": null,
+      "solo_modest_usd": 3341,
+      "wellbeing_per_1000usd_mo": null,
+      "hdi_score": null,
+      "life_expectancy_years": 82.5,
+      "wellbeing_value_rank": null
+    },
+    {
+      "slug": "bolivia",
+      "country": "Bolivia",
+      "iso2": "BO",
+      "iso3": "BOL",
+      "iso3_unit": "BOL",
+      "region": "South America",
+      "hub_url": "https://pastcustoms.com/expat/bolivia",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/bolivia",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "source": "World Happiness Report via OWID",
+          "indicator": "cantril_ladder_score",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "happiness_score": 5.835,
+      "happiness_year": 2025,
+      "solo_modest_usd": 872,
+      "wellbeing_per_1000usd_mo": 6.69,
+      "hdi_score": 0.742,
+      "life_expectancy_years": 68.7,
+      "wellbeing_value_rank": 17
+    },
+    {
+      "slug": "bosnia-and-herzegovina",
+      "country": "Bosnia and Herzegovina",
+      "iso2": "BA",
+      "iso3": "BIH",
+      "iso3_unit": "BIH",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/bosnia-and-herzegovina",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/bosnia-and-herzegovina",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Happiness Report via OWID",
+          "indicator": "cantril_ladder_score",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "happiness_score": 6.381,
+      "happiness_year": 2025,
+      "solo_modest_usd": 965,
+      "wellbeing_per_1000usd_mo": 6.61,
+      "hdi_score": 0.822,
+      "life_expectancy_years": 78.0,
+      "wellbeing_value_rank": 18
+    },
+    {
+      "slug": "brazil",
+      "country": "Brazil",
+      "iso2": "BR",
+      "iso3": "BRA",
+      "iso3_unit": "BRA",
+      "region": "South America",
+      "hub_url": "https://pastcustoms.com/expat/brazil",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/brazil",
+          "verified_date": "Dec 5, 202"
+        },
+        {
+          "source": "World Happiness Report via OWID",
+          "indicator": "cantril_ladder_score",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "happiness_score": 6.634,
+      "happiness_year": 2025,
+      "solo_modest_usd": 1036,
+      "wellbeing_per_1000usd_mo": 6.4,
+      "hdi_score": 0.798,
+      "life_expectancy_years": 76.0,
+      "wellbeing_value_rank": 21
+    },
+    {
+      "slug": "bulgaria",
+      "country": "Bulgaria",
+      "iso2": "BG",
+      "iso3": "BGR",
+      "iso3_unit": "BGR",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/bulgaria",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/bulgaria",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Happiness Report via OWID",
+          "indicator": "cantril_ladder_score",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "happiness_score": 5.703,
+      "happiness_year": 2025,
+      "solo_modest_usd": 505,
+      "wellbeing_per_1000usd_mo": 11.29,
+      "hdi_score": 0.848,
+      "life_expectancy_years": 75.8,
+      "wellbeing_value_rank": 2
+    },
+    {
+      "slug": "cambodia",
+      "country": "Cambodia",
+      "iso2": "KH",
+      "iso3": "KHM",
+      "iso3_unit": "KHM",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/cambodia",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/cambodia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Happiness Report via OWID",
+          "indicator": "cantril_ladder_score",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "happiness_score": 4.462,
+      "happiness_year": 2025,
+      "solo_modest_usd": 807,
+      "wellbeing_per_1000usd_mo": 5.53,
+      "hdi_score": 0.606,
+      "life_expectancy_years": null,
+      "wellbeing_value_rank": 39
+    },
+    {
+      "slug": "canada",
+      "country": "Canada",
+      "iso2": "CA",
+      "iso3": "CAN",
+      "iso3_unit": "CAN",
+      "region": "North America",
+      "hub_url": "https://pastcustoms.com/expat/canada",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/canada",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Happiness Report via OWID",
+          "indicator": "cantril_ladder_score",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "happiness_score": 6.741,
+      "happiness_year": 2025,
+      "solo_modest_usd": 2069,
+      "wellbeing_per_1000usd_mo": 3.26,
+      "hdi_score": 0.938,
+      "life_expectancy_years": 82.1,
+      "wellbeing_value_rank": 84
+    },
+    {
+      "slug": "cape-verde",
+      "country": "Cape Verde",
+      "iso2": "CV",
+      "iso3": "CPV",
+      "iso3_unit": "CPV",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/cape-verde",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/cape-verde",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Happiness Report via OWID",
+          "indicator": "cantril_ladder_score",
+          "year": "N/A",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "happiness_score": null,
+      "happiness_year": null,
+      "solo_modest_usd": 1138,
+      "wellbeing_per_1000usd_mo": null,
+      "hdi_score": 0.703,
+      "life_expectancy_years": 76.2,
+      "wellbeing_value_rank": null
+    },
+    {
+      "slug": "cayman-islands",
+      "country": "Cayman Islands",
+      "iso2": "KY",
+      "iso3": "CYM",
+      "iso3_unit": "CYM",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/cayman-islands",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/cayman-islands",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Happiness Report via OWID",
+          "indicator": "cantril_ladder_score",
+          "year": "N/A",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "happiness_score": null,
+      "happiness_year": null,
+      "solo_modest_usd": 3247,
+      "wellbeing_per_1000usd_mo": null,
+      "hdi_score": null,
+      "life_expectancy_years": 80.5,
+      "wellbeing_value_rank": null
+    },
+    {
+      "slug": "chile",
+      "country": "Chile",
+      "iso2": "CL",
+      "iso3": "CHL",
+      "iso3_unit": "CHL",
+      "region": "South America",
+      "hub_url": "https://pastcustoms.com/expat/chile",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/chile",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "source": "World Happiness Report via OWID",
+          "indicator": "cantril_ladder_score",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "happiness_score": 6.302,
+      "happiness_year": 2025,
+      "solo_modest_usd": 1155,
+      "wellbeing_per_1000usd_mo": 5.46,
+      "hdi_score": 0.897,
+      "life_expectancy_years": 81.4,
+      "wellbeing_value_rank": 41
+    },
+    {
+      "slug": "colombia",
+      "country": "Colombia",
+      "iso2": "CO",
+      "iso3": "COL",
+      "iso3_unit": "COL",
+      "region": "South America",
+      "hub_url": "https://pastcustoms.com/expat/colombia",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/colombia",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "source": "World Happiness Report via OWID",
+          "indicator": "cantril_ladder_score",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "happiness_score": 6.04,
+      "happiness_year": 2025,
+      "solo_modest_usd": 917,
+      "wellbeing_per_1000usd_mo": 6.59,
+      "hdi_score": 0.798,
+      "life_expectancy_years": 77.9,
+      "wellbeing_value_rank": 19
+    },
+    {
+      "slug": "costa-rica",
+      "country": "Costa Rica",
+      "iso2": "CR",
+      "iso3": "CRI",
+      "iso3_unit": "CRI",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/costa-rica",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/costa-rica",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "source": "World Happiness Report via OWID",
+          "indicator": "cantril_ladder_score",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "happiness_score": 7.439,
+      "happiness_year": 2025,
+      "solo_modest_usd": 1397,
+      "wellbeing_per_1000usd_mo": 5.32,
+      "hdi_score": 0.838,
+      "life_expectancy_years": 81.0,
+      "wellbeing_value_rank": 44
+    },
+    {
+      "slug": "croatia",
+      "country": "Croatia",
+      "iso2": "HR",
+      "iso3": "HRV",
+      "iso3_unit": "HRV",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/croatia",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/croatia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Happiness Report via OWID",
+          "indicator": "cantril_ladder_score",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "happiness_score": 6.009,
+      "happiness_year": 2025,
+      "solo_modest_usd": 1327,
+      "wellbeing_per_1000usd_mo": 4.53,
+      "hdi_score": 0.893,
+      "life_expectancy_years": 78.9,
+      "wellbeing_value_rank": 56
+    },
+    {
+      "slug": "curacao",
+      "country": "Curacao",
+      "iso2": "CW",
+      "iso3": "CUW",
+      "iso3_unit": "CUW",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/curacao",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/curacao",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Happiness Report via OWID",
+          "indicator": "cantril_ladder_score",
+          "year": "N/A",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "happiness_score": null,
+      "happiness_year": null,
+      "solo_modest_usd": 1798,
+      "wellbeing_per_1000usd_mo": null,
+      "hdi_score": null,
+      "life_expectancy_years": 77.0,
+      "wellbeing_value_rank": null
+    },
+    {
+      "slug": "cyprus",
+      "country": "Cyprus",
+      "iso2": "CY",
+      "iso3": "CYP",
+      "iso3_unit": "CYP",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/cyprus",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/cyprus",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Happiness Report via OWID",
+          "indicator": "cantril_ladder_score",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "happiness_score": 6.126,
+      "happiness_year": 2025,
+      "solo_modest_usd": 1519,
+      "wellbeing_per_1000usd_mo": 4.03,
+      "hdi_score": 0.935,
+      "life_expectancy_years": 81.8,
+      "wellbeing_value_rank": 68
+    },
+    {
+      "slug": "czech-republic",
+      "country": "Czech Republic",
+      "iso2": "CZ",
+      "iso3": "CZE",
+      "iso3_unit": "CZE",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/czech-republic",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/czech-republic",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "source": "World Happiness Report via OWID",
+          "indicator": "cantril_ladder_score",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "happiness_score": 6.821,
+      "happiness_year": 2025,
+      "solo_modest_usd": 1517,
+      "wellbeing_per_1000usd_mo": 4.5,
+      "hdi_score": 0.91,
+      "life_expectancy_years": 80.0,
+      "wellbeing_value_rank": 59
+    },
+    {
+      "slug": "denmark",
+      "country": "Denmark",
+      "iso2": "DK",
+      "iso3": "DNK",
+      "iso3_unit": "DNK",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/denmark",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/denmark",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "source": "World Happiness Report via OWID",
+          "indicator": "cantril_ladder_score",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "happiness_score": 7.539,
+      "happiness_year": 2025,
+      "solo_modest_usd": 2397,
+      "wellbeing_per_1000usd_mo": 3.15,
+      "hdi_score": 0.964,
+      "life_expectancy_years": 82.3,
+      "wellbeing_value_rank": 91
+    },
+    {
+      "slug": "dominica",
+      "country": "Dominica",
+      "iso2": "DM",
+      "iso3": "DMA",
+      "iso3_unit": "DMA",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/dominica",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/dominica",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Happiness Report via OWID",
+          "indicator": "cantril_ladder_score",
+          "year": "N/A",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "happiness_score": null,
+      "happiness_year": null,
+      "solo_modest_usd": 1223,
+      "wellbeing_per_1000usd_mo": null,
+      "hdi_score": 0.769,
+      "life_expectancy_years": 71.3,
+      "wellbeing_value_rank": null
+    },
+    {
+      "slug": "dominican-republic",
+      "country": "Dominican Republic",
+      "iso2": "DO",
+      "iso3": "DOM",
+      "iso3_unit": "DOM",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/dominican-republic",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/dominican-republic",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "source": "World Happiness Report via OWID",
+          "indicator": "cantril_ladder_score",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "happiness_score": 6.093,
+      "happiness_year": 2025,
+      "solo_modest_usd": 858,
+      "wellbeing_per_1000usd_mo": 7.1,
+      "hdi_score": 0.789,
+      "life_expectancy_years": 73.9,
+      "wellbeing_value_rank": 14
+    },
+    {
+      "slug": "ecuador",
+      "country": "Ecuador",
+      "iso2": "EC",
+      "iso3": "ECU",
+      "iso3_unit": "ECU",
+      "region": "South America",
+      "hub_url": "https://pastcustoms.com/expat/ecuador",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/ecuador",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "source": "World Happiness Report via OWID",
+          "indicator": "cantril_ladder_score",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "happiness_score": 6.144,
+      "happiness_year": 2025,
+      "solo_modest_usd": 984,
+      "wellbeing_per_1000usd_mo": 6.24,
+      "hdi_score": 0.784,
+      "life_expectancy_years": 77.6,
+      "wellbeing_value_rank": 26
+    },
+    {
+      "slug": "egypt",
+      "country": "Egypt",
+      "iso2": "EG",
+      "iso3": "EGY",
+      "iso3_unit": "EGY",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/egypt",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/egypt",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Happiness Report via OWID",
+          "indicator": "cantril_ladder_score",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "happiness_score": 3.862,
+      "happiness_year": 2025,
+      "solo_modest_usd": 332,
+      "wellbeing_per_1000usd_mo": 11.63,
+      "hdi_score": 0.741,
+      "life_expectancy_years": 71.8,
+      "wellbeing_value_rank": 1
+    },
+    {
+      "slug": "el-salvador",
+      "country": "El Salvador",
+      "iso2": "SV",
+      "iso3": "SLV",
+      "iso3_unit": "SLV",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/el-salvador",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/el-salvador",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Happiness Report via OWID",
+          "indicator": "cantril_ladder_score",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "happiness_score": 6.578,
+      "happiness_year": 2025,
+      "solo_modest_usd": 1048,
+      "wellbeing_per_1000usd_mo": 6.28,
+      "hdi_score": 0.681,
+      "life_expectancy_years": 72.3,
+      "wellbeing_value_rank": 24
+    },
+    {
+      "slug": "england",
+      "country": "England",
+      "iso2": "GB",
+      "iso3": "GBR",
+      "iso3_unit": "GBR-ENG",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/england",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/england",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "source": "World Happiness Report via OWID",
+          "indicator": "cantril_ladder_score",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "sovereign (UK-wide)",
+      "uk_national_proxy": true,
+      "happiness_score": 6.694,
+      "happiness_year": 2025,
+      "solo_modest_usd": 2118,
+      "wellbeing_per_1000usd_mo": 3.16,
+      "hdi_score": 0.948,
+      "life_expectancy_years": 81.4,
+      "wellbeing_value_rank": 87
+    },
+    {
+      "slug": "estonia",
+      "country": "Estonia",
+      "iso2": "EE",
+      "iso3": "EST",
+      "iso3_unit": "EST",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/estonia",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/estonia",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "source": "World Happiness Report via OWID",
+          "indicator": "cantril_ladder_score",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "happiness_score": 6.41,
+      "happiness_year": 2025,
+      "solo_modest_usd": 1711,
+      "wellbeing_per_1000usd_mo": 3.75,
+      "hdi_score": 0.904,
+      "life_expectancy_years": 79.3,
+      "wellbeing_value_rank": 72
+    },
+    {
+      "slug": "fiji",
+      "country": "Fiji",
+      "iso2": "FJ",
+      "iso3": "FJI",
+      "iso3_unit": "FJI",
+      "region": "Oceania",
+      "hub_url": "https://pastcustoms.com/expat/fiji",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/fiji",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Happiness Report via OWID",
+          "indicator": "cantril_ladder_score",
+          "year": "N/A",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "happiness_score": null,
+      "happiness_year": null,
+      "solo_modest_usd": 854,
+      "wellbeing_per_1000usd_mo": null,
+      "hdi_score": 0.764,
+      "life_expectancy_years": 67.5,
+      "wellbeing_value_rank": null
+    },
+    {
+      "slug": "finland",
+      "country": "Finland",
+      "iso2": "FI",
+      "iso3": "FIN",
+      "iso3_unit": "FIN",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/finland",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/finland",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "source": "World Happiness Report via OWID",
+          "indicator": "cantril_ladder_score",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "happiness_score": 7.764,
+      "happiness_year": 2025,
+      "solo_modest_usd": 2074,
+      "wellbeing_per_1000usd_mo": 3.74,
+      "hdi_score": 0.95,
+      "life_expectancy_years": 82.3,
+      "wellbeing_value_rank": 73
+    },
+    {
+      "slug": "france",
+      "country": "France",
+      "iso2": "FR",
+      "iso3": "FRA",
+      "iso3_unit": "FRA",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/france",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/france",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "source": "World Happiness Report via OWID",
+          "indicator": "cantril_ladder_score",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "happiness_score": 6.586,
+      "happiness_year": 2025,
+      "solo_modest_usd": 1899,
+      "wellbeing_per_1000usd_mo": 3.47,
+      "hdi_score": 0.924,
+      "life_expectancy_years": 83.0,
+      "wellbeing_value_rank": 80
+    },
+    {
+      "slug": "georgia",
+      "country": "Georgia",
+      "iso2": "GE",
+      "iso3": "GEO",
+      "iso3_unit": "GEO",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/georgia",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/georgia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Happiness Report via OWID",
+          "indicator": "cantril_ladder_score",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "happiness_score": 5.517,
+      "happiness_year": 2025,
+      "solo_modest_usd": 879,
+      "wellbeing_per_1000usd_mo": 6.28,
+      "hdi_score": 0.854,
+      "life_expectancy_years": 74.7,
+      "wellbeing_value_rank": 24
+    },
+    {
+      "slug": "germany",
+      "country": "Germany",
+      "iso2": "DE",
+      "iso3": "DEU",
+      "iso3_unit": "DEU",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/germany",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/germany",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "source": "World Happiness Report via OWID",
+          "indicator": "cantril_ladder_score",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "happiness_score": 6.882,
+      "happiness_year": 2025,
+      "solo_modest_usd": 1883,
+      "wellbeing_per_1000usd_mo": 3.65,
+      "hdi_score": 0.963,
+      "life_expectancy_years": 80.8,
+      "wellbeing_value_rank": 76
+    },
+    {
+      "slug": "ghana",
+      "country": "Ghana",
+      "iso2": "GH",
+      "iso3": "GHA",
+      "iso3_unit": "GHA",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/ghana",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/ghana",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Happiness Report via OWID",
+          "indicator": "cantril_ladder_score",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "happiness_score": 4.554,
+      "happiness_year": 2025,
+      "solo_modest_usd": 927,
+      "wellbeing_per_1000usd_mo": 4.91,
+      "hdi_score": 0.64,
+      "life_expectancy_years": 65.7,
+      "wellbeing_value_rank": 50
+    },
+    {
+      "slug": "greece",
+      "country": "Greece",
+      "iso2": "GR",
+      "iso3": "GRC",
+      "iso3_unit": "GRC",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/greece",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/greece",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Happiness Report via OWID",
+          "indicator": "cantril_ladder_score",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "happiness_score": 5.697,
+      "happiness_year": 2025,
+      "solo_modest_usd": 1487,
+      "wellbeing_per_1000usd_mo": 3.83,
+      "hdi_score": 0.917,
+      "life_expectancy_years": 81.8,
+      "wellbeing_value_rank": 71
+    },
+    {
+      "slug": "grenada",
+      "country": "Grenada",
+      "iso2": "GD",
+      "iso3": "GRD",
+      "iso3_unit": "GRD",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/grenada",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/grenada",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Happiness Report via OWID",
+          "indicator": "cantril_ladder_score",
+          "year": "N/A",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "happiness_score": null,
+      "happiness_year": null,
+      "solo_modest_usd": 1308,
+      "wellbeing_per_1000usd_mo": null,
+      "hdi_score": 0.813,
+      "life_expectancy_years": 75.4,
+      "wellbeing_value_rank": null
+    },
+    {
+      "slug": "guatemala",
+      "country": "Guatemala",
+      "iso2": "GT",
+      "iso3": "GTM",
+      "iso3_unit": "GTM",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/guatemala",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/guatemala",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "source": "World Happiness Report via OWID",
+          "indicator": "cantril_ladder_score",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "happiness_score": 6.533,
+      "happiness_year": 2025,
+      "solo_modest_usd": 994,
+      "wellbeing_per_1000usd_mo": 6.57,
+      "hdi_score": 0.666,
+      "life_expectancy_years": 72.7,
+      "wellbeing_value_rank": 20
+    },
+    {
+      "slug": "honduras",
+      "country": "Honduras",
+      "iso2": "HN",
+      "iso3": "HND",
+      "iso3_unit": "HND",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/honduras",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/honduras",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "source": "World Happiness Report via OWID",
+          "indicator": "cantril_ladder_score",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "happiness_score": 6.096,
+      "happiness_year": 2025,
+      "solo_modest_usd": 1080,
+      "wellbeing_per_1000usd_mo": 5.64,
+      "hdi_score": 0.632,
+      "life_expectancy_years": 73.0,
+      "wellbeing_value_rank": 37
+    },
+    {
+      "slug": "hong-kong",
+      "country": "Hong Kong",
+      "iso2": "HK",
+      "iso3": "HKG",
+      "iso3_unit": "HKG",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/hong-kong",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/hong-kong",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Happiness Report via OWID",
+          "indicator": "cantril_ladder_score",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "happiness_score": 5.569,
+      "happiness_year": 2025,
+      "solo_modest_usd": 1687,
+      "wellbeing_per_1000usd_mo": 3.3,
+      "hdi_score": null,
+      "life_expectancy_years": 85.4,
+      "wellbeing_value_rank": 83
+    },
+    {
+      "slug": "hungary",
+      "country": "Hungary",
+      "iso2": "HU",
+      "iso3": "HUN",
+      "iso3_unit": "HUN",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/hungary",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/hungary",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "source": "World Happiness Report via OWID",
+          "indicator": "cantril_ladder_score",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "happiness_score": 5.937,
+      "happiness_year": 2025,
+      "solo_modest_usd": 1298,
+      "wellbeing_per_1000usd_mo": 4.57,
+      "hdi_score": 0.878,
+      "life_expectancy_years": 76.7,
+      "wellbeing_value_rank": 54
+    },
+    {
+      "slug": "iceland",
+      "country": "Iceland",
+      "iso2": "IS",
+      "iso3": "ISL",
+      "iso3_unit": "ISL",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/iceland",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/iceland",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Happiness Report via OWID",
+          "indicator": "cantril_ladder_score",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "happiness_score": 7.54,
+      "happiness_year": 2025,
+      "solo_modest_usd": 3003,
+      "wellbeing_per_1000usd_mo": 2.51,
+      "hdi_score": 0.975,
+      "life_expectancy_years": 82.8,
+      "wellbeing_value_rank": 95
+    },
+    {
+      "slug": "india",
+      "country": "India",
+      "iso2": "IN",
+      "iso3": "IND",
+      "iso3_unit": "IND",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/india",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/india",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Happiness Report via OWID",
+          "indicator": "cantril_ladder_score",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "happiness_score": 4.536,
+      "happiness_year": 2025,
+      "solo_modest_usd": 478,
+      "wellbeing_per_1000usd_mo": 9.49,
+      "hdi_score": 0.685,
+      "life_expectancy_years": 72.2,
+      "wellbeing_value_rank": 4
+    },
+    {
+      "slug": "indonesia",
+      "country": "Indonesia",
+      "iso2": "ID",
+      "iso3": "IDN",
+      "iso3_unit": "IDN",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/indonesia",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/indonesia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Happiness Report via OWID",
+          "indicator": "cantril_ladder_score",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "happiness_score": 5.617,
+      "happiness_year": 2025,
+      "solo_modest_usd": 666,
+      "wellbeing_per_1000usd_mo": 8.43,
+      "hdi_score": 0.756,
+      "life_expectancy_years": 71.3,
+      "wellbeing_value_rank": 7
+    },
+    {
+      "slug": "ireland",
+      "country": "Ireland",
+      "iso2": "IE",
+      "iso3": "IRL",
+      "iso3_unit": "IRL",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/ireland",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/ireland",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "source": "World Happiness Report via OWID",
+          "indicator": "cantril_ladder_score",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "happiness_score": 6.928,
+      "happiness_year": 2025,
+      "solo_modest_usd": 2353,
+      "wellbeing_per_1000usd_mo": 2.94,
+      "hdi_score": 0.956,
+      "life_expectancy_years": 83.0,
+      "wellbeing_value_rank": 94
+    },
+    {
+      "slug": "israel",
+      "country": "Israel",
+      "iso2": "IL",
+      "iso3": "ISR",
+      "iso3_unit": "ISR",
+      "region": "Middle East",
+      "hub_url": "https://pastcustoms.com/expat/israel",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/israel",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Happiness Report via OWID",
+          "indicator": "cantril_ladder_score",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "happiness_score": 7.187,
+      "happiness_year": 2025,
+      "solo_modest_usd": 2440,
+      "wellbeing_per_1000usd_mo": 2.95,
+      "hdi_score": 0.912,
+      "life_expectancy_years": 83.2,
+      "wellbeing_value_rank": 93
+    },
+    {
+      "slug": "italy",
+      "country": "Italy",
+      "iso2": "IT",
+      "iso3": "ITA",
+      "iso3_unit": "ITA",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/italy",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/italy",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "source": "World Happiness Report via OWID",
+          "indicator": "cantril_ladder_score",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "happiness_score": 6.574,
+      "happiness_year": 2025,
+      "solo_modest_usd": 1655,
+      "wellbeing_per_1000usd_mo": 3.97,
+      "hdi_score": 0.921,
+      "life_expectancy_years": 84.0,
+      "wellbeing_value_rank": 69
+    },
+    {
+      "slug": "jamaica",
+      "country": "Jamaica",
+      "iso2": "JM",
+      "iso3": "JAM",
+      "iso3_unit": "JAM",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/jamaica",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/jamaica",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Happiness Report via OWID",
+          "indicator": "cantril_ladder_score",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "happiness_score": 6.305,
+      "happiness_year": 2025,
+      "solo_modest_usd": 1398,
+      "wellbeing_per_1000usd_mo": 4.51,
+      "hdi_score": 0.73,
+      "life_expectancy_years": 71.6,
+      "wellbeing_value_rank": 57
+    },
+    {
+      "slug": "japan",
+      "country": "Japan",
+      "iso2": "JP",
+      "iso3": "JPN",
+      "iso3_unit": "JPN",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/japan",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/japan",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Happiness Report via OWID",
+          "indicator": "cantril_ladder_score",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "happiness_score": 6.13,
+      "happiness_year": 2025,
+      "solo_modest_usd": 1569,
+      "wellbeing_per_1000usd_mo": 3.91,
+      "hdi_score": 0.93,
+      "life_expectancy_years": 84.0,
+      "wellbeing_value_rank": 70
+    },
+    {
+      "slug": "jordan",
+      "country": "Jordan",
+      "iso2": "JO",
+      "iso3": "JOR",
+      "iso3_unit": "JOR",
+      "region": "Middle East",
+      "hub_url": "https://pastcustoms.com/expat/jordan",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/jordan",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Happiness Report via OWID",
+          "indicator": "cantril_ladder_score",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "happiness_score": 4.478,
+      "happiness_year": 2025,
+      "solo_modest_usd": 999,
+      "wellbeing_per_1000usd_mo": 4.48,
+      "hdi_score": 0.76,
+      "life_expectancy_years": 78.0,
+      "wellbeing_value_rank": 60
+    },
+    {
+      "slug": "kenya",
+      "country": "Kenya",
+      "iso2": "KE",
+      "iso3": "KEN",
+      "iso3_unit": "KEN",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/kenya",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/kenya",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Happiness Report via OWID",
+          "indicator": "cantril_ladder_score",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "happiness_score": 4.674,
+      "happiness_year": 2025,
+      "solo_modest_usd": 761,
+      "wellbeing_per_1000usd_mo": 6.14,
+      "hdi_score": 0.635,
+      "life_expectancy_years": 63.8,
+      "wellbeing_value_rank": 28
+    },
+    {
+      "slug": "laos",
+      "country": "Laos",
+      "iso2": "LA",
+      "iso3": "LAO",
+      "iso3_unit": "LAO",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/laos",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/laos",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Happiness Report via OWID",
+          "indicator": "cantril_ladder_score",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "happiness_score": 5.515,
+      "happiness_year": 2025,
+      "solo_modest_usd": 618,
+      "wellbeing_per_1000usd_mo": 8.92,
+      "hdi_score": 0.617,
+      "life_expectancy_years": 69.2,
+      "wellbeing_value_rank": 6
+    },
+    {
+      "slug": "latvia",
+      "country": "Latvia",
+      "iso2": "LV",
+      "iso3": "LVA",
+      "iso3_unit": "LVA",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/latvia",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/latvia",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "source": "World Happiness Report via OWID",
+          "indicator": "cantril_ladder_score",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "happiness_score": 6.365,
+      "happiness_year": 2025,
+      "solo_modest_usd": 1402,
+      "wellbeing_per_1000usd_mo": 4.54,
+      "hdi_score": 0.887,
+      "life_expectancy_years": 76.4,
+      "wellbeing_value_rank": 55
+    },
+    {
+      "slug": "lithuania",
+      "country": "Lithuania",
+      "iso2": "LT",
+      "iso3": "LTU",
+      "iso3_unit": "LTU",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/lithuania",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/lithuania",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "source": "World Happiness Report via OWID",
+          "indicator": "cantril_ladder_score",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "happiness_score": 6.704,
+      "happiness_year": 2025,
+      "solo_modest_usd": 1403,
+      "wellbeing_per_1000usd_mo": 4.78,
+      "hdi_score": 0.895,
+      "life_expectancy_years": 77.2,
+      "wellbeing_value_rank": 51
+    },
+    {
+      "slug": "luxembourg",
+      "country": "Luxembourg",
+      "iso2": "LU",
+      "iso3": "LUX",
+      "iso3_unit": "LUX",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/luxembourg",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/luxembourg",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Happiness Report via OWID",
+          "indicator": "cantril_ladder_score",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "happiness_score": 7.063,
+      "happiness_year": 2025,
+      "solo_modest_usd": 2266,
+      "wellbeing_per_1000usd_mo": 3.12,
+      "hdi_score": 0.938,
+      "life_expectancy_years": 83.2,
+      "wellbeing_value_rank": 92
+    },
+    {
+      "slug": "malaysia",
+      "country": "Malaysia",
+      "iso2": "MY",
+      "iso3": "MYS",
+      "iso3_unit": "MYS",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/malaysia",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/malaysia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Happiness Report via OWID",
+          "indicator": "cantril_ladder_score",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "happiness_score": 6.005,
+      "happiness_year": 2025,
+      "solo_modest_usd": 730,
+      "wellbeing_per_1000usd_mo": 8.23,
+      "hdi_score": 0.819,
+      "life_expectancy_years": 76.8,
+      "wellbeing_value_rank": 9
+    },
+    {
+      "slug": "malta",
+      "country": "Malta",
+      "iso2": "MT",
+      "iso3": "MLT",
+      "iso3_unit": "MLT",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/malta",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/malta",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "source": "World Happiness Report via OWID",
+          "indicator": "cantril_ladder_score",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "happiness_score": 6.436,
+      "happiness_year": 2025,
+      "solo_modest_usd": 1573,
+      "wellbeing_per_1000usd_mo": 4.09,
+      "hdi_score": 0.936,
+      "life_expectancy_years": 83.0,
+      "wellbeing_value_rank": 65
+    },
+    {
+      "slug": "mauritius",
+      "country": "Mauritius",
+      "iso2": "MU",
+      "iso3": "MUS",
+      "iso3_unit": "MUS",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/mauritius",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/mauritius",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Happiness Report via OWID",
+          "indicator": "cantril_ladder_score",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "happiness_score": 5.939,
+      "happiness_year": 2025,
+      "solo_modest_usd": 972,
+      "wellbeing_per_1000usd_mo": 6.11,
+      "hdi_score": 0.822,
+      "life_expectancy_years": 73.8,
+      "wellbeing_value_rank": 29
+    },
+    {
+      "slug": "mexico",
+      "country": "Mexico",
+      "iso2": "MX",
+      "iso3": "MEX",
+      "iso3_unit": "MEX",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/mexico",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/mexico",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "source": "World Happiness Report via OWID",
+          "indicator": "cantril_ladder_score",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "happiness_score": 6.972,
+      "happiness_year": 2025,
+      "solo_modest_usd": 1309,
+      "wellbeing_per_1000usd_mo": 5.33,
+      "hdi_score": 0.802,
+      "life_expectancy_years": 75.3,
+      "wellbeing_value_rank": 43
+    },
+    {
+      "slug": "monaco",
+      "country": "Monaco",
+      "iso2": "MC",
+      "iso3": "MCO",
+      "iso3_unit": "MCO",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/monaco",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/monaco",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Happiness Report via OWID",
+          "indicator": "cantril_ladder_score",
+          "year": "N/A",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "happiness_score": null,
+      "happiness_year": null,
+      "solo_modest_usd": null,
+      "wellbeing_per_1000usd_mo": null,
+      "hdi_score": null,
+      "life_expectancy_years": 86.5,
+      "wellbeing_value_rank": null
+    },
+    {
+      "slug": "mongolia",
+      "country": "Mongolia",
+      "iso2": "MN",
+      "iso3": "MNG",
+      "iso3_unit": "MNG",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/mongolia",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/mongolia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Happiness Report via OWID",
+          "indicator": "cantril_ladder_score",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "happiness_score": 5.936,
+      "happiness_year": 2025,
+      "solo_modest_usd": 727,
+      "wellbeing_per_1000usd_mo": 8.17,
+      "hdi_score": 0.747,
+      "life_expectancy_years": 72.4,
+      "wellbeing_value_rank": 10
+    },
+    {
+      "slug": "montenegro",
+      "country": "Montenegro",
+      "iso2": "ME",
+      "iso3": "MNE",
+      "iso3_unit": "MNE",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/montenegro",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/montenegro",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Happiness Report via OWID",
+          "indicator": "cantril_ladder_score",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "happiness_score": 6.139,
+      "happiness_year": 2025,
+      "solo_modest_usd": 1110,
+      "wellbeing_per_1000usd_mo": 5.53,
+      "hdi_score": 0.872,
+      "life_expectancy_years": 77.9,
+      "wellbeing_value_rank": 39
+    },
+    {
+      "slug": "morocco",
+      "country": "Morocco",
+      "iso2": "MA",
+      "iso3": "MAR",
+      "iso3_unit": "MAR",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/morocco",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/morocco",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Happiness Report via OWID",
+          "indicator": "cantril_ladder_score",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "happiness_score": 4.646,
+      "happiness_year": 2025,
+      "solo_modest_usd": 940,
+      "wellbeing_per_1000usd_mo": 4.94,
+      "hdi_score": 0.722,
+      "life_expectancy_years": 75.5,
+      "wellbeing_value_rank": 49
+    },
+    {
+      "slug": "namibia",
+      "country": "Namibia",
+      "iso2": "NA",
+      "iso3": "NAM",
+      "iso3_unit": "NAM",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/namibia",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/namibia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Happiness Report via OWID",
+          "indicator": "cantril_ladder_score",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "happiness_score": 4.781,
+      "happiness_year": 2025,
+      "solo_modest_usd": 915,
+      "wellbeing_per_1000usd_mo": 5.23,
+      "hdi_score": 0.738,
+      "life_expectancy_years": 67.5,
+      "wellbeing_value_rank": 46
+    },
+    {
+      "slug": "nepal",
+      "country": "Nepal",
+      "iso2": "NP",
+      "iso3": "NPL",
+      "iso3_unit": "NPL",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/nepal",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/nepal",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Happiness Report via OWID",
+          "indicator": "cantril_ladder_score",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "happiness_score": 5.147,
+      "happiness_year": 2025,
+      "solo_modest_usd": 616,
+      "wellbeing_per_1000usd_mo": 8.36,
+      "hdi_score": 0.622,
+      "life_expectancy_years": 70.6,
+      "wellbeing_value_rank": 8
+    },
+    {
+      "slug": "netherlands",
+      "country": "Netherlands",
+      "iso2": "NL",
+      "iso3": "NLD",
+      "iso3_unit": "NLD",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/netherlands",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/netherlands",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "source": "World Happiness Report via OWID",
+          "indicator": "cantril_ladder_score",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "happiness_score": 7.223,
+      "happiness_year": 2025,
+      "solo_modest_usd": 2006,
+      "wellbeing_per_1000usd_mo": 3.6,
+      "hdi_score": 0.96,
+      "life_expectancy_years": 82.0,
+      "wellbeing_value_rank": 77
+    },
+    {
+      "slug": "new-zealand",
+      "country": "New Zealand",
+      "iso2": "NZ",
+      "iso3": "NZL",
+      "iso3_unit": "NZL",
+      "region": "Oceania",
+      "hub_url": "https://pastcustoms.com/expat/new-zealand",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/new-zealand",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Happiness Report via OWID",
+          "indicator": "cantril_ladder_score",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "happiness_score": 6.995,
+      "happiness_year": 2025,
+      "solo_modest_usd": 2039,
+      "wellbeing_per_1000usd_mo": 3.43,
+      "hdi_score": 0.941,
+      "life_expectancy_years": 82.0,
+      "wellbeing_value_rank": 82
+    },
+    {
+      "slug": "nicaragua",
+      "country": "Nicaragua",
+      "iso2": "NI",
+      "iso3": "NIC",
+      "iso3_unit": "NIC",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/nicaragua",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/nicaragua",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Happiness Report via OWID",
+          "indicator": "cantril_ladder_score",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "happiness_score": 6.301,
+      "happiness_year": 2025,
+      "solo_modest_usd": 813,
+      "wellbeing_per_1000usd_mo": 7.75,
+      "hdi_score": 0.691,
+      "life_expectancy_years": 75.1,
+      "wellbeing_value_rank": 12
+    },
+    {
+      "slug": "north-macedonia",
+      "country": "North Macedonia",
+      "iso2": "MK",
+      "iso3": "MKD",
+      "iso3_unit": "MKD",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/north-macedonia",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/north-macedonia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Happiness Report via OWID",
+          "indicator": "cantril_ladder_score",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "happiness_score": 5.719,
+      "happiness_year": 2025,
+      "solo_modest_usd": 893,
+      "wellbeing_per_1000usd_mo": 6.4,
+      "hdi_score": 0.826,
+      "life_expectancy_years": 76.6,
+      "wellbeing_value_rank": 21
+    },
+    {
+      "slug": "northern-ireland",
+      "country": "Northern Ireland",
+      "iso2": "GB",
+      "iso3": "GBR",
+      "iso3_unit": "GBR-NIR",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/northern-ireland",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/northern-ireland",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Happiness Report via OWID",
+          "indicator": "cantril_ladder_score",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "sovereign (UK-wide)",
+      "uk_national_proxy": true,
+      "happiness_score": 6.694,
+      "happiness_year": 2025,
+      "solo_modest_usd": 2120,
+      "wellbeing_per_1000usd_mo": 3.16,
+      "hdi_score": 0.948,
+      "life_expectancy_years": 81.4,
+      "wellbeing_value_rank": 87
+    },
+    {
+      "slug": "norway",
+      "country": "Norway",
+      "iso2": "NO",
+      "iso3": "NOR",
+      "iso3_unit": "NOR",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/norway",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/norway",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "source": "World Happiness Report via OWID",
+          "indicator": "cantril_ladder_score",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "happiness_score": 7.242,
+      "happiness_year": 2025,
+      "solo_modest_usd": 2233,
+      "wellbeing_per_1000usd_mo": 3.24,
+      "hdi_score": 0.973,
+      "life_expectancy_years": 83.2,
+      "wellbeing_value_rank": 85
+    },
+    {
+      "slug": "oman",
+      "country": "Oman",
+      "iso2": "OM",
+      "iso3": "OMN",
+      "iso3_unit": "OMN",
+      "region": "Middle East",
+      "hub_url": "https://pastcustoms.com/expat/oman",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/oman",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Happiness Report via OWID",
+          "indicator": "cantril_ladder_score",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "happiness_score": 6.197,
+      "happiness_year": 2025,
+      "solo_modest_usd": 1058,
+      "wellbeing_per_1000usd_mo": 5.86,
+      "hdi_score": 0.858,
+      "life_expectancy_years": 80.2,
+      "wellbeing_value_rank": 32
+    },
+    {
+      "slug": "panama",
+      "country": "Panama",
+      "iso2": "PA",
+      "iso3": "PAN",
+      "iso3_unit": "PAN",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/panama",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/panama",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "source": "World Happiness Report via OWID",
+          "indicator": "cantril_ladder_score",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "happiness_score": 6.547,
+      "happiness_year": 2025,
+      "solo_modest_usd": 1119,
+      "wellbeing_per_1000usd_mo": 5.85,
+      "hdi_score": 0.842,
+      "life_expectancy_years": 79.8,
+      "wellbeing_value_rank": 35
+    },
+    {
+      "slug": "paraguay",
+      "country": "Paraguay",
+      "iso2": "PY",
+      "iso3": "PRY",
+      "iso3_unit": "PRY",
+      "region": "South America",
+      "hub_url": "https://pastcustoms.com/expat/paraguay",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/paraguay",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "source": "World Happiness Report via OWID",
+          "indicator": "cantril_ladder_score",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "happiness_score": 6.198,
+      "happiness_year": 2025,
+      "solo_modest_usd": 853,
+      "wellbeing_per_1000usd_mo": 7.27,
+      "hdi_score": 0.767,
+      "life_expectancy_years": 74.0,
+      "wellbeing_value_rank": 13
+    },
+    {
+      "slug": "peru",
+      "country": "Peru",
+      "iso2": "PE",
+      "iso3": "PER",
+      "iso3_unit": "PER",
+      "region": "South America",
+      "hub_url": "https://pastcustoms.com/expat/peru",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/peru",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "source": "World Happiness Report via OWID",
+          "indicator": "cantril_ladder_score",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "happiness_score": 5.974,
+      "happiness_year": 2025,
+      "solo_modest_usd": 1200,
+      "wellbeing_per_1000usd_mo": 4.98,
+      "hdi_score": 0.802,
+      "life_expectancy_years": 77.9,
+      "wellbeing_value_rank": 48
+    },
+    {
+      "slug": "philippines",
+      "country": "Philippines",
+      "iso2": "PH",
+      "iso3": "PHL",
+      "iso3_unit": "PHL",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/philippines",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/philippines",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Happiness Report via OWID",
+          "indicator": "cantril_ladder_score",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "happiness_score": 6.206,
+      "happiness_year": 2025,
+      "solo_modest_usd": 782,
+      "wellbeing_per_1000usd_mo": 7.94,
+      "hdi_score": 0.723,
+      "life_expectancy_years": 69.9,
+      "wellbeing_value_rank": 11
+    },
+    {
+      "slug": "poland",
+      "country": "Poland",
+      "iso2": "PL",
+      "iso3": "POL",
+      "iso3_unit": "POL",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/poland",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/poland",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "source": "World Happiness Report via OWID",
+          "indicator": "cantril_ladder_score",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "happiness_score": 6.768,
+      "happiness_year": 2025,
+      "solo_modest_usd": 1240,
+      "wellbeing_per_1000usd_mo": 5.46,
+      "hdi_score": 0.918,
+      "life_expectancy_years": 78.4,
+      "wellbeing_value_rank": 41
+    },
+    {
+      "slug": "portugal",
+      "country": "Portugal",
+      "iso2": "PT",
+      "iso3": "PRT",
+      "iso3_unit": "PRT",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/portugal",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/portugal",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "source": "World Happiness Report via OWID",
+          "indicator": "cantril_ladder_score",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "happiness_score": 6.029,
+      "happiness_year": 2025,
+      "solo_modest_usd": 1474,
+      "wellbeing_per_1000usd_mo": 4.09,
+      "hdi_score": 0.892,
+      "life_expectancy_years": 82.4,
+      "wellbeing_value_rank": 65
+    },
+    {
+      "slug": "qatar",
+      "country": "Qatar",
+      "iso2": "QA",
+      "iso3": "QAT",
+      "iso3_unit": "QAT",
+      "region": "Middle East",
+      "hub_url": "https://pastcustoms.com/expat/qatar",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/qatar",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Happiness Report via OWID",
+          "indicator": "cantril_ladder_score",
+          "year": "2018",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "happiness_score": 6.374,
+      "happiness_year": 2018,
+      "solo_modest_usd": 1726,
+      "wellbeing_per_1000usd_mo": 3.69,
+      "hdi_score": 0.898,
+      "life_expectancy_years": 82.5,
+      "wellbeing_value_rank": 74
+    },
+    {
+      "slug": "romania",
+      "country": "Romania",
+      "iso2": "RO",
+      "iso3": "ROU",
+      "iso3_unit": "ROU",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/romania",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/romania",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Happiness Report via OWID",
+          "indicator": "cantril_ladder_score",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "happiness_score": 6.629,
+      "happiness_year": 2025,
+      "solo_modest_usd": 1092,
+      "wellbeing_per_1000usd_mo": 6.07,
+      "hdi_score": 0.847,
+      "life_expectancy_years": 76.5,
+      "wellbeing_value_rank": 31
+    },
+    {
+      "slug": "rwanda",
+      "country": "Rwanda",
+      "iso2": "RW",
+      "iso3": "RWA",
+      "iso3_unit": "RWA",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/rwanda",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/rwanda",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Happiness Report via OWID",
+          "indicator": "cantril_ladder_score",
+          "year": "2021",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "happiness_score": 3.268,
+      "happiness_year": 2021,
+      "solo_modest_usd": 558,
+      "wellbeing_per_1000usd_mo": 5.86,
+      "hdi_score": 0.593,
+      "life_expectancy_years": 68.0,
+      "wellbeing_value_rank": 32
+    },
+    {
+      "slug": "saint-kitts-and-nevis",
+      "country": "Saint Kitts and Nevis",
+      "iso2": "KN",
+      "iso3": "KNA",
+      "iso3_unit": "KNA",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/saint-kitts-and-nevis",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/saint-kitts-and-nevis",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Happiness Report via OWID",
+          "indicator": "cantril_ladder_score",
+          "year": "N/A",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "happiness_score": null,
+      "happiness_year": null,
+      "solo_modest_usd": 1699,
+      "wellbeing_per_1000usd_mo": null,
+      "hdi_score": 0.844,
+      "life_expectancy_years": 72.3,
+      "wellbeing_value_rank": null
+    },
+    {
+      "slug": "saint-lucia",
+      "country": "Saint Lucia",
+      "iso2": "LC",
+      "iso3": "LCA",
+      "iso3_unit": "LCA",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/saint-lucia",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/saint-lucia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Happiness Report via OWID",
+          "indicator": "cantril_ladder_score",
+          "year": "N/A",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "happiness_score": null,
+      "happiness_year": null,
+      "solo_modest_usd": 1336,
+      "wellbeing_per_1000usd_mo": null,
+      "hdi_score": 0.753,
+      "life_expectancy_years": 72.8,
+      "wellbeing_value_rank": null
+    },
+    {
+      "slug": "saudi-arabia",
+      "country": "Saudi Arabia",
+      "iso2": "SA",
+      "iso3": "SAU",
+      "iso3_unit": "SAU",
+      "region": "Middle East",
+      "hub_url": "https://pastcustoms.com/expat/saudi-arabia",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/saudi-arabia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Happiness Report via OWID",
+          "indicator": "cantril_ladder_score",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "happiness_score": 6.817,
+      "happiness_year": 2025,
+      "solo_modest_usd": 1118,
+      "wellbeing_per_1000usd_mo": 6.1,
+      "hdi_score": 0.922,
+      "life_expectancy_years": 79.0,
+      "wellbeing_value_rank": 30
+    },
+    {
+      "slug": "scotland",
+      "country": "Scotland",
+      "iso2": "GB",
+      "iso3": "GBR",
+      "iso3_unit": "GBR-SCT",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/scotland",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/scotland",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Happiness Report via OWID",
+          "indicator": "cantril_ladder_score",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "sovereign (UK-wide)",
+      "uk_national_proxy": true,
+      "happiness_score": 6.694,
+      "happiness_year": 2025,
+      "solo_modest_usd": 2120,
+      "wellbeing_per_1000usd_mo": 3.16,
+      "hdi_score": 0.948,
+      "life_expectancy_years": 81.4,
+      "wellbeing_value_rank": 87
+    },
+    {
+      "slug": "serbia",
+      "country": "Serbia",
+      "iso2": "RS",
+      "iso3": "SRB",
+      "iso3_unit": "SRB",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/serbia",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/serbia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Happiness Report via OWID",
+          "indicator": "cantril_ladder_score",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "happiness_score": 6.691,
+      "happiness_year": 2025,
+      "solo_modest_usd": 1142,
+      "wellbeing_per_1000usd_mo": 5.86,
+      "hdi_score": 0.842,
+      "life_expectancy_years": 76.0,
+      "wellbeing_value_rank": 32
+    },
+    {
+      "slug": "singapore",
+      "country": "Singapore",
+      "iso2": "SG",
+      "iso3": "SGP",
+      "iso3_unit": "SGP",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/singapore",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/singapore",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Happiness Report via OWID",
+          "indicator": "cantril_ladder_score",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "happiness_score": 6.585,
+      "happiness_year": 2025,
+      "solo_modest_usd": 1789,
+      "wellbeing_per_1000usd_mo": 3.68,
+      "hdi_score": 0.949,
+      "life_expectancy_years": 83.3,
+      "wellbeing_value_rank": 75
+    },
+    {
+      "slug": "slovakia",
+      "country": "Slovakia",
+      "iso2": "SK",
+      "iso3": "SVK",
+      "iso3_unit": "SVK",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/slovakia",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/slovakia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Happiness Report via OWID",
+          "indicator": "cantril_ladder_score",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "happiness_score": 6.255,
+      "happiness_year": 2025,
+      "solo_modest_usd": 1449,
+      "wellbeing_per_1000usd_mo": 4.32,
+      "hdi_score": 0.889,
+      "life_expectancy_years": 78.4,
+      "wellbeing_value_rank": 62
+    },
+    {
+      "slug": "slovenia",
+      "country": "Slovenia",
+      "iso2": "SI",
+      "iso3": "SVN",
+      "iso3_unit": "SVN",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/slovenia",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/slovenia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Happiness Report via OWID",
+          "indicator": "cantril_ladder_score",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "happiness_score": 6.868,
+      "happiness_year": 2025,
+      "solo_modest_usd": 1522,
+      "wellbeing_per_1000usd_mo": 4.51,
+      "hdi_score": 0.936,
+      "life_expectancy_years": 82.3,
+      "wellbeing_value_rank": 57
+    },
+    {
+      "slug": "south-africa",
+      "country": "South Africa",
+      "iso2": "ZA",
+      "iso3": "ZAF",
+      "iso3_unit": "ZAF",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/south-africa",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/south-africa",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Happiness Report via OWID",
+          "indicator": "cantril_ladder_score",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "happiness_score": 5.009,
+      "happiness_year": 2025,
+      "solo_modest_usd": 962,
+      "wellbeing_per_1000usd_mo": 5.21,
+      "hdi_score": 0.727,
+      "life_expectancy_years": 66.3,
+      "wellbeing_value_rank": 47
+    },
+    {
+      "slug": "south-korea",
+      "country": "South Korea",
+      "iso2": "KR",
+      "iso3": "KOR",
+      "iso3_unit": "KOR",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/south-korea",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/south-korea",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Happiness Report via OWID",
+          "indicator": "cantril_ladder_score",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "happiness_score": 6.04,
+      "happiness_year": 2025,
+      "solo_modest_usd": 1400,
+      "wellbeing_per_1000usd_mo": 4.31,
+      "hdi_score": 0.948,
+      "life_expectancy_years": 83.6,
+      "wellbeing_value_rank": 63
+    },
+    {
+      "slug": "spain",
+      "country": "Spain",
+      "iso2": "ES",
+      "iso3": "ESP",
+      "iso3_unit": "ESP",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/spain",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/spain",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "source": "World Happiness Report via OWID",
+          "indicator": "cantril_ladder_score",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "happiness_score": 6.54,
+      "happiness_year": 2025,
+      "solo_modest_usd": 1559,
+      "wellbeing_per_1000usd_mo": 4.19,
+      "hdi_score": 0.926,
+      "life_expectancy_years": 83.9,
+      "wellbeing_value_rank": 64
+    },
+    {
+      "slug": "sri-lanka",
+      "country": "Sri Lanka",
+      "iso2": "LK",
+      "iso3": "LKA",
+      "iso3_unit": "LKA",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/sri-lanka",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/sri-lanka",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Happiness Report via OWID",
+          "indicator": "cantril_ladder_score",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "happiness_score": 4.013,
+      "happiness_year": 2025,
+      "solo_modest_usd": 578,
+      "wellbeing_per_1000usd_mo": 6.94,
+      "hdi_score": 0.776,
+      "life_expectancy_years": null,
+      "wellbeing_value_rank": 16
+    },
+    {
+      "slug": "sweden",
+      "country": "Sweden",
+      "iso2": "SE",
+      "iso3": "SWE",
+      "iso3_unit": "SWE",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/sweden",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/sweden",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "source": "World Happiness Report via OWID",
+          "indicator": "cantril_ladder_score",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "happiness_score": 7.255,
+      "happiness_year": 2025,
+      "solo_modest_usd": 2085,
+      "wellbeing_per_1000usd_mo": 3.48,
+      "hdi_score": 0.962,
+      "life_expectancy_years": 84.1,
+      "wellbeing_value_rank": 79
+    },
+    {
+      "slug": "switzerland",
+      "country": "Switzerland",
+      "iso2": "CH",
+      "iso3": "CHE",
+      "iso3_unit": "CHE",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/switzerland",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/switzerland",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "source": "World Happiness Report via OWID",
+          "indicator": "cantril_ladder_score",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "happiness_score": 7.018,
+      "happiness_year": 2025,
+      "solo_modest_usd": 2956,
+      "wellbeing_per_1000usd_mo": 2.37,
+      "hdi_score": 0.971,
+      "life_expectancy_years": 84.4,
+      "wellbeing_value_rank": 96
+    },
+    {
+      "slug": "taiwan",
+      "country": "Taiwan",
+      "iso2": "TW",
+      "iso3": "TWN",
+      "iso3_unit": "TWN",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/taiwan",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/taiwan",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Happiness Report via OWID",
+          "indicator": "cantril_ladder_score",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "happiness_score": 6.714,
+      "happiness_year": 2025,
+      "solo_modest_usd": null,
+      "wellbeing_per_1000usd_mo": null,
+      "hdi_score": null,
+      "life_expectancy_years": null,
+      "wellbeing_value_rank": null
+    },
+    {
+      "slug": "tanzania",
+      "country": "Tanzania",
+      "iso2": "TZ",
+      "iso3": "TZA",
+      "iso3_unit": "TZA",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/tanzania",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/tanzania",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Happiness Report via OWID",
+          "indicator": "cantril_ladder_score",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "happiness_score": 3.902,
+      "happiness_year": 2025,
+      "solo_modest_usd": 556,
+      "wellbeing_per_1000usd_mo": 7.02,
+      "hdi_score": null,
+      "life_expectancy_years": 67.2,
+      "wellbeing_value_rank": 15
+    },
+    {
+      "slug": "thailand",
+      "country": "Thailand",
+      "iso2": "TH",
+      "iso3": "THA",
+      "iso3_unit": "THA",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/thailand",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/thailand",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Happiness Report via OWID",
+          "indicator": "cantril_ladder_score",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "happiness_score": 6.296,
+      "happiness_year": 2025,
+      "solo_modest_usd": 703,
+      "wellbeing_per_1000usd_mo": 8.96,
+      "hdi_score": 0.796,
+      "life_expectancy_years": 76.6,
+      "wellbeing_value_rank": 5
+    },
+    {
+      "slug": "trinidad-and-tobago",
+      "country": "Trinidad and Tobago",
+      "iso2": "TT",
+      "iso3": "TTO",
+      "iso3_unit": "TTO",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/trinidad-and-tobago",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/trinidad-and-tobago",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Happiness Report via OWID",
+          "indicator": "cantril_ladder_score",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "happiness_score": 5.905,
+      "happiness_year": 2025,
+      "solo_modest_usd": 1282,
+      "wellbeing_per_1000usd_mo": 4.61,
+      "hdi_score": 0.816,
+      "life_expectancy_years": 73.6,
+      "wellbeing_value_rank": 53
+    },
+    {
+      "slug": "turkey",
+      "country": "Turkey",
+      "iso2": "TR",
+      "iso3": "TUR",
+      "iso3_unit": "TUR",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/turkey",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/turkey",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Happiness Report via OWID",
+          "indicator": "cantril_ladder_score",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "happiness_score": 5.3,
+      "happiness_year": 2025,
+      "solo_modest_usd": 1002,
+      "wellbeing_per_1000usd_mo": 5.29,
+      "hdi_score": 0.864,
+      "life_expectancy_years": 77.4,
+      "wellbeing_value_rank": 45
+    },
+    {
+      "slug": "turks-and-caicos",
+      "country": "Turks and Caicos",
+      "iso2": "TC",
+      "iso3": "TCA",
+      "iso3_unit": "TCA",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/turks-and-caicos",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/turks-and-caicos",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Happiness Report via OWID",
+          "indicator": "cantril_ladder_score",
+          "year": "N/A",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "happiness_score": null,
+      "happiness_year": null,
+      "solo_modest_usd": 3048,
+      "wellbeing_per_1000usd_mo": null,
+      "hdi_score": null,
+      "life_expectancy_years": 78.2,
+      "wellbeing_value_rank": null
+    },
+    {
+      "slug": "united-arab-emirates",
+      "country": "United Arab Emirates",
+      "iso2": "AE",
+      "iso3": "ARE",
+      "iso3_unit": "ARE",
+      "region": "Middle East",
+      "hub_url": "https://pastcustoms.com/expat/united-arab-emirates",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/united-arab-emirates",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Happiness Report via OWID",
+          "indicator": "cantril_ladder_score",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "happiness_score": 6.821,
+      "happiness_year": 2025,
+      "solo_modest_usd": 1564,
+      "wellbeing_per_1000usd_mo": 4.36,
+      "hdi_score": 0.95,
+      "life_expectancy_years": 83.1,
+      "wellbeing_value_rank": 61
+    },
+    {
+      "slug": "uruguay",
+      "country": "Uruguay",
+      "iso2": "UY",
+      "iso3": "URY",
+      "iso3_unit": "URY",
+      "region": "South America",
+      "hub_url": "https://pastcustoms.com/expat/uruguay",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/uruguay",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "source": "World Happiness Report via OWID",
+          "indicator": "cantril_ladder_score",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "happiness_score": 6.635,
+      "happiness_year": 2025,
+      "solo_modest_usd": 1631,
+      "wellbeing_per_1000usd_mo": 4.07,
+      "hdi_score": 0.859,
+      "life_expectancy_years": 78.3,
+      "wellbeing_value_rank": 67
+    },
+    {
+      "slug": "vietnam",
+      "country": "Vietnam",
+      "iso2": "VN",
+      "iso3": "VNM",
+      "iso3_unit": "VNM",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/vietnam",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/vietnam",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Happiness Report via OWID",
+          "indicator": "cantril_ladder_score",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "happiness_score": 6.428,
+      "happiness_year": 2025,
+      "solo_modest_usd": 640,
+      "wellbeing_per_1000usd_mo": 10.04,
+      "hdi_score": 0.769,
+      "life_expectancy_years": 74.7,
+      "wellbeing_value_rank": 3
+    },
+    {
+      "slug": "wales",
+      "country": "Wales",
+      "iso2": "GB",
+      "iso3": "GBR",
+      "iso3_unit": "GBR-WLS",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/wales",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/wales",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Happiness Report via OWID",
+          "indicator": "cantril_ladder_score",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "sovereign (UK-wide)",
+      "uk_national_proxy": true,
+      "happiness_score": 6.694,
+      "happiness_year": 2025,
+      "solo_modest_usd": 2120,
+      "wellbeing_per_1000usd_mo": 3.16,
+      "hdi_score": 0.948,
+      "life_expectancy_years": 81.4,
+      "wellbeing_value_rank": 87
+    }
+  ]
+}

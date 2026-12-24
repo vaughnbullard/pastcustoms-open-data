@@ -1,0 +1,5667 @@
+{
+  "_meta": {
+    "dataset_number": 57,
+    "slug": "protected-lands-and-nature-access-2027",
+    "title": "2027 Protected Lands and Nature Access for Americans Abroad",
+    "group": "External World-Open-Data Pairings (Datasets 41 to 70)",
+    "description": "Pairs UNEP-WCMC/World Bank terrestrial and marine protected area shares and FAO forest cover with air quality and affordability across 113 countries.",
+    "headline_press_angle": "Where Americans abroad live closest to protected nature and forest cover.",
+    "methodology_note": "nature_access_score weights terrestrial protected land % (50%), FAO forest cover % (30%), and marine protected waters % (20%), renormalized when landlocked countries lack marine areas.",
+    "author": "Vaughn Bullard",
+    "publisher": "Past Customs",
+    "canonical_url": "https://pastcustoms.com/research/protected-lands-and-nature-access-2027",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "version": "1.0",
+    "formula_version": "1.0",
+    "generated_date": "2026-12-24",
+    "input_snapshot": "2026-12-24",
+    "country_count": 113,
+    "sources": [
+      {
+        "pillar": "QOL",
+        "name": "Past Customs Country Quality of Life Indicators",
+        "url": "https://pastcustoms.com/research",
+        "license": "CC BY 4.0"
+      },
+      {
+        "pillar": "AFF",
+        "name": "2027 US Expat Cost & Visa Affordability Index",
+        "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+        "license": "CC BY 4.0"
+      },
+      {
+        "name": "World Bank WDI / UNEP-WCMC WDPA Protected Areas & FAO Forest Area (ER.LND.PTLD.ZS, ER.MRN.PTMR.ZS, AG.LND.FRST.ZS)",
+        "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS",
+        "license": "CC BY 4.0"
+      }
+    ],
+    "licenses": [
+      "CC BY 4.0"
+    ],
+    "null_policy": "Null means not published or not applicable. Never imputed, never coerced to zero, and excluded from ranks and percentiles.",
+    "pli_dependent_columns": [
+      "price_level_index_us_100"
+    ],
+    "display_columns": [
+      "nature_access_rank",
+      "country",
+      "nature_access_score",
+      "terrestrial_protected_pct",
+      "marine_protected_pct",
+      "forest_area_pct"
+    ],
+    "kpis": [
+      {
+        "value": "112 / 113",
+        "label": "WDPA Protected Covered",
+        "sub": "Terrestrial protected land %"
+      },
+      {
+        "value": "50/30/20",
+        "label": "Composite Weights",
+        "sub": "Terrestrial / forest / marine"
+      },
+      {
+        "value": "CC BY 4.0",
+        "label": "World Bank WDI Mirror",
+        "sub": "Clean open redistribution"
+      },
+      {
+        "value": "111 / 113",
+        "label": "PLI Cost Paired",
+        "sub": "Monaco & Taiwan emit null PLI"
+      }
+    ]
+  },
+  "columns": [
+    {
+      "key": "slug",
+      "label": "Slug",
+      "type": "string",
+      "unit": "",
+      "nullable": false,
+      "source": "REG",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "country",
+      "label": "Country",
+      "type": "string",
+      "unit": "",
+      "nullable": false,
+      "source": "REG",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "iso2",
+      "label": "ISO-2",
+      "type": "string",
+      "unit": "",
+      "nullable": false,
+      "source": "REG",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "iso3",
+      "label": "ISO-3",
+      "type": "string",
+      "unit": "",
+      "nullable": false,
+      "source": "QOL/CALC",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "iso3_unit",
+      "label": "ISO-3 Unit",
+      "type": "string",
+      "unit": "",
+      "nullable": false,
+      "source": "Crosswalk",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "region",
+      "label": "Region",
+      "type": "string",
+      "unit": "",
+      "nullable": false,
+      "source": "REG",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "hub_url",
+      "label": "Guide URL",
+      "type": "string",
+      "unit": "",
+      "nullable": false,
+      "source": "REG",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "nature_access_rank",
+      "label": "Nature Access Rank",
+      "type": "integer",
+      "unit": "rank",
+      "nullable": true,
+      "source": "Derived",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "nature_access_score",
+      "label": "Nature Access Score (0-100)",
+      "type": "number",
+      "unit": "score_0_100",
+      "nullable": true,
+      "source": "Derived",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "terrestrial_protected_pct",
+      "label": "Terrestrial Protected (% Land)",
+      "type": "number",
+      "unit": "pct",
+      "nullable": true,
+      "source": "WB WDI / WDPA",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "marine_protected_pct",
+      "label": "Marine Protected (% Waters)",
+      "type": "number",
+      "unit": "pct",
+      "nullable": true,
+      "source": "WB WDI / WDPA",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "forest_area_pct",
+      "label": "Forest Area (% Land)",
+      "type": "number",
+      "unit": "pct",
+      "nullable": true,
+      "source": "WB WDI / FAO",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "pm25_ug_m3",
+      "label": "PM2.5 Air Pollution (ug/m3)",
+      "type": "number",
+      "unit": "ug_m3",
+      "nullable": true,
+      "source": "QOL",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "price_level_index_us_100",
+      "label": "World Bank PLI (US=100)",
+      "type": "number",
+      "unit": "index",
+      "nullable": true,
+      "source": "AFF",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "external_geo_level",
+      "label": "External Geo Level",
+      "type": "string",
+      "unit": "",
+      "nullable": false,
+      "source": "Crosswalk",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "uk_national_proxy",
+      "label": "UK Sovereign Proxy",
+      "type": "boolean",
+      "unit": "",
+      "nullable": false,
+      "source": "Crosswalk",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "receipts_count",
+      "label": "Source Receipts",
+      "type": "integer",
+      "unit": "count",
+      "nullable": false,
+      "source": "RCP",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "oldest_verified_date",
+      "label": "Oldest Verified",
+      "type": "string",
+      "unit": "date",
+      "nullable": false,
+      "source": "RCP",
+      "license": "CC BY 4.0"
+    }
+  ],
+  "rows": [
+    {
+      "slug": "albania",
+      "country": "Albania",
+      "iso2": "AL",
+      "iso3": "ALB",
+      "iso3_unit": "ALB",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/albania",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/albania",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.LND.PTLD.ZS",
+          "name": "Terrestrial protected areas (% land)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.MRN.PTMR.ZS",
+          "name": "Marine protected areas (% waters)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "nature_access_rank": 58,
+      "nature_access_score": 40.2,
+      "terrestrial_protected_pct": 23.6,
+      "marine_protected_pct": 3.4,
+      "forest_area_pct": 34.3,
+      "pm25_ug_m3": 15.5,
+      "price_level_index_us_100": 54.3
+    },
+    {
+      "slug": "andorra",
+      "country": "Andorra",
+      "iso2": "AD",
+      "iso3": "AND",
+      "iso3_unit": "AND",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/andorra",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/andorra",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.LND.PTLD.ZS",
+          "name": "Terrestrial protected areas (% land)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.MRN.PTMR.ZS",
+          "name": "Marine protected areas (% waters)",
+          "year": "N/A",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "nature_access_rank": 22,
+      "nature_access_score": 57.0,
+      "terrestrial_protected_pct": 27.3,
+      "marine_protected_pct": null,
+      "forest_area_pct": 38.9,
+      "pm25_ug_m3": 8.9,
+      "price_level_index_us_100": 75.6
+    },
+    {
+      "slug": "antigua-and-barbuda",
+      "country": "Antigua and Barbuda",
+      "iso2": "AG",
+      "iso3": "ATG",
+      "iso3_unit": "ATG",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/antigua-and-barbuda",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/antigua-and-barbuda",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.LND.PTLD.ZS",
+          "name": "Terrestrial protected areas (% land)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.MRN.PTMR.ZS",
+          "name": "Marine protected areas (% waters)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "nature_access_rank": 90,
+      "nature_access_score": 24.97,
+      "terrestrial_protected_pct": 16.5,
+      "marine_protected_pct": 0.7,
+      "forest_area_pct": 17.9,
+      "pm25_ug_m3": 8.4,
+      "price_level_index_us_100": 81.2
+    },
+    {
+      "slug": "argentina",
+      "country": "Argentina",
+      "iso2": "AR",
+      "iso3": "ARG",
+      "iso3_unit": "ARG",
+      "region": "South America",
+      "hub_url": "https://pastcustoms.com/expat/argentina",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/argentina",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.LND.PTLD.ZS",
+          "name": "Terrestrial protected areas (% land)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.MRN.PTMR.ZS",
+          "name": "Marine protected areas (% waters)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "nature_access_rank": 100,
+      "nature_access_score": 18.02,
+      "terrestrial_protected_pct": 8.8,
+      "marine_protected_pct": 12.0,
+      "forest_area_pct": 17.1,
+      "pm25_ug_m3": 14.3,
+      "price_level_index_us_100": 45.3
+    },
+    {
+      "slug": "armenia",
+      "country": "Armenia",
+      "iso2": "AM",
+      "iso3": "ARM",
+      "iso3_unit": "ARM",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/armenia",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/armenia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.LND.PTLD.ZS",
+          "name": "Terrestrial protected areas (% land)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.MRN.PTMR.ZS",
+          "name": "Marine protected areas (% waters)",
+          "year": "N/A",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "nature_access_rank": 15,
+      "nature_access_score": 60.5,
+      "terrestrial_protected_pct": 38.9,
+      "marine_protected_pct": null,
+      "forest_area_pct": 11.8,
+      "pm25_ug_m3": 28.6,
+      "price_level_index_us_100": 41.0
+    },
+    {
+      "slug": "aruba",
+      "country": "Aruba",
+      "iso2": "AW",
+      "iso3": "ABW",
+      "iso3_unit": "ABW",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/aruba",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/aruba",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.LND.PTLD.ZS",
+          "name": "Terrestrial protected areas (% land)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.MRN.PTMR.ZS",
+          "name": "Marine protected areas (% waters)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "nature_access_rank": 80,
+      "nature_access_score": 31.01,
+      "terrestrial_protected_pct": 26.9,
+      "marine_protected_pct": 0.4,
+      "forest_area_pct": 2.7,
+      "pm25_ug_m3": null,
+      "price_level_index_us_100": 84.5
+    },
+    {
+      "slug": "australia",
+      "country": "Australia",
+      "iso2": "AU",
+      "iso3": "AUS",
+      "iso3_unit": "AUS",
+      "region": "Oceania",
+      "hub_url": "https://pastcustoms.com/expat/australia",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/australia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.LND.PTLD.ZS",
+          "name": "Terrestrial protected areas (% land)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.MRN.PTMR.ZS",
+          "name": "Marine protected areas (% waters)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "nature_access_rank": 59,
+      "nature_access_score": 40.09,
+      "terrestrial_protected_pct": 22.0,
+      "marine_protected_pct": 45.4,
+      "forest_area_pct": 17.4,
+      "pm25_ug_m3": 6.4,
+      "price_level_index_us_100": 94.4
+    },
+    {
+      "slug": "austria",
+      "country": "Austria",
+      "iso2": "AT",
+      "iso3": "AUT",
+      "iso3_unit": "AUT",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/austria",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/austria",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.LND.PTLD.ZS",
+          "name": "Terrestrial protected areas (% land)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.MRN.PTMR.ZS",
+          "name": "Marine protected areas (% waters)",
+          "year": "N/A",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "nature_access_rank": 11,
+      "nature_access_score": 64.43,
+      "terrestrial_protected_pct": 29.6,
+      "marine_protected_pct": null,
+      "forest_area_pct": 47.3,
+      "pm25_ug_m3": 10.0,
+      "price_level_index_us_100": 84.8
+    },
+    {
+      "slug": "bahamas",
+      "country": "Bahamas",
+      "iso2": "BS",
+      "iso3": "BHS",
+      "iso3_unit": "BHS",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/bahamas",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/bahamas",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.LND.PTLD.ZS",
+          "name": "Terrestrial protected areas (% land)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.MRN.PTMR.ZS",
+          "name": "Marine protected areas (% waters)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "nature_access_rank": 17,
+      "nature_access_score": 60.31,
+      "terrestrial_protected_pct": 34.6,
+      "marine_protected_pct": 7.7,
+      "forest_area_pct": 50.9,
+      "pm25_ug_m3": 5.3,
+      "price_level_index_us_100": 109.0
+    },
+    {
+      "slug": "bahrain",
+      "country": "Bahrain",
+      "iso2": "BH",
+      "iso3": "BHR",
+      "iso3_unit": "BHR",
+      "region": "Middle East",
+      "hub_url": "https://pastcustoms.com/expat/bahrain",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/bahrain",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.LND.PTLD.ZS",
+          "name": "Terrestrial protected areas (% land)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.MRN.PTMR.ZS",
+          "name": "Marine protected areas (% waters)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "nature_access_rank": 99,
+      "nature_access_score": 18.46,
+      "terrestrial_protected_pct": 11.7,
+      "marine_protected_pct": 21.4,
+      "forest_area_pct": 4.9,
+      "pm25_ug_m3": 56.6,
+      "price_level_index_us_100": 48.8
+    },
+    {
+      "slug": "barbados",
+      "country": "Barbados",
+      "iso2": "BB",
+      "iso3": "BRB",
+      "iso3_unit": "BRB",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/barbados",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/barbados",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.LND.PTLD.ZS",
+          "name": "Terrestrial protected areas (% land)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.MRN.PTMR.ZS",
+          "name": "Marine protected areas (% waters)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "nature_access_rank": 112,
+      "nature_access_score": 5.74,
+      "terrestrial_protected_pct": 1.1,
+      "marine_protected_pct": 0.0,
+      "forest_area_pct": 14.6,
+      "pm25_ug_m3": 10.9,
+      "price_level_index_us_100": 131.9
+    },
+    {
+      "slug": "belgium",
+      "country": "Belgium",
+      "iso2": "BE",
+      "iso3": "BEL",
+      "iso3_unit": "BEL",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/belgium",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/belgium",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.LND.PTLD.ZS",
+          "name": "Terrestrial protected areas (% land)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.MRN.PTMR.ZS",
+          "name": "Marine protected areas (% waters)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "nature_access_rank": 73,
+      "nature_access_score": 34.0,
+      "terrestrial_protected_pct": 16.4,
+      "marine_protected_pct": 38.3,
+      "forest_area_pct": 22.0,
+      "pm25_ug_m3": 8.4,
+      "price_level_index_us_100": 87.2
+    },
+    {
+      "slug": "belize",
+      "country": "Belize",
+      "iso2": "BZ",
+      "iso3": "BLZ",
+      "iso3_unit": "BLZ",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/belize",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/belize",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.LND.PTLD.ZS",
+          "name": "Terrestrial protected areas (% land)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.MRN.PTMR.ZS",
+          "name": "Marine protected areas (% waters)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "nature_access_rank": 4,
+      "nature_access_score": 68.74,
+      "terrestrial_protected_pct": 37.3,
+      "marine_protected_pct": 20.4,
+      "forest_area_pct": 58.0,
+      "pm25_ug_m3": 16.8,
+      "price_level_index_us_100": 54.4
+    },
+    {
+      "slug": "bermuda",
+      "country": "Bermuda",
+      "iso2": "BM",
+      "iso3": "BMU",
+      "iso3_unit": "BMU",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/bermuda",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/bermuda",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.LND.PTLD.ZS",
+          "name": "Terrestrial protected areas (% land)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.MRN.PTMR.ZS",
+          "name": "Marine protected areas (% waters)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "nature_access_rank": 109,
+      "nature_access_score": 7.06,
+      "terrestrial_protected_pct": 2.3,
+      "marine_protected_pct": 0.0,
+      "forest_area_pct": 14.4,
+      "pm25_ug_m3": 4.6,
+      "price_level_index_us_100": 144.1
+    },
+    {
+      "slug": "bolivia",
+      "country": "Bolivia",
+      "iso2": "BO",
+      "iso3": "BOL",
+      "iso3_unit": "BOL",
+      "region": "South America",
+      "hub_url": "https://pastcustoms.com/expat/bolivia",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/bolivia",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.LND.PTLD.ZS",
+          "name": "Terrestrial protected areas (% land)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.MRN.PTMR.ZS",
+          "name": "Marine protected areas (% waters)",
+          "year": "N/A",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "nature_access_rank": 5,
+      "nature_access_score": 67.74,
+      "terrestrial_protected_pct": 30.9,
+      "marine_protected_pct": null,
+      "forest_area_pct": 50.2,
+      "pm25_ug_m3": 28.1,
+      "price_level_index_us_100": 39.1
+    },
+    {
+      "slug": "bosnia-and-herzegovina",
+      "country": "Bosnia and Herzegovina",
+      "iso2": "BA",
+      "iso3": "BIH",
+      "iso3_unit": "BIH",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/bosnia-and-herzegovina",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/bosnia-and-herzegovina",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.LND.PTLD.ZS",
+          "name": "Terrestrial protected areas (% land)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.MRN.PTMR.ZS",
+          "name": "Marine protected areas (% waters)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "nature_access_rank": 87,
+      "nature_access_score": 26.29,
+      "terrestrial_protected_pct": 9.5,
+      "marine_protected_pct": 0.0,
+      "forest_area_pct": 42.2,
+      "pm25_ug_m3": 26.1,
+      "price_level_index_us_100": 44.3
+    },
+    {
+      "slug": "brazil",
+      "country": "Brazil",
+      "iso2": "BR",
+      "iso3": "BRA",
+      "iso3_unit": "BRA",
+      "region": "South America",
+      "hub_url": "https://pastcustoms.com/expat/brazil",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/brazil",
+          "verified_date": "Dec 5, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.LND.PTLD.ZS",
+          "name": "Terrestrial protected areas (% land)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.MRN.PTMR.ZS",
+          "name": "Marine protected areas (% waters)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "nature_access_rank": 13,
+      "nature_access_score": 62.45,
+      "terrestrial_protected_pct": 30.6,
+      "marine_protected_pct": 26.6,
+      "forest_area_pct": 58.5,
+      "pm25_ug_m3": 13.4,
+      "price_level_index_us_100": 46.2
+    },
+    {
+      "slug": "bulgaria",
+      "country": "Bulgaria",
+      "iso2": "BG",
+      "iso3": "BGR",
+      "iso3_unit": "BGR",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/bulgaria",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/bulgaria",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.LND.PTLD.ZS",
+          "name": "Terrestrial protected areas (% land)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.MRN.PTMR.ZS",
+          "name": "Marine protected areas (% waters)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "nature_access_rank": 8,
+      "nature_access_score": 65.91,
+      "terrestrial_protected_pct": 44.3,
+      "marine_protected_pct": 8.2,
+      "forest_area_pct": 36.4,
+      "pm25_ug_m3": 19.7,
+      "price_level_index_us_100": 23.9
+    },
+    {
+      "slug": "cambodia",
+      "country": "Cambodia",
+      "iso2": "KH",
+      "iso3": "KHM",
+      "iso3_unit": "KHM",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/cambodia",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/cambodia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.LND.PTLD.ZS",
+          "name": "Terrestrial protected areas (% land)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.MRN.PTMR.ZS",
+          "name": "Marine protected areas (% waters)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "nature_access_rank": 18,
+      "nature_access_score": 59.86,
+      "terrestrial_protected_pct": 39.8,
+      "marine_protected_pct": 1.5,
+      "forest_area_pct": 37.6,
+      "pm25_ug_m3": 19.4,
+      "price_level_index_us_100": 36.7
+    },
+    {
+      "slug": "canada",
+      "country": "Canada",
+      "iso2": "CA",
+      "iso3": "CAN",
+      "iso3_unit": "CAN",
+      "region": "North America",
+      "hub_url": "https://pastcustoms.com/expat/canada",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/canada",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.LND.PTLD.ZS",
+          "name": "Terrestrial protected areas (% land)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.MRN.PTMR.ZS",
+          "name": "Marine protected areas (% waters)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "nature_access_rank": 78,
+      "nature_access_score": 31.97,
+      "terrestrial_protected_pct": 12.9,
+      "marine_protected_pct": 9.2,
+      "forest_area_pct": 42.0,
+      "pm25_ug_m3": 6.5,
+      "price_level_index_us_100": 90.2
+    },
+    {
+      "slug": "cape-verde",
+      "country": "Cape Verde",
+      "iso2": "CV",
+      "iso3": "CPV",
+      "iso3_unit": "CPV",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/cape-verde",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/cape-verde",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.LND.PTLD.ZS",
+          "name": "Terrestrial protected areas (% land)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.MRN.PTMR.ZS",
+          "name": "Marine protected areas (% waters)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "nature_access_rank": 92,
+      "nature_access_score": 24.03,
+      "terrestrial_protected_pct": 17.6,
+      "marine_protected_pct": 0.1,
+      "forest_area_pct": 12.5,
+      "pm25_ug_m3": 20.2,
+      "price_level_index_us_100": 54.1
+    },
+    {
+      "slug": "cayman-islands",
+      "country": "Cayman Islands",
+      "iso2": "KY",
+      "iso3": "CYM",
+      "iso3_unit": "CYM",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/cayman-islands",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/cayman-islands",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.LND.PTLD.ZS",
+          "name": "Terrestrial protected areas (% land)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.MRN.PTMR.ZS",
+          "name": "Marine protected areas (% waters)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "nature_access_rank": 81,
+      "nature_access_score": 29.74,
+      "terrestrial_protected_pct": 8.8,
+      "marine_protected_pct": 0.1,
+      "forest_area_pct": 53.0,
+      "pm25_ug_m3": null,
+      "price_level_index_us_100": 140.1
+    },
+    {
+      "slug": "chile",
+      "country": "Chile",
+      "iso2": "CL",
+      "iso3": "CHL",
+      "iso3_unit": "CHL",
+      "region": "South America",
+      "hub_url": "https://pastcustoms.com/expat/chile",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/chile",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.LND.PTLD.ZS",
+          "name": "Terrestrial protected areas (% land)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.MRN.PTMR.ZS",
+          "name": "Marine protected areas (% waters)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "nature_access_rank": 56,
+      "nature_access_score": 41.58,
+      "terrestrial_protected_pct": 21.6,
+      "marine_protected_pct": 41.2,
+      "forest_area_pct": 24.5,
+      "pm25_ug_m3": 23.1,
+      "price_level_index_us_100": 51.2
+    },
+    {
+      "slug": "colombia",
+      "country": "Colombia",
+      "iso2": "CO",
+      "iso3": "COL",
+      "iso3_unit": "COL",
+      "region": "South America",
+      "hub_url": "https://pastcustoms.com/expat/colombia",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/colombia",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.LND.PTLD.ZS",
+          "name": "Terrestrial protected areas (% land)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.MRN.PTMR.ZS",
+          "name": "Marine protected areas (% waters)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "nature_access_rank": 38,
+      "nature_access_score": 47.94,
+      "terrestrial_protected_pct": 17.2,
+      "marine_protected_pct": 41.1,
+      "forest_area_pct": 53.7,
+      "pm25_ug_m3": 18.4,
+      "price_level_index_us_100": 41.1
+    },
+    {
+      "slug": "costa-rica",
+      "country": "Costa Rica",
+      "iso2": "CR",
+      "iso3": "CRI",
+      "iso3_unit": "CRI",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/costa-rica",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/costa-rica",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.LND.PTLD.ZS",
+          "name": "Terrestrial protected areas (% land)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.MRN.PTMR.ZS",
+          "name": "Marine protected areas (% waters)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "nature_access_rank": 21,
+      "nature_access_score": 58.38,
+      "terrestrial_protected_pct": 26.6,
+      "marine_protected_pct": 28.4,
+      "forest_area_pct": 59.1,
+      "pm25_ug_m3": 17.7,
+      "price_level_index_us_100": 62.5
+    },
+    {
+      "slug": "croatia",
+      "country": "Croatia",
+      "iso2": "HR",
+      "iso3": "HRV",
+      "iso3_unit": "HRV",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/croatia",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/croatia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.LND.PTLD.ZS",
+          "name": "Terrestrial protected areas (% land)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.MRN.PTMR.ZS",
+          "name": "Marine protected areas (% waters)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "nature_access_rank": 20,
+      "nature_access_score": 58.67,
+      "terrestrial_protected_pct": 38.4,
+      "marine_protected_pct": 9.3,
+      "forest_area_pct": 34.8,
+      "pm25_ug_m3": 15.8,
+      "price_level_index_us_100": 58.8
+    },
+    {
+      "slug": "curacao",
+      "country": "Curacao",
+      "iso2": "CW",
+      "iso3": "CUW",
+      "iso3_unit": "CUW",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/curacao",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/curacao",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.LND.PTLD.ZS",
+          "name": "Terrestrial protected areas (% land)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.MRN.PTMR.ZS",
+          "name": "Marine protected areas (% waters)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "nature_access_rank": 101,
+      "nature_access_score": 17.89,
+      "terrestrial_protected_pct": 16.5,
+      "marine_protected_pct": 0.0,
+      "forest_area_pct": 0.2,
+      "pm25_ug_m3": null,
+      "price_level_index_us_100": 78.7
+    },
+    {
+      "slug": "cyprus",
+      "country": "Cyprus",
+      "iso2": "CY",
+      "iso3": "CYP",
+      "iso3_unit": "CYP",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/cyprus",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/cyprus",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.LND.PTLD.ZS",
+          "name": "Terrestrial protected areas (% land)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.MRN.PTMR.ZS",
+          "name": "Marine protected areas (% waters)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "nature_access_rank": 29,
+      "nature_access_score": 52.43,
+      "terrestrial_protected_pct": 38.6,
+      "marine_protected_pct": 8.6,
+      "forest_area_pct": 18.6,
+      "pm25_ug_m3": 16.1,
+      "price_level_index_us_100": 66.9
+    },
+    {
+      "slug": "czech-republic",
+      "country": "Czech Republic",
+      "iso2": "CZ",
+      "iso3": "CZE",
+      "iso3_unit": "CZE",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/czech-republic",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/czech-republic",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.LND.PTLD.ZS",
+          "name": "Terrestrial protected areas (% land)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.MRN.PTMR.ZS",
+          "name": "Marine protected areas (% waters)",
+          "year": "N/A",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "nature_access_rank": 37,
+      "nature_access_score": 48.91,
+      "terrestrial_protected_pct": 21.9,
+      "marine_protected_pct": null,
+      "forest_area_pct": 38.4,
+      "pm25_ug_m3": 12.7,
+      "price_level_index_us_100": 67.0
+    },
+    {
+      "slug": "denmark",
+      "country": "Denmark",
+      "iso2": "DK",
+      "iso3": "DNK",
+      "iso3_unit": "DNK",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/denmark",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/denmark",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.LND.PTLD.ZS",
+          "name": "Terrestrial protected areas (% land)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.MRN.PTMR.ZS",
+          "name": "Marine protected areas (% waters)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "nature_access_rank": 82,
+      "nature_access_score": 29.42,
+      "terrestrial_protected_pct": 16.4,
+      "marine_protected_pct": 27.1,
+      "forest_area_pct": 16.0,
+      "pm25_ug_m3": 7.5,
+      "price_level_index_us_100": 104.5
+    },
+    {
+      "slug": "dominica",
+      "country": "Dominica",
+      "iso2": "DM",
+      "iso3": "DMA",
+      "iso3_unit": "DMA",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/dominica",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/dominica",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.LND.PTLD.ZS",
+          "name": "Terrestrial protected areas (% land)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.MRN.PTMR.ZS",
+          "name": "Marine protected areas (% waters)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "nature_access_rank": 26,
+      "nature_access_score": 53.52,
+      "terrestrial_protected_pct": 21.4,
+      "marine_protected_pct": 0.1,
+      "forest_area_pct": 76.4,
+      "pm25_ug_m3": 11.5,
+      "price_level_index_us_100": 57.7
+    },
+    {
+      "slug": "dominican-republic",
+      "country": "Dominican Republic",
+      "iso2": "DO",
+      "iso3": "DOM",
+      "iso3_unit": "DOM",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/dominican-republic",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/dominican-republic",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.LND.PTLD.ZS",
+          "name": "Terrestrial protected areas (% land)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.MRN.PTMR.ZS",
+          "name": "Marine protected areas (% waters)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "nature_access_rank": 31,
+      "nature_access_score": 50.16,
+      "terrestrial_protected_pct": 26.3,
+      "marine_protected_pct": 13.3,
+      "forest_area_pct": 46.7,
+      "pm25_ug_m3": 13.5,
+      "price_level_index_us_100": 38.4
+    },
+    {
+      "slug": "ecuador",
+      "country": "Ecuador",
+      "iso2": "EC",
+      "iso3": "ECU",
+      "iso3_unit": "ECU",
+      "region": "South America",
+      "hub_url": "https://pastcustoms.com/expat/ecuador",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/ecuador",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.LND.PTLD.ZS",
+          "name": "Terrestrial protected areas (% land)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.MRN.PTMR.ZS",
+          "name": "Marine protected areas (% waters)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "nature_access_rank": 34,
+      "nature_access_score": 49.64,
+      "terrestrial_protected_pct": 23.8,
+      "marine_protected_pct": 19.3,
+      "forest_area_pct": 49.7,
+      "pm25_ug_m3": 18.6,
+      "price_level_index_us_100": 44.2
+    },
+    {
+      "slug": "egypt",
+      "country": "Egypt",
+      "iso2": "EG",
+      "iso3": "EGY",
+      "iso3_unit": "EGY",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/egypt",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/egypt",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.LND.PTLD.ZS",
+          "name": "Terrestrial protected areas (% land)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.MRN.PTMR.ZS",
+          "name": "Marine protected areas (% waters)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "nature_access_rank": 105,
+      "nature_access_score": 14.91,
+      "terrestrial_protected_pct": 13.1,
+      "marine_protected_pct": 5.1,
+      "forest_area_pct": 0.0,
+      "pm25_ug_m3": 43.1,
+      "price_level_index_us_100": 15.7
+    },
+    {
+      "slug": "el-salvador",
+      "country": "El Salvador",
+      "iso2": "SV",
+      "iso3": "SLV",
+      "iso3_unit": "SLV",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/el-salvador",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/el-salvador",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.LND.PTLD.ZS",
+          "name": "Terrestrial protected areas (% land)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.MRN.PTMR.ZS",
+          "name": "Marine protected areas (% waters)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "nature_access_rank": 94,
+      "nature_access_score": 21.46,
+      "terrestrial_protected_pct": 8.3,
+      "marine_protected_pct": 0.8,
+      "forest_area_pct": 33.0,
+      "pm25_ug_m3": 29.6,
+      "price_level_index_us_100": 46.9
+    },
+    {
+      "slug": "england",
+      "country": "England",
+      "iso2": "GB",
+      "iso3": "GBR",
+      "iso3_unit": "GBR-ENG",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/england",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/england",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.LND.PTLD.ZS",
+          "name": "Terrestrial protected areas (% land)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.MRN.PTMR.ZS",
+          "name": "Marine protected areas (% waters)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "sovereign (UK-wide)",
+      "uk_national_proxy": true,
+      "nature_access_rank": 44,
+      "nature_access_score": 46.25,
+      "terrestrial_protected_pct": 28.4,
+      "marine_protected_pct": 46.8,
+      "forest_area_pct": 13.5,
+      "pm25_ug_m3": 9.5,
+      "price_level_index_us_100": 92.4
+    },
+    {
+      "slug": "estonia",
+      "country": "Estonia",
+      "iso2": "EE",
+      "iso3": "EST",
+      "iso3_unit": "EST",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/estonia",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/estonia",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.LND.PTLD.ZS",
+          "name": "Terrestrial protected areas (% land)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.MRN.PTMR.ZS",
+          "name": "Marine protected areas (% waters)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "nature_access_rank": 33,
+      "nature_access_score": 50.04,
+      "terrestrial_protected_pct": 21.6,
+      "marine_protected_pct": 19.2,
+      "forest_area_pct": 57.2,
+      "pm25_ug_m3": 5.9,
+      "price_level_index_us_100": 75.9
+    },
+    {
+      "slug": "fiji",
+      "country": "Fiji",
+      "iso2": "FJ",
+      "iso3": "FJI",
+      "iso3_unit": "FJI",
+      "region": "Oceania",
+      "hub_url": "https://pastcustoms.com/expat/fiji",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/fiji",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.LND.PTLD.ZS",
+          "name": "Terrestrial protected areas (% land)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.MRN.PTMR.ZS",
+          "name": "Marine protected areas (% waters)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "nature_access_rank": 85,
+      "nature_access_score": 27.66,
+      "terrestrial_protected_pct": 3.9,
+      "marine_protected_pct": 0.9,
+      "forest_area_pct": 61.7,
+      "pm25_ug_m3": 6.4,
+      "price_level_index_us_100": 38.7
+    },
+    {
+      "slug": "finland",
+      "country": "Finland",
+      "iso2": "FI",
+      "iso3": "FIN",
+      "iso3_unit": "FIN",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/finland",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/finland",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.LND.PTLD.ZS",
+          "name": "Terrestrial protected areas (% land)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.MRN.PTMR.ZS",
+          "name": "Marine protected areas (% waters)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "nature_access_rank": 43,
+      "nature_access_score": 46.29,
+      "terrestrial_protected_pct": 13.9,
+      "marine_protected_pct": 11.8,
+      "forest_area_pct": 74.2,
+      "pm25_ug_m3": 4.6,
+      "price_level_index_us_100": 90.6
+    },
+    {
+      "slug": "france",
+      "country": "France",
+      "iso2": "FR",
+      "iso3": "FRA",
+      "iso3_unit": "FRA",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/france",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/france",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.LND.PTLD.ZS",
+          "name": "Terrestrial protected areas (% land)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.MRN.PTMR.ZS",
+          "name": "Marine protected areas (% waters)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "nature_access_rank": 23,
+      "nature_access_score": 54.8,
+      "terrestrial_protected_pct": 28.8,
+      "marine_protected_pct": 49.2,
+      "forest_area_pct": 32.9,
+      "pm25_ug_m3": 8.2,
+      "price_level_index_us_100": 82.8
+    },
+    {
+      "slug": "georgia",
+      "country": "Georgia",
+      "iso2": "GE",
+      "iso3": "GEO",
+      "iso3_unit": "GEO",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/georgia",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/georgia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.LND.PTLD.ZS",
+          "name": "Terrestrial protected areas (% land)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.MRN.PTMR.ZS",
+          "name": "Marine protected areas (% waters)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "nature_access_rank": 54,
+      "nature_access_score": 42.79,
+      "terrestrial_protected_pct": 22.8,
+      "marine_protected_pct": 0.8,
+      "forest_area_pct": 44.6,
+      "pm25_ug_m3": 18.6,
+      "price_level_index_us_100": 39.7
+    },
+    {
+      "slug": "germany",
+      "country": "Germany",
+      "iso2": "DE",
+      "iso3": "DEU",
+      "iso3_unit": "DEU",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/germany",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/germany",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.LND.PTLD.ZS",
+          "name": "Terrestrial protected areas (% land)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.MRN.PTMR.ZS",
+          "name": "Marine protected areas (% waters)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "nature_access_rank": 7,
+      "nature_access_score": 66.05,
+      "terrestrial_protected_pct": 39.2,
+      "marine_protected_pct": 45.3,
+      "forest_area_pct": 32.8,
+      "pm25_ug_m3": 8.8,
+      "price_level_index_us_100": 81.2
+    },
+    {
+      "slug": "ghana",
+      "country": "Ghana",
+      "iso2": "GH",
+      "iso3": "GHA",
+      "iso3_unit": "GHA",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/ghana",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/ghana",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.LND.PTLD.ZS",
+          "name": "Terrestrial protected areas (% land)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.MRN.PTMR.ZS",
+          "name": "Marine protected areas (% waters)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "nature_access_rank": 84,
+      "nature_access_score": 28.55,
+      "terrestrial_protected_pct": 15.3,
+      "marine_protected_pct": 0.0,
+      "forest_area_pct": 30.9,
+      "pm25_ug_m3": 28.1,
+      "price_level_index_us_100": 41.8
+    },
+    {
+      "slug": "greece",
+      "country": "Greece",
+      "iso2": "GR",
+      "iso3": "GRC",
+      "iso3_unit": "GRC",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/greece",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/greece",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.LND.PTLD.ZS",
+          "name": "Terrestrial protected areas (% land)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.MRN.PTMR.ZS",
+          "name": "Marine protected areas (% waters)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "nature_access_rank": 24,
+      "nature_access_score": 54.68,
+      "terrestrial_protected_pct": 35.0,
+      "marine_protected_pct": 4.7,
+      "forest_area_pct": 36.9,
+      "pm25_ug_m3": 14.1,
+      "price_level_index_us_100": 65.5
+    },
+    {
+      "slug": "grenada",
+      "country": "Grenada",
+      "iso2": "GD",
+      "iso3": "GRD",
+      "iso3_unit": "GRD",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/grenada",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/grenada",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.LND.PTLD.ZS",
+          "name": "Terrestrial protected areas (% land)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.MRN.PTMR.ZS",
+          "name": "Marine protected areas (% waters)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "nature_access_rank": 83,
+      "nature_access_score": 29.13,
+      "terrestrial_protected_pct": 8.8,
+      "marine_protected_pct": 0.1,
+      "forest_area_pct": 51.5,
+      "pm25_ug_m3": 11.0,
+      "price_level_index_us_100": 61.8
+    },
+    {
+      "slug": "guatemala",
+      "country": "Guatemala",
+      "iso2": "GT",
+      "iso3": "GTM",
+      "iso3_unit": "GTM",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/guatemala",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/guatemala",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.LND.PTLD.ZS",
+          "name": "Terrestrial protected areas (% land)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.MRN.PTMR.ZS",
+          "name": "Marine protected areas (% waters)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "nature_access_rank": 69,
+      "nature_access_score": 35.17,
+      "terrestrial_protected_pct": 20.1,
+      "marine_protected_pct": 0.9,
+      "forest_area_pct": 33.1,
+      "pm25_ug_m3": 29.7,
+      "price_level_index_us_100": 44.7
+    },
+    {
+      "slug": "honduras",
+      "country": "Honduras",
+      "iso2": "HN",
+      "iso3": "HND",
+      "iso3_unit": "HND",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/honduras",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/honduras",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.LND.PTLD.ZS",
+          "name": "Terrestrial protected areas (% land)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.MRN.PTMR.ZS",
+          "name": "Marine protected areas (% waters)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "nature_access_rank": 41,
+      "nature_access_score": 47.07,
+      "terrestrial_protected_pct": 23.0,
+      "marine_protected_pct": 4.9,
+      "forest_area_pct": 52.8,
+      "pm25_ug_m3": 30.7,
+      "price_level_index_us_100": 48.6
+    },
+    {
+      "slug": "hong-kong",
+      "country": "Hong Kong",
+      "iso2": "HK",
+      "iso3": "HKG",
+      "iso3_unit": "HKG",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/hong-kong",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/hong-kong",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.LND.PTLD.ZS",
+          "name": "Terrestrial protected areas (% land)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.MRN.PTMR.ZS",
+          "name": "Marine protected areas (% waters)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "nature_access_rank": 6,
+      "nature_access_score": 67.63,
+      "terrestrial_protected_pct": 42.0,
+      "marine_protected_pct": 0.0,
+      "forest_area_pct": null,
+      "pm25_ug_m3": null,
+      "price_level_index_us_100": 74.0
+    },
+    {
+      "slug": "hungary",
+      "country": "Hungary",
+      "iso2": "HU",
+      "iso3": "HUN",
+      "iso3_unit": "HUN",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/hungary",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/hungary",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.LND.PTLD.ZS",
+          "name": "Terrestrial protected areas (% land)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.MRN.PTMR.ZS",
+          "name": "Marine protected areas (% waters)",
+          "year": "N/A",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "nature_access_rank": 55,
+      "nature_access_score": 41.86,
+      "terrestrial_protected_pct": 22.3,
+      "marine_protected_pct": null,
+      "forest_area_pct": 22.8,
+      "pm25_ug_m3": 13.7,
+      "price_level_index_us_100": 57.9
+    },
+    {
+      "slug": "iceland",
+      "country": "Iceland",
+      "iso2": "IS",
+      "iso3": "ISL",
+      "iso3_unit": "ISL",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/iceland",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/iceland",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.LND.PTLD.ZS",
+          "name": "Terrestrial protected areas (% land)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.MRN.PTMR.ZS",
+          "name": "Marine protected areas (% waters)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "nature_access_rank": 93,
+      "nature_access_score": 23.25,
+      "terrestrial_protected_pct": 20.9,
+      "marine_protected_pct": 0.5,
+      "forest_area_pct": 0.6,
+      "pm25_ug_m3": 4.9,
+      "price_level_index_us_100": 129.7
+    },
+    {
+      "slug": "india",
+      "country": "India",
+      "iso2": "IN",
+      "iso3": "IND",
+      "iso3_unit": "IND",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/india",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/india",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.LND.PTLD.ZS",
+          "name": "Terrestrial protected areas (% land)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.MRN.PTMR.ZS",
+          "name": "Marine protected areas (% waters)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "nature_access_rank": 103,
+      "nature_access_score": 17.29,
+      "terrestrial_protected_pct": 7.7,
+      "marine_protected_pct": 0.3,
+      "forest_area_pct": 24.4,
+      "pm25_ug_m3": 54.1,
+      "price_level_index_us_100": 22.8
+    },
+    {
+      "slug": "indonesia",
+      "country": "Indonesia",
+      "iso2": "ID",
+      "iso3": "IDN",
+      "iso3_unit": "IDN",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/indonesia",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/indonesia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.LND.PTLD.ZS",
+          "name": "Terrestrial protected areas (% land)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.MRN.PTMR.ZS",
+          "name": "Marine protected areas (% waters)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "nature_access_rank": 75,
+      "nature_access_score": 33.11,
+      "terrestrial_protected_pct": 12.0,
+      "marine_protected_pct": 3.0,
+      "forest_area_pct": 50.7,
+      "pm25_ug_m3": 20.8,
+      "price_level_index_us_100": 30.7
+    },
+    {
+      "slug": "ireland",
+      "country": "Ireland",
+      "iso2": "IE",
+      "iso3": "IRL",
+      "iso3_unit": "IRL",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/ireland",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/ireland",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.LND.PTLD.ZS",
+          "name": "Terrestrial protected areas (% land)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.MRN.PTMR.ZS",
+          "name": "Marine protected areas (% waters)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "nature_access_rank": 96,
+      "nature_access_score": 20.34,
+      "terrestrial_protected_pct": 14.2,
+      "marine_protected_pct": 2.4,
+      "forest_area_pct": 12.0,
+      "pm25_ug_m3": 7.5,
+      "price_level_index_us_100": 102.1
+    },
+    {
+      "slug": "israel",
+      "country": "Israel",
+      "iso2": "IL",
+      "iso3": "ISR",
+      "iso3_unit": "ISR",
+      "region": "Middle East",
+      "hub_url": "https://pastcustoms.com/expat/israel",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/israel",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.LND.PTLD.ZS",
+          "name": "Terrestrial protected areas (% land)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.MRN.PTMR.ZS",
+          "name": "Marine protected areas (% waters)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "nature_access_rank": 74,
+      "nature_access_score": 33.48,
+      "terrestrial_protected_pct": 27.6,
+      "marine_protected_pct": 0.6,
+      "forest_area_pct": 6.8,
+      "pm25_ug_m3": 21.9,
+      "price_level_index_us_100": 105.9
+    },
+    {
+      "slug": "italy",
+      "country": "Italy",
+      "iso2": "IT",
+      "iso3": "ITA",
+      "iso3_unit": "ITA",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/italy",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/italy",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.LND.PTLD.ZS",
+          "name": "Terrestrial protected areas (% land)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.MRN.PTMR.ZS",
+          "name": "Marine protected areas (% waters)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "nature_access_rank": 60,
+      "nature_access_score": 38.3,
+      "terrestrial_protected_pct": 21.5,
+      "marine_protected_pct": 11.0,
+      "forest_area_pct": 31.8,
+      "pm25_ug_m3": 14.3,
+      "price_level_index_us_100": 72.9
+    },
+    {
+      "slug": "jamaica",
+      "country": "Jamaica",
+      "iso2": "JM",
+      "iso3": "JAM",
+      "iso3_unit": "JAM",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/jamaica",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/jamaica",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.LND.PTLD.ZS",
+          "name": "Terrestrial protected areas (% land)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.MRN.PTMR.ZS",
+          "name": "Marine protected areas (% waters)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "nature_access_rank": 50,
+      "nature_access_score": 44.1,
+      "terrestrial_protected_pct": 19.9,
+      "marine_protected_pct": 0.7,
+      "forest_area_pct": 56.5,
+      "pm25_ug_m3": 21.7,
+      "price_level_index_us_100": 61.7
+    },
+    {
+      "slug": "japan",
+      "country": "Japan",
+      "iso2": "JP",
+      "iso3": "JPN",
+      "iso3_unit": "JPN",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/japan",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/japan",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.LND.PTLD.ZS",
+          "name": "Terrestrial protected areas (% land)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.MRN.PTMR.ZS",
+          "name": "Marine protected areas (% waters)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "nature_access_rank": 12,
+      "nature_access_score": 62.69,
+      "terrestrial_protected_pct": 29.7,
+      "marine_protected_pct": 13.8,
+      "forest_area_pct": 68.3,
+      "pm25_ug_m3": 11.5,
+      "price_level_index_us_100": 69.0
+    },
+    {
+      "slug": "jordan",
+      "country": "Jordan",
+      "iso2": "JO",
+      "iso3": "JOR",
+      "iso3_unit": "JOR",
+      "region": "Middle East",
+      "hub_url": "https://pastcustoms.com/expat/jordan",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/jordan",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.LND.PTLD.ZS",
+          "name": "Terrestrial protected areas (% land)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.MRN.PTMR.ZS",
+          "name": "Marine protected areas (% waters)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "nature_access_rank": 111,
+      "nature_access_score": 5.85,
+      "terrestrial_protected_pct": 5.4,
+      "marine_protected_pct": 2.8,
+      "forest_area_pct": 0.8,
+      "pm25_ug_m3": 32.6,
+      "price_level_index_us_100": 44.8
+    },
+    {
+      "slug": "kenya",
+      "country": "Kenya",
+      "iso2": "KE",
+      "iso3": "KEN",
+      "iso3_unit": "KEN",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/kenya",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/kenya",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.LND.PTLD.ZS",
+          "name": "Terrestrial protected areas (% land)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.MRN.PTMR.ZS",
+          "name": "Marine protected areas (% waters)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "nature_access_rank": 102,
+      "nature_access_score": 17.56,
+      "terrestrial_protected_pct": 13.9,
+      "marine_protected_pct": 0.7,
+      "forest_area_pct": 6.6,
+      "pm25_ug_m3": 20.3,
+      "price_level_index_us_100": 34.8
+    },
+    {
+      "slug": "laos",
+      "country": "Laos",
+      "iso2": "LA",
+      "iso3": "LAO",
+      "iso3_unit": "LAO",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/laos",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/laos",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.LND.PTLD.ZS",
+          "name": "Terrestrial protected areas (% land)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.MRN.PTMR.ZS",
+          "name": "Marine protected areas (% waters)",
+          "year": "N/A",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "nature_access_rank": 28,
+      "nature_access_score": 53.4,
+      "terrestrial_protected_pct": 18.8,
+      "marine_protected_pct": null,
+      "forest_area_pct": 56.6,
+      "pm25_ug_m3": 26.0,
+      "price_level_index_us_100": 28.7
+    },
+    {
+      "slug": "latvia",
+      "country": "Latvia",
+      "iso2": "LV",
+      "iso3": "LVA",
+      "iso3_unit": "LVA",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/latvia",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/latvia",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.LND.PTLD.ZS",
+          "name": "Terrestrial protected areas (% land)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.MRN.PTMR.ZS",
+          "name": "Marine protected areas (% waters)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "nature_access_rank": 48,
+      "nature_access_score": 45.6,
+      "terrestrial_protected_pct": 18.8,
+      "marine_protected_pct": 16.4,
+      "forest_area_pct": 55.6,
+      "pm25_ug_m3": 13.0,
+      "price_level_index_us_100": 62.4
+    },
+    {
+      "slug": "lithuania",
+      "country": "Lithuania",
+      "iso2": "LT",
+      "iso3": "LTU",
+      "iso3_unit": "LTU",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/lithuania",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/lithuania",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.LND.PTLD.ZS",
+          "name": "Terrestrial protected areas (% land)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.MRN.PTMR.ZS",
+          "name": "Marine protected areas (% waters)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "nature_access_rank": 61,
+      "nature_access_score": 38.08,
+      "terrestrial_protected_pct": 18.0,
+      "marine_protected_pct": 23.2,
+      "forest_area_pct": 35.4,
+      "pm25_ug_m3": 10.7,
+      "price_level_index_us_100": 62.1
+    },
+    {
+      "slug": "luxembourg",
+      "country": "Luxembourg",
+      "iso2": "LU",
+      "iso3": "LUX",
+      "iso3_unit": "LUX",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/luxembourg",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/luxembourg",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.LND.PTLD.ZS",
+          "name": "Terrestrial protected areas (% land)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.MRN.PTMR.ZS",
+          "name": "Marine protected areas (% waters)",
+          "year": "N/A",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "nature_access_rank": 2,
+      "nature_access_score": 71.88,
+      "terrestrial_protected_pct": 39.1,
+      "marine_protected_pct": null,
+      "forest_area_pct": 34.5,
+      "pm25_ug_m3": 7.4,
+      "price_level_index_us_100": 98.6
+    },
+    {
+      "slug": "malaysia",
+      "country": "Malaysia",
+      "iso2": "MY",
+      "iso3": "MYS",
+      "iso3_unit": "MYS",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/malaysia",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/malaysia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.LND.PTLD.ZS",
+          "name": "Terrestrial protected areas (% land)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.MRN.PTMR.ZS",
+          "name": "Marine protected areas (% waters)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "nature_access_rank": 64,
+      "nature_access_score": 37.72,
+      "terrestrial_protected_pct": 13.3,
+      "marine_protected_pct": 4.8,
+      "forest_area_pct": 57.7,
+      "pm25_ug_m3": 15.9,
+      "price_level_index_us_100": 33.4
+    },
+    {
+      "slug": "malta",
+      "country": "Malta",
+      "iso2": "MT",
+      "iso3": "MLT",
+      "iso3_unit": "MLT",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/malta",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/malta",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.LND.PTLD.ZS",
+          "name": "Terrestrial protected areas (% land)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.MRN.PTMR.ZS",
+          "name": "Marine protected areas (% waters)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "nature_access_rank": 70,
+      "nature_access_score": 34.44,
+      "terrestrial_protected_pct": 29.0,
+      "marine_protected_pct": 7.8,
+      "forest_area_pct": 1.5,
+      "pm25_ug_m3": 10.8,
+      "price_level_index_us_100": 69.0
+    },
+    {
+      "slug": "mauritius",
+      "country": "Mauritius",
+      "iso2": "MU",
+      "iso3": "MUS",
+      "iso3_unit": "MUS",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/mauritius",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/mauritius",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.LND.PTLD.ZS",
+          "name": "Terrestrial protected areas (% land)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.MRN.PTMR.ZS",
+          "name": "Marine protected areas (% waters)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "nature_access_rank": 107,
+      "nature_access_score": 12.03,
+      "terrestrial_protected_pct": 5.0,
+      "marine_protected_pct": 0.0,
+      "forest_area_pct": 19.1,
+      "pm25_ug_m3": 14.1,
+      "price_level_index_us_100": 43.7
+    },
+    {
+      "slug": "mexico",
+      "country": "Mexico",
+      "iso2": "MX",
+      "iso3": "MEX",
+      "iso3_unit": "MEX",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/mexico",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/mexico",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.LND.PTLD.ZS",
+          "name": "Terrestrial protected areas (% land)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.MRN.PTMR.ZS",
+          "name": "Marine protected areas (% waters)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "nature_access_rank": 71,
+      "nature_access_score": 34.36,
+      "terrestrial_protected_pct": 15.3,
+      "marine_protected_pct": 22.6,
+      "forest_area_pct": 34.2,
+      "pm25_ug_m3": 16.6,
+      "price_level_index_us_100": 58.8
+    },
+    {
+      "slug": "monaco",
+      "country": "Monaco",
+      "iso2": "MC",
+      "iso3": "MCO",
+      "iso3_unit": "MCO",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/monaco",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/monaco",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.LND.PTLD.ZS",
+          "name": "Terrestrial protected areas (% land)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.MRN.PTMR.ZS",
+          "name": "Marine protected areas (% waters)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "nature_access_rank": 53,
+      "nature_access_score": 42.91,
+      "terrestrial_protected_pct": 20.9,
+      "marine_protected_pct": 100.0,
+      "forest_area_pct": 0.0,
+      "pm25_ug_m3": 11.4,
+      "price_level_index_us_100": null
+    },
+    {
+      "slug": "mongolia",
+      "country": "Mongolia",
+      "iso2": "MN",
+      "iso3": "MNG",
+      "iso3_unit": "MNG",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/mongolia",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/mongolia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.LND.PTLD.ZS",
+          "name": "Terrestrial protected areas (% land)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.MRN.PTMR.ZS",
+          "name": "Marine protected areas (% waters)",
+          "year": "N/A",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "nature_access_rank": 79,
+      "nature_access_score": 31.52,
+      "terrestrial_protected_pct": 19.8,
+      "marine_protected_pct": null,
+      "forest_area_pct": 9.1,
+      "pm25_ug_m3": 42.7,
+      "price_level_index_us_100": 33.3
+    },
+    {
+      "slug": "montenegro",
+      "country": "Montenegro",
+      "iso2": "ME",
+      "iso3": "MNE",
+      "iso3_unit": "MNE",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/montenegro",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/montenegro",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.LND.PTLD.ZS",
+          "name": "Terrestrial protected areas (% land)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.MRN.PTMR.ZS",
+          "name": "Marine protected areas (% waters)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "nature_access_rank": 35,
+      "nature_access_score": 49.62,
+      "terrestrial_protected_pct": 22.2,
+      "marine_protected_pct": 5.3,
+      "forest_area_pct": 61.5,
+      "pm25_ug_m3": 18.5,
+      "price_level_index_us_100": 49.5
+    },
+    {
+      "slug": "morocco",
+      "country": "Morocco",
+      "iso2": "MA",
+      "iso3": "MAR",
+      "iso3_unit": "MAR",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/morocco",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/morocco",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.LND.PTLD.ZS",
+          "name": "Terrestrial protected areas (% land)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.MRN.PTMR.ZS",
+          "name": "Marine protected areas (% waters)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "nature_access_rank": 110,
+      "nature_access_score": 6.22,
+      "terrestrial_protected_pct": 2.1,
+      "marine_protected_pct": 0.3,
+      "forest_area_pct": 12.8,
+      "pm25_ug_m3": 18.7,
+      "price_level_index_us_100": 42.3
+    },
+    {
+      "slug": "namibia",
+      "country": "Namibia",
+      "iso2": "NA",
+      "iso3": "NAM",
+      "iso3_unit": "NAM",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/namibia",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/namibia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.LND.PTLD.ZS",
+          "name": "Terrestrial protected areas (% land)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.MRN.PTMR.ZS",
+          "name": "Marine protected areas (% waters)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "nature_access_rank": 36,
+      "nature_access_score": 49.08,
+      "terrestrial_protected_pct": 39.9,
+      "marine_protected_pct": 1.7,
+      "forest_area_pct": 9.8,
+      "pm25_ug_m3": 14.2,
+      "price_level_index_us_100": 41.3
+    },
+    {
+      "slug": "nepal",
+      "country": "Nepal",
+      "iso2": "NP",
+      "iso3": "NPL",
+      "iso3_unit": "NPL",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/nepal",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/nepal",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.LND.PTLD.ZS",
+          "name": "Terrestrial protected areas (% land)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.MRN.PTMR.ZS",
+          "name": "Marine protected areas (% waters)",
+          "year": "N/A",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "nature_access_rank": 25,
+      "nature_access_score": 53.94,
+      "terrestrial_protected_pct": 23.6,
+      "marine_protected_pct": null,
+      "forest_area_pct": 43.6,
+      "pm25_ug_m3": 53.2,
+      "price_level_index_us_100": 28.6
+    },
+    {
+      "slug": "netherlands",
+      "country": "Netherlands",
+      "iso2": "NL",
+      "iso3": "NLD",
+      "iso3_unit": "NLD",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/netherlands",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/netherlands",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.LND.PTLD.ZS",
+          "name": "Terrestrial protected areas (% land)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.MRN.PTMR.ZS",
+          "name": "Marine protected areas (% waters)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "nature_access_rank": 65,
+      "nature_access_score": 36.23,
+      "terrestrial_protected_pct": 22.9,
+      "marine_protected_pct": 33.5,
+      "forest_area_pct": 11.0,
+      "pm25_ug_m3": 8.6,
+      "price_level_index_us_100": 86.7
+    },
+    {
+      "slug": "new-zealand",
+      "country": "New Zealand",
+      "iso2": "NZ",
+      "iso3": "NZL",
+      "iso3_unit": "NZL",
+      "region": "Oceania",
+      "hub_url": "https://pastcustoms.com/expat/new-zealand",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/new-zealand",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.LND.PTLD.ZS",
+          "name": "Terrestrial protected areas (% land)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.MRN.PTMR.ZS",
+          "name": "Marine protected areas (% waters)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "nature_access_rank": 19,
+      "nature_access_score": 58.73,
+      "terrestrial_protected_pct": 33.4,
+      "marine_protected_pct": 30.4,
+      "forest_area_pct": 38.9,
+      "pm25_ug_m3": 6.9,
+      "price_level_index_us_100": 88.9
+    },
+    {
+      "slug": "nicaragua",
+      "country": "Nicaragua",
+      "iso2": "NI",
+      "iso3": "NIC",
+      "iso3_unit": "NIC",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/nicaragua",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/nicaragua",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.LND.PTLD.ZS",
+          "name": "Terrestrial protected areas (% land)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.MRN.PTMR.ZS",
+          "name": "Marine protected areas (% waters)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "nature_access_rank": 72,
+      "nature_access_score": 34.12,
+      "terrestrial_protected_pct": 21.2,
+      "marine_protected_pct": 3.6,
+      "forest_area_pct": 25.8,
+      "pm25_ug_m3": 20.4,
+      "price_level_index_us_100": 37.0
+    },
+    {
+      "slug": "north-macedonia",
+      "country": "North Macedonia",
+      "iso2": "MK",
+      "iso3": "MKD",
+      "iso3_unit": "MKD",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/north-macedonia",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/north-macedonia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.LND.PTLD.ZS",
+          "name": "Terrestrial protected areas (% land)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.MRN.PTMR.ZS",
+          "name": "Marine protected areas (% waters)",
+          "year": "N/A",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "nature_access_rank": 16,
+      "nature_access_score": 60.39,
+      "terrestrial_protected_pct": 29.0,
+      "marine_protected_pct": null,
+      "forest_area_pct": 40.8,
+      "pm25_ug_m3": 21.8,
+      "price_level_index_us_100": 41.0
+    },
+    {
+      "slug": "northern-ireland",
+      "country": "Northern Ireland",
+      "iso2": "GB",
+      "iso3": "GBR",
+      "iso3_unit": "GBR-NIR",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/northern-ireland",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/northern-ireland",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.LND.PTLD.ZS",
+          "name": "Terrestrial protected areas (% land)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.MRN.PTMR.ZS",
+          "name": "Marine protected areas (% waters)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "sovereign (UK-wide)",
+      "uk_national_proxy": true,
+      "nature_access_rank": 44,
+      "nature_access_score": 46.25,
+      "terrestrial_protected_pct": 28.4,
+      "marine_protected_pct": 46.8,
+      "forest_area_pct": 13.5,
+      "pm25_ug_m3": 9.5,
+      "price_level_index_us_100": 92.4
+    },
+    {
+      "slug": "norway",
+      "country": "Norway",
+      "iso2": "NO",
+      "iso3": "NOR",
+      "iso3_unit": "NOR",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/norway",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/norway",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.LND.PTLD.ZS",
+          "name": "Terrestrial protected areas (% land)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.MRN.PTMR.ZS",
+          "name": "Marine protected areas (% waters)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "nature_access_rank": 76,
+      "nature_access_score": 32.58,
+      "terrestrial_protected_pct": 17.8,
+      "marine_protected_pct": 1.0,
+      "forest_area_pct": 33.2,
+      "pm25_ug_m3": 5.5,
+      "price_level_index_us_100": 96.2
+    },
+    {
+      "slug": "oman",
+      "country": "Oman",
+      "iso2": "OM",
+      "iso3": "OMN",
+      "iso3_unit": "OMN",
+      "region": "Middle East",
+      "hub_url": "https://pastcustoms.com/expat/oman",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/oman",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.LND.PTLD.ZS",
+          "name": "Terrestrial protected areas (% land)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.MRN.PTMR.ZS",
+          "name": "Marine protected areas (% waters)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "nature_access_rank": 68,
+      "nature_access_score": 35.42,
+      "terrestrial_protected_pct": 28.9,
+      "marine_protected_pct": 16.2,
+      "forest_area_pct": 0.0,
+      "pm25_ug_m3": 46.9,
+      "price_level_index_us_100": 47.3
+    },
+    {
+      "slug": "panama",
+      "country": "Panama",
+      "iso2": "PA",
+      "iso3": "PAN",
+      "iso3_unit": "PAN",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/panama",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/panama",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.LND.PTLD.ZS",
+          "name": "Terrestrial protected areas (% land)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.MRN.PTMR.ZS",
+          "name": "Marine protected areas (% waters)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "nature_access_rank": 10,
+      "nature_access_score": 64.77,
+      "terrestrial_protected_pct": 31.4,
+      "marine_protected_pct": 26.3,
+      "forest_area_pct": 62.2,
+      "pm25_ug_m3": 15.1,
+      "price_level_index_us_100": 49.7
+    },
+    {
+      "slug": "paraguay",
+      "country": "Paraguay",
+      "iso2": "PY",
+      "iso3": "PRY",
+      "iso3_unit": "PRY",
+      "region": "South America",
+      "hub_url": "https://pastcustoms.com/expat/paraguay",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/paraguay",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.LND.PTLD.ZS",
+          "name": "Terrestrial protected areas (% land)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.MRN.PTMR.ZS",
+          "name": "Marine protected areas (% waters)",
+          "year": "N/A",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "nature_access_rank": 63,
+      "nature_access_score": 37.88,
+      "terrestrial_protected_pct": 14.9,
+      "marine_protected_pct": null,
+      "forest_area_pct": 36.5,
+      "pm25_ug_m3": 15.3,
+      "price_level_index_us_100": 38.1
+    },
+    {
+      "slug": "peru",
+      "country": "Peru",
+      "iso2": "PE",
+      "iso3": "PER",
+      "iso3_unit": "PER",
+      "region": "South America",
+      "hub_url": "https://pastcustoms.com/expat/peru",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/peru",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.LND.PTLD.ZS",
+          "name": "Terrestrial protected areas (% land)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.MRN.PTMR.ZS",
+          "name": "Marine protected areas (% waters)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "nature_access_rank": 42,
+      "nature_access_score": 46.58,
+      "terrestrial_protected_pct": 22.1,
+      "marine_protected_pct": 7.9,
+      "forest_area_pct": 52.7,
+      "pm25_ug_m3": 31.1,
+      "price_level_index_us_100": 54.0
+    },
+    {
+      "slug": "philippines",
+      "country": "Philippines",
+      "iso2": "PH",
+      "iso3": "PHL",
+      "iso3_unit": "PHL",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/philippines",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/philippines",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.LND.PTLD.ZS",
+          "name": "Terrestrial protected areas (% land)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.MRN.PTMR.ZS",
+          "name": "Marine protected areas (% waters)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "nature_access_rank": 86,
+      "nature_access_score": 27.3,
+      "terrestrial_protected_pct": 16.0,
+      "marine_protected_pct": 1.6,
+      "forest_area_pct": 24.8,
+      "pm25_ug_m3": 22.2,
+      "price_level_index_us_100": 35.7
+    },
+    {
+      "slug": "poland",
+      "country": "Poland",
+      "iso2": "PL",
+      "iso3": "POL",
+      "iso3_unit": "POL",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/poland",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/poland",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.LND.PTLD.ZS",
+          "name": "Terrestrial protected areas (% land)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.MRN.PTMR.ZS",
+          "name": "Marine protected areas (% waters)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "nature_access_rank": 14,
+      "nature_access_score": 61.53,
+      "terrestrial_protected_pct": 39.6,
+      "marine_protected_pct": 24.0,
+      "forest_area_pct": 31.0,
+      "pm25_ug_m3": 16.5,
+      "price_level_index_us_100": 54.9
+    },
+    {
+      "slug": "portugal",
+      "country": "Portugal",
+      "iso2": "PT",
+      "iso3": "PRT",
+      "iso3_unit": "PRT",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/portugal",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/portugal",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.LND.PTLD.ZS",
+          "name": "Terrestrial protected areas (% land)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.MRN.PTMR.ZS",
+          "name": "Marine protected areas (% waters)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "nature_access_rank": 52,
+      "nature_access_score": 43.11,
+      "terrestrial_protected_pct": 23.0,
+      "marine_protected_pct": 16.9,
+      "forest_area_pct": 36.6,
+      "pm25_ug_m3": 8.8,
+      "price_level_index_us_100": 64.9
+    },
+    {
+      "slug": "qatar",
+      "country": "Qatar",
+      "iso2": "QA",
+      "iso3": "QAT",
+      "iso3_unit": "QAT",
+      "region": "Middle East",
+      "hub_url": "https://pastcustoms.com/expat/qatar",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/qatar",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.LND.PTLD.ZS",
+          "name": "Terrestrial protected areas (% land)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.MRN.PTMR.ZS",
+          "name": "Marine protected areas (% waters)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "nature_access_rank": 103,
+      "nature_access_score": 17.29,
+      "terrestrial_protected_pct": 15.6,
+      "marine_protected_pct": 2.3,
+      "forest_area_pct": 0.1,
+      "pm25_ug_m3": 107.8,
+      "price_level_index_us_100": 75.7
+    },
+    {
+      "slug": "romania",
+      "country": "Romania",
+      "iso2": "RO",
+      "iso3": "ROU",
+      "iso3_unit": "ROU",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/romania",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/romania",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.LND.PTLD.ZS",
+          "name": "Terrestrial protected areas (% land)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.MRN.PTMR.ZS",
+          "name": "Marine protected areas (% waters)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "nature_access_rank": 51,
+      "nature_access_score": 43.36,
+      "terrestrial_protected_pct": 24.6,
+      "marine_protected_pct": 21.5,
+      "forest_area_pct": 30.2,
+      "pm25_ug_m3": 16.0,
+      "price_level_index_us_100": 48.8
+    },
+    {
+      "slug": "rwanda",
+      "country": "Rwanda",
+      "iso2": "RW",
+      "iso3": "RWA",
+      "iso3_unit": "RWA",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/rwanda",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/rwanda",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.LND.PTLD.ZS",
+          "name": "Terrestrial protected areas (% land)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.MRN.PTMR.ZS",
+          "name": "Marine protected areas (% waters)",
+          "year": "N/A",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "nature_access_rank": 91,
+      "nature_access_score": 24.38,
+      "terrestrial_protected_pct": 9.1,
+      "marine_protected_pct": null,
+      "forest_area_pct": 26.1,
+      "pm25_ug_m3": 36.0,
+      "price_level_index_us_100": 26.1
+    },
+    {
+      "slug": "saint-kitts-and-nevis",
+      "country": "Saint Kitts and Nevis",
+      "iso2": "KN",
+      "iso3": "KNA",
+      "iso3_unit": "KNA",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/saint-kitts-and-nevis",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/saint-kitts-and-nevis",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.LND.PTLD.ZS",
+          "name": "Terrestrial protected areas (% land)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.MRN.PTMR.ZS",
+          "name": "Marine protected areas (% waters)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "nature_access_rank": 67,
+      "nature_access_score": 35.73,
+      "terrestrial_protected_pct": 16.9,
+      "marine_protected_pct": 4.5,
+      "forest_area_pct": 42.1,
+      "pm25_ug_m3": 8.9,
+      "price_level_index_us_100": 79.5
+    },
+    {
+      "slug": "saint-lucia",
+      "country": "Saint Lucia",
+      "iso2": "LC",
+      "iso3": "LCA",
+      "iso3_unit": "LCA",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/saint-lucia",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/saint-lucia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.LND.PTLD.ZS",
+          "name": "Terrestrial protected areas (% land)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.MRN.PTMR.ZS",
+          "name": "Marine protected areas (% waters)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "nature_access_rank": 57,
+      "nature_access_score": 40.95,
+      "terrestrial_protected_pct": 18.2,
+      "marine_protected_pct": 0.3,
+      "forest_area_pct": 53.8,
+      "pm25_ug_m3": 10.4,
+      "price_level_index_us_100": 59.1
+    },
+    {
+      "slug": "saudi-arabia",
+      "country": "Saudi Arabia",
+      "iso2": "SA",
+      "iso3": "SAU",
+      "iso3_unit": "SAU",
+      "region": "Middle East",
+      "hub_url": "https://pastcustoms.com/expat/saudi-arabia",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/saudi-arabia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.LND.PTLD.ZS",
+          "name": "Terrestrial protected areas (% land)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.MRN.PTMR.ZS",
+          "name": "Marine protected areas (% waters)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "nature_access_rank": 95,
+      "nature_access_score": 21.35,
+      "terrestrial_protected_pct": 18.5,
+      "marine_protected_pct": 3.5,
+      "forest_area_pct": 1.3,
+      "pm25_ug_m3": 73.5,
+      "price_level_index_us_100": 49.9
+    },
+    {
+      "slug": "scotland",
+      "country": "Scotland",
+      "iso2": "GB",
+      "iso3": "GBR",
+      "iso3_unit": "GBR-SCT",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/scotland",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/scotland",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.LND.PTLD.ZS",
+          "name": "Terrestrial protected areas (% land)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.MRN.PTMR.ZS",
+          "name": "Marine protected areas (% waters)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "sovereign (UK-wide)",
+      "uk_national_proxy": true,
+      "nature_access_rank": 44,
+      "nature_access_score": 46.25,
+      "terrestrial_protected_pct": 28.4,
+      "marine_protected_pct": 46.8,
+      "forest_area_pct": 13.5,
+      "pm25_ug_m3": 9.5,
+      "price_level_index_us_100": 92.4
+    },
+    {
+      "slug": "serbia",
+      "country": "Serbia",
+      "iso2": "RS",
+      "iso3": "SRB",
+      "iso3_unit": "SRB",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/serbia",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/serbia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.LND.PTLD.ZS",
+          "name": "Terrestrial protected areas (% land)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.MRN.PTMR.ZS",
+          "name": "Marine protected areas (% waters)",
+          "year": "N/A",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "nature_access_rank": 62,
+      "nature_access_score": 37.91,
+      "terrestrial_protected_pct": 14.0,
+      "marine_protected_pct": null,
+      "forest_area_pct": 39.2,
+      "pm25_ug_m3": 19.3,
+      "price_level_index_us_100": 50.9
+    },
+    {
+      "slug": "singapore",
+      "country": "Singapore",
+      "iso2": "SG",
+      "iso3": "SGP",
+      "iso3_unit": "SGP",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/singapore",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/singapore",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.LND.PTLD.ZS",
+          "name": "Terrestrial protected areas (% land)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.MRN.PTMR.ZS",
+          "name": "Marine protected areas (% waters)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "nature_access_rank": 106,
+      "nature_access_score": 12.61,
+      "terrestrial_protected_pct": 4.6,
+      "marine_protected_pct": 0.0,
+      "forest_area_pct": 21.8,
+      "pm25_ug_m3": 15.1,
+      "price_level_index_us_100": 78.3
+    },
+    {
+      "slug": "slovakia",
+      "country": "Slovakia",
+      "iso2": "SK",
+      "iso3": "SVK",
+      "iso3_unit": "SVK",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/slovakia",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/slovakia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.LND.PTLD.ZS",
+          "name": "Terrestrial protected areas (% land)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.MRN.PTMR.ZS",
+          "name": "Marine protected areas (% waters)",
+          "year": "N/A",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "nature_access_rank": 1,
+      "nature_access_score": 72.45,
+      "terrestrial_protected_pct": 37.5,
+      "marine_protected_pct": null,
+      "forest_area_pct": 40.3,
+      "pm25_ug_m3": 13.7,
+      "price_level_index_us_100": 63.9
+    },
+    {
+      "slug": "slovenia",
+      "country": "Slovenia",
+      "iso2": "SI",
+      "iso3": "SVN",
+      "iso3_unit": "SVN",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/slovenia",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/slovenia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.LND.PTLD.ZS",
+          "name": "Terrestrial protected areas (% land)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.MRN.PTMR.ZS",
+          "name": "Marine protected areas (% waters)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "nature_access_rank": 3,
+      "nature_access_score": 70.31,
+      "terrestrial_protected_pct": 40.4,
+      "marine_protected_pct": 2.9,
+      "forest_area_pct": 61.8,
+      "pm25_ug_m3": 12.6,
+      "price_level_index_us_100": 67.0
+    },
+    {
+      "slug": "south-africa",
+      "country": "South Africa",
+      "iso2": "ZA",
+      "iso3": "ZAF",
+      "iso3_unit": "ZAF",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/south-africa",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/south-africa",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.LND.PTLD.ZS",
+          "name": "Terrestrial protected areas (% land)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.MRN.PTMR.ZS",
+          "name": "Marine protected areas (% waters)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "nature_access_rank": 97,
+      "nature_access_score": 20.3,
+      "terrestrial_protected_pct": 9.6,
+      "marine_protected_pct": 15.4,
+      "forest_area_pct": 18.8,
+      "pm25_ug_m3": 27.7,
+      "price_level_index_us_100": 43.3
+    },
+    {
+      "slug": "south-korea",
+      "country": "South Korea",
+      "iso2": "KR",
+      "iso3": "KOR",
+      "iso3_unit": "KOR",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/south-korea",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/south-korea",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.LND.PTLD.ZS",
+          "name": "Terrestrial protected areas (% land)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.MRN.PTMR.ZS",
+          "name": "Marine protected areas (% waters)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "nature_access_rank": 49,
+      "nature_access_score": 44.95,
+      "terrestrial_protected_pct": 17.7,
+      "marine_protected_pct": 2.3,
+      "forest_area_pct": 64.4,
+      "pm25_ug_m3": 21.9,
+      "price_level_index_us_100": 61.9
+    },
+    {
+      "slug": "spain",
+      "country": "Spain",
+      "iso2": "ES",
+      "iso3": "ESP",
+      "iso3_unit": "ESP",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/spain",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/spain",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.LND.PTLD.ZS",
+          "name": "Terrestrial protected areas (% land)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.MRN.PTMR.ZS",
+          "name": "Marine protected areas (% waters)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "nature_access_rank": 32,
+      "nature_access_score": 50.06,
+      "terrestrial_protected_pct": 28.1,
+      "marine_protected_pct": 19.0,
+      "forest_area_pct": 38.2,
+      "pm25_ug_m3": 10.1,
+      "price_level_index_us_100": 68.7
+    },
+    {
+      "slug": "sri-lanka",
+      "country": "Sri Lanka",
+      "iso2": "LK",
+      "iso3": "LKA",
+      "iso3_unit": "LKA",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/sri-lanka",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/sri-lanka",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.LND.PTLD.ZS",
+          "name": "Terrestrial protected areas (% land)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.MRN.PTMR.ZS",
+          "name": "Marine protected areas (% waters)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "nature_access_rank": 39,
+      "nature_access_score": 47.93,
+      "terrestrial_protected_pct": 30.8,
+      "marine_protected_pct": 0.3,
+      "forest_area_pct": 34.4,
+      "pm25_ug_m3": 22.7,
+      "price_level_index_us_100": 27.0
+    },
+    {
+      "slug": "sweden",
+      "country": "Sweden",
+      "iso2": "SE",
+      "iso3": "SWE",
+      "iso3_unit": "SWE",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/sweden",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/sweden",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.LND.PTLD.ZS",
+          "name": "Terrestrial protected areas (% land)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.MRN.PTMR.ZS",
+          "name": "Marine protected areas (% waters)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "nature_access_rank": 40,
+      "nature_access_score": 47.16,
+      "terrestrial_protected_pct": 15.8,
+      "marine_protected_pct": 16.1,
+      "forest_area_pct": 68.6,
+      "pm25_ug_m3": 5.3,
+      "price_level_index_us_100": 90.5
+    },
+    {
+      "slug": "switzerland",
+      "country": "Switzerland",
+      "iso2": "CH",
+      "iso3": "CHE",
+      "iso3_unit": "CHE",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/switzerland",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/switzerland",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.LND.PTLD.ZS",
+          "name": "Terrestrial protected areas (% land)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.MRN.PTMR.ZS",
+          "name": "Marine protected areas (% waters)",
+          "year": "N/A",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "nature_access_rank": 77,
+      "nature_access_score": 32.21,
+      "terrestrial_protected_pct": 12.5,
+      "marine_protected_pct": null,
+      "forest_area_pct": 32.0,
+      "pm25_ug_m3": 8.3,
+      "price_level_index_us_100": 128.2
+    },
+    {
+      "slug": "taiwan",
+      "country": "Taiwan",
+      "iso2": "TW",
+      "iso3": "TWN",
+      "iso3_unit": "TWN",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/taiwan",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/taiwan",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.LND.PTLD.ZS",
+          "name": "Terrestrial protected areas (% land)",
+          "year": "N/A",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.MRN.PTMR.ZS",
+          "name": "Marine protected areas (% waters)",
+          "year": "N/A",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "nature_access_rank": null,
+      "nature_access_score": null,
+      "terrestrial_protected_pct": null,
+      "marine_protected_pct": null,
+      "forest_area_pct": null,
+      "pm25_ug_m3": null,
+      "price_level_index_us_100": null
+    },
+    {
+      "slug": "tanzania",
+      "country": "Tanzania",
+      "iso2": "TZ",
+      "iso3": "TZA",
+      "iso3_unit": "TZA",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/tanzania",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/tanzania",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.LND.PTLD.ZS",
+          "name": "Terrestrial protected areas (% land)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.MRN.PTMR.ZS",
+          "name": "Marine protected areas (% waters)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "nature_access_rank": 9,
+      "nature_access_score": 64.85,
+      "terrestrial_protected_pct": 39.9,
+      "marine_protected_pct": 2.3,
+      "forest_area_pct": 49.6,
+      "pm25_ug_m3": 20.2,
+      "price_level_index_us_100": 25.3
+    },
+    {
+      "slug": "thailand",
+      "country": "Thailand",
+      "iso2": "TH",
+      "iso3": "THA",
+      "iso3_unit": "THA",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/thailand",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/thailand",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.LND.PTLD.ZS",
+          "name": "Terrestrial protected areas (% land)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.MRN.PTMR.ZS",
+          "name": "Marine protected areas (% waters)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "nature_access_rank": 65,
+      "nature_access_score": 36.23,
+      "terrestrial_protected_pct": 18.4,
+      "marine_protected_pct": 5.0,
+      "forest_area_pct": 38.7,
+      "pm25_ug_m3": 23.5,
+      "price_level_index_us_100": 32.3
+    },
+    {
+      "slug": "trinidad-and-tobago",
+      "country": "Trinidad and Tobago",
+      "iso2": "TT",
+      "iso3": "TTO",
+      "iso3_unit": "TTO",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/trinidad-and-tobago",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/trinidad-and-tobago",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.LND.PTLD.ZS",
+          "name": "Terrestrial protected areas (% land)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.MRN.PTMR.ZS",
+          "name": "Marine protected areas (% waters)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "nature_access_rank": 30,
+      "nature_access_score": 51.5,
+      "terrestrial_protected_pct": 30.6,
+      "marine_protected_pct": 0.1,
+      "forest_area_pct": 44.2,
+      "pm25_ug_m3": 13.8,
+      "price_level_index_us_100": 56.9
+    },
+    {
+      "slug": "turkey",
+      "country": "Turkey",
+      "iso2": "TR",
+      "iso3": "TUR",
+      "iso3_unit": "TUR",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/turkey",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/turkey",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.LND.PTLD.ZS",
+          "name": "Terrestrial protected areas (% land)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.MRN.PTMR.ZS",
+          "name": "Marine protected areas (% waters)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "nature_access_rank": 98,
+      "nature_access_score": 18.74,
+      "terrestrial_protected_pct": 7.0,
+      "marine_protected_pct": 1.7,
+      "forest_area_pct": 29.5,
+      "pm25_ug_m3": 26.4,
+      "price_level_index_us_100": 45.0
+    },
+    {
+      "slug": "turks-and-caicos",
+      "country": "Turks and Caicos",
+      "iso2": "TC",
+      "iso3": "TCA",
+      "iso3_unit": "TCA",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/turks-and-caicos",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/turks-and-caicos",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.LND.PTLD.ZS",
+          "name": "Terrestrial protected areas (% land)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.MRN.PTMR.ZS",
+          "name": "Marine protected areas (% waters)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "nature_access_rank": 27,
+      "nature_access_score": 53.47,
+      "terrestrial_protected_pct": 43.5,
+      "marine_protected_pct": 0.2,
+      "forest_area_pct": 11.1,
+      "pm25_ug_m3": null,
+      "price_level_index_us_100": 131.7
+    },
+    {
+      "slug": "united-arab-emirates",
+      "country": "United Arab Emirates",
+      "iso2": "AE",
+      "iso3": "ARE",
+      "iso3_unit": "ARE",
+      "region": "Middle East",
+      "hub_url": "https://pastcustoms.com/expat/united-arab-emirates",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/united-arab-emirates",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.LND.PTLD.ZS",
+          "name": "Terrestrial protected areas (% land)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.MRN.PTMR.ZS",
+          "name": "Marine protected areas (% waters)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "nature_access_rank": 89,
+      "nature_access_score": 25.14,
+      "terrestrial_protected_pct": 19.2,
+      "marine_protected_pct": 12.0,
+      "forest_area_pct": 4.6,
+      "pm25_ug_m3": 57.2,
+      "price_level_index_us_100": 68.8
+    },
+    {
+      "slug": "uruguay",
+      "country": "Uruguay",
+      "iso2": "UY",
+      "iso3": "URY",
+      "iso3_unit": "URY",
+      "region": "South America",
+      "hub_url": "https://pastcustoms.com/expat/uruguay",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/uruguay",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.LND.PTLD.ZS",
+          "name": "Terrestrial protected areas (% land)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.MRN.PTMR.ZS",
+          "name": "Marine protected areas (% waters)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "nature_access_rank": 108,
+      "nature_access_score": 7.11,
+      "terrestrial_protected_pct": 3.1,
+      "marine_protected_pct": 1.5,
+      "forest_area_pct": 11.5,
+      "pm25_ug_m3": 10.9,
+      "price_level_index_us_100": 72.5
+    },
+    {
+      "slug": "vietnam",
+      "country": "Vietnam",
+      "iso2": "VN",
+      "iso3": "VNM",
+      "iso3_unit": "VNM",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/vietnam",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/vietnam",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.LND.PTLD.ZS",
+          "name": "Terrestrial protected areas (% land)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.MRN.PTMR.ZS",
+          "name": "Marine protected areas (% waters)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "nature_access_rank": 88,
+      "nature_access_score": 26.12,
+      "terrestrial_protected_pct": 7.6,
+      "marine_protected_pct": 0.5,
+      "forest_area_pct": 47.1,
+      "pm25_ug_m3": 24.8,
+      "price_level_index_us_100": 29.6
+    },
+    {
+      "slug": "wales",
+      "country": "Wales",
+      "iso2": "GB",
+      "iso3": "GBR",
+      "iso3_unit": "GBR-WLS",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/wales",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/wales",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.LND.PTLD.ZS",
+          "name": "Terrestrial protected areas (% land)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "ER.MRN.PTMR.ZS",
+          "name": "Marine protected areas (% waters)",
+          "year": "2025",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "sovereign (UK-wide)",
+      "uk_national_proxy": true,
+      "nature_access_rank": 44,
+      "nature_access_score": 46.25,
+      "terrestrial_protected_pct": 28.4,
+      "marine_protected_pct": 46.8,
+      "forest_area_pct": 13.5,
+      "pm25_ug_m3": 9.5,
+      "price_level_index_us_100": 92.4
+    }
+  ]
+}
