@@ -1,0 +1,4262 @@
+{
+  "_meta": {
+    "dataset_number": 68,
+    "slug": "passport-and-visa-uplift-2027",
+    "title": "2027 Second Passport Travel Uplift for US Citizens",
+    "group": "External World-Open-Data Pairings (Datasets 41 to 70)",
+    "description": "Measures visa-free, visa-on-arrival, and eTA destination counts for all 113 countries relative to a US passport, paired with dual citizenship legality and naturalization timelines.",
+    "headline_press_angle": "Which second passports actually expand travel mobility beyond a US passport while letting Americans keep US citizenship.",
+    "methodology_note": "Counts destinations with visa-free, visa-on-arrival, eTA, or numeric visa-free day allowances in the MIT-licensed Passport Index ISO-3 matrix. passport_uplift_vs_us = second_passport_visa_free_count - us_passport_visa_free_count.",
+    "author": "Vaughn Bullard",
+    "publisher": "Past Customs",
+    "canonical_url": "https://pastcustoms.com/research/passport-and-visa-uplift-2027",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "version": "1.0",
+    "formula_version": "1.0",
+    "generated_date": "2026-12-24",
+    "input_snapshot": "2026-12-24",
+    "country_count": 113,
+    "sources": [
+      {
+        "pillar": "CIT",
+        "name": "2027 Citizenship & Permanent Residency Clock Index",
+        "url": "https://pastcustoms.com/research/citizenship-residency-clock-2027",
+        "license": "CC BY 4.0"
+      },
+      {
+        "name": "Passport Index Open Dataset (ISO-3 Tidy Visa-Free Matrix)",
+        "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv",
+        "license": "MIT License"
+      }
+    ],
+    "licenses": [
+      "CC BY 4.0"
+    ],
+    "null_policy": "Null means not published or not applicable. Never imputed, never coerced to zero, and excluded from ranks and percentiles.",
+    "pli_dependent_columns": [],
+    "display_columns": [
+      "passport_mobility_rank",
+      "country",
+      "second_passport_visa_free_count",
+      "passport_uplift_vs_us",
+      "dual_allowed_class",
+      "years_to_citizenship"
+    ],
+    "kpis": [
+      {
+        "value": "159 Dests",
+        "label": "US Passport Benchmark",
+        "sub": "Visa-free, VOA, or eTA in matrix"
+      },
+      {
+        "value": "24 / 113",
+        "label": "Dual & Stronger Than US",
+        "sub": "Higher mobility + keep US citizenship"
+      },
+      {
+        "value": "108 / 113",
+        "label": "Passport Matrix Covered",
+        "sub": "Territories without separate passport emit null"
+      },
+      {
+        "value": "MIT Open",
+        "label": "Open Data License",
+        "sub": "Passport Index ISO-3 dataset"
+      }
+    ]
+  },
+  "columns": [
+    {
+      "key": "slug",
+      "label": "Slug",
+      "type": "string",
+      "unit": "",
+      "nullable": false,
+      "source": "REG",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "country",
+      "label": "Country",
+      "type": "string",
+      "unit": "",
+      "nullable": false,
+      "source": "REG",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "iso2",
+      "label": "ISO-2",
+      "type": "string",
+      "unit": "",
+      "nullable": false,
+      "source": "REG",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "iso3",
+      "label": "ISO-3",
+      "type": "string",
+      "unit": "",
+      "nullable": false,
+      "source": "QOL/CALC",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "iso3_unit",
+      "label": "ISO-3 Unit",
+      "type": "string",
+      "unit": "",
+      "nullable": false,
+      "source": "Crosswalk",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "region",
+      "label": "Region",
+      "type": "string",
+      "unit": "",
+      "nullable": false,
+      "source": "REG",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "hub_url",
+      "label": "Guide URL",
+      "type": "string",
+      "unit": "",
+      "nullable": false,
+      "source": "REG",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "passport_mobility_rank",
+      "label": "Passport Rank",
+      "type": "integer",
+      "unit": "rank",
+      "nullable": true,
+      "source": "Derived",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "second_passport_visa_free_count",
+      "label": "Visa-Free / VOA / eTA Count",
+      "type": "integer",
+      "unit": "count",
+      "nullable": true,
+      "source": "Passport Index (MIT)",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "us_passport_visa_free_count",
+      "label": "US Passport Benchmark",
+      "type": "integer",
+      "unit": "count",
+      "nullable": false,
+      "source": "Passport Index (MIT)",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "passport_uplift_vs_us",
+      "label": "Mobility Delta vs US",
+      "type": "integer",
+      "unit": "count",
+      "nullable": true,
+      "source": "Derived",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "dual_allowed_class",
+      "label": "Dual Citizenship Class",
+      "type": "string",
+      "unit": "",
+      "nullable": false,
+      "source": "CIT",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "years_to_citizenship",
+      "label": "Years to Citizenship",
+      "type": "number",
+      "unit": "years",
+      "nullable": true,
+      "source": "CIT",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "dual_and_stronger_than_us",
+      "label": "Dual Allowed & Stronger Than US",
+      "type": "boolean",
+      "unit": "",
+      "nullable": false,
+      "source": "Derived",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "external_geo_level",
+      "label": "External Geo Level",
+      "type": "string",
+      "unit": "",
+      "nullable": false,
+      "source": "Crosswalk",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "uk_national_proxy",
+      "label": "UK Sovereign Proxy",
+      "type": "boolean",
+      "unit": "",
+      "nullable": false,
+      "source": "Crosswalk",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "receipts_count",
+      "label": "Source Receipts",
+      "type": "integer",
+      "unit": "count",
+      "nullable": false,
+      "source": "RCP",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "oldest_verified_date",
+      "label": "Oldest Verified",
+      "type": "string",
+      "unit": "date",
+      "nullable": false,
+      "source": "RCP",
+      "license": "CC BY 4.0"
+    }
+  ],
+  "rows": [
+    {
+      "slug": "albania",
+      "country": "Albania",
+      "iso2": "AL",
+      "iso3": "ALB",
+      "iso3_unit": "ALB",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/albania",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://e-albania.al/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "Passport Index Dataset (ISO-3)",
+          "indicator": "visa_free_and_voa_count",
+          "year": "2026",
+          "license": "MIT License",
+          "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "second_passport_visa_free_count": 108,
+      "us_passport_visa_free_count": 159,
+      "passport_uplift_vs_us": -51,
+      "dual_allowed_class": "yes",
+      "years_to_citizenship": 7,
+      "dual_and_stronger_than_us": false,
+      "passport_mobility_rank": 77
+    },
+    {
+      "slug": "andorra",
+      "country": "Andorra",
+      "iso2": "AD",
+      "iso3": "AND",
+      "iso3_unit": "AND",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/andorra",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.immigracio.ad/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "Passport Index Dataset (ISO-3)",
+          "indicator": "visa_free_and_voa_count",
+          "year": "2026",
+          "license": "MIT License",
+          "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "second_passport_visa_free_count": 146,
+      "us_passport_visa_free_count": 159,
+      "passport_uplift_vs_us": -13,
+      "dual_allowed_class": "no",
+      "years_to_citizenship": 20,
+      "dual_and_stronger_than_us": false,
+      "passport_mobility_rank": 48
+    },
+    {
+      "slug": "antigua-and-barbuda",
+      "country": "Antigua and Barbuda",
+      "iso2": "AG",
+      "iso3": "ATG",
+      "iso3_unit": "ATG",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/antigua-and-barbuda",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://immigration.gov.ag/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "Passport Index Dataset (ISO-3)",
+          "indicator": "visa_free_and_voa_count",
+          "year": "2026",
+          "license": "MIT License",
+          "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "second_passport_visa_free_count": 134,
+      "us_passport_visa_free_count": 159,
+      "passport_uplift_vs_us": -25,
+      "dual_allowed_class": "yes",
+      "years_to_citizenship": 7,
+      "dual_and_stronger_than_us": false,
+      "passport_mobility_rank": 55
+    },
+    {
+      "slug": "argentina",
+      "country": "Argentina",
+      "iso2": "AR",
+      "iso3": "ARG",
+      "iso3_unit": "ARG",
+      "region": "South America",
+      "hub_url": "https://pastcustoms.com/expat/argentina",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.argentina.gob.ar/normativa/nacional/norma-48854/actualizacion",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.argentina.gob.ar/servicio/obtener-ciudadania-argentina-por-naturalizacion",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "Passport Index Dataset (ISO-3)",
+          "indicator": "visa_free_and_voa_count",
+          "year": "2026",
+          "license": "MIT License",
+          "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "second_passport_visa_free_count": 151,
+      "us_passport_visa_free_count": 159,
+      "passport_uplift_vs_us": -8,
+      "dual_allowed_class": "yes",
+      "years_to_citizenship": 2,
+      "dual_and_stronger_than_us": false,
+      "passport_mobility_rank": 46
+    },
+    {
+      "slug": "armenia",
+      "country": "Armenia",
+      "iso2": "AM",
+      "iso3": "ARM",
+      "iso3_unit": "ARM",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/armenia",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://migration.mia.gov.am/en/acquiring-temporary-residence-status/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "Passport Index Dataset (ISO-3)",
+          "indicator": "visa_free_and_voa_count",
+          "year": "2026",
+          "license": "MIT License",
+          "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "second_passport_visa_free_count": 70,
+      "us_passport_visa_free_count": 159,
+      "passport_uplift_vs_us": -89,
+      "dual_allowed_class": "yes",
+      "years_to_citizenship": 3,
+      "dual_and_stronger_than_us": false,
+      "passport_mobility_rank": 93
+    },
+    {
+      "slug": "aruba",
+      "country": "Aruba",
+      "iso2": "AW",
+      "iso3": "ABW",
+      "iso3_unit": "ABW",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/aruba",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.dimasaruba.aw/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "Passport Index Dataset (ISO-3)",
+          "indicator": "visa_free_and_voa_count",
+          "year": "2026",
+          "license": "MIT License",
+          "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "second_passport_visa_free_count": null,
+      "us_passport_visa_free_count": 159,
+      "passport_uplift_vs_us": null,
+      "dual_allowed_class": "no",
+      "years_to_citizenship": 5,
+      "dual_and_stronger_than_us": false,
+      "passport_mobility_rank": null
+    },
+    {
+      "slug": "australia",
+      "country": "Australia",
+      "iso2": "AU",
+      "iso3": "AUS",
+      "iso3_unit": "AUS",
+      "region": "Oceania",
+      "hub_url": "https://pastcustoms.com/expat/australia",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://immi.homeaffairs.gov.au/citizenship/become-a-citizen/permanent-resident",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "Passport Index Dataset (ISO-3)",
+          "indicator": "visa_free_and_voa_count",
+          "year": "2026",
+          "license": "MIT License",
+          "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "second_passport_visa_free_count": 161,
+      "us_passport_visa_free_count": 159,
+      "passport_uplift_vs_us": 2,
+      "dual_allowed_class": "yes",
+      "years_to_citizenship": 4,
+      "dual_and_stronger_than_us": true,
+      "passport_mobility_rank": 27
+    },
+    {
+      "slug": "austria",
+      "country": "Austria",
+      "iso2": "AT",
+      "iso3": "AUT",
+      "iso3_unit": "AUT",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/austria",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.oesterreich.gv.at/en/themen/menschen_aus_anderen_staaten/staatsbuergerschaft/Seite.260421",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.bmeia.gv.at/en/travel-stay/living-abroad/citizenship-and-union-citizenship/citizenship-for-persecuted-persons-and-their-direct-descendants",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "Passport Index Dataset (ISO-3)",
+          "indicator": "visa_free_and_voa_count",
+          "year": "2026",
+          "license": "MIT License",
+          "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "second_passport_visa_free_count": 164,
+      "us_passport_visa_free_count": 159,
+      "passport_uplift_vs_us": 5,
+      "dual_allowed_class": "restricted",
+      "years_to_citizenship": 10,
+      "dual_and_stronger_than_us": false,
+      "passport_mobility_rank": 12
+    },
+    {
+      "slug": "bahamas",
+      "country": "Bahamas",
+      "iso2": "BS",
+      "iso3": "BHS",
+      "iso3_unit": "BHS",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/bahamas",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.immigration.gov.bs/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "Passport Index Dataset (ISO-3)",
+          "indicator": "visa_free_and_voa_count",
+          "year": "2026",
+          "license": "MIT License",
+          "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "second_passport_visa_free_count": 141,
+      "us_passport_visa_free_count": 159,
+      "passport_uplift_vs_us": -18,
+      "dual_allowed_class": "no",
+      "years_to_citizenship": 10,
+      "dual_and_stronger_than_us": false,
+      "passport_mobility_rank": 51
+    },
+    {
+      "slug": "bahrain",
+      "country": "Bahrain",
+      "iso2": "BH",
+      "iso3": "BHR",
+      "iso3_unit": "BHR",
+      "region": "Middle East",
+      "hub_url": "https://pastcustoms.com/expat/bahrain",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.bahrain.bh/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "Passport Index Dataset (ISO-3)",
+          "indicator": "visa_free_and_voa_count",
+          "year": "2026",
+          "license": "MIT License",
+          "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "second_passport_visa_free_count": 87,
+      "us_passport_visa_free_count": 159,
+      "passport_uplift_vs_us": -72,
+      "dual_allowed_class": "no",
+      "years_to_citizenship": 25,
+      "dual_and_stronger_than_us": false,
+      "passport_mobility_rank": 81
+    },
+    {
+      "slug": "barbados",
+      "country": "Barbados",
+      "iso2": "BB",
+      "iso3": "BRB",
+      "iso3_unit": "BRB",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/barbados",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://immigration.gov.bb/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "Passport Index Dataset (ISO-3)",
+          "indicator": "visa_free_and_voa_count",
+          "year": "2026",
+          "license": "MIT License",
+          "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "second_passport_visa_free_count": 144,
+      "us_passport_visa_free_count": 159,
+      "passport_uplift_vs_us": -15,
+      "dual_allowed_class": "yes",
+      "years_to_citizenship": 7,
+      "dual_and_stronger_than_us": false,
+      "passport_mobility_rank": 49
+    },
+    {
+      "slug": "belgium",
+      "country": "Belgium",
+      "iso2": "BE",
+      "iso3": "BEL",
+      "iso3_unit": "BEL",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/belgium",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://diplomatie.belgium.be/en/belgians-abroad/nationality",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "Passport Index Dataset (ISO-3)",
+          "indicator": "visa_free_and_voa_count",
+          "year": "2026",
+          "license": "MIT License",
+          "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "second_passport_visa_free_count": 163,
+      "us_passport_visa_free_count": 159,
+      "passport_uplift_vs_us": 4,
+      "dual_allowed_class": "yes",
+      "years_to_citizenship": 5,
+      "dual_and_stronger_than_us": true,
+      "passport_mobility_rank": 18
+    },
+    {
+      "slug": "belize",
+      "country": "Belize",
+      "iso2": "BZ",
+      "iso3": "BLZ",
+      "iso3_unit": "BLZ",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/belize",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://immigration.gov.bz/citizenship/citizenship-do-i-qualify/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://agm.gov.bz/uploads/laws/63976edf24469_CAP_161_Belizean_Nationality_Act.pdf",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "Passport Index Dataset (ISO-3)",
+          "indicator": "visa_free_and_voa_count",
+          "year": "2026",
+          "license": "MIT License",
+          "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "second_passport_visa_free_count": 89,
+      "us_passport_visa_free_count": 159,
+      "passport_uplift_vs_us": -70,
+      "dual_allowed_class": "yes",
+      "years_to_citizenship": 6,
+      "dual_and_stronger_than_us": false,
+      "passport_mobility_rank": 80
+    },
+    {
+      "slug": "bermuda",
+      "country": "Bermuda",
+      "iso2": "BM",
+      "iso3": "BMU",
+      "iso3_unit": "BMU",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/bermuda",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.gov.bm/department/immigration",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "Passport Index Dataset (ISO-3)",
+          "indicator": "visa_free_and_voa_count",
+          "year": "2026",
+          "license": "MIT License",
+          "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "second_passport_visa_free_count": null,
+      "us_passport_visa_free_count": 159,
+      "passport_uplift_vs_us": null,
+      "dual_allowed_class": "yes",
+      "years_to_citizenship": 10,
+      "dual_and_stronger_than_us": false,
+      "passport_mobility_rank": null
+    },
+    {
+      "slug": "bolivia",
+      "country": "Bolivia",
+      "iso2": "BO",
+      "iso3": "BOL",
+      "iso3_unit": "BOL",
+      "region": "South America",
+      "hub_url": "https://pastcustoms.com/expat/bolivia",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://bolivia.infoleyes.com/articulo/9343",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.migracion.gob.bo/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "Passport Index Dataset (ISO-3)",
+          "indicator": "visa_free_and_voa_count",
+          "year": "2026",
+          "license": "MIT License",
+          "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "second_passport_visa_free_count": 72,
+      "us_passport_visa_free_count": 159,
+      "passport_uplift_vs_us": -87,
+      "dual_allowed_class": "yes",
+      "years_to_citizenship": 3,
+      "dual_and_stronger_than_us": false,
+      "passport_mobility_rank": 89
+    },
+    {
+      "slug": "bosnia-and-herzegovina",
+      "country": "Bosnia and Herzegovina",
+      "iso2": "BA",
+      "iso3": "BIH",
+      "iso3_unit": "BIH",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/bosnia-and-herzegovina",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://sps.gov.ba/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "Passport Index Dataset (ISO-3)",
+          "indicator": "visa_free_and_voa_count",
+          "year": "2026",
+          "license": "MIT License",
+          "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "second_passport_visa_free_count": 111,
+      "us_passport_visa_free_count": 159,
+      "passport_uplift_vs_us": -48,
+      "dual_allowed_class": "restricted",
+      "years_to_citizenship": 8,
+      "dual_and_stronger_than_us": false,
+      "passport_mobility_rank": 75
+    },
+    {
+      "slug": "brazil",
+      "country": "Brazil",
+      "iso2": "BR",
+      "iso3": "BRA",
+      "iso3_unit": "BRA",
+      "region": "South America",
+      "hub_url": "https://pastcustoms.com/expat/brazil",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.gov.br/pt-br/servicos/solicitar-naturalizacao-ordinaria",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc131.htm",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "Passport Index Dataset (ISO-3)",
+          "indicator": "visa_free_and_voa_count",
+          "year": "2026",
+          "license": "MIT License",
+          "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "second_passport_visa_free_count": 152,
+      "us_passport_visa_free_count": 159,
+      "passport_uplift_vs_us": -7,
+      "dual_allowed_class": "yes",
+      "years_to_citizenship": 4,
+      "dual_and_stronger_than_us": false,
+      "passport_mobility_rank": 44
+    },
+    {
+      "slug": "bulgaria",
+      "country": "Bulgaria",
+      "iso2": "BG",
+      "iso3": "BGR",
+      "iso3_unit": "BGR",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/bulgaria",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.justice.government.bg/home/index/21b78290-9f5e-4e43-8a7f-f0024956108b",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "Passport Index Dataset (ISO-3)",
+          "indicator": "visa_free_and_voa_count",
+          "year": "2026",
+          "license": "MIT License",
+          "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "second_passport_visa_free_count": 158,
+      "us_passport_visa_free_count": 159,
+      "passport_uplift_vs_us": -1,
+      "dual_allowed_class": "restricted",
+      "years_to_citizenship": 10,
+      "dual_and_stronger_than_us": false,
+      "passport_mobility_rank": 40
+    },
+    {
+      "slug": "cambodia",
+      "country": "Cambodia",
+      "iso2": "KH",
+      "iso3": "KHM",
+      "iso3_unit": "KHM",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/cambodia",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://immigration.gov.kh/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "Passport Index Dataset (ISO-3)",
+          "indicator": "visa_free_and_voa_count",
+          "year": "2026",
+          "license": "MIT License",
+          "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "second_passport_visa_free_count": 53,
+      "us_passport_visa_free_count": 159,
+      "passport_uplift_vs_us": -106,
+      "dual_allowed_class": "yes",
+      "years_to_citizenship": 7,
+      "dual_and_stronger_than_us": false,
+      "passport_mobility_rank": 102
+    },
+    {
+      "slug": "canada",
+      "country": "Canada",
+      "iso2": "CA",
+      "iso3": "CAN",
+      "iso3_unit": "CAN",
+      "region": "North America",
+      "hub_url": "https://pastcustoms.com/expat/canada",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/canadian-citizenship/become-canadian-citizen/eligibility.html",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "Passport Index Dataset (ISO-3)",
+          "indicator": "visa_free_and_voa_count",
+          "year": "2026",
+          "license": "MIT License",
+          "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "second_passport_visa_free_count": 161,
+      "us_passport_visa_free_count": 159,
+      "passport_uplift_vs_us": 2,
+      "dual_allowed_class": "yes",
+      "years_to_citizenship": 3,
+      "dual_and_stronger_than_us": true,
+      "passport_mobility_rank": 27
+    },
+    {
+      "slug": "cape-verde",
+      "country": "Cape Verde",
+      "iso2": "CV",
+      "iso3": "CPV",
+      "iso3_unit": "CPV",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/cape-verde",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/CaboVerde.html",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "Passport Index Dataset (ISO-3)",
+          "indicator": "visa_free_and_voa_count",
+          "year": "2026",
+          "license": "MIT License",
+          "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "second_passport_visa_free_count": 65,
+      "us_passport_visa_free_count": 159,
+      "passport_uplift_vs_us": -94,
+      "dual_allowed_class": "yes",
+      "years_to_citizenship": 5,
+      "dual_and_stronger_than_us": false,
+      "passport_mobility_rank": 99
+    },
+    {
+      "slug": "cayman-islands",
+      "country": "Cayman Islands",
+      "iso2": "KY",
+      "iso3": "CYM",
+      "iso3_unit": "CYM",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/cayman-islands",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.worc.ky/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "Passport Index Dataset (ISO-3)",
+          "indicator": "visa_free_and_voa_count",
+          "year": "2026",
+          "license": "MIT License",
+          "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "second_passport_visa_free_count": null,
+      "us_passport_visa_free_count": 159,
+      "passport_uplift_vs_us": null,
+      "dual_allowed_class": "yes",
+      "years_to_citizenship": 13,
+      "dual_and_stronger_than_us": false,
+      "passport_mobility_rank": null
+    },
+    {
+      "slug": "chile",
+      "country": "Chile",
+      "iso2": "CL",
+      "iso3": "CHL",
+      "iso3_unit": "CHL",
+      "region": "South America",
+      "hub_url": "https://pastcustoms.com/expat/chile",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://serviciomigraciones.cl/nacionalidad/carta-de-nacionalizacion/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://serviciomigraciones.cl/residencia-definitiva/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "Passport Index Dataset (ISO-3)",
+          "indicator": "visa_free_and_voa_count",
+          "year": "2026",
+          "license": "MIT License",
+          "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "second_passport_visa_free_count": 149,
+      "us_passport_visa_free_count": 159,
+      "passport_uplift_vs_us": -10,
+      "dual_allowed_class": "yes",
+      "years_to_citizenship": 5,
+      "dual_and_stronger_than_us": false,
+      "passport_mobility_rank": 47
+    },
+    {
+      "slug": "colombia",
+      "country": "Colombia",
+      "iso2": "CO",
+      "iso3": "COL",
+      "iso3_unit": "COL",
+      "region": "South America",
+      "hub_url": "https://pastcustoms.com/expat/colombia",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.cancilleria.gov.co/tramites_servicios/nacionalidad/adquisicion",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.cancilleria.gov.co/tramites_servicios/visa",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "Passport Index Dataset (ISO-3)",
+          "indicator": "visa_free_and_voa_count",
+          "year": "2026",
+          "license": "MIT License",
+          "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "second_passport_visa_free_count": 119,
+      "us_passport_visa_free_count": 159,
+      "passport_uplift_vs_us": -40,
+      "dual_allowed_class": "yes",
+      "years_to_citizenship": 10,
+      "dual_and_stronger_than_us": false,
+      "passport_mobility_rank": 67
+    },
+    {
+      "slug": "costa-rica",
+      "country": "Costa Rica",
+      "iso2": "CR",
+      "iso3": "CRI",
+      "iso3_unit": "CRI",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/costa-rica",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.tse.go.cr/servicios_naturalizaciones.htm",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.migracion.go.cr/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "Passport Index Dataset (ISO-3)",
+          "indicator": "visa_free_and_voa_count",
+          "year": "2026",
+          "license": "MIT License",
+          "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "second_passport_visa_free_count": 130,
+      "us_passport_visa_free_count": 159,
+      "passport_uplift_vs_us": -29,
+      "dual_allowed_class": "yes",
+      "years_to_citizenship": 7,
+      "dual_and_stronger_than_us": false,
+      "passport_mobility_rank": 58
+    },
+    {
+      "slug": "croatia",
+      "country": "Croatia",
+      "iso2": "HR",
+      "iso3": "HRV",
+      "iso3_unit": "HRV",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/croatia",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://mup.gov.hr/citizenship-281598/281598",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "Passport Index Dataset (ISO-3)",
+          "indicator": "visa_free_and_voa_count",
+          "year": "2026",
+          "license": "MIT License",
+          "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "second_passport_visa_free_count": 160,
+      "us_passport_visa_free_count": 159,
+      "passport_uplift_vs_us": 1,
+      "dual_allowed_class": "restricted",
+      "years_to_citizenship": 8,
+      "dual_and_stronger_than_us": false,
+      "passport_mobility_rank": 32
+    },
+    {
+      "slug": "curacao",
+      "country": "Curacao",
+      "iso2": "CW",
+      "iso3": "CUW",
+      "iso3_unit": "CUW",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/curacao",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.gobiernu.cw/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "Passport Index Dataset (ISO-3)",
+          "indicator": "visa_free_and_voa_count",
+          "year": "2026",
+          "license": "MIT License",
+          "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "second_passport_visa_free_count": null,
+      "us_passport_visa_free_count": 159,
+      "passport_uplift_vs_us": null,
+      "dual_allowed_class": "no",
+      "years_to_citizenship": 5,
+      "dual_and_stronger_than_us": false,
+      "passport_mobility_rank": null
+    },
+    {
+      "slug": "cyprus",
+      "country": "Cyprus",
+      "iso2": "CY",
+      "iso3": "CYP",
+      "iso3_unit": "CYP",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/cyprus",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.mip.gov.cy/dmm/md.nsf/home_en/home_en",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "Passport Index Dataset (ISO-3)",
+          "indicator": "visa_free_and_voa_count",
+          "year": "2026",
+          "license": "MIT License",
+          "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "second_passport_visa_free_count": 158,
+      "us_passport_visa_free_count": 159,
+      "passport_uplift_vs_us": -1,
+      "dual_allowed_class": "yes",
+      "years_to_citizenship": 8,
+      "dual_and_stronger_than_us": false,
+      "passport_mobility_rank": 40
+    },
+    {
+      "slug": "czech-republic",
+      "country": "Czech Republic",
+      "iso2": "CZ",
+      "iso3": "CZE",
+      "iso3_unit": "CZE",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/czech-republic",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://mv.gov.cz/mvcren/article/granting-of-citizenship-of-the-czech-republic.aspx",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://ipc.gov.cz/en/visa-and-residence-permit-types/third-country-nationals/permanent-residence-permit/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "Passport Index Dataset (ISO-3)",
+          "indicator": "visa_free_and_voa_count",
+          "year": "2026",
+          "license": "MIT License",
+          "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "second_passport_visa_free_count": 161,
+      "us_passport_visa_free_count": 159,
+      "passport_uplift_vs_us": 2,
+      "dual_allowed_class": "yes",
+      "years_to_citizenship": 10,
+      "dual_and_stronger_than_us": true,
+      "passport_mobility_rank": 27
+    },
+    {
+      "slug": "denmark",
+      "country": "Denmark",
+      "iso2": "DK",
+      "iso3": "DNK",
+      "iso3_unit": "DNK",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/denmark",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://uim.dk/arbejdsomraader/statsborgerskab/in-english/conditions-for-foreign-citizens-acquisition-of-danish-citizenship/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.nyidanmark.dk/en-GB/You-want-to-apply/Permanent-residence-permit",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "Passport Index Dataset (ISO-3)",
+          "indicator": "visa_free_and_voa_count",
+          "year": "2026",
+          "license": "MIT License",
+          "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "second_passport_visa_free_count": 165,
+      "us_passport_visa_free_count": 159,
+      "passport_uplift_vs_us": 6,
+      "dual_allowed_class": "yes",
+      "years_to_citizenship": 9,
+      "dual_and_stronger_than_us": true,
+      "passport_mobility_rank": 4
+    },
+    {
+      "slug": "dominica",
+      "country": "Dominica",
+      "iso2": "DM",
+      "iso3": "DMA",
+      "iso3_unit": "DMA",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/dominica",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://cbiu.gov.dm/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "Passport Index Dataset (ISO-3)",
+          "indicator": "visa_free_and_voa_count",
+          "year": "2026",
+          "license": "MIT License",
+          "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "second_passport_visa_free_count": 122,
+      "us_passport_visa_free_count": 159,
+      "passport_uplift_vs_us": -37,
+      "dual_allowed_class": "yes",
+      "years_to_citizenship": 7,
+      "dual_and_stronger_than_us": false,
+      "passport_mobility_rank": 65
+    },
+    {
+      "slug": "dominican-republic",
+      "country": "Dominican Republic",
+      "iso2": "DO",
+      "iso3": "DOM",
+      "iso3_unit": "DOM",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/dominican-republic",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://mip.gob.do/wp-content/uploads/2026/02/Ley-No.1683-Sobre-Naturalizacion.pdf",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://mip.gob.do/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "Passport Index Dataset (ISO-3)",
+          "indicator": "visa_free_and_voa_count",
+          "year": "2026",
+          "license": "MIT License",
+          "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "second_passport_visa_free_count": 71,
+      "us_passport_visa_free_count": 159,
+      "passport_uplift_vs_us": -88,
+      "dual_allowed_class": "yes",
+      "years_to_citizenship": 2,
+      "dual_and_stronger_than_us": false,
+      "passport_mobility_rank": 91
+    },
+    {
+      "slug": "ecuador",
+      "country": "Ecuador",
+      "iso2": "EC",
+      "iso3": "ECU",
+      "iso3_unit": "ECU",
+      "region": "South America",
+      "hub_url": "https://pastcustoms.com/expat/ecuador",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.cancilleria.gob.ec/2020/06/29/carta-de-naturalizacion/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.cancilleria.gob.ec/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "Passport Index Dataset (ISO-3)",
+          "indicator": "visa_free_and_voa_count",
+          "year": "2026",
+          "license": "MIT License",
+          "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "second_passport_visa_free_count": 87,
+      "us_passport_visa_free_count": 159,
+      "passport_uplift_vs_us": -72,
+      "dual_allowed_class": "yes",
+      "years_to_citizenship": 3,
+      "dual_and_stronger_than_us": false,
+      "passport_mobility_rank": 81
+    },
+    {
+      "slug": "egypt",
+      "country": "Egypt",
+      "iso2": "EG",
+      "iso3": "EGY",
+      "iso3_unit": "EGY",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/egypt",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.gafi.gov.eg/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "Passport Index Dataset (ISO-3)",
+          "indicator": "visa_free_and_voa_count",
+          "year": "2026",
+          "license": "MIT License",
+          "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "second_passport_visa_free_count": 52,
+      "us_passport_visa_free_count": 159,
+      "passport_uplift_vs_us": -107,
+      "dual_allowed_class": "yes",
+      "years_to_citizenship": 10,
+      "dual_and_stronger_than_us": false,
+      "passport_mobility_rank": 103
+    },
+    {
+      "slug": "el-salvador",
+      "country": "El Salvador",
+      "iso2": "SV",
+      "iso3": "SLV",
+      "iso3_unit": "SLV",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/el-salvador",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.migracion.gob.sv/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "Passport Index Dataset (ISO-3)",
+          "indicator": "visa_free_and_voa_count",
+          "year": "2026",
+          "license": "MIT License",
+          "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "second_passport_visa_free_count": 118,
+      "us_passport_visa_free_count": 159,
+      "passport_uplift_vs_us": -41,
+      "dual_allowed_class": "yes",
+      "years_to_citizenship": 5,
+      "dual_and_stronger_than_us": false,
+      "passport_mobility_rank": 68
+    },
+    {
+      "slug": "england",
+      "country": "England",
+      "iso2": "GB",
+      "iso3": "GBR",
+      "iso3_unit": "GBR-ENG",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/england",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.gov.uk/apply-citizenship-indefinite-leave-to-remain",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.gov.uk/government/consultations/earned-settlement",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "Passport Index Dataset (ISO-3)",
+          "indicator": "visa_free_and_voa_count",
+          "year": "2026",
+          "license": "MIT License",
+          "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "sovereign (UK-wide)",
+      "uk_national_proxy": true,
+      "second_passport_visa_free_count": 162,
+      "us_passport_visa_free_count": 159,
+      "passport_uplift_vs_us": 3,
+      "dual_allowed_class": "yes",
+      "years_to_citizenship": 6,
+      "dual_and_stronger_than_us": true,
+      "passport_mobility_rank": 20
+    },
+    {
+      "slug": "estonia",
+      "country": "Estonia",
+      "iso2": "EE",
+      "iso3": "EST",
+      "iso3_unit": "EST",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/estonia",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.politsei.ee/en/instructions/estonian-citizenship-for-an-adult",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.politsei.ee/en/instructions/long-term-residents-residence-permit",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "Passport Index Dataset (ISO-3)",
+          "indicator": "visa_free_and_voa_count",
+          "year": "2026",
+          "license": "MIT License",
+          "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "second_passport_visa_free_count": 160,
+      "us_passport_visa_free_count": 159,
+      "passport_uplift_vs_us": 1,
+      "dual_allowed_class": "restricted",
+      "years_to_citizenship": 8,
+      "dual_and_stronger_than_us": false,
+      "passport_mobility_rank": 32
+    },
+    {
+      "slug": "fiji",
+      "country": "Fiji",
+      "iso2": "FJ",
+      "iso3": "FJI",
+      "iso3_unit": "FJI",
+      "region": "Oceania",
+      "hub_url": "https://pastcustoms.com/expat/fiji",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.immigration.gov.fj/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "Passport Index Dataset (ISO-3)",
+          "indicator": "visa_free_and_voa_count",
+          "year": "2026",
+          "license": "MIT License",
+          "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "second_passport_visa_free_count": 82,
+      "us_passport_visa_free_count": 159,
+      "passport_uplift_vs_us": -77,
+      "dual_allowed_class": "yes",
+      "years_to_citizenship": 5,
+      "dual_and_stronger_than_us": false,
+      "passport_mobility_rank": 86
+    },
+    {
+      "slug": "finland",
+      "country": "Finland",
+      "iso2": "FI",
+      "iso3": "FIN",
+      "iso3_unit": "FIN",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/finland",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://migri.fi/en/period-of-residence",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://migri.fi/en/-/longer-period-of-residence-required-for-citizenship-as-of-1-october-2024",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "Passport Index Dataset (ISO-3)",
+          "indicator": "visa_free_and_voa_count",
+          "year": "2026",
+          "license": "MIT License",
+          "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "second_passport_visa_free_count": 165,
+      "us_passport_visa_free_count": 159,
+      "passport_uplift_vs_us": 6,
+      "dual_allowed_class": "yes",
+      "years_to_citizenship": 8,
+      "dual_and_stronger_than_us": true,
+      "passport_mobility_rank": 4
+    },
+    {
+      "slug": "france",
+      "country": "France",
+      "iso2": "FR",
+      "iso3": "FRA",
+      "iso3_unit": "FRA",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/france",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F11926",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000053164463/2026-01-14",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "Passport Index Dataset (ISO-3)",
+          "indicator": "visa_free_and_voa_count",
+          "year": "2026",
+          "license": "MIT License",
+          "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "second_passport_visa_free_count": 165,
+      "us_passport_visa_free_count": 159,
+      "passport_uplift_vs_us": 6,
+      "dual_allowed_class": "yes",
+      "years_to_citizenship": 5,
+      "dual_and_stronger_than_us": true,
+      "passport_mobility_rank": 4
+    },
+    {
+      "slug": "georgia",
+      "country": "Georgia",
+      "iso2": "GE",
+      "iso3": "GEO",
+      "iso3_unit": "GEO",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/georgia",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://sda.gov.ge/?page_id=5046&lang=en",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "Passport Index Dataset (ISO-3)",
+          "indicator": "visa_free_and_voa_count",
+          "year": "2026",
+          "license": "MIT License",
+          "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "second_passport_visa_free_count": 121,
+      "us_passport_visa_free_count": 159,
+      "passport_uplift_vs_us": -38,
+      "dual_allowed_class": "conditional",
+      "years_to_citizenship": 10,
+      "dual_and_stronger_than_us": false,
+      "passport_mobility_rank": 66
+    },
+    {
+      "slug": "germany",
+      "country": "Germany",
+      "iso2": "DE",
+      "iso3": "DEU",
+      "iso3_unit": "DEU",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/germany",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.bmi.bund.de/SharedDocs/gesetzgebungsverfahren/DE/VII5/gesetz-6-aenderung-des-staatsangehoerigkeitsrechts.html",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.auswaertiges-amt.de/en/229970-229970",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "Passport Index Dataset (ISO-3)",
+          "indicator": "visa_free_and_voa_count",
+          "year": "2026",
+          "license": "MIT License",
+          "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "second_passport_visa_free_count": 165,
+      "us_passport_visa_free_count": 159,
+      "passport_uplift_vs_us": 6,
+      "dual_allowed_class": "yes",
+      "years_to_citizenship": 5,
+      "dual_and_stronger_than_us": true,
+      "passport_mobility_rank": 4
+    },
+    {
+      "slug": "ghana",
+      "country": "Ghana",
+      "iso2": "GH",
+      "iso3": "GHA",
+      "iso3_unit": "GHA",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/ghana",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://home.gis.gov.gh/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "Passport Index Dataset (ISO-3)",
+          "indicator": "visa_free_and_voa_count",
+          "year": "2026",
+          "license": "MIT License",
+          "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "second_passport_visa_free_count": 66,
+      "us_passport_visa_free_count": 159,
+      "passport_uplift_vs_us": -93,
+      "dual_allowed_class": "yes",
+      "years_to_citizenship": 7,
+      "dual_and_stronger_than_us": false,
+      "passport_mobility_rank": 96
+    },
+    {
+      "slug": "greece",
+      "country": "Greece",
+      "iso2": "GR",
+      "iso3": "GRC",
+      "iso3_unit": "GRC",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/greece",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.ypes.gr/en/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "Passport Index Dataset (ISO-3)",
+          "indicator": "visa_free_and_voa_count",
+          "year": "2026",
+          "license": "MIT License",
+          "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "second_passport_visa_free_count": 162,
+      "us_passport_visa_free_count": 159,
+      "passport_uplift_vs_us": 3,
+      "dual_allowed_class": "yes",
+      "years_to_citizenship": 7,
+      "dual_and_stronger_than_us": true,
+      "passport_mobility_rank": 20
+    },
+    {
+      "slug": "grenada",
+      "country": "Grenada",
+      "iso2": "GD",
+      "iso3": "GRD",
+      "iso3_unit": "GRD",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/grenada",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.gov.gd/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "Passport Index Dataset (ISO-3)",
+          "indicator": "visa_free_and_voa_count",
+          "year": "2026",
+          "license": "MIT License",
+          "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "second_passport_visa_free_count": 127,
+      "us_passport_visa_free_count": 159,
+      "passport_uplift_vs_us": -32,
+      "dual_allowed_class": "yes",
+      "years_to_citizenship": 7,
+      "dual_and_stronger_than_us": false,
+      "passport_mobility_rank": 62
+    },
+    {
+      "slug": "guatemala",
+      "country": "Guatemala",
+      "iso2": "GT",
+      "iso3": "GTM",
+      "iso3_unit": "GTM",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/guatemala",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.jurista.com.gt/laws/ley-nacionalidad/articulo-33",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://igm.gob.gt/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "Passport Index Dataset (ISO-3)",
+          "indicator": "visa_free_and_voa_count",
+          "year": "2026",
+          "license": "MIT License",
+          "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "second_passport_visa_free_count": 116,
+      "us_passport_visa_free_count": 159,
+      "passport_uplift_vs_us": -43,
+      "dual_allowed_class": "restricted",
+      "years_to_citizenship": 5,
+      "dual_and_stronger_than_us": false,
+      "passport_mobility_rank": 72
+    },
+    {
+      "slug": "honduras",
+      "country": "Honduras",
+      "iso2": "HN",
+      "iso3": "HND",
+      "iso3_unit": "HND",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/honduras",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.se.gob.hn/media/files/archivoinstitucional/documentos/Constitucion_de_la_Republica_Honduras.pdf",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://inm.gob.hn/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "Passport Index Dataset (ISO-3)",
+          "indicator": "visa_free_and_voa_count",
+          "year": "2026",
+          "license": "MIT License",
+          "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "second_passport_visa_free_count": 115,
+      "us_passport_visa_free_count": 159,
+      "passport_uplift_vs_us": -44,
+      "dual_allowed_class": "conditional",
+      "years_to_citizenship": 3,
+      "dual_and_stronger_than_us": false,
+      "passport_mobility_rank": 73
+    },
+    {
+      "slug": "hong-kong",
+      "country": "Hong Kong",
+      "iso2": "HK",
+      "iso3": "HKG",
+      "iso3_unit": "HKG",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/hong-kong",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.immd.gov.hk/eng/services/roa/eligible.html",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "Passport Index Dataset (ISO-3)",
+          "indicator": "visa_free_and_voa_count",
+          "year": "2026",
+          "license": "MIT License",
+          "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "second_passport_visa_free_count": 152,
+      "us_passport_visa_free_count": 159,
+      "passport_uplift_vs_us": -7,
+      "dual_allowed_class": "no",
+      "years_to_citizenship": 7,
+      "dual_and_stronger_than_us": false,
+      "passport_mobility_rank": 44
+    },
+    {
+      "slug": "hungary",
+      "country": "Hungary",
+      "iso2": "HU",
+      "iso3": "HUN",
+      "iso3_unit": "HUN",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/hungary",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://washington.mfa.gov.hu/eng/page/hungarian-citizenship",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://oif.gov.hu/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "Passport Index Dataset (ISO-3)",
+          "indicator": "visa_free_and_voa_count",
+          "year": "2026",
+          "license": "MIT License",
+          "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "second_passport_visa_free_count": 161,
+      "us_passport_visa_free_count": 159,
+      "passport_uplift_vs_us": 2,
+      "dual_allowed_class": "yes",
+      "years_to_citizenship": 8,
+      "dual_and_stronger_than_us": true,
+      "passport_mobility_rank": 27
+    },
+    {
+      "slug": "iceland",
+      "country": "Iceland",
+      "iso2": "IS",
+      "iso3": "ISL",
+      "iso3_unit": "ISL",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/iceland",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://island.is/en/o/directorate-of-immigration",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "Passport Index Dataset (ISO-3)",
+          "indicator": "visa_free_and_voa_count",
+          "year": "2026",
+          "license": "MIT License",
+          "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "second_passport_visa_free_count": 159,
+      "us_passport_visa_free_count": 159,
+      "passport_uplift_vs_us": 0,
+      "dual_allowed_class": "yes",
+      "years_to_citizenship": 7,
+      "dual_and_stronger_than_us": false,
+      "passport_mobility_rank": 35
+    },
+    {
+      "slug": "india",
+      "country": "India",
+      "iso2": "IN",
+      "iso3": "IND",
+      "iso3_unit": "IND",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/india",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://ociservices.gov.in/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "Passport Index Dataset (ISO-3)",
+          "indicator": "visa_free_and_voa_count",
+          "year": "2026",
+          "license": "MIT License",
+          "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "second_passport_visa_free_count": 58,
+      "us_passport_visa_free_count": 159,
+      "passport_uplift_vs_us": -101,
+      "dual_allowed_class": "no",
+      "years_to_citizenship": 12,
+      "dual_and_stronger_than_us": false,
+      "passport_mobility_rank": 101
+    },
+    {
+      "slug": "indonesia",
+      "country": "Indonesia",
+      "iso2": "ID",
+      "iso3": "IDN",
+      "iso3_unit": "IDN",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/indonesia",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://ahu.go.id/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "Passport Index Dataset (ISO-3)",
+          "indicator": "visa_free_and_voa_count",
+          "year": "2026",
+          "license": "MIT License",
+          "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "second_passport_visa_free_count": 80,
+      "us_passport_visa_free_count": 159,
+      "passport_uplift_vs_us": -79,
+      "dual_allowed_class": "no",
+      "years_to_citizenship": 5,
+      "dual_and_stronger_than_us": false,
+      "passport_mobility_rank": 88
+    },
+    {
+      "slug": "ireland",
+      "country": "Ireland",
+      "iso2": "IE",
+      "iso3": "IRL",
+      "iso3_unit": "IRL",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/ireland",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.irishimmigration.ie/how-to-become-a-citizen/become-an-irish-citizen-by-naturalisation/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.ireland.ie/en/dfa/citizenship/born-abroad/registering-a-foreign-birth/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "Passport Index Dataset (ISO-3)",
+          "indicator": "visa_free_and_voa_count",
+          "year": "2026",
+          "license": "MIT License",
+          "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "second_passport_visa_free_count": 164,
+      "us_passport_visa_free_count": 159,
+      "passport_uplift_vs_us": 5,
+      "dual_allowed_class": "yes",
+      "years_to_citizenship": 5,
+      "dual_and_stronger_than_us": true,
+      "passport_mobility_rank": 12
+    },
+    {
+      "slug": "israel",
+      "country": "Israel",
+      "iso2": "IL",
+      "iso3": "ISR",
+      "iso3_unit": "ISR",
+      "region": "Middle East",
+      "hub_url": "https://pastcustoms.com/expat/israel",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.gov.il/en/departments/population_and_immigration_authority/govil-landing-page",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "Passport Index Dataset (ISO-3)",
+          "indicator": "visa_free_and_voa_count",
+          "year": "2026",
+          "license": "MIT License",
+          "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "second_passport_visa_free_count": 144,
+      "us_passport_visa_free_count": 159,
+      "passport_uplift_vs_us": -15,
+      "dual_allowed_class": "yes",
+      "years_to_citizenship": 3,
+      "dual_and_stronger_than_us": false,
+      "passport_mobility_rank": 49
+    },
+    {
+      "slug": "italy",
+      "country": "Italy",
+      "iso2": "IT",
+      "iso3": "ITA",
+      "iso3_unit": "ITA",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/italy",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.normattiva.it/eli/id/2025/05/23/25G00082/ORIGINAL",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.interno.gov.it/it/temi/cittadinanza-e-altri-diritti-civili/cittadinanza",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "Passport Index Dataset (ISO-3)",
+          "indicator": "visa_free_and_voa_count",
+          "year": "2026",
+          "license": "MIT License",
+          "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "second_passport_visa_free_count": 165,
+      "us_passport_visa_free_count": 159,
+      "passport_uplift_vs_us": 6,
+      "dual_allowed_class": "yes",
+      "years_to_citizenship": 10,
+      "dual_and_stronger_than_us": true,
+      "passport_mobility_rank": 4
+    },
+    {
+      "slug": "jamaica",
+      "country": "Jamaica",
+      "iso2": "JM",
+      "iso3": "JAM",
+      "iso3_unit": "JAM",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/jamaica",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.pica.gov.jm/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "Passport Index Dataset (ISO-3)",
+          "indicator": "visa_free_and_voa_count",
+          "year": "2026",
+          "license": "MIT License",
+          "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "second_passport_visa_free_count": 86,
+      "us_passport_visa_free_count": 159,
+      "passport_uplift_vs_us": -73,
+      "dual_allowed_class": "yes",
+      "years_to_citizenship": 5,
+      "dual_and_stronger_than_us": false,
+      "passport_mobility_rank": 84
+    },
+    {
+      "slug": "japan",
+      "country": "Japan",
+      "iso2": "JP",
+      "iso3": "JPN",
+      "iso3_unit": "JPN",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/japan",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.moj.go.jp/ENGLISH/information/tnl-01.html",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "Passport Index Dataset (ISO-3)",
+          "indicator": "visa_free_and_voa_count",
+          "year": "2026",
+          "license": "MIT License",
+          "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "second_passport_visa_free_count": 164,
+      "us_passport_visa_free_count": 159,
+      "passport_uplift_vs_us": 5,
+      "dual_allowed_class": "no",
+      "years_to_citizenship": 5,
+      "dual_and_stronger_than_us": false,
+      "passport_mobility_rank": 12
+    },
+    {
+      "slug": "jordan",
+      "country": "Jordan",
+      "iso2": "JO",
+      "iso3": "JOR",
+      "iso3_unit": "JOR",
+      "region": "Middle East",
+      "hub_url": "https://pastcustoms.com/expat/jordan",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.moin.gov.jo/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "Passport Index Dataset (ISO-3)",
+          "indicator": "visa_free_and_voa_count",
+          "year": "2026",
+          "license": "MIT License",
+          "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "second_passport_visa_free_count": 50,
+      "us_passport_visa_free_count": 159,
+      "passport_uplift_vs_us": -109,
+      "dual_allowed_class": "yes",
+      "years_to_citizenship": 4,
+      "dual_and_stronger_than_us": false,
+      "passport_mobility_rank": 105
+    },
+    {
+      "slug": "kenya",
+      "country": "Kenya",
+      "iso2": "KE",
+      "iso3": "KEN",
+      "iso3_unit": "KEN",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/kenya",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://fns.immigration.go.ke/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "Passport Index Dataset (ISO-3)",
+          "indicator": "visa_free_and_voa_count",
+          "year": "2026",
+          "license": "MIT License",
+          "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "second_passport_visa_free_count": 70,
+      "us_passport_visa_free_count": 159,
+      "passport_uplift_vs_us": -89,
+      "dual_allowed_class": "yes",
+      "years_to_citizenship": 7,
+      "dual_and_stronger_than_us": false,
+      "passport_mobility_rank": 93
+    },
+    {
+      "slug": "laos",
+      "country": "Laos",
+      "iso2": "LA",
+      "iso3": "LAO",
+      "iso3_unit": "LAO",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/laos",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.mofa.gov.la/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "Passport Index Dataset (ISO-3)",
+          "indicator": "visa_free_and_voa_count",
+          "year": "2026",
+          "license": "MIT License",
+          "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "second_passport_visa_free_count": 48,
+      "us_passport_visa_free_count": 159,
+      "passport_uplift_vs_us": -111,
+      "dual_allowed_class": "no",
+      "years_to_citizenship": 10,
+      "dual_and_stronger_than_us": false,
+      "passport_mobility_rank": 106
+    },
+    {
+      "slug": "latvia",
+      "country": "Latvia",
+      "iso2": "LV",
+      "iso3": "LVA",
+      "iso3_unit": "LVA",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/latvia",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.pmlp.gov.lv/en/naturalisation",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.pmlp.gov.lv/en/dual-citizenship",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "Passport Index Dataset (ISO-3)",
+          "indicator": "visa_free_and_voa_count",
+          "year": "2026",
+          "license": "MIT License",
+          "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "second_passport_visa_free_count": 159,
+      "us_passport_visa_free_count": 159,
+      "passport_uplift_vs_us": 0,
+      "dual_allowed_class": "yes",
+      "years_to_citizenship": 10,
+      "dual_and_stronger_than_us": false,
+      "passport_mobility_rank": 35
+    },
+    {
+      "slug": "lithuania",
+      "country": "Lithuania",
+      "iso2": "LT",
+      "iso3": "LTU",
+      "iso3_unit": "LTU",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/lithuania",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://usa.mfa.lt/en/travel-and-residence/consular-issues/citizenship-of-lithuania/123",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.migracija.lt/en/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "Passport Index Dataset (ISO-3)",
+          "indicator": "visa_free_and_voa_count",
+          "year": "2026",
+          "license": "MIT License",
+          "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "second_passport_visa_free_count": 159,
+      "us_passport_visa_free_count": 159,
+      "passport_uplift_vs_us": 0,
+      "dual_allowed_class": "restricted",
+      "years_to_citizenship": 10,
+      "dual_and_stronger_than_us": false,
+      "passport_mobility_rank": 35
+    },
+    {
+      "slug": "luxembourg",
+      "country": "Luxembourg",
+      "iso2": "LU",
+      "iso3": "LUX",
+      "iso3_unit": "LUX",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/luxembourg",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://guichet.public.lu/en/citoyens/citoyennete/nationalite-luxembourgeoise/acquisition-recouvrement/naturalisation.html",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "Passport Index Dataset (ISO-3)",
+          "indicator": "visa_free_and_voa_count",
+          "year": "2026",
+          "license": "MIT License",
+          "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "second_passport_visa_free_count": 164,
+      "us_passport_visa_free_count": 159,
+      "passport_uplift_vs_us": 5,
+      "dual_allowed_class": "yes",
+      "years_to_citizenship": 5,
+      "dual_and_stronger_than_us": true,
+      "passport_mobility_rank": 12
+    },
+    {
+      "slug": "malaysia",
+      "country": "Malaysia",
+      "iso2": "MY",
+      "iso3": "MYS",
+      "iso3_unit": "MYS",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/malaysia",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.jpn.gov.my/en/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "Passport Index Dataset (ISO-3)",
+          "indicator": "visa_free_and_voa_count",
+          "year": "2026",
+          "license": "MIT License",
+          "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "second_passport_visa_free_count": 159,
+      "us_passport_visa_free_count": 159,
+      "passport_uplift_vs_us": 0,
+      "dual_allowed_class": "no",
+      "years_to_citizenship": 12,
+      "dual_and_stronger_than_us": false,
+      "passport_mobility_rank": 35
+    },
+    {
+      "slug": "malta",
+      "country": "Malta",
+      "iso2": "MT",
+      "iso3": "MLT",
+      "iso3_unit": "MLT",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/malta",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://legislation.mt/eli/cap/188/eng/pdf",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://komunita.gov.mt/en/services/acquisition-of-citizenship/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "Passport Index Dataset (ISO-3)",
+          "indicator": "visa_free_and_voa_count",
+          "year": "2026",
+          "license": "MIT License",
+          "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "second_passport_visa_free_count": 161,
+      "us_passport_visa_free_count": 159,
+      "passport_uplift_vs_us": 2,
+      "dual_allowed_class": "yes",
+      "years_to_citizenship": 5,
+      "dual_and_stronger_than_us": true,
+      "passport_mobility_rank": 27
+    },
+    {
+      "slug": "mauritius",
+      "country": "Mauritius",
+      "iso2": "MU",
+      "iso3": "MUS",
+      "iso3_unit": "MUS",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/mauritius",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://edbmauritius.org/work-and-live-in-mauritius",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "Passport Index Dataset (ISO-3)",
+          "indicator": "visa_free_and_voa_count",
+          "year": "2026",
+          "license": "MIT License",
+          "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "second_passport_visa_free_count": 128,
+      "us_passport_visa_free_count": 159,
+      "passport_uplift_vs_us": -31,
+      "dual_allowed_class": "yes",
+      "years_to_citizenship": 5,
+      "dual_and_stronger_than_us": false,
+      "passport_mobility_rank": 60
+    },
+    {
+      "slug": "mexico",
+      "country": "Mexico",
+      "iso2": "MX",
+      "iso3": "MEX",
+      "iso3_unit": "MEX",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/mexico",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://sre.gob.mx/carta-de-naturalizacion-por-residencia",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.gob.mx/inm",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "Passport Index Dataset (ISO-3)",
+          "indicator": "visa_free_and_voa_count",
+          "year": "2026",
+          "license": "MIT License",
+          "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "second_passport_visa_free_count": 137,
+      "us_passport_visa_free_count": 159,
+      "passport_uplift_vs_us": -22,
+      "dual_allowed_class": "yes",
+      "years_to_citizenship": 5,
+      "dual_and_stronger_than_us": false,
+      "passport_mobility_rank": 52
+    },
+    {
+      "slug": "monaco",
+      "country": "Monaco",
+      "iso2": "MC",
+      "iso3": "MCO",
+      "iso3_unit": "MCO",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/monaco",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://monservicepublic.gouv.mc/en/themes/nationality-and-residency/residency/new-entrants/how-to-apply-for-a-residence-permit",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "Passport Index Dataset (ISO-3)",
+          "indicator": "visa_free_and_voa_count",
+          "year": "2026",
+          "license": "MIT License",
+          "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "second_passport_visa_free_count": 155,
+      "us_passport_visa_free_count": 159,
+      "passport_uplift_vs_us": -4,
+      "dual_allowed_class": "no",
+      "years_to_citizenship": 10,
+      "dual_and_stronger_than_us": false,
+      "passport_mobility_rank": 43
+    },
+    {
+      "slug": "mongolia",
+      "country": "Mongolia",
+      "iso2": "MN",
+      "iso3": "MNG",
+      "iso3_unit": "MNG",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/mongolia",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://immigration.gov.mn/en/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "Passport Index Dataset (ISO-3)",
+          "indicator": "visa_free_and_voa_count",
+          "year": "2026",
+          "license": "MIT License",
+          "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "second_passport_visa_free_count": 66,
+      "us_passport_visa_free_count": 159,
+      "passport_uplift_vs_us": -93,
+      "dual_allowed_class": "no",
+      "years_to_citizenship": 5,
+      "dual_and_stronger_than_us": false,
+      "passport_mobility_rank": 96
+    },
+    {
+      "slug": "montenegro",
+      "country": "Montenegro",
+      "iso2": "ME",
+      "iso3": "MNE",
+      "iso3_unit": "MNE",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/montenegro",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://natlex.ilo.org/dyn/natlex2/natlex2/files/download/109229/MGO-109229%20CONSOLID%20(EN).pdf",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "Passport Index Dataset (ISO-3)",
+          "indicator": "visa_free_and_voa_count",
+          "year": "2026",
+          "license": "MIT License",
+          "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "second_passport_visa_free_count": 117,
+      "us_passport_visa_free_count": 159,
+      "passport_uplift_vs_us": -42,
+      "dual_allowed_class": "no",
+      "years_to_citizenship": 10,
+      "dual_and_stronger_than_us": false,
+      "passport_mobility_rank": 69
+    },
+    {
+      "slug": "morocco",
+      "country": "Morocco",
+      "iso2": "MA",
+      "iso3": "MAR",
+      "iso3_unit": "MAR",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/morocco",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://ma.usembassy.gov/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "Passport Index Dataset (ISO-3)",
+          "indicator": "visa_free_and_voa_count",
+          "year": "2026",
+          "license": "MIT License",
+          "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "second_passport_visa_free_count": 71,
+      "us_passport_visa_free_count": 159,
+      "passport_uplift_vs_us": -88,
+      "dual_allowed_class": "yes",
+      "years_to_citizenship": 5,
+      "dual_and_stronger_than_us": false,
+      "passport_mobility_rank": 91
+    },
+    {
+      "slug": "namibia",
+      "country": "Namibia",
+      "iso2": "NA",
+      "iso3": "NAM",
+      "iso3_unit": "NAM",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/namibia",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://eservices.mhaiss.gov.na/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "Passport Index Dataset (ISO-3)",
+          "indicator": "visa_free_and_voa_count",
+          "year": "2026",
+          "license": "MIT License",
+          "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "second_passport_visa_free_count": 72,
+      "us_passport_visa_free_count": 159,
+      "passport_uplift_vs_us": -87,
+      "dual_allowed_class": "no",
+      "years_to_citizenship": 10,
+      "dual_and_stronger_than_us": false,
+      "passport_mobility_rank": 89
+    },
+    {
+      "slug": "nepal",
+      "country": "Nepal",
+      "iso2": "NP",
+      "iso3": "NPL",
+      "iso3_unit": "NPL",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/nepal",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.immigration.gov.np/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "Passport Index Dataset (ISO-3)",
+          "indicator": "visa_free_and_voa_count",
+          "year": "2026",
+          "license": "MIT License",
+          "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "second_passport_visa_free_count": 39,
+      "us_passport_visa_free_count": 159,
+      "passport_uplift_vs_us": -120,
+      "dual_allowed_class": "no",
+      "years_to_citizenship": 15,
+      "dual_and_stronger_than_us": false,
+      "passport_mobility_rank": 108
+    },
+    {
+      "slug": "netherlands",
+      "country": "Netherlands",
+      "iso2": "NL",
+      "iso3": "NLD",
+      "iso3_unit": "NLD",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/netherlands",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://ind.nl/en/dutch-citizenship/becoming-a-dutch-national-through-naturalisation",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://wetgevingskalender.overheid.nl/Regeling/WGK027351",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "Passport Index Dataset (ISO-3)",
+          "indicator": "visa_free_and_voa_count",
+          "year": "2026",
+          "license": "MIT License",
+          "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "second_passport_visa_free_count": 164,
+      "us_passport_visa_free_count": 159,
+      "passport_uplift_vs_us": 5,
+      "dual_allowed_class": "restricted",
+      "years_to_citizenship": 5,
+      "dual_and_stronger_than_us": false,
+      "passport_mobility_rank": 12
+    },
+    {
+      "slug": "new-zealand",
+      "country": "New Zealand",
+      "iso2": "NZ",
+      "iso3": "NZL",
+      "iso3_unit": "NZL",
+      "region": "Oceania",
+      "hub_url": "https://pastcustoms.com/expat/new-zealand",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.govt.nz/browse/passports-citizenship-and-identity/nz-citizenship/requirements-for-nz-citizenship/presence-requirements/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "Passport Index Dataset (ISO-3)",
+          "indicator": "visa_free_and_voa_count",
+          "year": "2026",
+          "license": "MIT License",
+          "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "second_passport_visa_free_count": 162,
+      "us_passport_visa_free_count": 159,
+      "passport_uplift_vs_us": 3,
+      "dual_allowed_class": "yes",
+      "years_to_citizenship": 5,
+      "dual_and_stronger_than_us": true,
+      "passport_mobility_rank": 20
+    },
+    {
+      "slug": "nicaragua",
+      "country": "Nicaragua",
+      "iso2": "NI",
+      "iso3": "NIC",
+      "iso3_unit": "NIC",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/nicaragua",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Nicaragua.html",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "Passport Index Dataset (ISO-3)",
+          "indicator": "visa_free_and_voa_count",
+          "year": "2026",
+          "license": "MIT License",
+          "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "second_passport_visa_free_count": 110,
+      "us_passport_visa_free_count": 159,
+      "passport_uplift_vs_us": -49,
+      "dual_allowed_class": "yes",
+      "years_to_citizenship": 4,
+      "dual_and_stronger_than_us": false,
+      "passport_mobility_rank": 76
+    },
+    {
+      "slug": "north-macedonia",
+      "country": "North Macedonia",
+      "iso2": "MK",
+      "iso3": "MKD",
+      "iso3_unit": "MKD",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/north-macedonia",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.mfa.gov.mk/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "Passport Index Dataset (ISO-3)",
+          "indicator": "visa_free_and_voa_count",
+          "year": "2026",
+          "license": "MIT License",
+          "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "second_passport_visa_free_count": 117,
+      "us_passport_visa_free_count": 159,
+      "passport_uplift_vs_us": -42,
+      "dual_allowed_class": "restricted",
+      "years_to_citizenship": 8,
+      "dual_and_stronger_than_us": false,
+      "passport_mobility_rank": 69
+    },
+    {
+      "slug": "northern-ireland",
+      "country": "Northern Ireland",
+      "iso2": "GB",
+      "iso3": "GBR",
+      "iso3_unit": "GBR-NIR",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/northern-ireland",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.gov.uk/apply-citizenship-indefinite-leave-to-remain",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "Passport Index Dataset (ISO-3)",
+          "indicator": "visa_free_and_voa_count",
+          "year": "2026",
+          "license": "MIT License",
+          "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "sovereign (UK-wide)",
+      "uk_national_proxy": true,
+      "second_passport_visa_free_count": 162,
+      "us_passport_visa_free_count": 159,
+      "passport_uplift_vs_us": 3,
+      "dual_allowed_class": "yes",
+      "years_to_citizenship": 6,
+      "dual_and_stronger_than_us": true,
+      "passport_mobility_rank": 20
+    },
+    {
+      "slug": "norway",
+      "country": "Norway",
+      "iso2": "NO",
+      "iso3": "NOR",
+      "iso3_unit": "NOR",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/norway",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.udi.no/en/want-to-apply/citizenship/citizenship-for-people-who-hold-a-residence-permit-in-norway/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.udi.no/en/want-to-apply/permanent-residence/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "Passport Index Dataset (ISO-3)",
+          "indicator": "visa_free_and_voa_count",
+          "year": "2026",
+          "license": "MIT License",
+          "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "second_passport_visa_free_count": 165,
+      "us_passport_visa_free_count": 159,
+      "passport_uplift_vs_us": 6,
+      "dual_allowed_class": "yes",
+      "years_to_citizenship": 8,
+      "dual_and_stronger_than_us": true,
+      "passport_mobility_rank": 4
+    },
+    {
+      "slug": "oman",
+      "country": "Oman",
+      "iso2": "OM",
+      "iso3": "OMN",
+      "iso3_unit": "OMN",
+      "region": "Middle East",
+      "hub_url": "https://pastcustoms.com/expat/oman",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.rop.gov.om/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "Passport Index Dataset (ISO-3)",
+          "indicator": "visa_free_and_voa_count",
+          "year": "2026",
+          "license": "MIT License",
+          "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "second_passport_visa_free_count": 83,
+      "us_passport_visa_free_count": 159,
+      "passport_uplift_vs_us": -76,
+      "dual_allowed_class": "no",
+      "years_to_citizenship": 20,
+      "dual_and_stronger_than_us": false,
+      "passport_mobility_rank": 85
+    },
+    {
+      "slug": "panama",
+      "country": "Panama",
+      "iso2": "PA",
+      "iso3": "PAN",
+      "iso3_unit": "PAN",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/panama",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.migracion.gob.pa/wp-content/uploads/2025/09/REQUISITOS-DE-NATURALIZACION-ACTUALIZADO.pdf",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.migracion.gob.pa/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "Passport Index Dataset (ISO-3)",
+          "indicator": "visa_free_and_voa_count",
+          "year": "2026",
+          "license": "MIT License",
+          "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "second_passport_visa_free_count": 125,
+      "us_passport_visa_free_count": 159,
+      "passport_uplift_vs_us": -34,
+      "dual_allowed_class": "conditional",
+      "years_to_citizenship": 5,
+      "dual_and_stronger_than_us": false,
+      "passport_mobility_rank": 63
+    },
+    {
+      "slug": "paraguay",
+      "country": "Paraguay",
+      "iso2": "PY",
+      "iso3": "PRY",
+      "iso3_unit": "PRY",
+      "region": "South America",
+      "hub_url": "https://pastcustoms.com/expat/paraguay",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.migraciones.gov.py/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.pj.gov.py/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "Passport Index Dataset (ISO-3)",
+          "indicator": "visa_free_and_voa_count",
+          "year": "2026",
+          "license": "MIT License",
+          "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "second_passport_visa_free_count": 130,
+      "us_passport_visa_free_count": 159,
+      "passport_uplift_vs_us": -29,
+      "dual_allowed_class": "restricted",
+      "years_to_citizenship": 5,
+      "dual_and_stronger_than_us": false,
+      "passport_mobility_rank": 58
+    },
+    {
+      "slug": "peru",
+      "country": "Peru",
+      "iso2": "PE",
+      "iso3": "PER",
+      "iso3_unit": "PER",
+      "region": "South America",
+      "hub_url": "https://pastcustoms.com/expat/peru",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.gob.pe/institucion/migraciones/noticias/1227835-conoce-los-principales-cambios-en-la-nueva-ley-de-nacionalidad",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://busquedas.elperuano.pe/dispositivo/NL/2428226-2",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "Passport Index Dataset (ISO-3)",
+          "indicator": "visa_free_and_voa_count",
+          "year": "2026",
+          "license": "MIT License",
+          "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "second_passport_visa_free_count": 132,
+      "us_passport_visa_free_count": 159,
+      "passport_uplift_vs_us": -27,
+      "dual_allowed_class": "yes",
+      "years_to_citizenship": 5,
+      "dual_and_stronger_than_us": false,
+      "passport_mobility_rank": 56
+    },
+    {
+      "slug": "philippines",
+      "country": "Philippines",
+      "iso2": "PH",
+      "iso3": "PHL",
+      "iso3_unit": "PHL",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/philippines",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://immigration.gov.ph/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "Passport Index Dataset (ISO-3)",
+          "indicator": "visa_free_and_voa_count",
+          "year": "2026",
+          "license": "MIT License",
+          "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "second_passport_visa_free_count": 66,
+      "us_passport_visa_free_count": 159,
+      "passport_uplift_vs_us": -93,
+      "dual_allowed_class": "restricted",
+      "years_to_citizenship": 10,
+      "dual_and_stronger_than_us": false,
+      "passport_mobility_rank": 96
+    },
+    {
+      "slug": "poland",
+      "country": "Poland",
+      "iso2": "PL",
+      "iso3": "POL",
+      "iso3_unit": "POL",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/poland",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.gov.pl/web/mswia-en/apply-to-be-recognised-as-a-polish-citizen",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://sip.lex.pl/akty-prawne/dzu-dziennik-ustaw/obywatelstwo-polskie-17773790/art-30",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "Passport Index Dataset (ISO-3)",
+          "indicator": "visa_free_and_voa_count",
+          "year": "2026",
+          "license": "MIT License",
+          "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "second_passport_visa_free_count": 162,
+      "us_passport_visa_free_count": 159,
+      "passport_uplift_vs_us": 3,
+      "dual_allowed_class": "yes",
+      "years_to_citizenship": 8,
+      "dual_and_stronger_than_us": true,
+      "passport_mobility_rank": 20
+    },
+    {
+      "slug": "portugal",
+      "country": "Portugal",
+      "iso2": "PT",
+      "iso3": "PRT",
+      "iso3_unit": "PRT",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/portugal",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2026-1123539996",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.gov.pt/servicos/pedir-a-nacionalidade-portuguesa",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "Passport Index Dataset (ISO-3)",
+          "indicator": "visa_free_and_voa_count",
+          "year": "2026",
+          "license": "MIT License",
+          "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "second_passport_visa_free_count": 163,
+      "us_passport_visa_free_count": 159,
+      "passport_uplift_vs_us": 4,
+      "dual_allowed_class": "yes",
+      "years_to_citizenship": 10,
+      "dual_and_stronger_than_us": true,
+      "passport_mobility_rank": 18
+    },
+    {
+      "slug": "qatar",
+      "country": "Qatar",
+      "iso2": "QA",
+      "iso3": "QAT",
+      "iso3_unit": "QAT",
+      "region": "Middle East",
+      "hub_url": "https://pastcustoms.com/expat/qatar",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://portal.moi.gov.qa/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "Passport Index Dataset (ISO-3)",
+          "indicator": "visa_free_and_voa_count",
+          "year": "2026",
+          "license": "MIT License",
+          "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "second_passport_visa_free_count": 106,
+      "us_passport_visa_free_count": 159,
+      "passport_uplift_vs_us": -53,
+      "dual_allowed_class": "no",
+      "years_to_citizenship": 25,
+      "dual_and_stronger_than_us": false,
+      "passport_mobility_rank": 78
+    },
+    {
+      "slug": "romania",
+      "country": "Romania",
+      "iso2": "RO",
+      "iso3": "ROU",
+      "iso3_unit": "ROU",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/romania",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://cetatenie.just.ro/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "Passport Index Dataset (ISO-3)",
+          "indicator": "visa_free_and_voa_count",
+          "year": "2026",
+          "license": "MIT License",
+          "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "second_passport_visa_free_count": 158,
+      "us_passport_visa_free_count": 159,
+      "passport_uplift_vs_us": -1,
+      "dual_allowed_class": "yes",
+      "years_to_citizenship": 8,
+      "dual_and_stronger_than_us": false,
+      "passport_mobility_rank": 40
+    },
+    {
+      "slug": "rwanda",
+      "country": "Rwanda",
+      "iso2": "RW",
+      "iso3": "RWA",
+      "iso3_unit": "RWA",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/rwanda",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.migration.gov.rw/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "Passport Index Dataset (ISO-3)",
+          "indicator": "visa_free_and_voa_count",
+          "year": "2026",
+          "license": "MIT License",
+          "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "second_passport_visa_free_count": 64,
+      "us_passport_visa_free_count": 159,
+      "passport_uplift_vs_us": -95,
+      "dual_allowed_class": "yes",
+      "years_to_citizenship": 5,
+      "dual_and_stronger_than_us": false,
+      "passport_mobility_rank": 100
+    },
+    {
+      "slug": "saint-kitts-and-nevis",
+      "country": "Saint Kitts and Nevis",
+      "iso2": "KN",
+      "iso3": "KNA",
+      "iso3_unit": "KNA",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/saint-kitts-and-nevis",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://ciu.gov.kn/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "Passport Index Dataset (ISO-3)",
+          "indicator": "visa_free_and_voa_count",
+          "year": "2026",
+          "license": "MIT License",
+          "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "second_passport_visa_free_count": 136,
+      "us_passport_visa_free_count": 159,
+      "passport_uplift_vs_us": -23,
+      "dual_allowed_class": "yes",
+      "years_to_citizenship": 14,
+      "dual_and_stronger_than_us": false,
+      "passport_mobility_rank": 54
+    },
+    {
+      "slug": "saint-lucia",
+      "country": "Saint Lucia",
+      "iso2": "LC",
+      "iso3": "LCA",
+      "iso3_unit": "LCA",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/saint-lucia",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.cipsaintlucia.com/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "Passport Index Dataset (ISO-3)",
+          "indicator": "visa_free_and_voa_count",
+          "year": "2026",
+          "license": "MIT License",
+          "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "second_passport_visa_free_count": 128,
+      "us_passport_visa_free_count": 159,
+      "passport_uplift_vs_us": -31,
+      "dual_allowed_class": "yes",
+      "years_to_citizenship": 7,
+      "dual_and_stronger_than_us": false,
+      "passport_mobility_rank": 60
+    },
+    {
+      "slug": "saudi-arabia",
+      "country": "Saudi Arabia",
+      "iso2": "SA",
+      "iso3": "SAU",
+      "iso3_unit": "SAU",
+      "region": "Middle East",
+      "hub_url": "https://pastcustoms.com/expat/saudi-arabia",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://pr.gov.sa/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "Passport Index Dataset (ISO-3)",
+          "indicator": "visa_free_and_voa_count",
+          "year": "2026",
+          "license": "MIT License",
+          "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "second_passport_visa_free_count": 87,
+      "us_passport_visa_free_count": 159,
+      "passport_uplift_vs_us": -72,
+      "dual_allowed_class": "no",
+      "years_to_citizenship": 10,
+      "dual_and_stronger_than_us": false,
+      "passport_mobility_rank": 81
+    },
+    {
+      "slug": "scotland",
+      "country": "Scotland",
+      "iso2": "GB",
+      "iso3": "GBR",
+      "iso3_unit": "GBR-SCT",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/scotland",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.gov.uk/apply-citizenship-indefinite-leave-to-remain",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "Passport Index Dataset (ISO-3)",
+          "indicator": "visa_free_and_voa_count",
+          "year": "2026",
+          "license": "MIT License",
+          "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "sovereign (UK-wide)",
+      "uk_national_proxy": true,
+      "second_passport_visa_free_count": 162,
+      "us_passport_visa_free_count": 159,
+      "passport_uplift_vs_us": 3,
+      "dual_allowed_class": "yes",
+      "years_to_citizenship": 6,
+      "dual_and_stronger_than_us": true,
+      "passport_mobility_rank": 20
+    },
+    {
+      "slug": "serbia",
+      "country": "Serbia",
+      "iso2": "RS",
+      "iso3": "SRB",
+      "iso3_unit": "SRB",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/serbia",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://welcometoserbia.gov.rs/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "Passport Index Dataset (ISO-3)",
+          "indicator": "visa_free_and_voa_count",
+          "year": "2026",
+          "license": "MIT License",
+          "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "second_passport_visa_free_count": 124,
+      "us_passport_visa_free_count": 159,
+      "passport_uplift_vs_us": -35,
+      "dual_allowed_class": "no",
+      "years_to_citizenship": 6,
+      "dual_and_stronger_than_us": false,
+      "passport_mobility_rank": 64
+    },
+    {
+      "slug": "singapore",
+      "country": "Singapore",
+      "iso2": "SG",
+      "iso3": "SGP",
+      "iso3_unit": "SGP",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/singapore",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.ica.gov.sg/reside/citizenship/apply",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "Passport Index Dataset (ISO-3)",
+          "indicator": "visa_free_and_voa_count",
+          "year": "2026",
+          "license": "MIT License",
+          "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "second_passport_visa_free_count": 165,
+      "us_passport_visa_free_count": 159,
+      "passport_uplift_vs_us": 6,
+      "dual_allowed_class": "no",
+      "years_to_citizenship": 4,
+      "dual_and_stronger_than_us": false,
+      "passport_mobility_rank": 4
+    },
+    {
+      "slug": "slovakia",
+      "country": "Slovakia",
+      "iso2": "SK",
+      "iso3": "SVK",
+      "iso3_unit": "SVK",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/slovakia",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://mic.iom.sk/en/citizenship/conditions-for-granting-slovak-citizenship.html",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "Passport Index Dataset (ISO-3)",
+          "indicator": "visa_free_and_voa_count",
+          "year": "2026",
+          "license": "MIT License",
+          "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "second_passport_visa_free_count": 160,
+      "us_passport_visa_free_count": 159,
+      "passport_uplift_vs_us": 1,
+      "dual_allowed_class": "restricted",
+      "years_to_citizenship": 8,
+      "dual_and_stronger_than_us": false,
+      "passport_mobility_rank": 32
+    },
+    {
+      "slug": "slovenia",
+      "country": "Slovenia",
+      "iso2": "SI",
+      "iso3": "SVN",
+      "iso3_unit": "SVN",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/slovenia",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.gov.si/en/topics/citizenship/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "Passport Index Dataset (ISO-3)",
+          "indicator": "visa_free_and_voa_count",
+          "year": "2026",
+          "license": "MIT License",
+          "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "second_passport_visa_free_count": 159,
+      "us_passport_visa_free_count": 159,
+      "passport_uplift_vs_us": 0,
+      "dual_allowed_class": "restricted",
+      "years_to_citizenship": 10,
+      "dual_and_stronger_than_us": false,
+      "passport_mobility_rank": 35
+    },
+    {
+      "slug": "south-africa",
+      "country": "South Africa",
+      "iso2": "ZA",
+      "iso3": "ZAF",
+      "iso3_unit": "ZAF",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/south-africa",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.dha.gov.za/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "Passport Index Dataset (ISO-3)",
+          "indicator": "visa_free_and_voa_count",
+          "year": "2026",
+          "license": "MIT License",
+          "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "second_passport_visa_free_count": 98,
+      "us_passport_visa_free_count": 159,
+      "passport_uplift_vs_us": -61,
+      "dual_allowed_class": "yes",
+      "years_to_citizenship": 10,
+      "dual_and_stronger_than_us": false,
+      "passport_mobility_rank": 79
+    },
+    {
+      "slug": "south-korea",
+      "country": "South Korea",
+      "iso2": "KR",
+      "iso3": "KOR",
+      "iso3_unit": "KOR",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/south-korea",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.hikorea.go.kr/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "Passport Index Dataset (ISO-3)",
+          "indicator": "visa_free_and_voa_count",
+          "year": "2026",
+          "license": "MIT License",
+          "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "second_passport_visa_free_count": 166,
+      "us_passport_visa_free_count": 159,
+      "passport_uplift_vs_us": 7,
+      "dual_allowed_class": "restricted",
+      "years_to_citizenship": 5,
+      "dual_and_stronger_than_us": false,
+      "passport_mobility_rank": 2
+    },
+    {
+      "slug": "spain",
+      "country": "Spain",
+      "iso2": "ES",
+      "iso3": "ESP",
+      "iso3_unit": "ESP",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/spain",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.mjusticia.gob.es/es/ciudadania/tramites/nacionalidad-residencia",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://examenes.cervantes.es/es/ccse/que-es",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "Passport Index Dataset (ISO-3)",
+          "indicator": "visa_free_and_voa_count",
+          "year": "2026",
+          "license": "MIT License",
+          "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "second_passport_visa_free_count": 166,
+      "us_passport_visa_free_count": 159,
+      "passport_uplift_vs_us": 7,
+      "dual_allowed_class": "restricted",
+      "years_to_citizenship": 10,
+      "dual_and_stronger_than_us": false,
+      "passport_mobility_rank": 2
+    },
+    {
+      "slug": "sri-lanka",
+      "country": "Sri Lanka",
+      "iso2": "LK",
+      "iso3": "LKA",
+      "iso3_unit": "LKA",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/sri-lanka",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.immigration.gov.lk/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "Passport Index Dataset (ISO-3)",
+          "indicator": "visa_free_and_voa_count",
+          "year": "2026",
+          "license": "MIT License",
+          "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "second_passport_visa_free_count": 43,
+      "us_passport_visa_free_count": 159,
+      "passport_uplift_vs_us": -116,
+      "dual_allowed_class": "restricted",
+      "years_to_citizenship": 15,
+      "dual_and_stronger_than_us": false,
+      "passport_mobility_rank": 107
+    },
+    {
+      "slug": "sweden",
+      "country": "Sweden",
+      "iso2": "SE",
+      "iso3": "SWE",
+      "iso3_unit": "SWE",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/sweden",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.migrationsverket.se/en/news/2026-05-06-new-rules-for-swedish-citizenship-from-6-june-2026.html",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.riksdagen.se/en/news/articles/2026/apr/29/more-stringent-requirements-for-swedish_cmsda89d1d5-5403-402f-9a7c-61b4ed37538den/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "Passport Index Dataset (ISO-3)",
+          "indicator": "visa_free_and_voa_count",
+          "year": "2026",
+          "license": "MIT License",
+          "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "second_passport_visa_free_count": 165,
+      "us_passport_visa_free_count": 159,
+      "passport_uplift_vs_us": 6,
+      "dual_allowed_class": "yes",
+      "years_to_citizenship": 8,
+      "dual_and_stronger_than_us": true,
+      "passport_mobility_rank": 4
+    },
+    {
+      "slug": "switzerland",
+      "country": "Switzerland",
+      "iso2": "CH",
+      "iso3": "CHE",
+      "iso3_unit": "CHE",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/switzerland",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.sem.admin.ch/sem/en/home/integration-einbuergerung/schweizer-werden/ordentlich.html",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.schweiz-vereinigtestaatenvonamerika.eda.admin.ch/en/dual-citizenship",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "Passport Index Dataset (ISO-3)",
+          "indicator": "visa_free_and_voa_count",
+          "year": "2026",
+          "license": "MIT License",
+          "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "second_passport_visa_free_count": 164,
+      "us_passport_visa_free_count": 159,
+      "passport_uplift_vs_us": 5,
+      "dual_allowed_class": "yes",
+      "years_to_citizenship": 10,
+      "dual_and_stronger_than_us": true,
+      "passport_mobility_rank": 12
+    },
+    {
+      "slug": "taiwan",
+      "country": "Taiwan",
+      "iso2": "TW",
+      "iso3": "TWN",
+      "iso3_unit": "TWN",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/taiwan",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.ris.gov.tw/app/en",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "Passport Index Dataset (ISO-3)",
+          "indicator": "visa_free_and_voa_count",
+          "year": "2026",
+          "license": "MIT License",
+          "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "second_passport_visa_free_count": 117,
+      "us_passport_visa_free_count": 159,
+      "passport_uplift_vs_us": -42,
+      "dual_allowed_class": "restricted",
+      "years_to_citizenship": 5,
+      "dual_and_stronger_than_us": false,
+      "passport_mobility_rank": 69
+    },
+    {
+      "slug": "tanzania",
+      "country": "Tanzania",
+      "iso2": "TZ",
+      "iso3": "TZA",
+      "iso3_unit": "TZA",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/tanzania",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Tanzania.html",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "Passport Index Dataset (ISO-3)",
+          "indicator": "visa_free_and_voa_count",
+          "year": "2026",
+          "license": "MIT License",
+          "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "second_passport_visa_free_count": 68,
+      "us_passport_visa_free_count": 159,
+      "passport_uplift_vs_us": -91,
+      "dual_allowed_class": "no",
+      "years_to_citizenship": 10,
+      "dual_and_stronger_than_us": false,
+      "passport_mobility_rank": 95
+    },
+    {
+      "slug": "thailand",
+      "country": "Thailand",
+      "iso2": "TH",
+      "iso3": "THA",
+      "iso3_unit": "THA",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/thailand",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.immigration.go.th/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "Passport Index Dataset (ISO-3)",
+          "indicator": "visa_free_and_voa_count",
+          "year": "2026",
+          "license": "MIT License",
+          "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "second_passport_visa_free_count": 82,
+      "us_passport_visa_free_count": 159,
+      "passport_uplift_vs_us": -77,
+      "dual_allowed_class": "yes",
+      "years_to_citizenship": 5,
+      "dual_and_stronger_than_us": false,
+      "passport_mobility_rank": 86
+    },
+    {
+      "slug": "trinidad-and-tobago",
+      "country": "Trinidad and Tobago",
+      "iso2": "TT",
+      "iso3": "TTO",
+      "iso3_unit": "TTO",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/trinidad-and-tobago",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://nationalsecurity.gov.tt/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "Passport Index Dataset (ISO-3)",
+          "indicator": "visa_free_and_voa_count",
+          "year": "2026",
+          "license": "MIT License",
+          "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "second_passport_visa_free_count": 131,
+      "us_passport_visa_free_count": 159,
+      "passport_uplift_vs_us": -28,
+      "dual_allowed_class": "yes",
+      "years_to_citizenship": 5,
+      "dual_and_stronger_than_us": false,
+      "passport_mobility_rank": 57
+    },
+    {
+      "slug": "turkey",
+      "country": "Turkey",
+      "iso2": "TR",
+      "iso3": "TUR",
+      "iso3_unit": "TUR",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/turkey",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.nvi.gov.tr/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "Passport Index Dataset (ISO-3)",
+          "indicator": "visa_free_and_voa_count",
+          "year": "2026",
+          "license": "MIT License",
+          "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "second_passport_visa_free_count": 115,
+      "us_passport_visa_free_count": 159,
+      "passport_uplift_vs_us": -44,
+      "dual_allowed_class": "yes",
+      "years_to_citizenship": 5,
+      "dual_and_stronger_than_us": false,
+      "passport_mobility_rank": 73
+    },
+    {
+      "slug": "turks-and-caicos",
+      "country": "Turks and Caicos",
+      "iso2": "TC",
+      "iso3": "TCA",
+      "iso3_unit": "TCA",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/turks-and-caicos",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.gov.tc/immigration/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "Passport Index Dataset (ISO-3)",
+          "indicator": "visa_free_and_voa_count",
+          "year": "2026",
+          "license": "MIT License",
+          "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "second_passport_visa_free_count": null,
+      "us_passport_visa_free_count": 159,
+      "passport_uplift_vs_us": null,
+      "dual_allowed_class": "yes",
+      "years_to_citizenship": 5,
+      "dual_and_stronger_than_us": false,
+      "passport_mobility_rank": null
+    },
+    {
+      "slug": "united-arab-emirates",
+      "country": "United Arab Emirates",
+      "iso2": "AE",
+      "iso3": "ARE",
+      "iso3_unit": "ARE",
+      "region": "Middle East",
+      "hub_url": "https://pastcustoms.com/expat/united-arab-emirates",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://u.ae/en/information-and-services/passports-and-traveling/emirati-nationality",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "Passport Index Dataset (ISO-3)",
+          "indicator": "visa_free_and_voa_count",
+          "year": "2026",
+          "license": "MIT License",
+          "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "second_passport_visa_free_count": 168,
+      "us_passport_visa_free_count": 159,
+      "passport_uplift_vs_us": 9,
+      "dual_allowed_class": "conditional",
+      "years_to_citizenship": 30,
+      "dual_and_stronger_than_us": false,
+      "passport_mobility_rank": 1
+    },
+    {
+      "slug": "uruguay",
+      "country": "Uruguay",
+      "iso2": "UY",
+      "iso3": "URY",
+      "iso3_unit": "URY",
+      "region": "South America",
+      "hub_url": "https://pastcustoms.com/expat/uruguay",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.gub.uy/corte-electoral/tramites-y-servicios/tramites/carta-ciudadania",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.gub.uy/tramites/residencia-legal",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "Passport Index Dataset (ISO-3)",
+          "indicator": "visa_free_and_voa_count",
+          "year": "2026",
+          "license": "MIT License",
+          "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "second_passport_visa_free_count": 137,
+      "us_passport_visa_free_count": 159,
+      "passport_uplift_vs_us": -22,
+      "dual_allowed_class": "yes",
+      "years_to_citizenship": 5,
+      "dual_and_stronger_than_us": false,
+      "passport_mobility_rank": 52
+    },
+    {
+      "slug": "vietnam",
+      "country": "Vietnam",
+      "iso2": "VN",
+      "iso3": "VNM",
+      "iso3_unit": "VNM",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/vietnam",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://moj.gov.vn/en/Pages/home.aspx",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "Passport Index Dataset (ISO-3)",
+          "indicator": "visa_free_and_voa_count",
+          "year": "2026",
+          "license": "MIT License",
+          "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "second_passport_visa_free_count": 52,
+      "us_passport_visa_free_count": 159,
+      "passport_uplift_vs_us": -107,
+      "dual_allowed_class": "restricted",
+      "years_to_citizenship": 5,
+      "dual_and_stronger_than_us": false,
+      "passport_mobility_rank": 103
+    },
+    {
+      "slug": "wales",
+      "country": "Wales",
+      "iso2": "GB",
+      "iso3": "GBR",
+      "iso3_unit": "GBR-WLS",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/wales",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.gov.uk/apply-citizenship-indefinite-leave-to-remain",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "source": "Passport Index Dataset (ISO-3)",
+          "indicator": "visa_free_and_voa_count",
+          "year": "2026",
+          "license": "MIT License",
+          "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv"
+        }
+      ],
+      "receipts_count": 2,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "sovereign (UK-wide)",
+      "uk_national_proxy": true,
+      "second_passport_visa_free_count": 162,
+      "us_passport_visa_free_count": 159,
+      "passport_uplift_vs_us": 3,
+      "dual_allowed_class": "yes",
+      "years_to_citizenship": 6,
+      "dual_and_stronger_than_us": true,
+      "passport_mobility_rank": 20
+    }
+  ]
+}
