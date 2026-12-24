@@ -1,0 +1,4307 @@
+{
+  "_meta": {
+    "dataset_number": 37,
+    "slug": "macro-affordability-adjusted-income-2027",
+    "title": "2027 Macro Context for US Expats: Income Levels, Inflation, and Affordability",
+    "group": "Group 6: Macro and Decision-Engine",
+    "description": "Combines local GDP per capita (PPP), consumer price inflation vs the US benchmark, unemployment, and World Bank price levels across 113 countries.",
+    "headline_press_angle": "How local income and inflation shape what Americans actually get for their money abroad.",
+    "methodology_note": "purchasing_power_ratio = gdp_pc_ppp / (solo_modest_usd * 12). macro_affordability_score = 60% PLI cost advantage + 25% inverse winsorized inflation + 15% winsorized GDP per capita PPP. Monaco and Taiwan emit explicit null on PLI-dependent metrics.",
+    "author": "Vaughn Bullard",
+    "publisher": "Past Customs",
+    "canonical_url": "https://pastcustoms.com/research/macro-affordability-adjusted-income-2027",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "version": "1.0",
+    "formula_version": "1.0",
+    "generated_date": "2026-12-24",
+    "input_snapshot": "2026-12-24",
+    "country_count": 113,
+    "sources": [
+      {
+        "pillar": "QOL",
+        "name": "Past Customs Country Quality of Life Indicators",
+        "url": "https://pastcustoms.com/research",
+        "license": "CC BY 4.0"
+      },
+      {
+        "pillar": "AFF",
+        "name": "2027 US Expat Cost & Visa Affordability Index",
+        "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+        "license": "CC BY 4.0"
+      },
+      {
+        "pillar": "CALC",
+        "name": "Past Customs Cost of Living Calculator Data",
+        "url": "https://pastcustoms.com/assets/calculator-data.json",
+        "license": "CC BY 4.0"
+      }
+    ],
+    "licenses": [
+      "CC BY 4.0"
+    ],
+    "null_policy": "Null means not published or not applicable. Never imputed, never coerced to zero, and excluded from ranks and percentiles.",
+    "pli_dependent_columns": [
+      "price_level_index_us_100",
+      "purchasing_power_ratio",
+      "macro_affordability_score",
+      "macro_affordability_rank"
+    ],
+    "display_columns": [
+      "macro_affordability_rank",
+      "country",
+      "macro_affordability_score",
+      "price_level_index_us_100",
+      "gdp_pc_ppp_usd",
+      "inflation_pct",
+      "unemployment_pct"
+    ],
+    "kpis": [
+      {
+        "value": "108 / 113",
+        "label": "Full Macro Scored",
+        "sub": "PLI, inflation, and GDP PPP all present"
+      },
+      {
+        "value": "60/25/15",
+        "label": "Composite Weights",
+        "sub": "Cost (60%) / inflation (25%) / GDP PPP (15%)"
+      },
+      {
+        "value": "2.95%",
+        "label": "US Inflation Benchmark",
+        "sub": "Used for inflation_gap_vs_us_pct"
+      },
+      {
+        "value": "111 / 113",
+        "label": "PLI Coverage",
+        "sub": "Monaco & Taiwan emit explicit null"
+      }
+    ]
+  },
+  "columns": [
+    {
+      "key": "slug",
+      "label": "Slug",
+      "type": "string",
+      "unit": "",
+      "nullable": false,
+      "source": "REG",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "country",
+      "label": "Country",
+      "type": "string",
+      "unit": "",
+      "nullable": false,
+      "source": "REG",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "iso2",
+      "label": "ISO-2",
+      "type": "string",
+      "unit": "",
+      "nullable": false,
+      "source": "REG",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "iso3",
+      "label": "ISO-3",
+      "type": "string",
+      "unit": "",
+      "nullable": false,
+      "source": "QOL/CALC",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "iso3_unit",
+      "label": "ISO-3 Unit",
+      "type": "string",
+      "unit": "",
+      "nullable": false,
+      "source": "Crosswalk",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "region",
+      "label": "Region",
+      "type": "string",
+      "unit": "",
+      "nullable": false,
+      "source": "REG",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "hub_url",
+      "label": "Guide URL",
+      "type": "string",
+      "unit": "",
+      "nullable": false,
+      "source": "REG",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "macro_affordability_rank",
+      "label": "Macro Value Rank",
+      "type": "integer",
+      "unit": "rank",
+      "nullable": true,
+      "source": "Derived",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "macro_affordability_score",
+      "label": "Macro Affordability Score",
+      "type": "number",
+      "unit": "score_0_100",
+      "nullable": true,
+      "source": "Derived",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "price_level_index_us_100",
+      "label": "World Bank PLI (US=100)",
+      "type": "number",
+      "unit": "index",
+      "nullable": true,
+      "source": "AFF",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "gdp_pc_ppp_usd",
+      "label": "GDP per Capita PPP ($)",
+      "type": "number",
+      "unit": "usd",
+      "nullable": true,
+      "source": "QOL",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "purchasing_power_ratio",
+      "label": "GDP PPP / Annual Solo Cost",
+      "type": "number",
+      "unit": "ratio",
+      "nullable": true,
+      "source": "Derived",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "inflation_pct",
+      "label": "Annual Inflation (%)",
+      "type": "number",
+      "unit": "pct",
+      "nullable": true,
+      "source": "CALC/QOL",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "inflation_gap_vs_us_pct",
+      "label": "Inflation Gap vs US (pp)",
+      "type": "number",
+      "unit": "pct",
+      "nullable": true,
+      "source": "Derived",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "unemployment_pct",
+      "label": "Unemployment (%)",
+      "type": "number",
+      "unit": "pct",
+      "nullable": true,
+      "source": "QOL",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "receipts_count",
+      "label": "Source Receipts",
+      "type": "integer",
+      "unit": "count",
+      "nullable": false,
+      "source": "RCP",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "oldest_verified_date",
+      "label": "Oldest Verified",
+      "type": "string",
+      "unit": "date",
+      "nullable": false,
+      "source": "RCP",
+      "license": "CC BY 4.0"
+    }
+  ],
+  "rows": [
+    {
+      "slug": "albania",
+      "country": "Albania",
+      "iso2": "AL",
+      "iso3": "ALB",
+      "iso3_unit": "ALB",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/albania",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/albania",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CALC",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "macro_affordability_score": 65.83,
+      "price_level_index_us_100": 54.3,
+      "gdp_pc_ppp_usd": 28194.0,
+      "purchasing_power_ratio": 1.92,
+      "inflation_pct": 2.1,
+      "inflation_gap_vs_us_pct": -0.85,
+      "unemployment_pct": 10.93,
+      "macro_affordability_rank": 44
+    },
+    {
+      "slug": "andorra",
+      "country": "Andorra",
+      "iso2": "AD",
+      "iso3": "AND",
+      "iso3_unit": "AND",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/andorra",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/andorra",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CALC",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "macro_affordability_score": null,
+      "price_level_index_us_100": 75.6,
+      "gdp_pc_ppp_usd": 79567.0,
+      "purchasing_power_ratio": 3.85,
+      "inflation_pct": null,
+      "inflation_gap_vs_us_pct": null,
+      "unemployment_pct": null,
+      "macro_affordability_rank": null
+    },
+    {
+      "slug": "antigua-and-barbuda",
+      "country": "Antigua and Barbuda",
+      "iso2": "AG",
+      "iso3": "ATG",
+      "iso3_unit": "ATG",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/antigua-and-barbuda",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/antigua-and-barbuda",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CALC",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "macro_affordability_score": 54.79,
+      "price_level_index_us_100": 81.2,
+      "gdp_pc_ppp_usd": 34835.0,
+      "purchasing_power_ratio": 1.56,
+      "inflation_pct": 1.4,
+      "inflation_gap_vs_us_pct": -1.55,
+      "unemployment_pct": null,
+      "macro_affordability_rank": 83
+    },
+    {
+      "slug": "argentina",
+      "country": "Argentina",
+      "iso2": "AR",
+      "iso3": "ARG",
+      "iso3_unit": "ARG",
+      "region": "South America",
+      "hub_url": "https://pastcustoms.com/expat/argentina",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/argentina",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CALC",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "macro_affordability_score": 48.83,
+      "price_level_index_us_100": 45.3,
+      "gdp_pc_ppp_usd": 32587.0,
+      "purchasing_power_ratio": 2.66,
+      "inflation_pct": 219.9,
+      "inflation_gap_vs_us_pct": 216.95,
+      "unemployment_pct": 7.14,
+      "macro_affordability_rank": 101
+    },
+    {
+      "slug": "armenia",
+      "country": "Armenia",
+      "iso2": "AM",
+      "iso3": "ARM",
+      "iso3_unit": "ARM",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/armenia",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/armenia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CALC",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "macro_affordability_score": 70.2,
+      "price_level_index_us_100": 41.0,
+      "gdp_pc_ppp_usd": 24732.0,
+      "purchasing_power_ratio": 2.27,
+      "inflation_pct": 3.3,
+      "inflation_gap_vs_us_pct": 0.35,
+      "unemployment_pct": 12.87,
+      "macro_affordability_rank": 24
+    },
+    {
+      "slug": "aruba",
+      "country": "Aruba",
+      "iso2": "AW",
+      "iso3": "ABW",
+      "iso3_unit": "ABW",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/aruba",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/aruba",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CALC",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "macro_affordability_score": 51.6,
+      "price_level_index_us_100": 84.5,
+      "gdp_pc_ppp_usd": 54296.0,
+      "purchasing_power_ratio": 2.34,
+      "inflation_pct": 4.3,
+      "inflation_gap_vs_us_pct": 1.35,
+      "unemployment_pct": null,
+      "macro_affordability_rank": 93
+    },
+    {
+      "slug": "australia",
+      "country": "Australia",
+      "iso2": "AU",
+      "iso3": "AUS",
+      "iso3_unit": "AUS",
+      "region": "Oceania",
+      "hub_url": "https://pastcustoms.com/expat/australia",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/australia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CALC",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "macro_affordability_score": 50.52,
+      "price_level_index_us_100": 94.4,
+      "gdp_pc_ppp_usd": 72198.0,
+      "purchasing_power_ratio": 2.78,
+      "inflation_pct": 2.9,
+      "inflation_gap_vs_us_pct": -0.05,
+      "unemployment_pct": 4.09,
+      "macro_affordability_rank": 94
+    },
+    {
+      "slug": "austria",
+      "country": "Austria",
+      "iso2": "AT",
+      "iso3": "AUT",
+      "iso3_unit": "AUT",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/austria",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/austria",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CALC",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "macro_affordability_score": 54.72,
+      "price_level_index_us_100": 84.8,
+      "gdp_pc_ppp_usd": 76778.0,
+      "purchasing_power_ratio": 3.26,
+      "inflation_pct": 3.5,
+      "inflation_gap_vs_us_pct": 0.55,
+      "unemployment_pct": 5.58,
+      "macro_affordability_rank": 85
+    },
+    {
+      "slug": "bahamas",
+      "country": "Bahamas",
+      "iso2": "BS",
+      "iso3": "BHS",
+      "iso3_unit": "BHS",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/bahamas",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/bahamas",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CALC",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "macro_affordability_score": 43.31,
+      "price_level_index_us_100": 109.0,
+      "gdp_pc_ppp_usd": 46120.0,
+      "purchasing_power_ratio": 1.53,
+      "inflation_pct": 1.1,
+      "inflation_gap_vs_us_pct": -1.85,
+      "unemployment_pct": 9.21,
+      "macro_affordability_rank": 104
+    },
+    {
+      "slug": "bahrain",
+      "country": "Bahrain",
+      "iso2": "BH",
+      "iso3": "BHR",
+      "iso3_unit": "BHR",
+      "region": "Middle East",
+      "hub_url": "https://pastcustoms.com/expat/bahrain",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/bahrain",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CALC",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "macro_affordability_score": 75.43,
+      "price_level_index_us_100": 48.8,
+      "gdp_pc_ppp_usd": 70869.0,
+      "purchasing_power_ratio": 5.41,
+      "inflation_pct": -0.1,
+      "inflation_gap_vs_us_pct": -3.05,
+      "unemployment_pct": null,
+      "macro_affordability_rank": 8
+    },
+    {
+      "slug": "barbados",
+      "country": "Barbados",
+      "iso2": "BB",
+      "iso3": "BRB",
+      "iso3_unit": "BRB",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/barbados",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/barbados",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CALC",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "macro_affordability_score": 30.95,
+      "price_level_index_us_100": 131.9,
+      "gdp_pc_ppp_usd": 25906.0,
+      "purchasing_power_ratio": 0.71,
+      "inflation_pct": 0.8,
+      "inflation_gap_vs_us_pct": -2.15,
+      "unemployment_pct": 6.52,
+      "macro_affordability_rank": 108
+    },
+    {
+      "slug": "belgium",
+      "country": "Belgium",
+      "iso2": "BE",
+      "iso3": "BEL",
+      "iso3_unit": "BEL",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/belgium",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/belgium",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CALC",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "macro_affordability_score": 54.64,
+      "price_level_index_us_100": 87.2,
+      "gdp_pc_ppp_usd": 74816.0,
+      "purchasing_power_ratio": 3.12,
+      "inflation_pct": 2.5,
+      "inflation_gap_vs_us_pct": -0.45,
+      "unemployment_pct": 5.91,
+      "macro_affordability_rank": 86
+    },
+    {
+      "slug": "belize",
+      "country": "Belize",
+      "iso2": "BZ",
+      "iso3": "BLZ",
+      "iso3_unit": "BLZ",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/belize",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/belize",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CALC",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "macro_affordability_score": 65.69,
+      "price_level_index_us_100": 54.4,
+      "gdp_pc_ppp_usd": 14966.0,
+      "purchasing_power_ratio": 1.03,
+      "inflation_pct": 1.1,
+      "inflation_gap_vs_us_pct": -1.85,
+      "unemployment_pct": 8.86,
+      "macro_affordability_rank": 49
+    },
+    {
+      "slug": "bermuda",
+      "country": "Bermuda",
+      "iso2": "BM",
+      "iso3": "BMU",
+      "iso3_unit": "BMU",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/bermuda",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/bermuda",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CALC",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "macro_affordability_score": null,
+      "price_level_index_us_100": 144.1,
+      "gdp_pc_ppp_usd": 122932.0,
+      "purchasing_power_ratio": 3.07,
+      "inflation_pct": null,
+      "inflation_gap_vs_us_pct": null,
+      "unemployment_pct": null,
+      "macro_affordability_rank": null
+    },
+    {
+      "slug": "bolivia",
+      "country": "Bolivia",
+      "iso2": "BO",
+      "iso3": "BOL",
+      "iso3_unit": "BOL",
+      "region": "South America",
+      "hub_url": "https://pastcustoms.com/expat/bolivia",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/bolivia",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CALC",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "macro_affordability_score": 49.74,
+      "price_level_index_us_100": 39.1,
+      "gdp_pc_ppp_usd": 12873.0,
+      "purchasing_power_ratio": 1.23,
+      "inflation_pct": 19.5,
+      "inflation_gap_vs_us_pct": 16.55,
+      "unemployment_pct": 2.97,
+      "macro_affordability_rank": 96
+    },
+    {
+      "slug": "bosnia-and-herzegovina",
+      "country": "Bosnia and Herzegovina",
+      "iso2": "BA",
+      "iso3": "BIH",
+      "iso3_unit": "BIH",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/bosnia-and-herzegovina",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/bosnia-and-herzegovina",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CALC",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "macro_affordability_score": 67.97,
+      "price_level_index_us_100": 44.3,
+      "gdp_pc_ppp_usd": 26554.0,
+      "purchasing_power_ratio": 2.29,
+      "inflation_pct": 4.0,
+      "inflation_gap_vs_us_pct": 1.05,
+      "unemployment_pct": null,
+      "macro_affordability_rank": 35
+    },
+    {
+      "slug": "brazil",
+      "country": "Brazil",
+      "iso2": "BR",
+      "iso3": "BRA",
+      "iso3_unit": "BRA",
+      "region": "South America",
+      "hub_url": "https://pastcustoms.com/expat/brazil",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/brazil",
+          "verified_date": "Dec 5, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CALC",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "macro_affordability_score": 65.52,
+      "price_level_index_us_100": 46.2,
+      "gdp_pc_ppp_usd": 23433.0,
+      "purchasing_power_ratio": 1.88,
+      "inflation_pct": 5.0,
+      "inflation_gap_vs_us_pct": 2.05,
+      "unemployment_pct": 5.97,
+      "macro_affordability_rank": 51
+    },
+    {
+      "slug": "bulgaria",
+      "country": "Bulgaria",
+      "iso2": "BG",
+      "iso3": "BGR",
+      "iso3_unit": "BGR",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/bulgaria",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/bulgaria",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CALC",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "macro_affordability_score": 78.58,
+      "price_level_index_us_100": 23.9,
+      "gdp_pc_ppp_usd": 44675.0,
+      "purchasing_power_ratio": 7.37,
+      "inflation_pct": 4.6,
+      "inflation_gap_vs_us_pct": 1.65,
+      "unemployment_pct": 3.54,
+      "macro_affordability_rank": 3
+    },
+    {
+      "slug": "cambodia",
+      "country": "Cambodia",
+      "iso2": "KH",
+      "iso3": "KHM",
+      "iso3_unit": "KHM",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/cambodia",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/cambodia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CALC",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "macro_affordability_score": 71.69,
+      "price_level_index_us_100": 36.7,
+      "gdp_pc_ppp_usd": 8543.0,
+      "purchasing_power_ratio": 0.88,
+      "inflation_pct": 2.4,
+      "inflation_gap_vs_us_pct": -0.55,
+      "unemployment_pct": 0.26,
+      "macro_affordability_rank": 17
+    },
+    {
+      "slug": "canada",
+      "country": "Canada",
+      "iso2": "CA",
+      "iso3": "CAN",
+      "iso3_unit": "CAN",
+      "region": "North America",
+      "hub_url": "https://pastcustoms.com/expat/canada",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/canada",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CALC",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "macro_affordability_score": 52.94,
+      "price_level_index_us_100": 90.2,
+      "gdp_pc_ppp_usd": 66783.0,
+      "purchasing_power_ratio": 2.69,
+      "inflation_pct": 2.1,
+      "inflation_gap_vs_us_pct": -0.85,
+      "unemployment_pct": 6.91,
+      "macro_affordability_rank": 90
+    },
+    {
+      "slug": "cape-verde",
+      "country": "Cape Verde",
+      "iso2": "CV",
+      "iso3": "CPV",
+      "iso3_unit": "CPV",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/cape-verde",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/cape-verde",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CALC",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "macro_affordability_score": 64.05,
+      "price_level_index_us_100": 54.1,
+      "gdp_pc_ppp_usd": 12165.0,
+      "purchasing_power_ratio": 0.89,
+      "inflation_pct": 2.3,
+      "inflation_gap_vs_us_pct": -0.65,
+      "unemployment_pct": null,
+      "macro_affordability_rank": 55
+    },
+    {
+      "slug": "cayman-islands",
+      "country": "Cayman Islands",
+      "iso2": "KY",
+      "iso3": "CYM",
+      "iso3_unit": "CYM",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/cayman-islands",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/cayman-islands",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CALC",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "macro_affordability_score": 35.92,
+      "price_level_index_us_100": 140.1,
+      "gdp_pc_ppp_usd": 96050.0,
+      "purchasing_power_ratio": 2.47,
+      "inflation_pct": -0.6,
+      "inflation_gap_vs_us_pct": -3.55,
+      "unemployment_pct": null,
+      "macro_affordability_rank": 106
+    },
+    {
+      "slug": "chile",
+      "country": "Chile",
+      "iso2": "CL",
+      "iso3": "CHL",
+      "iso3_unit": "CHL",
+      "region": "South America",
+      "hub_url": "https://pastcustoms.com/expat/chile",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/chile",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CALC",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "macro_affordability_score": 65.62,
+      "price_level_index_us_100": 51.2,
+      "gdp_pc_ppp_usd": 37774.0,
+      "purchasing_power_ratio": 2.73,
+      "inflation_pct": 4.2,
+      "inflation_gap_vs_us_pct": 1.25,
+      "unemployment_pct": 8.97,
+      "macro_affordability_rank": 50
+    },
+    {
+      "slug": "colombia",
+      "country": "Colombia",
+      "iso2": "CO",
+      "iso3": "COL",
+      "iso3_unit": "COL",
+      "region": "South America",
+      "hub_url": "https://pastcustoms.com/expat/colombia",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/colombia",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CALC",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "macro_affordability_score": 67.7,
+      "price_level_index_us_100": 41.1,
+      "gdp_pc_ppp_usd": 22640.0,
+      "purchasing_power_ratio": 2.06,
+      "inflation_pct": 5.1,
+      "inflation_gap_vs_us_pct": 2.15,
+      "unemployment_pct": 8.29,
+      "macro_affordability_rank": 36
+    },
+    {
+      "slug": "costa-rica",
+      "country": "Costa Rica",
+      "iso2": "CR",
+      "iso3": "CRI",
+      "iso3_unit": "CRI",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/costa-rica",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/costa-rica",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CALC",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "macro_affordability_score": 65.29,
+      "price_level_index_us_100": 62.5,
+      "gdp_pc_ppp_usd": 33815.0,
+      "purchasing_power_ratio": 2.02,
+      "inflation_pct": -0.1,
+      "inflation_gap_vs_us_pct": -3.05,
+      "unemployment_pct": 6.84,
+      "macro_affordability_rank": 52
+    },
+    {
+      "slug": "croatia",
+      "country": "Croatia",
+      "iso2": "HR",
+      "iso3": "HRV",
+      "iso3_unit": "HRV",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/croatia",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/croatia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CALC",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "macro_affordability_score": 64.08,
+      "price_level_index_us_100": 58.8,
+      "gdp_pc_ppp_usd": 51538.0,
+      "purchasing_power_ratio": 3.24,
+      "inflation_pct": 3.7,
+      "inflation_gap_vs_us_pct": 0.75,
+      "unemployment_pct": 5.0,
+      "macro_affordability_rank": 54
+    },
+    {
+      "slug": "curacao",
+      "country": "Curacao",
+      "iso2": "CW",
+      "iso3": "CUW",
+      "iso3_unit": "CUW",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/curacao",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/curacao",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CALC",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "macro_affordability_score": 54.5,
+      "price_level_index_us_100": 78.7,
+      "gdp_pc_ppp_usd": 35202.0,
+      "purchasing_power_ratio": 1.63,
+      "inflation_pct": 2.6,
+      "inflation_gap_vs_us_pct": -0.35,
+      "unemployment_pct": null,
+      "macro_affordability_rank": 88
+    },
+    {
+      "slug": "cyprus",
+      "country": "Cyprus",
+      "iso2": "CY",
+      "iso3": "CYP",
+      "iso3_unit": "CYP",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/cyprus",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/cyprus",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CALC",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "macro_affordability_score": 66.41,
+      "price_level_index_us_100": 66.9,
+      "gdp_pc_ppp_usd": 67815.0,
+      "purchasing_power_ratio": 3.72,
+      "inflation_pct": 0.1,
+      "inflation_gap_vs_us_pct": -2.85,
+      "unemployment_pct": 4.92,
+      "macro_affordability_rank": 42
+    },
+    {
+      "slug": "czech-republic",
+      "country": "Czech Republic",
+      "iso2": "CZ",
+      "iso3": "CZE",
+      "iso3_unit": "CZE",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/czech-republic",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/czech-republic",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CALC",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "macro_affordability_score": 62.65,
+      "price_level_index_us_100": 67.0,
+      "gdp_pc_ppp_usd": 60487.0,
+      "purchasing_power_ratio": 3.32,
+      "inflation_pct": 2.5,
+      "inflation_gap_vs_us_pct": -0.45,
+      "unemployment_pct": 2.83,
+      "macro_affordability_rank": 66
+    },
+    {
+      "slug": "denmark",
+      "country": "Denmark",
+      "iso2": "DK",
+      "iso3": "DNK",
+      "iso3_unit": "DNK",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/denmark",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/denmark",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CALC",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "macro_affordability_score": 48.16,
+      "price_level_index_us_100": 104.5,
+      "gdp_pc_ppp_usd": 83218.0,
+      "purchasing_power_ratio": 2.89,
+      "inflation_pct": 1.9,
+      "inflation_gap_vs_us_pct": -1.05,
+      "unemployment_pct": 5.53,
+      "macro_affordability_rank": 102
+    },
+    {
+      "slug": "dominica",
+      "country": "Dominica",
+      "iso2": "DM",
+      "iso3": "DMA",
+      "iso3_unit": "DMA",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/dominica",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/dominica",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CALC",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "macro_affordability_score": 63.2,
+      "price_level_index_us_100": 57.7,
+      "gdp_pc_ppp_usd": 22861.0,
+      "purchasing_power_ratio": 1.56,
+      "inflation_pct": 2.5,
+      "inflation_gap_vs_us_pct": -0.45,
+      "unemployment_pct": null,
+      "macro_affordability_rank": 60
+    },
+    {
+      "slug": "dominican-republic",
+      "country": "Dominican Republic",
+      "iso2": "DO",
+      "iso3": "DOM",
+      "iso3_unit": "DOM",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/dominican-republic",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/dominican-republic",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CALC",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "macro_affordability_score": 71.07,
+      "price_level_index_us_100": 38.4,
+      "gdp_pc_ppp_usd": 28721.0,
+      "purchasing_power_ratio": 2.79,
+      "inflation_pct": 3.9,
+      "inflation_gap_vs_us_pct": 0.95,
+      "unemployment_pct": 5.09,
+      "macro_affordability_rank": 20
+    },
+    {
+      "slug": "ecuador",
+      "country": "Ecuador",
+      "iso2": "EC",
+      "iso3": "ECU",
+      "iso3_unit": "ECU",
+      "region": "South America",
+      "hub_url": "https://pastcustoms.com/expat/ecuador",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/ecuador",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CALC",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "macro_affordability_score": 71.13,
+      "price_level_index_us_100": 44.2,
+      "gdp_pc_ppp_usd": 16757.0,
+      "purchasing_power_ratio": 1.42,
+      "inflation_pct": 0.7,
+      "inflation_gap_vs_us_pct": -2.25,
+      "unemployment_pct": 3.31,
+      "macro_affordability_rank": 19
+    },
+    {
+      "slug": "egypt",
+      "country": "Egypt",
+      "iso2": "EG",
+      "iso3": "EGY",
+      "iso3_unit": "EGY",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/egypt",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/egypt",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CALC",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "macro_affordability_score": 68.13,
+      "price_level_index_us_100": 15.7,
+      "gdp_pc_ppp_usd": 20204.0,
+      "purchasing_power_ratio": 5.07,
+      "inflation_pct": 14.1,
+      "inflation_gap_vs_us_pct": 11.15,
+      "unemployment_pct": 6.78,
+      "macro_affordability_rank": 34
+    },
+    {
+      "slug": "el-salvador",
+      "country": "El Salvador",
+      "iso2": "SV",
+      "iso3": "SLV",
+      "iso3_unit": "SLV",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/el-salvador",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/el-salvador",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CALC",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "macro_affordability_score": 70.1,
+      "price_level_index_us_100": 46.9,
+      "gdp_pc_ppp_usd": 14101.0,
+      "purchasing_power_ratio": 1.12,
+      "inflation_pct": 0.3,
+      "inflation_gap_vs_us_pct": -2.65,
+      "unemployment_pct": 3.3,
+      "macro_affordability_rank": 25
+    },
+    {
+      "slug": "england",
+      "country": "England",
+      "iso2": "GB",
+      "iso3": "GBR",
+      "iso3_unit": "GBR-ENG",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/england",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/england",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CALC",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "macro_affordability_score": 49.44,
+      "price_level_index_us_100": 92.4,
+      "gdp_pc_ppp_usd": 64606.0,
+      "purchasing_power_ratio": 2.54,
+      "inflation_pct": 3.9,
+      "inflation_gap_vs_us_pct": 0.95,
+      "unemployment_pct": 4.75,
+      "macro_affordability_rank": 100
+    },
+    {
+      "slug": "estonia",
+      "country": "Estonia",
+      "iso2": "EE",
+      "iso3": "EST",
+      "iso3_unit": "EST",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/estonia",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/estonia",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CALC",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "macro_affordability_score": 54.78,
+      "price_level_index_us_100": 75.9,
+      "gdp_pc_ppp_usd": 52106.0,
+      "purchasing_power_ratio": 2.54,
+      "inflation_pct": 4.8,
+      "inflation_gap_vs_us_pct": 1.85,
+      "unemployment_pct": 8.31,
+      "macro_affordability_rank": 84
+    },
+    {
+      "slug": "fiji",
+      "country": "Fiji",
+      "iso2": "FJ",
+      "iso3": "FJI",
+      "iso3_unit": "FJI",
+      "region": "Oceania",
+      "hub_url": "https://pastcustoms.com/expat/fiji",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/fiji",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CALC",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "macro_affordability_score": 75.27,
+      "price_level_index_us_100": 38.7,
+      "gdp_pc_ppp_usd": 16287.0,
+      "purchasing_power_ratio": 1.59,
+      "inflation_pct": -1.4,
+      "inflation_gap_vs_us_pct": -4.35,
+      "unemployment_pct": null,
+      "macro_affordability_rank": 9
+    },
+    {
+      "slug": "finland",
+      "country": "Finland",
+      "iso2": "FI",
+      "iso3": "FIN",
+      "iso3_unit": "FIN",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/finland",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/finland",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CALC",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "macro_affordability_score": 54.9,
+      "price_level_index_us_100": 90.6,
+      "gdp_pc_ppp_usd": 65884.0,
+      "purchasing_power_ratio": 2.65,
+      "inflation_pct": 0.3,
+      "inflation_gap_vs_us_pct": -2.65,
+      "unemployment_pct": 9.46,
+      "macro_affordability_rank": 82
+    },
+    {
+      "slug": "france",
+      "country": "France",
+      "iso2": "FR",
+      "iso3": "FRA",
+      "iso3_unit": "FRA",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/france",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/france",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CALC",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "macro_affordability_score": 57.6,
+      "price_level_index_us_100": 82.8,
+      "gdp_pc_ppp_usd": 63975.0,
+      "purchasing_power_ratio": 2.81,
+      "inflation_pct": 0.9,
+      "inflation_gap_vs_us_pct": -2.05,
+      "unemployment_pct": 7.54,
+      "macro_affordability_rank": 77
+    },
+    {
+      "slug": "georgia",
+      "country": "Georgia",
+      "iso2": "GE",
+      "iso3": "GEO",
+      "iso3_unit": "GEO",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/georgia",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/georgia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CALC",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "macro_affordability_score": 70.56,
+      "price_level_index_us_100": 39.7,
+      "gdp_pc_ppp_usd": 29682.0,
+      "purchasing_power_ratio": 2.81,
+      "inflation_pct": 3.9,
+      "inflation_gap_vs_us_pct": 0.95,
+      "unemployment_pct": 12.1,
+      "macro_affordability_rank": 21
+    },
+    {
+      "slug": "germany",
+      "country": "Germany",
+      "iso2": "DE",
+      "iso3": "DEU",
+      "iso3_unit": "DEU",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/germany",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/germany",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CALC",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "macro_affordability_score": 57.88,
+      "price_level_index_us_100": 81.2,
+      "gdp_pc_ppp_usd": 75407.0,
+      "purchasing_power_ratio": 3.34,
+      "inflation_pct": 2.2,
+      "inflation_gap_vs_us_pct": -0.75,
+      "unemployment_pct": 3.71,
+      "macro_affordability_rank": 75
+    },
+    {
+      "slug": "ghana",
+      "country": "Ghana",
+      "iso2": "GH",
+      "iso3": "GHA",
+      "iso3_unit": "GHA",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/ghana",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/ghana",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CALC",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "macro_affordability_score": 54.64,
+      "price_level_index_us_100": 41.8,
+      "gdp_pc_ppp_usd": 8610.0,
+      "purchasing_power_ratio": 0.77,
+      "inflation_pct": 14.2,
+      "inflation_gap_vs_us_pct": 11.25,
+      "unemployment_pct": 2.98,
+      "macro_affordability_rank": 86
+    },
+    {
+      "slug": "greece",
+      "country": "Greece",
+      "iso2": "GR",
+      "iso3": "GRC",
+      "iso3_unit": "GRC",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/greece",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/greece",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CALC",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "macro_affordability_score": 61.83,
+      "price_level_index_us_100": 65.5,
+      "gdp_pc_ppp_usd": 45458.0,
+      "purchasing_power_ratio": 2.55,
+      "inflation_pct": 2.5,
+      "inflation_gap_vs_us_pct": -0.45,
+      "unemployment_pct": 8.54,
+      "macro_affordability_rank": 68
+    },
+    {
+      "slug": "grenada",
+      "country": "Grenada",
+      "iso2": "GD",
+      "iso3": "GRD",
+      "iso3_unit": "GRD",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/grenada",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/grenada",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CALC",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "macro_affordability_score": 63.54,
+      "price_level_index_us_100": 61.8,
+      "gdp_pc_ppp_usd": 21791.0,
+      "purchasing_power_ratio": 1.39,
+      "inflation_pct": 0.6,
+      "inflation_gap_vs_us_pct": -2.35,
+      "unemployment_pct": null,
+      "macro_affordability_rank": 57
+    },
+    {
+      "slug": "guatemala",
+      "country": "Guatemala",
+      "iso2": "GT",
+      "iso3": "GTM",
+      "iso3_unit": "GTM",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/guatemala",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/guatemala",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CALC",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "macro_affordability_score": 69.74,
+      "price_level_index_us_100": 44.7,
+      "gdp_pc_ppp_usd": 15197.0,
+      "purchasing_power_ratio": 1.27,
+      "inflation_pct": 1.5,
+      "inflation_gap_vs_us_pct": -1.45,
+      "unemployment_pct": 2.6,
+      "macro_affordability_rank": 26
+    },
+    {
+      "slug": "honduras",
+      "country": "Honduras",
+      "iso2": "HN",
+      "iso3": "HND",
+      "iso3_unit": "HND",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/honduras",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/honduras",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CALC",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "macro_affordability_score": 63.33,
+      "price_level_index_us_100": 48.6,
+      "gdp_pc_ppp_usd": 7871.0,
+      "purchasing_power_ratio": 0.61,
+      "inflation_pct": 4.6,
+      "inflation_gap_vs_us_pct": 1.65,
+      "unemployment_pct": 4.92,
+      "macro_affordability_rank": 59
+    },
+    {
+      "slug": "hong-kong",
+      "country": "Hong Kong",
+      "iso2": "HK",
+      "iso3": "HKG",
+      "iso3_unit": "HKG",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/hong-kong",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/hong-kong",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CALC",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "macro_affordability_score": 62.76,
+      "price_level_index_us_100": 74.0,
+      "gdp_pc_ppp_usd": 80524.0,
+      "purchasing_power_ratio": 3.98,
+      "inflation_pct": 1.4,
+      "inflation_gap_vs_us_pct": -1.55,
+      "unemployment_pct": 2.8,
+      "macro_affordability_rank": 64
+    },
+    {
+      "slug": "hungary",
+      "country": "Hungary",
+      "iso2": "HU",
+      "iso3": "HUN",
+      "iso3_unit": "HUN",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/hungary",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/hungary",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CALC",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "macro_affordability_score": 63.46,
+      "price_level_index_us_100": 57.9,
+      "gdp_pc_ppp_usd": 49838.0,
+      "purchasing_power_ratio": 3.2,
+      "inflation_pct": 4.4,
+      "inflation_gap_vs_us_pct": 1.45,
+      "unemployment_pct": 4.52,
+      "macro_affordability_rank": 58
+    },
+    {
+      "slug": "iceland",
+      "country": "Iceland",
+      "iso2": "IS",
+      "iso3": "ISL",
+      "iso3_unit": "ISL",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/iceland",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/iceland",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CALC",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "macro_affordability_score": 33.65,
+      "price_level_index_us_100": 129.7,
+      "gdp_pc_ppp_usd": 83299.0,
+      "purchasing_power_ratio": 2.31,
+      "inflation_pct": 4.1,
+      "inflation_gap_vs_us_pct": 1.15,
+      "unemployment_pct": 3.62,
+      "macro_affordability_rank": 107
+    },
+    {
+      "slug": "india",
+      "country": "India",
+      "iso2": "IN",
+      "iso3": "IND",
+      "iso3_unit": "IND",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/india",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/india",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CALC",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "macro_affordability_score": 78.52,
+      "price_level_index_us_100": 22.8,
+      "gdp_pc_ppp_usd": 11825.0,
+      "purchasing_power_ratio": 2.06,
+      "inflation_pct": 2.4,
+      "inflation_gap_vs_us_pct": -0.55,
+      "unemployment_pct": 4.22,
+      "macro_affordability_rank": 4
+    },
+    {
+      "slug": "indonesia",
+      "country": "Indonesia",
+      "iso2": "ID",
+      "iso3": "IDN",
+      "iso3_unit": "IDN",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/indonesia",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/indonesia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CALC",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "macro_affordability_score": 76.04,
+      "price_level_index_us_100": 30.7,
+      "gdp_pc_ppp_usd": 17660.0,
+      "purchasing_power_ratio": 2.21,
+      "inflation_pct": 1.9,
+      "inflation_gap_vs_us_pct": -1.05,
+      "unemployment_pct": 3.24,
+      "macro_affordability_rank": 6
+    },
+    {
+      "slug": "ireland",
+      "country": "Ireland",
+      "iso2": "IE",
+      "iso3": "IRL",
+      "iso3_unit": "IRL",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/ireland",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/ireland",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CALC",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "macro_affordability_score": 56.14,
+      "price_level_index_us_100": 102.1,
+      "gdp_pc_ppp_usd": 155089.0,
+      "purchasing_power_ratio": 5.49,
+      "inflation_pct": 2.2,
+      "inflation_gap_vs_us_pct": -0.75,
+      "unemployment_pct": 4.63,
+      "macro_affordability_rank": 78
+    },
+    {
+      "slug": "israel",
+      "country": "Israel",
+      "iso2": "IL",
+      "iso3": "ISR",
+      "iso3_unit": "ISR",
+      "region": "Middle East",
+      "hub_url": "https://pastcustoms.com/expat/israel",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/israel",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CALC",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "macro_affordability_score": 43.82,
+      "price_level_index_us_100": 105.9,
+      "gdp_pc_ppp_usd": 60286.0,
+      "purchasing_power_ratio": 2.06,
+      "inflation_pct": 3.0,
+      "inflation_gap_vs_us_pct": 0.05,
+      "unemployment_pct": 3.49,
+      "macro_affordability_rank": 103
+    },
+    {
+      "slug": "italy",
+      "country": "Italy",
+      "iso2": "IT",
+      "iso3": "ITA",
+      "iso3_unit": "ITA",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/italy",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/italy",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CALC",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "macro_affordability_score": 61.36,
+      "price_level_index_us_100": 72.9,
+      "gdp_pc_ppp_usd": 62803.0,
+      "purchasing_power_ratio": 3.16,
+      "inflation_pct": 1.5,
+      "inflation_gap_vs_us_pct": -1.45,
+      "unemployment_pct": 6.39,
+      "macro_affordability_rank": 71
+    },
+    {
+      "slug": "jamaica",
+      "country": "Jamaica",
+      "iso2": "JM",
+      "iso3": "JAM",
+      "iso3_unit": "JAM",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/jamaica",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/jamaica",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CALC",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "macro_affordability_score": 58.5,
+      "price_level_index_us_100": 61.7,
+      "gdp_pc_ppp_usd": 13307.0,
+      "purchasing_power_ratio": 0.79,
+      "inflation_pct": 4.0,
+      "inflation_gap_vs_us_pct": 1.05,
+      "unemployment_pct": 3.29,
+      "macro_affordability_rank": 74
+    },
+    {
+      "slug": "japan",
+      "country": "Japan",
+      "iso2": "JP",
+      "iso3": "JPN",
+      "iso3_unit": "JPN",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/japan",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/japan",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CALC",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "macro_affordability_score": 60.33,
+      "price_level_index_us_100": 69.0,
+      "gdp_pc_ppp_usd": 55422.0,
+      "purchasing_power_ratio": 2.94,
+      "inflation_pct": 3.2,
+      "inflation_gap_vs_us_pct": 0.25,
+      "unemployment_pct": 2.45,
+      "macro_affordability_rank": 73
+    },
+    {
+      "slug": "jordan",
+      "country": "Jordan",
+      "iso2": "JO",
+      "iso3": "JOR",
+      "iso3_unit": "JOR",
+      "region": "Middle East",
+      "hub_url": "https://pastcustoms.com/expat/jordan",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/jordan",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CALC",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "macro_affordability_score": 69.07,
+      "price_level_index_us_100": 44.8,
+      "gdp_pc_ppp_usd": 12632.0,
+      "purchasing_power_ratio": 1.05,
+      "inflation_pct": 1.8,
+      "inflation_gap_vs_us_pct": -1.15,
+      "unemployment_pct": 16.54,
+      "macro_affordability_rank": 29
+    },
+    {
+      "slug": "kenya",
+      "country": "Kenya",
+      "iso2": "KE",
+      "iso3": "KEN",
+      "iso3_unit": "KEN",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/kenya",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/kenya",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CALC",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "macro_affordability_score": 70.31,
+      "price_level_index_us_100": 34.8,
+      "gdp_pc_ppp_usd": 7016.0,
+      "purchasing_power_ratio": 0.77,
+      "inflation_pct": 4.1,
+      "inflation_gap_vs_us_pct": 1.15,
+      "unemployment_pct": 5.45,
+      "macro_affordability_rank": 22
+    },
+    {
+      "slug": "laos",
+      "country": "Laos",
+      "iso2": "LA",
+      "iso3": "LAO",
+      "iso3_unit": "LAO",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/laos",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/laos",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CALC",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "macro_affordability_score": 69.03,
+      "price_level_index_us_100": 28.7,
+      "gdp_pc_ppp_usd": 10412.0,
+      "purchasing_power_ratio": 1.4,
+      "inflation_pct": 7.7,
+      "inflation_gap_vs_us_pct": 4.75,
+      "unemployment_pct": 1.19,
+      "macro_affordability_rank": 30
+    },
+    {
+      "slug": "latvia",
+      "country": "Latvia",
+      "iso2": "LV",
+      "iso3": "LVA",
+      "iso3_unit": "LVA",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/latvia",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/latvia",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CALC",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "macro_affordability_score": 61.86,
+      "price_level_index_us_100": 62.4,
+      "gdp_pc_ppp_usd": 46137.0,
+      "purchasing_power_ratio": 2.74,
+      "inflation_pct": 3.7,
+      "inflation_gap_vs_us_pct": 0.75,
+      "unemployment_pct": 6.57,
+      "macro_affordability_rank": 67
+    },
+    {
+      "slug": "lithuania",
+      "country": "Lithuania",
+      "iso2": "LT",
+      "iso3": "LTU",
+      "iso3_unit": "LTU",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/lithuania",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/lithuania",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CALC",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "macro_affordability_score": 62.95,
+      "price_level_index_us_100": 62.1,
+      "gdp_pc_ppp_usd": 56838.0,
+      "purchasing_power_ratio": 3.38,
+      "inflation_pct": 3.8,
+      "inflation_gap_vs_us_pct": 0.85,
+      "unemployment_pct": 6.73,
+      "macro_affordability_rank": 63
+    },
+    {
+      "slug": "luxembourg",
+      "country": "Luxembourg",
+      "iso2": "LU",
+      "iso3": "LUX",
+      "iso3_unit": "LUX",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/luxembourg",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/luxembourg",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CALC",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "macro_affordability_score": 57.66,
+      "price_level_index_us_100": 98.6,
+      "gdp_pc_ppp_usd": 156657.0,
+      "purchasing_power_ratio": 5.76,
+      "inflation_pct": 2.3,
+      "inflation_gap_vs_us_pct": -0.65,
+      "unemployment_pct": 6.34,
+      "macro_affordability_rank": 76
+    },
+    {
+      "slug": "malaysia",
+      "country": "Malaysia",
+      "iso2": "MY",
+      "iso3": "MYS",
+      "iso3_unit": "MYS",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/malaysia",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/malaysia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CALC",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "macro_affordability_score": 77.8,
+      "price_level_index_us_100": 33.4,
+      "gdp_pc_ppp_usd": 41529.0,
+      "purchasing_power_ratio": 4.74,
+      "inflation_pct": 1.4,
+      "inflation_gap_vs_us_pct": -1.55,
+      "unemployment_pct": 3.76,
+      "macro_affordability_rank": 5
+    },
+    {
+      "slug": "malta",
+      "country": "Malta",
+      "iso2": "MT",
+      "iso3": "MLT",
+      "iso3_unit": "MLT",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/malta",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/malta",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CALC",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "macro_affordability_score": 63.01,
+      "price_level_index_us_100": 69.0,
+      "gdp_pc_ppp_usd": 72210.0,
+      "purchasing_power_ratio": 3.83,
+      "inflation_pct": 2.4,
+      "inflation_gap_vs_us_pct": -0.55,
+      "unemployment_pct": 2.9,
+      "macro_affordability_rank": 62
+    },
+    {
+      "slug": "mauritius",
+      "country": "Mauritius",
+      "iso2": "MU",
+      "iso3": "MUS",
+      "iso3_unit": "MUS",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/mauritius",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/mauritius",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CALC",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "macro_affordability_score": 69.59,
+      "price_level_index_us_100": 43.7,
+      "gdp_pc_ppp_usd": 36239.0,
+      "purchasing_power_ratio": 3.11,
+      "inflation_pct": 3.7,
+      "inflation_gap_vs_us_pct": 0.75,
+      "unemployment_pct": 5.63,
+      "macro_affordability_rank": 28
+    },
+    {
+      "slug": "mexico",
+      "country": "Mexico",
+      "iso2": "MX",
+      "iso3": "MEX",
+      "iso3_unit": "MEX",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/mexico",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/mexico",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CALC",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "macro_affordability_score": 61.37,
+      "price_level_index_us_100": 58.8,
+      "gdp_pc_ppp_usd": 25868.0,
+      "purchasing_power_ratio": 1.65,
+      "inflation_pct": 3.8,
+      "inflation_gap_vs_us_pct": 0.85,
+      "unemployment_pct": 2.67,
+      "macro_affordability_rank": 70
+    },
+    {
+      "slug": "monaco",
+      "country": "Monaco",
+      "iso2": "MC",
+      "iso3": "MCO",
+      "iso3_unit": "MCO",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/monaco",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/monaco",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CALC",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "macro_affordability_score": null,
+      "price_level_index_us_100": null,
+      "gdp_pc_ppp_usd": null,
+      "purchasing_power_ratio": null,
+      "inflation_pct": null,
+      "inflation_gap_vs_us_pct": null,
+      "unemployment_pct": null,
+      "macro_affordability_rank": null
+    },
+    {
+      "slug": "mongolia",
+      "country": "Mongolia",
+      "iso2": "MN",
+      "iso3": "MNG",
+      "iso3_unit": "MNG",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/mongolia",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/mongolia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CALC",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "macro_affordability_score": 66.8,
+      "price_level_index_us_100": 33.3,
+      "gdp_pc_ppp_usd": 20775.0,
+      "purchasing_power_ratio": 2.38,
+      "inflation_pct": 8.6,
+      "inflation_gap_vs_us_pct": 5.65,
+      "unemployment_pct": 5.23,
+      "macro_affordability_rank": 40
+    },
+    {
+      "slug": "montenegro",
+      "country": "Montenegro",
+      "iso2": "ME",
+      "iso3": "MNE",
+      "iso3_unit": "MNE",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/montenegro",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/montenegro",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CALC",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "macro_affordability_score": 66.6,
+      "price_level_index_us_100": 49.5,
+      "gdp_pc_ppp_usd": 35850.0,
+      "purchasing_power_ratio": 2.69,
+      "inflation_pct": 3.9,
+      "inflation_gap_vs_us_pct": 0.95,
+      "unemployment_pct": 13.57,
+      "macro_affordability_rank": 41
+    },
+    {
+      "slug": "morocco",
+      "country": "Morocco",
+      "iso2": "MA",
+      "iso3": "MAR",
+      "iso3_unit": "MAR",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/morocco",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/morocco",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CALC",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "macro_affordability_score": 71.46,
+      "price_level_index_us_100": 42.3,
+      "gdp_pc_ppp_usd": 11215.0,
+      "purchasing_power_ratio": 0.99,
+      "inflation_pct": 0.7,
+      "inflation_gap_vs_us_pct": -2.25,
+      "unemployment_pct": 9.0,
+      "macro_affordability_rank": 18
+    },
+    {
+      "slug": "namibia",
+      "country": "Namibia",
+      "iso2": "NA",
+      "iso3": "NAM",
+      "iso3_unit": "NAM",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/namibia",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/namibia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CALC",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "macro_affordability_score": 68.52,
+      "price_level_index_us_100": 41.3,
+      "gdp_pc_ppp_usd": 11986.0,
+      "purchasing_power_ratio": 1.09,
+      "inflation_pct": 3.5,
+      "inflation_gap_vs_us_pct": 0.55,
+      "unemployment_pct": 19.29,
+      "macro_affordability_rank": 32
+    },
+    {
+      "slug": "nepal",
+      "country": "Nepal",
+      "iso2": "NP",
+      "iso3": "NPL",
+      "iso3_unit": "NPL",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/nepal",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/nepal",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CALC",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "macro_affordability_score": 67.28,
+      "price_level_index_us_100": 28.6,
+      "gdp_pc_ppp_usd": 6175.0,
+      "purchasing_power_ratio": 0.84,
+      "inflation_pct": 8.8,
+      "inflation_gap_vs_us_pct": 5.85,
+      "unemployment_pct": 10.46,
+      "macro_affordability_rank": 38
+    },
+    {
+      "slug": "netherlands",
+      "country": "Netherlands",
+      "iso2": "NL",
+      "iso3": "NLD",
+      "iso3_unit": "NLD",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/netherlands",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/netherlands",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CALC",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "macro_affordability_score": 55.27,
+      "price_level_index_us_100": 86.7,
+      "gdp_pc_ppp_usd": 87320.0,
+      "purchasing_power_ratio": 3.63,
+      "inflation_pct": 3.2,
+      "inflation_gap_vs_us_pct": 0.25,
+      "unemployment_pct": 3.87,
+      "macro_affordability_rank": 79
+    },
+    {
+      "slug": "new-zealand",
+      "country": "New Zealand",
+      "iso2": "NZ",
+      "iso3": "NZL",
+      "iso3_unit": "NZL",
+      "region": "Oceania",
+      "hub_url": "https://pastcustoms.com/expat/new-zealand",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/new-zealand",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CALC",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "macro_affordability_score": 51.72,
+      "price_level_index_us_100": 88.9,
+      "gdp_pc_ppp_usd": 57350.0,
+      "purchasing_power_ratio": 2.34,
+      "inflation_pct": 2.8,
+      "inflation_gap_vs_us_pct": -0.15,
+      "unemployment_pct": 5.08,
+      "macro_affordability_rank": 92
+    },
+    {
+      "slug": "nicaragua",
+      "country": "Nicaragua",
+      "iso2": "NI",
+      "iso3": "NIC",
+      "iso3_unit": "NIC",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/nicaragua",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/nicaragua",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CALC",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "macro_affordability_score": 72.0,
+      "price_level_index_us_100": 37.0,
+      "gdp_pc_ppp_usd": 9284.0,
+      "purchasing_power_ratio": 0.95,
+      "inflation_pct": 2.1,
+      "inflation_gap_vs_us_pct": -0.85,
+      "unemployment_pct": null,
+      "macro_affordability_rank": 15
+    },
+    {
+      "slug": "north-macedonia",
+      "country": "North Macedonia",
+      "iso2": "MK",
+      "iso3": "MKD",
+      "iso3_unit": "MKD",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/north-macedonia",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/north-macedonia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CALC",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "macro_affordability_score": 69.7,
+      "price_level_index_us_100": 41.0,
+      "gdp_pc_ppp_usd": 29683.0,
+      "purchasing_power_ratio": 2.77,
+      "inflation_pct": 4.1,
+      "inflation_gap_vs_us_pct": 1.15,
+      "unemployment_pct": null,
+      "macro_affordability_rank": 27
+    },
+    {
+      "slug": "northern-ireland",
+      "country": "Northern Ireland",
+      "iso2": "GB",
+      "iso3": "GBR",
+      "iso3_unit": "GBR-NIR",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/northern-ireland",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/northern-ireland",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CALC",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "macro_affordability_score": 49.45,
+      "price_level_index_us_100": 92.4,
+      "gdp_pc_ppp_usd": 64693.0,
+      "purchasing_power_ratio": 2.54,
+      "inflation_pct": 3.9,
+      "inflation_gap_vs_us_pct": 0.95,
+      "unemployment_pct": 4.75,
+      "macro_affordability_rank": 97
+    },
+    {
+      "slug": "norway",
+      "country": "Norway",
+      "iso2": "NO",
+      "iso3": "NOR",
+      "iso3_unit": "NOR",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/norway",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/norway",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CALC",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "macro_affordability_score": 52.77,
+      "price_level_index_us_100": 96.2,
+      "gdp_pc_ppp_usd": 104044.0,
+      "purchasing_power_ratio": 3.88,
+      "inflation_pct": 3.0,
+      "inflation_gap_vs_us_pct": 0.05,
+      "unemployment_pct": 4.64,
+      "macro_affordability_rank": 91
+    },
+    {
+      "slug": "oman",
+      "country": "Oman",
+      "iso2": "OM",
+      "iso3": "OMN",
+      "iso3_unit": "OMN",
+      "region": "Middle East",
+      "hub_url": "https://pastcustoms.com/expat/oman",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/oman",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CALC",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "macro_affordability_score": 71.88,
+      "price_level_index_us_100": 47.3,
+      "gdp_pc_ppp_usd": 42248.0,
+      "purchasing_power_ratio": 3.33,
+      "inflation_pct": 1.0,
+      "inflation_gap_vs_us_pct": -1.95,
+      "unemployment_pct": 3.25,
+      "macro_affordability_rank": 16
+    },
+    {
+      "slug": "panama",
+      "country": "Panama",
+      "iso2": "PA",
+      "iso3": "PAN",
+      "iso3_unit": "PAN",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/panama",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/panama",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CALC",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "macro_affordability_score": 72.41,
+      "price_level_index_us_100": 49.7,
+      "gdp_pc_ppp_usd": 43902.0,
+      "purchasing_power_ratio": 3.27,
+      "inflation_pct": -0.2,
+      "inflation_gap_vs_us_pct": -3.15,
+      "unemployment_pct": 8.36,
+      "macro_affordability_rank": 13
+    },
+    {
+      "slug": "paraguay",
+      "country": "Paraguay",
+      "iso2": "PY",
+      "iso3": "PRY",
+      "iso3_unit": "PRY",
+      "region": "South America",
+      "hub_url": "https://pastcustoms.com/expat/paraguay",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/paraguay",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CALC",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "macro_affordability_score": 70.22,
+      "price_level_index_us_100": 38.1,
+      "gdp_pc_ppp_usd": 20181.0,
+      "purchasing_power_ratio": 1.97,
+      "inflation_pct": 4.0,
+      "inflation_gap_vs_us_pct": 1.05,
+      "unemployment_pct": 4.8,
+      "macro_affordability_rank": 23
+    },
+    {
+      "slug": "peru",
+      "country": "Peru",
+      "iso2": "PE",
+      "iso3": "PER",
+      "iso3_unit": "PER",
+      "region": "South America",
+      "hub_url": "https://pastcustoms.com/expat/peru",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/peru",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CALC",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "macro_affordability_score": 65.76,
+      "price_level_index_us_100": 54.0,
+      "gdp_pc_ppp_usd": 18816.0,
+      "purchasing_power_ratio": 1.31,
+      "inflation_pct": 1.5,
+      "inflation_gap_vs_us_pct": -1.45,
+      "unemployment_pct": 5.12,
+      "macro_affordability_rank": 47
+    },
+    {
+      "slug": "philippines",
+      "country": "Philippines",
+      "iso2": "PH",
+      "iso3": "PHL",
+      "iso3_unit": "PHL",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/philippines",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/philippines",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CALC",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "macro_affordability_score": 73.44,
+      "price_level_index_us_100": 35.7,
+      "gdp_pc_ppp_usd": 12577.0,
+      "purchasing_power_ratio": 1.34,
+      "inflation_pct": 1.7,
+      "inflation_gap_vs_us_pct": -1.25,
+      "unemployment_pct": 2.23,
+      "macro_affordability_rank": 11
+    },
+    {
+      "slug": "poland",
+      "country": "Poland",
+      "iso2": "PL",
+      "iso3": "POL",
+      "iso3_unit": "POL",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/poland",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/poland",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CALC",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "macro_affordability_score": 66.05,
+      "price_level_index_us_100": 54.9,
+      "gdp_pc_ppp_usd": 54262.0,
+      "purchasing_power_ratio": 3.65,
+      "inflation_pct": 3.8,
+      "inflation_gap_vs_us_pct": 0.85,
+      "unemployment_pct": 2.98,
+      "macro_affordability_rank": 43
+    },
+    {
+      "slug": "portugal",
+      "country": "Portugal",
+      "iso2": "PT",
+      "iso3": "PRT",
+      "iso3_unit": "PRT",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/portugal",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/portugal",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CALC",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "macro_affordability_score": 63.13,
+      "price_level_index_us_100": 64.9,
+      "gdp_pc_ppp_usd": 53146.0,
+      "purchasing_power_ratio": 3.0,
+      "inflation_pct": 2.3,
+      "inflation_gap_vs_us_pct": -0.65,
+      "unemployment_pct": 6.16,
+      "macro_affordability_rank": 61
+    },
+    {
+      "slug": "qatar",
+      "country": "Qatar",
+      "iso2": "QA",
+      "iso3": "QAT",
+      "iso3_unit": "QAT",
+      "region": "Middle East",
+      "hub_url": "https://pastcustoms.com/expat/qatar",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/qatar",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CALC",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "macro_affordability_score": 67.41,
+      "price_level_index_us_100": 75.7,
+      "gdp_pc_ppp_usd": 133383.0,
+      "purchasing_power_ratio": 6.44,
+      "inflation_pct": 1.3,
+      "inflation_gap_vs_us_pct": -1.65,
+      "unemployment_pct": 0.13,
+      "macro_affordability_rank": 37
+    },
+    {
+      "slug": "romania",
+      "country": "Romania",
+      "iso2": "RO",
+      "iso3": "ROU",
+      "iso3_unit": "ROU",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/romania",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/romania",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CALC",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "macro_affordability_score": 64.36,
+      "price_level_index_us_100": 48.8,
+      "gdp_pc_ppp_usd": 51195.0,
+      "purchasing_power_ratio": 3.91,
+      "inflation_pct": 7.2,
+      "inflation_gap_vs_us_pct": 4.25,
+      "unemployment_pct": 5.99,
+      "macro_affordability_rank": 53
+    },
+    {
+      "slug": "rwanda",
+      "country": "Rwanda",
+      "iso2": "RW",
+      "iso3": "RWA",
+      "iso3_unit": "RWA",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/rwanda",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/rwanda",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CALC",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "macro_affordability_score": 72.06,
+      "price_level_index_us_100": 26.1,
+      "gdp_pc_ppp_usd": 4164.0,
+      "purchasing_power_ratio": 0.62,
+      "inflation_pct": 5.9,
+      "inflation_gap_vs_us_pct": 2.95,
+      "unemployment_pct": 11.36,
+      "macro_affordability_rank": 14
+    },
+    {
+      "slug": "saint-kitts-and-nevis",
+      "country": "Saint Kitts and Nevis",
+      "iso2": "KN",
+      "iso3": "KNA",
+      "iso3_unit": "KNA",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/saint-kitts-and-nevis",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/saint-kitts-and-nevis",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CALC",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "macro_affordability_score": 53.02,
+      "price_level_index_us_100": 79.5,
+      "gdp_pc_ppp_usd": 36574.0,
+      "purchasing_power_ratio": 1.79,
+      "inflation_pct": 3.6,
+      "inflation_gap_vs_us_pct": 0.65,
+      "unemployment_pct": null,
+      "macro_affordability_rank": 89
+    },
+    {
+      "slug": "saint-lucia",
+      "country": "Saint Lucia",
+      "iso2": "LC",
+      "iso3": "LCA",
+      "iso3_unit": "LCA",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/saint-lucia",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/saint-lucia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CALC",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "macro_affordability_score": 63.75,
+      "price_level_index_us_100": 59.1,
+      "gdp_pc_ppp_usd": 28674.0,
+      "purchasing_power_ratio": 1.79,
+      "inflation_pct": 2.0,
+      "inflation_gap_vs_us_pct": -0.95,
+      "unemployment_pct": 9.45,
+      "macro_affordability_rank": 56
+    },
+    {
+      "slug": "saudi-arabia",
+      "country": "Saudi Arabia",
+      "iso2": "SA",
+      "iso3": "SAU",
+      "iso3_unit": "SAU",
+      "region": "Middle East",
+      "hub_url": "https://pastcustoms.com/expat/saudi-arabia",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/saudi-arabia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CALC",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "macro_affordability_score": 72.6,
+      "price_level_index_us_100": 49.9,
+      "gdp_pc_ppp_usd": 73849.0,
+      "purchasing_power_ratio": 5.5,
+      "inflation_pct": 2.0,
+      "inflation_gap_vs_us_pct": -0.95,
+      "unemployment_pct": 3.04,
+      "macro_affordability_rank": 12
+    },
+    {
+      "slug": "scotland",
+      "country": "Scotland",
+      "iso2": "GB",
+      "iso3": "GBR",
+      "iso3_unit": "GBR-SCT",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/scotland",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/scotland",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CALC",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "macro_affordability_score": 49.45,
+      "price_level_index_us_100": 92.4,
+      "gdp_pc_ppp_usd": 64693.0,
+      "purchasing_power_ratio": 2.54,
+      "inflation_pct": 3.9,
+      "inflation_gap_vs_us_pct": 0.95,
+      "unemployment_pct": 4.75,
+      "macro_affordability_rank": 97
+    },
+    {
+      "slug": "serbia",
+      "country": "Serbia",
+      "iso2": "RS",
+      "iso3": "SRB",
+      "iso3_unit": "SRB",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/serbia",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/serbia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CALC",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "macro_affordability_score": 65.81,
+      "price_level_index_us_100": 50.9,
+      "gdp_pc_ppp_usd": 34447.0,
+      "purchasing_power_ratio": 2.51,
+      "inflation_pct": 3.9,
+      "inflation_gap_vs_us_pct": 0.95,
+      "unemployment_pct": 7.12,
+      "macro_affordability_rank": 46
+    },
+    {
+      "slug": "singapore",
+      "country": "Singapore",
+      "iso2": "SG",
+      "iso3": "SGP",
+      "iso3_unit": "SGP",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/singapore",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/singapore",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CALC",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "macro_affordability_score": 68.89,
+      "price_level_index_us_100": 78.3,
+      "gdp_pc_ppp_usd": 163354.0,
+      "purchasing_power_ratio": 7.61,
+      "inflation_pct": 0.9,
+      "inflation_gap_vs_us_pct": -2.05,
+      "unemployment_pct": 2.82,
+      "macro_affordability_rank": 31
+    },
+    {
+      "slug": "slovakia",
+      "country": "Slovakia",
+      "iso2": "SK",
+      "iso3": "SVK",
+      "iso3_unit": "SVK",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/slovakia",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/slovakia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CALC",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "macro_affordability_score": 61.1,
+      "price_level_index_us_100": 63.9,
+      "gdp_pc_ppp_usd": 49303.0,
+      "purchasing_power_ratio": 2.84,
+      "inflation_pct": 4.0,
+      "inflation_gap_vs_us_pct": 1.05,
+      "unemployment_pct": 5.36,
+      "macro_affordability_rank": 72
+    },
+    {
+      "slug": "slovenia",
+      "country": "Slovenia",
+      "iso2": "SI",
+      "iso3": "SVN",
+      "iso3_unit": "SVN",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/slovenia",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/slovenia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CALC",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "macro_affordability_score": 62.7,
+      "price_level_index_us_100": 67.0,
+      "gdp_pc_ppp_usd": 59764.0,
+      "purchasing_power_ratio": 3.27,
+      "inflation_pct": 2.4,
+      "inflation_gap_vs_us_pct": -0.55,
+      "unemployment_pct": 3.17,
+      "macro_affordability_rank": 65
+    },
+    {
+      "slug": "south-africa",
+      "country": "South Africa",
+      "iso2": "ZA",
+      "iso3": "ZAF",
+      "iso3_unit": "ZAF",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/south-africa",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/south-africa",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CALC",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "macro_affordability_score": 68.42,
+      "price_level_index_us_100": 43.3,
+      "gdp_pc_ppp_usd": 16540.0,
+      "purchasing_power_ratio": 1.43,
+      "inflation_pct": 3.2,
+      "inflation_gap_vs_us_pct": 0.25,
+      "unemployment_pct": 32.39,
+      "macro_affordability_rank": 33
+    },
+    {
+      "slug": "south-korea",
+      "country": "South Korea",
+      "iso2": "KR",
+      "iso3": "KOR",
+      "iso3_unit": "KOR",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/south-korea",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/south-korea",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CALC",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "macro_affordability_score": 65.82,
+      "price_level_index_us_100": 61.9,
+      "gdp_pc_ppp_usd": 63441.0,
+      "purchasing_power_ratio": 3.78,
+      "inflation_pct": 2.1,
+      "inflation_gap_vs_us_pct": -0.85,
+      "unemployment_pct": 2.68,
+      "macro_affordability_rank": 45
+    },
+    {
+      "slug": "spain",
+      "country": "Spain",
+      "iso2": "ES",
+      "iso3": "ESP",
+      "iso3_unit": "ESP",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/spain",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/spain",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CALC",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "macro_affordability_score": 61.54,
+      "price_level_index_us_100": 68.7,
+      "gdp_pc_ppp_usd": 59868.0,
+      "purchasing_power_ratio": 3.2,
+      "inflation_pct": 2.7,
+      "inflation_gap_vs_us_pct": -0.25,
+      "unemployment_pct": 10.38,
+      "macro_affordability_rank": 69
+    },
+    {
+      "slug": "sri-lanka",
+      "country": "Sri Lanka",
+      "iso2": "LK",
+      "iso3": "LKA",
+      "iso3_unit": "LKA",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/sri-lanka",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/sri-lanka",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CALC",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "macro_affordability_score": 80.82,
+      "price_level_index_us_100": 27.0,
+      "gdp_pc_ppp_usd": 17065.0,
+      "purchasing_power_ratio": 2.46,
+      "inflation_pct": -4.8,
+      "inflation_gap_vs_us_pct": -7.75,
+      "unemployment_pct": 4.0,
+      "macro_affordability_rank": 1
+    },
+    {
+      "slug": "sweden",
+      "country": "Sweden",
+      "iso2": "SE",
+      "iso3": "SWE",
+      "iso3_unit": "SWE",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/sweden",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/sweden",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CALC",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "macro_affordability_score": 55.11,
+      "price_level_index_us_100": 90.5,
+      "gdp_pc_ppp_usd": 72529.0,
+      "purchasing_power_ratio": 2.9,
+      "inflation_pct": 0.7,
+      "inflation_gap_vs_us_pct": -2.25,
+      "unemployment_pct": 8.69,
+      "macro_affordability_rank": 80
+    },
+    {
+      "slug": "switzerland",
+      "country": "Switzerland",
+      "iso2": "CH",
+      "iso3": "CHE",
+      "iso3_unit": "CHE",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/switzerland",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/switzerland",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CALC",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "macro_affordability_score": 41.14,
+      "price_level_index_us_100": 128.2,
+      "gdp_pc_ppp_usd": 102513.0,
+      "purchasing_power_ratio": 2.89,
+      "inflation_pct": 0.2,
+      "inflation_gap_vs_us_pct": -2.75,
+      "unemployment_pct": 4.87,
+      "macro_affordability_rank": 105
+    },
+    {
+      "slug": "taiwan",
+      "country": "Taiwan",
+      "iso2": "TW",
+      "iso3": "TWN",
+      "iso3_unit": "TWN",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/taiwan",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/taiwan",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CALC",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "macro_affordability_score": null,
+      "price_level_index_us_100": null,
+      "gdp_pc_ppp_usd": null,
+      "purchasing_power_ratio": null,
+      "inflation_pct": null,
+      "inflation_gap_vs_us_pct": null,
+      "unemployment_pct": null,
+      "macro_affordability_rank": null
+    },
+    {
+      "slug": "tanzania",
+      "country": "Tanzania",
+      "iso2": "TZ",
+      "iso3": "TZA",
+      "iso3_unit": "TZA",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/tanzania",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/tanzania",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CALC",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "macro_affordability_score": 75.66,
+      "price_level_index_us_100": 25.3,
+      "gdp_pc_ppp_usd": 4471.0,
+      "purchasing_power_ratio": 0.67,
+      "inflation_pct": 3.3,
+      "inflation_gap_vs_us_pct": 0.35,
+      "unemployment_pct": null,
+      "macro_affordability_rank": 7
+    },
+    {
+      "slug": "thailand",
+      "country": "Thailand",
+      "iso2": "TH",
+      "iso3": "THA",
+      "iso3_unit": "THA",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/thailand",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/thailand",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CALC",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "macro_affordability_score": 78.64,
+      "price_level_index_us_100": 32.3,
+      "gdp_pc_ppp_usd": 26250.0,
+      "purchasing_power_ratio": 3.11,
+      "inflation_pct": -0.1,
+      "inflation_gap_vs_us_pct": -3.05,
+      "unemployment_pct": 0.78,
+      "macro_affordability_rank": 2
+    },
+    {
+      "slug": "trinidad-and-tobago",
+      "country": "Trinidad and Tobago",
+      "iso2": "TT",
+      "iso3": "TTO",
+      "iso3_unit": "TTO",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/trinidad-and-tobago",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/trinidad-and-tobago",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CALC",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "macro_affordability_score": 66.89,
+      "price_level_index_us_100": 56.9,
+      "gdp_pc_ppp_usd": 37335.0,
+      "purchasing_power_ratio": 2.43,
+      "inflation_pct": 1.0,
+      "inflation_gap_vs_us_pct": -1.95,
+      "unemployment_pct": 3.33,
+      "macro_affordability_rank": 39
+    },
+    {
+      "slug": "turkey",
+      "country": "Turkey",
+      "iso2": "TR",
+      "iso3": "TUR",
+      "iso3_unit": "TUR",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/turkey",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/turkey",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CALC",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "macro_affordability_score": 50.26,
+      "price_level_index_us_100": 45.0,
+      "gdp_pc_ppp_usd": 45446.0,
+      "purchasing_power_ratio": 3.78,
+      "inflation_pct": 34.9,
+      "inflation_gap_vs_us_pct": 31.95,
+      "unemployment_pct": 8.52,
+      "macro_affordability_rank": 95
+    },
+    {
+      "slug": "turks-and-caicos",
+      "country": "Turks and Caicos",
+      "iso2": "TC",
+      "iso3": "TCA",
+      "iso3_unit": "TCA",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/turks-and-caicos",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/turks-and-caicos",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CALC",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "macro_affordability_score": null,
+      "price_level_index_us_100": 131.7,
+      "gdp_pc_ppp_usd": 40515.0,
+      "purchasing_power_ratio": 1.11,
+      "inflation_pct": null,
+      "inflation_gap_vs_us_pct": null,
+      "unemployment_pct": null,
+      "macro_affordability_rank": null
+    },
+    {
+      "slug": "united-arab-emirates",
+      "country": "United Arab Emirates",
+      "iso2": "AE",
+      "iso3": "ARE",
+      "iso3_unit": "ARE",
+      "region": "Middle East",
+      "hub_url": "https://pastcustoms.com/expat/united-arab-emirates",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/united-arab-emirates",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CALC",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "macro_affordability_score": 65.73,
+      "price_level_index_us_100": 68.8,
+      "gdp_pc_ppp_usd": 84730.0,
+      "purchasing_power_ratio": 4.51,
+      "inflation_pct": 1.3,
+      "inflation_gap_vs_us_pct": -1.65,
+      "unemployment_pct": 2.17,
+      "macro_affordability_rank": 48
+    },
+    {
+      "slug": "uruguay",
+      "country": "Uruguay",
+      "iso2": "UY",
+      "iso3": "URY",
+      "iso3_unit": "URY",
+      "region": "South America",
+      "hub_url": "https://pastcustoms.com/expat/uruguay",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/uruguay",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CALC",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "macro_affordability_score": 55.1,
+      "price_level_index_us_100": 72.5,
+      "gdp_pc_ppp_usd": 38315.0,
+      "purchasing_power_ratio": 1.96,
+      "inflation_pct": 4.7,
+      "inflation_gap_vs_us_pct": 1.75,
+      "unemployment_pct": 7.52,
+      "macro_affordability_rank": 81
+    },
+    {
+      "slug": "vietnam",
+      "country": "Vietnam",
+      "iso2": "VN",
+      "iso3": "VNM",
+      "iso3_unit": "VNM",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/vietnam",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/vietnam",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CALC",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "macro_affordability_score": 74.85,
+      "price_level_index_us_100": 29.6,
+      "gdp_pc_ppp_usd": 18088.0,
+      "purchasing_power_ratio": 2.36,
+      "inflation_pct": 3.3,
+      "inflation_gap_vs_us_pct": 0.35,
+      "unemployment_pct": 1.52,
+      "macro_affordability_rank": 10
+    },
+    {
+      "slug": "wales",
+      "country": "Wales",
+      "iso2": "GB",
+      "iso3": "GBR",
+      "iso3_unit": "GBR-WLS",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/wales",
+      "receipts": [
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/wales",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CALC",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "macro_affordability_score": 49.45,
+      "price_level_index_us_100": 92.4,
+      "gdp_pc_ppp_usd": 64693.0,
+      "purchasing_power_ratio": 2.54,
+      "inflation_pct": 3.9,
+      "inflation_gap_vs_us_pct": 0.95,
+      "unemployment_pct": 4.75,
+      "macro_affordability_rank": 97
+    }
+  ]
+}
