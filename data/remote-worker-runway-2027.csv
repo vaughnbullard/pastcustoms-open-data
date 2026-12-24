@@ -1,0 +1,114 @@
+slug,country,iso2,iso3,iso3_unit,region,hub_url,nomad_runway_rank,nomad_runway_score,cost_data_available,dnv_monthly_usd,solo_modest_usd,runway_ratio,tax_system,special_expat_regime,us_income_tax_treaty,components_used,receipts_count,oldest_verified_date
+albania,Albania,AL,ALB,ALB,Europe,https://pastcustoms.com/expat/albania,108,24.48,true,873,1223,1.4,Worldwide,Digital Mobile Worker 12-Month Non-Resident Treatment,false,"ratio,cost,treaty",7,2026-12-20
+andorra,Andorra,AD,AND,AND,Europe,https://pastcustoms.com/expat/andorra,54,59.22,true,4647,1724,0.37,Worldwide,10% Top IRPF Cap & 0% Wealth/Inheritance Tax,false,"ratio,cost,treaty",7,2026-12-20
+antigua-and-barbuda,Antigua and Barbuda,AG,ATG,ATG,Central America & Caribbean,https://pastcustoms.com/expat/antigua-and-barbuda,80,54.55,true,4167,1856,0.45,Territorial,Zero Personal Income Tax (Abolished 2016); Permanent Tax Residency Scheme,false,"ratio,cost,treaty",7,2026-12-20
+argentina,Argentina,AR,ARG,ARG,South America,https://pastcustoms.com/expat/argentina,84,53.87,true,,1021,,Worldwide,None,false,"cost,treaty",8,2026-12-20
+armenia,Armenia,AM,ARM,ARM,Europe,https://pastcustoms.com/expat/armenia,10,86.21,true,,908,,Worldwide,Armenia IT Sector & Small Business Regimes,true,"cost,treaty",7,2026-12-20
+aruba,Aruba,AW,ABW,ABW,Central America & Caribbean,https://pastcustoms.com/expat/aruba,107,32.49,true,,1934,,Worldwide,Aruba 10% Pensionado Tax Facility,false,"cost,treaty",7,2026-12-20
+australia,Australia,AU,AUS,AUS,Oceania,https://pastcustoms.com/expat/australia,72,57.1,true,,2168,,Worldwide,Temporary Resident Tax Concession,true,"cost,treaty",6,2026-12-20
+austria,Austria,AT,AUT,AUT,Europe,https://pastcustoms.com/expat/austria,48,62.33,true,,1963,,Worldwide,Zuzugsbeguenstigung (Inward Migration Allowance),true,"cost,treaty",7,2026-12-20
+bahamas,Bahamas,BS,BHS,BHS,Central America & Caribbean,https://pastcustoms.com/expat/bahamas,109,19.14,true,,2511,,Territorial,None,false,"cost,treaty",7,2026-12-20
+bahrain,Bahrain,BH,BHR,BHR,Middle East,https://pastcustoms.com/expat/bahrain,89,51.95,true,,1092,,Territorial,0% Personal Income & Capital Gains Tax,false,"cost,treaty",7,2026-12-20
+barbados,Barbados,BB,BRB,BRB,Central America & Caribbean,https://pastcustoms.com/expat/barbados,98,44.7,true,4167,3054,0.73,Remittance,12-Month Barbados Welcome Stamp Tax Exemption; Non-Domiciled Remittance Basis,true,"ratio,cost,treaty",7,2026-12-20
+belgium,Belgium,BE,BEL,BEL,Europe,https://pastcustoms.com/expat/belgium,50,61.02,true,,1999,,Worldwide,Belgian Special Tax Regime for Inbound Taxpayers (BBIB / BBIO),true,"cost,treaty",6,2026-12-20
+belize,Belize,BZ,BLZ,BLZ,Central America & Caribbean,https://pastcustoms.com/expat/belize,31,72.09,true,6250,1208,0.19,Territorial,Qualified Retired Persons (QRP) Program,false,"ratio,cost,treaty",8,2026-12-20
+bermuda,Bermuda,BM,BMU,BMU,Central America & Caribbean,https://pastcustoms.com/expat/bermuda,111,0.0,true,,3341,,Territorial,Work from Bermuda Payroll Tax Exemption,false,"cost,treaty",7,2026-12-20
+bolivia,Bolivia,BO,BOL,BOL,South America,https://pastcustoms.com/expat/bolivia,71,57.25,true,,872,,Territorial,Territorial Taxation (Law 843),false,"cost,treaty",7,2026-12-20
+bosnia-and-herzegovina,Bosnia and Herzegovina,BA,BIH,BIH,Europe,https://pastcustoms.com/expat/bosnia-and-herzegovina,81,54.41,true,,965,,Worldwide,Flat 10% Personal & Corporate Income Tax,false,"cost,treaty",7,2026-12-20
+brazil,Brazil,BR,BRA,BRA,South America,https://pastcustoms.com/expat/brazil,79,54.64,true,1500,1036,0.69,Worldwide,None,false,"ratio,cost,treaty",7,2026-12-20
+bulgaria,Bulgaria,BG,BGR,BGR,Europe,https://pastcustoms.com/expat/bulgaria,4,95.01,true,2510,505,0.2,Worldwide,10% Flat Personal Income Tax,true,"ratio,cost,treaty",6,2026-12-20
+cambodia,Cambodia,KH,KHM,KHM,Asia,https://pastcustoms.com/expat/cambodia,60,58.55,true,,807,,Worldwide,None,false,"cost,treaty",8,2026-12-20
+canada,Canada,CA,CAN,CAN,North America,https://pastcustoms.com/expat/canada,53,59.39,true,,2069,,Worldwide,None,true,"cost,treaty",6,2026-12-20
+cape-verde,Cape Verde,CV,CPV,CPV,Africa,https://pastcustoms.com/expat/cape-verde,95,49.06,true,,1138,,Worldwide,Remote Working Cabo Verde Foreign Income Exemption,false,"cost,treaty",7,2026-12-20
+cayman-islands,Cayman Islands,KY,CYM,CYM,Central America & Caribbean,https://pastcustoms.com/expat/cayman-islands,99,40.86,true,8333,3247,0.39,Territorial,None,false,"ratio,cost,treaty",7,2026-12-20
+chile,Chile,CL,CHL,CHL,South America,https://pastcustoms.com/expat/chile,15,80.64,true,,1155,,Worldwide,3-Year Foreign-Source Income Exemption (Art. 3 LIR),true,"cost,treaty",7,2026-12-20
+colombia,Colombia,CO,COL,COL,South America,https://pastcustoms.com/expat/colombia,56,59.18,true,1514,917,0.61,Worldwide,None,false,"ratio,cost,treaty",8,2026-12-20
+costa-rica,Costa Rica,CR,CRI,CRI,Central America & Caribbean,https://pastcustoms.com/expat/costa-rica,59,58.86,true,3000,1397,0.47,Territorial,Territorial Taxation (Law 7092),false,"ratio,cost,treaty",7,2026-12-20
+croatia,Croatia,HR,HRV,HRV,Europe,https://pastcustoms.com/expat/croatia,43,63.41,true,3520,1327,0.38,Worldwide,Digital Nomad Income Tax Exemption,false,"ratio,cost,treaty",6,2026-12-20
+curacao,Curacao,CW,CUW,CUW,Central America & Caribbean,https://pastcustoms.com/expat/curacao,105,35.65,true,,1798,,Worldwide,Curacao 10% Penshonado Regime & @HOME Exemption,false,"cost,treaty",7,2026-12-20
+cyprus,Cyprus,CY,CYP,CYP,Europe,https://pastcustoms.com/expat/cyprus,23,75.02,true,3739,1519,0.41,Worldwide,Non-Domiciled (Non-Dom) Regime & 50% Employment Exemption,true,"ratio,cost,treaty",6,2026-12-20
+czech-republic,Czech Republic,CZ,CZE,CZE,Europe,https://pastcustoms.com/expat/czech-republic,30,72.63,true,3219,1517,0.47,Worldwide,None,true,"ratio,cost,treaty",7,2026-12-20
+denmark,Denmark,DK,DNK,DNK,Europe,https://pastcustoms.com/expat/denmark,90,51.59,true,,2397,,Worldwide,Researcher & High-Earner Tax Scheme (48E-F),true,"cost,treaty",6,2026-12-20
+dominica,Dominica,DM,DMA,DMA,Central America & Caribbean,https://pastcustoms.com/expat/dominica,34,67.25,true,4167,1223,0.29,Remittance,Work in Nature (WIN) Foreign Income Exemption,false,"ratio,cost,treaty",7,2026-12-20
+dominican-republic,Dominican Republic,DO,DOM,DOM,Central America & Caribbean,https://pastcustoms.com/expat/dominican-republic,69,57.62,true,,858,,Mixed,Law 171-07 Pensionado & Rentista Incentives,false,"cost,treaty",8,2026-12-20
+ecuador,Ecuador,EC,ECU,ECU,South America,https://pastcustoms.com/expat/ecuador,77,55.57,true,1446,984,0.68,Worldwide,None,false,"ratio,cost,treaty",7,2026-12-20
+egypt,Egypt,EG,EGY,EGY,Africa,https://pastcustoms.com/expat/egypt,1,100.0,true,,332,,Worldwide,Progressive Income Tax Cap (27.5%),true,"cost,treaty",7,2026-12-20
+el-salvador,El Salvador,SV,SLV,SLV,Central America & Caribbean,https://pastcustoms.com/expat/el-salvador,85,53.27,true,1460,1048,0.72,Territorial,Foreign-Source Income & Capital Inflow Exemption (2024 Reform); Innovation and Technology Manufacturing Law,false,"ratio,cost,treaty",7,2026-12-20
+england,England,GB,GBR,GBR-ENG,Europe,https://pastcustoms.com/expat/england,62,58.18,true,,2118,,Worldwide,4-Year Foreign Income and Gains (FIG) Regime,true,"cost,treaty",7,2026-12-20
+estonia,Estonia,EE,EST,EST,Europe,https://pastcustoms.com/expat/estonia,26,74.54,true,4807,1711,0.36,Worldwide,None,true,"ratio,cost,treaty",7,2026-12-20
+fiji,Fiji,FJ,FJI,FJI,Oceania,https://pastcustoms.com/expat/fiji,70,57.46,true,,854,,Worldwide,"FJD 30,000 Zero-Rate Bracket & Assured Income Permit",false,"cost,treaty",7,2026-12-20
+finland,Finland,FI,FIN,FIN,Europe,https://pastcustoms.com/expat/finland,57,59.17,true,,2074,,Worldwide,Foreign Key Employee Tax Regime,true,"cost,treaty",7,2026-12-20
+france,France,FR,FRA,FRA,Europe,https://pastcustoms.com/expat/france,42,63.42,true,,1899,,Worldwide,Impatriate Tax Regime (Art. 155 B CGI),true,"cost,treaty",8,2026-12-20
+georgia,Georgia,GE,GEO,GEO,Europe,https://pastcustoms.com/expat/georgia,9,86.92,true,,879,,Territorial,Small Business Status (1% Turnover Tax),true,"cost,treaty",6,2026-12-20
+germany,Germany,DE,DEU,DEU,Europe,https://pastcustoms.com/expat/germany,40,64.29,true,,1883,,Worldwide,None,true,"cost,treaty",7,2026-12-20
+ghana,Ghana,GH,GHA,GHA,Africa,https://pastcustoms.com/expat/ghana,76,55.77,true,,927,,Worldwide,GIPC Registered Enterprise Incentives,false,"cost,treaty",7,2026-12-20
+greece,Greece,GR,GRC,GRC,Europe,https://pastcustoms.com/expat/greece,22,75.79,true,3739,1487,0.4,Worldwide,7% Foreign Pensioner Flat Tax (Art. 5B) & 50% Inbound Worker Exemption (Art. 5C),true,"ratio,cost,treaty",6,2026-12-20
+grenada,Grenada,GD,GRD,GRD,Central America & Caribbean,https://pastcustoms.com/expat/grenada,97,44.87,true,,1308,,Remittance,Remittance-Basis Non-Dom & 0% Capital Gains,false,"cost,treaty",7,2026-12-20
+guatemala,Guatemala,GT,GTM,GTM,Central America & Caribbean,https://pastcustoms.com/expat/guatemala,82,54.19,true,,994,,Territorial,Territorial Taxation (Decree 10-2012),false,"cost,treaty",7,2026-12-20
+honduras,Honduras,HN,HND,HND,Central America & Caribbean,https://pastcustoms.com/expat/honduras,88,52.07,true,,1080,,Territorial,Territorial Taxation,false,"cost,treaty",7,2026-12-20
+hong-kong,Hong Kong,HK,HKG,HKG,Asia,https://pastcustoms.com/expat/hong-kong,102,38.22,true,,1687,,Territorial,Territorial Salaries Tax (15%-16% Standard Cap),false,"cost,treaty",7,2026-12-20
+hungary,Hungary,HU,HUN,HUN,Europe,https://pastcustoms.com/expat/hungary,46,62.87,true,3205,1298,0.4,Worldwide,None,false,"ratio,cost,treaty",8,2026-12-20
+iceland,Iceland,IS,ISL,ISL,Europe,https://pastcustoms.com/expat/iceland,58,59.08,true,7845,3003,0.38,Worldwide,Iceland 25% Foreign Expert Income Tax Deduction,true,"ratio,cost,treaty",7,2026-12-20
+india,India,IN,IND,IND,Asia,https://pastcustoms.com/expat/india,2,96.13,true,,478,,Worldwide,Resident but Not Ordinarily Resident (RNOR),true,"cost,treaty",8,2026-12-20
+indonesia,Indonesia,ID,IDN,IDN,Asia,https://pastcustoms.com/expat/indonesia,3,95.91,true,5000,666,0.13,Worldwide,4-Year Territorial Exemption for Qualifying Skilled Foreigners (Omnibus Law),true,"ratio,cost,treaty",6,2026-12-20
+ireland,Ireland,IE,IRL,IRL,Europe,https://pastcustoms.com/expat/ireland,86,52.9,true,,2353,,Remittance,Non-Domiciled Remittance Basis; Special Assignee Relief Programme (SARP),true,"cost,treaty",7,2026-12-20
+israel,Israel,IL,ISR,ISR,Middle East,https://pastcustoms.com/expat/israel,92,50.83,true,,2440,,Worldwide,10-Year Aliyah / New Immigrant (Olim) Foreign Income Exemption,true,"cost,treaty",7,2026-12-20
+italy,Italy,IT,ITA,ITA,Europe,https://pastcustoms.com/expat/italy,41,63.54,true,2493,1655,0.66,Worldwide,7% Foreign Pensioner Flat Tax (Art. 24-ter TUIR); Impatriati Regime (2024 Reform); HNWI Lump-Sum Regime (Art. 24-bis TUIR),true,"ratio,cost,treaty",8,2026-12-20
+jamaica,Jamaica,JM,JAM,JAM,Central America & Caribbean,https://pastcustoms.com/expat/jamaica,24,74.92,true,,1398,,Worldwide,Senior and Pensioner Statutory Income Tax Exemption,true,"cost,treaty",7,2026-12-20
+japan,Japan,JP,JPN,JPN,Asia,https://pastcustoms.com/expat/japan,16,78.78,true,5155,1569,0.3,Remittance,Non-Permanent Resident (NPR) 5-Year Remittance Rule,true,"ratio,cost,treaty",6,2026-12-20
+jordan,Jordan,JO,JOR,JOR,Middle East,https://pastcustoms.com/expat/jordan,83,54.14,true,,999,,Territorial,Aqaba Special Economic Zone (ASEZA) 5% Corporate Tax,false,"cost,treaty",7,2026-12-20
+kenya,Kenya,KE,KEN,KEN,Africa,https://pastcustoms.com/expat/kenya,18,78.22,true,4583,761,0.17,Territorial,Source-Based Foreign Passive Income Treatment,false,"ratio,cost,treaty",7,2026-12-20
+laos,Laos,LA,LAO,LAO,Asia,https://pastcustoms.com/expat/laos,45,62.92,true,,618,,Worldwide,None,false,"cost,treaty",7,2026-12-20
+latvia,Latvia,LV,LVA,LVA,Europe,https://pastcustoms.com/expat/latvia,14,80.97,true,4847,1402,0.29,Worldwide,None,true,"ratio,cost,treaty",7,2026-12-20
+lithuania,Lithuania,LT,LTU,LTU,Europe,https://pastcustoms.com/expat/lithuania,25,74.7,true,,1403,,Worldwide,None,true,"cost,treaty",6,2026-12-20
+luxembourg,Luxembourg,LU,LUX,LUX,Europe,https://pastcustoms.com/expat/luxembourg,78,54.81,true,,2266,,Worldwide,Luxembourg Impatriate Tax Regime,true,"cost,treaty",6,2026-12-20
+malaysia,Malaysia,MY,MYS,MYS,Asia,https://pastcustoms.com/expat/malaysia,32,71.12,true,2000,730,0.36,Territorial,"Foreign-Source Income (FSI) Exemption for Resident Individuals (through Dec 31, 2036)",false,"ratio,cost,treaty",7,2026-12-20
+malta,Malta,MT,MLT,MLT,Europe,https://pastcustoms.com/expat/malta,27,74.06,true,3739,1573,0.42,Remittance,Non-Domiciled Remittance Basis; Global Residence Programme (GRP),true,"ratio,cost,treaty",8,2026-12-20
+mauritius,Mauritius,MU,MUS,MUS,Africa,https://pastcustoms.com/expat/mauritius,73,56.9,true,1500,972,0.65,Remittance,Remittance Basis & Zero Capital Gains Tax,false,"ratio,cost,treaty",7,2026-12-20
+mexico,Mexico,MX,MEX,MEX,Central America & Caribbean,https://pastcustoms.com/expat/mexico,21,76.5,true,,1309,,Worldwide,None,true,"cost,treaty",7,2026-12-20
+monaco,Monaco,MC,MCO,MCO,Europe,https://pastcustoms.com/expat/monaco,,,false,,,,Territorial,0% Local Personal Income Tax (Non-French Residents),false,insufficient_coverage,7,2026-12-20
+mongolia,Mongolia,MN,MNG,MNG,Asia,https://pastcustoms.com/expat/mongolia,51,60.4,true,,727,,Worldwide,None,false,"cost,treaty",7,2026-12-20
+montenegro,Montenegro,ME,MNE,MNE,Europe,https://pastcustoms.com/expat/montenegro,66,58.07,true,1923,1110,0.58,Worldwide,Montenegro Digital Nomad Foreign-Income Tax Exemption,false,"ratio,cost,treaty",6,2026-12-20
+morocco,Morocco,MA,MAR,MAR,Africa,https://pastcustoms.com/expat/morocco,36,65.98,true,1159,940,0.81,Worldwide,80% Foreign Pension Tax Rebate,true,"ratio,cost,treaty",7,2026-12-20
+namibia,Namibia,NA,NAM,NAM,Africa,https://pastcustoms.com/expat/namibia,37,65.03,true,2000,915,0.46,Territorial,Source-Based Foreign Passive Income Exemption,false,"ratio,cost,treaty",7,2026-12-20
+nepal,Nepal,NP,NPL,NPL,Asia,https://pastcustoms.com/expat/nepal,44,62.96,true,,616,,Worldwide,None,false,"cost,treaty",7,2026-12-20
+netherlands,Netherlands,NL,NLD,NLD,Europe,https://pastcustoms.com/expat/netherlands,49,61.29,true,,2006,,Worldwide,Expat Ruling (30% Ruling moving to 27% in 2027),true,"cost,treaty",6,2026-12-20
+new-zealand,New Zealand,NZ,NZL,NZL,Oceania,https://pastcustoms.com/expat/new-zealand,52,60.09,true,,2039,,Worldwide,Transitional Tax Resident 4-Year Foreign Income Exemption,true,"cost,treaty",6,2026-12-20
+nicaragua,Nicaragua,NI,NIC,NIC,Central America & Caribbean,https://pastcustoms.com/expat/nicaragua,61,58.39,true,,813,,Territorial,Law 694 Territorial Exemption & Customs Relief,false,"cost,treaty",7,2026-12-20
+north-macedonia,North Macedonia,MK,MKD,MKD,Europe,https://pastcustoms.com/expat/north-macedonia,74,56.21,true,,893,,Worldwide,Flat 10% UJP Personal & Corporate Tax,false,"cost,treaty",7,2026-12-20
+northern-ireland,Northern Ireland,GB,GBR,GBR-NIR,Europe,https://pastcustoms.com/expat/northern-ireland,62,58.18,true,,2120,,Worldwide,UK 4-Year Foreign Income & Gains (FIG) Regime,true,"cost,treaty",6,2026-12-20
+norway,Norway,NO,NOR,NOR,Europe,https://pastcustoms.com/expat/norway,75,56.12,true,,2233,,Worldwide,PAYE Scheme for Foreign Workers,true,"cost,treaty",7,2026-12-20
+oman,Oman,OM,OMN,OMN,Middle East,https://pastcustoms.com/expat/oman,87,52.77,true,,1058,,Territorial,0% PIT Through 2027 (5% High-Earner PIT Planned 2028),false,"cost,treaty",7,2026-12-20
+panama,Panama,PA,PAN,PAN,Central America & Caribbean,https://pastcustoms.com/expat/panama,35,66.28,true,3000,1119,0.37,Territorial,Territorial Taxation (Fiscal Code Art. 694) & Pensionado,false,"ratio,cost,treaty",8,2026-12-20
+paraguay,Paraguay,PY,PRY,PRY,South America,https://pastcustoms.com/expat/paraguay,68,57.78,true,,853,,Territorial,Territorial Taxation (Law 6380/2019),false,"cost,treaty",7,2026-12-20
+peru,Peru,PE,PER,PER,South America,https://pastcustoms.com/expat/peru,94,49.12,true,,1200,,Worldwide,None,false,"cost,treaty",8,2026-12-20
+philippines,Philippines,PH,PHL,PHL,Asia,https://pastcustoms.com/expat/philippines,7,89.09,true,,782,,Territorial,Resident Alien Territorial Rule (NIRC Sec. 23),true,"cost,treaty",6,2026-12-20
+poland,Poland,PL,POL,POL,Europe,https://pastcustoms.com/expat/poland,17,78.63,true,,1240,,Worldwide,Return Relief (Ulga na powrot),true,"cost,treaty",7,2026-12-20
+portugal,Portugal,PT,PRT,PRT,Europe,https://pastcustoms.com/expat/portugal,20,77.14,true,3931,1474,0.37,Worldwide,IFICI / NHR 2.0 (Scientific Research & Innovation Incentive),true,"ratio,cost,treaty",7,2026-12-20
+qatar,Qatar,QA,QAT,QAT,Middle East,https://pastcustoms.com/expat/qatar,103,37.29,true,,1726,,Territorial,None,false,"cost,treaty",7,2026-12-20
+romania,Romania,RO,ROU,ROU,Europe,https://pastcustoms.com/expat/romania,8,87.83,true,5175,1092,0.21,Worldwide,10% Flat Personal Income Tax & Digital Nomad Tax Exemption,true,"ratio,cost,treaty",6,2026-12-20
+rwanda,Rwanda,RW,RWA,RWA,Africa,https://pastcustoms.com/expat/rwanda,39,64.33,true,,558,,Worldwide,Kigali International Financial Centre & RDB Investor Incentives,false,"cost,treaty",7,2026-12-20
+saint-kitts-and-nevis,Saint Kitts and Nevis,KN,KNA,KNA,Central America & Caribbean,https://pastcustoms.com/expat/saint-kitts-and-nevis,106,35.22,true,,1699,,Territorial,"0% Personal Income, Capital Gains & Inheritance Tax",false,"cost,treaty",7,2026-12-20
+saint-lucia,Saint Lucia,LC,LCA,LCA,Central America & Caribbean,https://pastcustoms.com/expat/saint-lucia,96,46.34,true,,1336,,Remittance,Non-Domiciled Remittance Basis,false,"cost,treaty",7,2026-12-20
+saudi-arabia,Saudi Arabia,SA,SAU,SAU,Middle East,https://pastcustoms.com/expat/saudi-arabia,91,51.35,true,,1118,,Territorial,None,false,"cost,treaty",7,2026-12-20
+scotland,Scotland,GB,GBR,GBR-SCT,Europe,https://pastcustoms.com/expat/scotland,62,58.18,true,,2120,,Worldwide,UK 4-Year Foreign Income & Gains (FIG) Regime,true,"cost,treaty",6,2026-12-20
+serbia,Serbia,RS,SRB,SRB,Europe,https://pastcustoms.com/expat/serbia,93,50.81,true,,1142,,Worldwide,Newly Settled Taxpayer 70% Base Reduction,false,"cost,treaty",7,2026-12-20
+singapore,Singapore,SG,SGP,SGP,Asia,https://pastcustoms.com/expat/singapore,104,35.88,true,,1789,,Territorial,Territorial Tax System & 0% Capital Gains / Foreign Income Exemption,false,"cost,treaty",6,2026-12-20
+slovakia,Slovakia,SK,SVK,SVK,Europe,https://pastcustoms.com/expat/slovakia,28,73.72,true,,1449,,Worldwide,None,true,"cost,treaty",5,2026-12-20
+slovenia,Slovenia,SI,SVN,SVN,Europe,https://pastcustoms.com/expat/slovenia,29,73.42,true,3418,1522,0.45,Worldwide,None,true,"ratio,cost,treaty",6,2026-12-20
+south-africa,South Africa,ZA,ZAF,ZAF,Africa,https://pastcustoms.com/expat/south-africa,11,85.0,true,3052,962,0.32,Worldwide,Remote Work Visa SARS Registration Exemption (<183 Days),true,"ratio,cost,treaty",7,2026-12-20
+south-korea,South Korea,KR,KOR,KOR,Asia,https://pastcustoms.com/expat/south-korea,13,82.29,true,5476,1400,0.26,Worldwide,19% Flat Income Tax for Foreign Workers & 5-Year Foreign-Source Rule,true,"ratio,cost,treaty",6,2026-12-20
+spain,Spain,ES,ESP,ESP,Europe,https://pastcustoms.com/expat/spain,33,70.59,true,3043,1559,0.51,Worldwide,Beckham Law (Art. 93 LIRPF / Startups Law),true,"ratio,cost,treaty",8,2026-12-20
+sri-lanka,Sri Lanka,LK,LKA,LKA,Asia,https://pastcustoms.com/expat/sri-lanka,5,93.84,true,,578,,Worldwide,Foreign-Currency Remittance Exemptions (Export Services),true,"cost,treaty",7,2026-12-20
+sweden,Sweden,SE,SWE,SWE,Europe,https://pastcustoms.com/expat/sweden,54,59.22,true,,2085,,Worldwide,Expert Tax Relief (Forskarskattenamnden),true,"cost,treaty",6,2026-12-20
+switzerland,Switzerland,CH,CHE,CHE,Europe,https://pastcustoms.com/expat/switzerland,101,38.67,true,,2956,,Worldwide,"Expenditure-Based / Lump-Sum Taxation (Forfait Fiscal, Art. 14 DFTA)",true,"cost,treaty",7,2026-12-20
+taiwan,Taiwan,TW,TWN,TWN,Asia,https://pastcustoms.com/expat/taiwan,,,false,3333,,,Mixed,Foreign Special Professional (Gold Card) 50% Salary Exemption & IBT Foreign-Income Exclusion,false,insufficient_coverage,6,2026-12-20
+tanzania,Tanzania,TZ,TZA,TZA,Africa,https://pastcustoms.com/expat/tanzania,38,64.76,true,,556,,Worldwide,Short-Term Resident (First 2 Years) Foreign-Source Rule,false,"cost,treaty",7,2026-12-20
+thailand,Thailand,TH,THA,THA,Asia,https://pastcustoms.com/expat/thailand,6,90.95,true,,703,,Remittance,Long-Term Resident (LTR) Visa Foreign-Income Exemption & 17% Flat Rate,true,"cost,treaty",7,2026-12-20
+trinidad-and-tobago,Trinidad and Tobago,TT,TTO,TTO,Central America & Caribbean,https://pastcustoms.com/expat/trinidad-and-tobago,19,77.54,true,,1282,,Worldwide,None,true,"cost,treaty",7,2026-12-20
+turkey,Turkey,TR,TUR,TUR,Europe,https://pastcustoms.com/expat/turkey,12,84.14,true,3000,1002,0.33,Worldwide,80% Service-Export Income Tax Exemption (IT / Design / Engineering),true,"ratio,cost,treaty",7,2026-12-20
+turks-and-caicos,Turks and Caicos,TC,TCA,TCA,Central America & Caribbean,https://pastcustoms.com/expat/turks-and-caicos,110,6.76,true,,3048,,Territorial,"0% Personal Income, Capital Gains & Property Tax",false,"cost,treaty",7,2026-12-20
+united-arab-emirates,United Arab Emirates,AE,ARE,ARE,Middle East,https://pastcustoms.com/expat/united-arab-emirates,67,57.92,true,3500,1564,0.45,Territorial,0% Personal Income Tax,false,"ratio,cost,treaty",6,2026-12-20
+uruguay,Uruguay,UY,URY,URY,South America,https://pastcustoms.com/expat/uruguay,100,39.03,true,,1631,,Mixed,11-Year Foreign Passive Income Tax Holiday (Ley 20.446),false,"cost,treaty",8,2026-12-20
+vietnam,Vietnam,VN,VNM,VNM,Asia,https://pastcustoms.com/expat/vietnam,47,62.42,true,,640,,Worldwide,None,false,"cost,treaty",6,2026-12-20
+wales,Wales,GB,GBR,GBR-WLS,Europe,https://pastcustoms.com/expat/wales,62,58.18,true,,2120,,Worldwide,UK 4-Year Foreign Income & Gains (FIG) Regime,true,"cost,treaty",6,2026-12-20

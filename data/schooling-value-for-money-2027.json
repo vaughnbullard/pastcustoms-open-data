@@ -1,0 +1,5800 @@
+{
+  "_meta": {
+    "dataset_number": 28,
+    "slug": "schooling-value-for-money-2027",
+    "title": "2027 International Schooling Value for Money for US Families Abroad",
+    "group": "Group 4: Healthcare and Family",
+    "description": "Pairs median annual international school tuition with national OECD PISA math, reading, and science outcomes, public school access, and monthly childcare costs across 113 countries.",
+    "headline_press_angle": "Where international school tuition buys the strongest education outcomes for American families abroad.",
+    "methodology_note": "pisa_mean is the mean of available PISA Math, Reading, and Science scores. schooling_value = pisa_mean / (tuition_median_usd / 1000). Countries not participating in OECD PISA emit explicit null for pisa_mean and schooling_value while retaining tuition data.",
+    "author": "Vaughn Bullard",
+    "publisher": "Past Customs",
+    "canonical_url": "https://pastcustoms.com/research/schooling-value-for-money-2027",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "version": "1.0",
+    "formula_version": "1.0",
+    "generated_date": "2026-12-24",
+    "input_snapshot": "2026-12-24",
+    "country_count": 113,
+    "sources": [
+      {
+        "pillar": "FAM",
+        "name": "2027 Expat Family & International School Costs Index",
+        "url": "https://pastcustoms.com/research/expat-family-school-costs-2027",
+        "license": "CC BY 4.0"
+      },
+      {
+        "pillar": "QOL",
+        "name": "Past Customs Country Quality of Life Indicators",
+        "url": "https://pastcustoms.com/research",
+        "license": "CC BY 4.0"
+      },
+      {
+        "pillar": "AFF",
+        "name": "2027 US Expat Cost & Visa Affordability Index",
+        "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+        "license": "CC BY 4.0"
+      }
+    ],
+    "licenses": [
+      "CC BY 4.0"
+    ],
+    "null_policy": "Null means not published or not applicable. Never imputed, never coerced to zero, and excluded from ranks and percentiles.",
+    "pli_dependent_columns": [
+      "price_level_index_us_100"
+    ],
+    "display_columns": [
+      "schooling_value_rank",
+      "country",
+      "schooling_value",
+      "tuition_median_usd",
+      "pisa_mean",
+      "public_school_language",
+      "childcare_monthly_usd"
+    ],
+    "kpis": [
+      {
+        "value": "64 / 113",
+        "label": "PISA + Tuition Covered",
+        "sub": "Ranked on PISA points per $1,000 tuition"
+      },
+      {
+        "value": "113 / 113",
+        "label": "Tuition Benchmarks",
+        "sub": "Median annual USD international school tuition"
+      },
+      {
+        "value": "49 / 113",
+        "label": "Non-PISA Countries",
+        "sub": "Emit explicit null for schooling_value"
+      },
+      {
+        "value": "111 / 113",
+        "label": "PLI Context",
+        "sub": "Monaco & Taiwan emit null PLI"
+      }
+    ]
+  },
+  "columns": [
+    {
+      "key": "slug",
+      "label": "Slug",
+      "type": "string",
+      "unit": "",
+      "nullable": false,
+      "source": "REG",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "country",
+      "label": "Country",
+      "type": "string",
+      "unit": "",
+      "nullable": false,
+      "source": "REG",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "iso2",
+      "label": "ISO-2",
+      "type": "string",
+      "unit": "",
+      "nullable": false,
+      "source": "REG",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "iso3",
+      "label": "ISO-3",
+      "type": "string",
+      "unit": "",
+      "nullable": false,
+      "source": "QOL/CALC",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "iso3_unit",
+      "label": "ISO-3 Unit",
+      "type": "string",
+      "unit": "",
+      "nullable": false,
+      "source": "Crosswalk",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "region",
+      "label": "Region",
+      "type": "string",
+      "unit": "",
+      "nullable": false,
+      "source": "REG",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "hub_url",
+      "label": "Guide URL",
+      "type": "string",
+      "unit": "",
+      "nullable": false,
+      "source": "REG",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "schooling_value_rank",
+      "label": "Schooling Value Rank",
+      "type": "integer",
+      "unit": "rank",
+      "nullable": true,
+      "source": "Derived",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "schooling_value",
+      "label": "PISA Points per $1k Tuition",
+      "type": "number",
+      "unit": "ratio",
+      "nullable": true,
+      "source": "Derived",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "tuition_median_usd",
+      "label": "Median Intl Tuition ($/yr)",
+      "type": "number",
+      "unit": "usd_annual",
+      "nullable": true,
+      "source": "FAM",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "pisa_mean",
+      "label": "OECD PISA Mean",
+      "type": "number",
+      "unit": "score",
+      "nullable": true,
+      "source": "QOL",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "pisa_math",
+      "label": "PISA Math",
+      "type": "number",
+      "unit": "score",
+      "nullable": true,
+      "source": "QOL",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "pisa_read",
+      "label": "PISA Reading",
+      "type": "number",
+      "unit": "score",
+      "nullable": true,
+      "source": "QOL",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "pisa_sci",
+      "label": "PISA Science",
+      "type": "number",
+      "unit": "score",
+      "nullable": true,
+      "source": "QOL",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "public_school_access",
+      "label": "Public School Access",
+      "type": "string",
+      "unit": "",
+      "nullable": true,
+      "source": "FAM",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "public_school_language",
+      "label": "Public School Language",
+      "type": "string",
+      "unit": "",
+      "nullable": true,
+      "source": "FAM",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "childcare_monthly_usd",
+      "label": "Childcare ($/mo)",
+      "type": "number",
+      "unit": "usd_monthly",
+      "nullable": true,
+      "source": "FAM",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "price_level_index_us_100",
+      "label": "World Bank PLI (US=100)",
+      "type": "number",
+      "unit": "index",
+      "nullable": true,
+      "source": "AFF",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "receipts_count",
+      "label": "Source Receipts",
+      "type": "integer",
+      "unit": "count",
+      "nullable": false,
+      "source": "RCP",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "oldest_verified_date",
+      "label": "Oldest Verified",
+      "type": "string",
+      "unit": "date",
+      "nullable": false,
+      "source": "RCP",
+      "license": "CC BY 4.0"
+    }
+  ],
+  "rows": [
+    {
+      "slug": "albania",
+      "country": "Albania",
+      "iso2": "AL",
+      "iso3": "ALB",
+      "iso3_unit": "ALB",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/albania",
+      "receipts": [
+        {
+          "pillar": "FAM",
+          "url": "https://tirana.qsi.org/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://www.numbeo.com/cost-of-living/in/Tirana",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/albania",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "schooling_value": 25.33,
+      "tuition_median_usd": 14500,
+      "pisa_mean": 367.3,
+      "pisa_math": 368.0,
+      "pisa_read": 358.0,
+      "pisa_sci": 376.0,
+      "public_school_access": "Free for Legal Residents",
+      "public_school_language": "Albanian",
+      "childcare_monthly_usd": 342,
+      "price_level_index_us_100": 54.3,
+      "schooling_value_rank": 14
+    },
+    {
+      "slug": "andorra",
+      "country": "Andorra",
+      "iso2": "AD",
+      "iso3": "AND",
+      "iso3_unit": "AND",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/andorra",
+      "receipts": [
+        {
+          "pillar": "FAM",
+          "url": "https://www.britishcollegeandorra.com/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://www.numbeo.com/cost-of-living/in/Andorra la Vella",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/andorra",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "schooling_value": null,
+      "tuition_median_usd": 13353,
+      "pisa_mean": null,
+      "pisa_math": null,
+      "pisa_read": null,
+      "pisa_sci": null,
+      "public_school_access": "Free for Legal Residents",
+      "public_school_language": "Catalan, Spanish, or French (3 free public systems)",
+      "childcare_monthly_usd": 694,
+      "price_level_index_us_100": 75.6,
+      "schooling_value_rank": null
+    },
+    {
+      "slug": "antigua-and-barbuda",
+      "country": "Antigua and Barbuda",
+      "iso2": "AG",
+      "iso3": "ATG",
+      "iso3_unit": "ATG",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/antigua-and-barbuda",
+      "receipts": [
+        {
+          "pillar": "FAM",
+          "url": "https://www.islandacademy.com/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://www.numbeo.com/cost-of-living/in/St. John's",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/antigua-and-barbuda",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "schooling_value": null,
+      "tuition_median_usd": 11800,
+      "pisa_mean": null,
+      "pisa_math": null,
+      "pisa_read": null,
+      "pisa_sci": null,
+      "public_school_access": "Private / International Standard",
+      "public_school_language": "English",
+      "childcare_monthly_usd": 500,
+      "price_level_index_us_100": 81.2,
+      "schooling_value_rank": null
+    },
+    {
+      "slug": "argentina",
+      "country": "Argentina",
+      "iso2": "AR",
+      "iso3": "ARG",
+      "iso3_unit": "ARG",
+      "region": "South America",
+      "hub_url": "https://pastcustoms.com/expat/argentina",
+      "receipts": [
+        {
+          "pillar": "FAM",
+          "url": "https://www.state.gov/wp-content/uploads/2026/08/Buenos-Aires-2026-Fact-Sheet-Argentina.pdf",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://www.numbeo.com/cost-of-living/in/Buenos-Aires",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/argentina",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "schooling_value": 12.74,
+      "tuition_median_usd": 31000,
+      "pisa_mean": 395.0,
+      "pisa_math": 378.0,
+      "pisa_read": 401.0,
+      "pisa_sci": 406.0,
+      "public_school_access": "Free for Legal Residents",
+      "public_school_language": "Spanish",
+      "childcare_monthly_usd": 490,
+      "price_level_index_us_100": 45.3,
+      "schooling_value_rank": 59
+    },
+    {
+      "slug": "armenia",
+      "country": "Armenia",
+      "iso2": "AM",
+      "iso3": "ARM",
+      "iso3_unit": "ARM",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/armenia",
+      "receipts": [
+        {
+          "pillar": "FAM",
+          "url": "https://yerevan.qsi.org/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://www.numbeo.com/cost-of-living/in/Yerevan",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/armenia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "schooling_value": null,
+      "tuition_median_usd": 16500,
+      "pisa_mean": null,
+      "pisa_math": null,
+      "pisa_read": null,
+      "pisa_sci": null,
+      "public_school_access": "Free for Legal Residents",
+      "public_school_language": "Armenian",
+      "childcare_monthly_usd": 405,
+      "price_level_index_us_100": 41.0,
+      "schooling_value_rank": null
+    },
+    {
+      "slug": "aruba",
+      "country": "Aruba",
+      "iso2": "AW",
+      "iso3": "ABW",
+      "iso3_unit": "ABW",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/aruba",
+      "receipts": [
+        {
+          "pillar": "FAM",
+          "url": "https://www.isaruba.com/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://www.numbeo.com/cost-of-living/in/Oranjestad",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/aruba",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "schooling_value": null,
+      "tuition_median_usd": 16800,
+      "pisa_mean": null,
+      "pisa_math": null,
+      "pisa_read": null,
+      "pisa_sci": null,
+      "public_school_access": "Private / International Standard",
+      "public_school_language": "Dutch / Papiamento",
+      "childcare_monthly_usd": 480,
+      "price_level_index_us_100": 84.5,
+      "schooling_value_rank": null
+    },
+    {
+      "slug": "australia",
+      "country": "Australia",
+      "iso2": "AU",
+      "iso3": "AUS",
+      "iso3_unit": "AUS",
+      "region": "Oceania",
+      "hub_url": "https://pastcustoms.com/expat/australia",
+      "receipts": [
+        {
+          "pillar": "FAM",
+          "url": "https://www.igssyd.nsw.edu.au/enrolments/fees/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://www.numbeo.com/cost-of-living/in/Sydney",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/australia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "schooling_value": 34.97,
+      "tuition_median_usd": 14221,
+      "pisa_mean": 497.3,
+      "pisa_math": 487.0,
+      "pisa_read": 498.0,
+      "pisa_sci": 507.0,
+      "public_school_access": "Tuition for Non-Citizens",
+      "public_school_language": "English",
+      "childcare_monthly_usd": 1551,
+      "price_level_index_us_100": 94.4,
+      "schooling_value_rank": 4
+    },
+    {
+      "slug": "austria",
+      "country": "Austria",
+      "iso2": "AT",
+      "iso3": "AUT",
+      "iso3_unit": "AUT",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/austria",
+      "receipts": [
+        {
+          "pillar": "FAM",
+          "url": "https://www.state.gov/wp-content/uploads/2026/08/Vienna-2026-Fact-Sheet-Austria.pdf",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://www.numbeo.com/cost-of-living/in/Vienna",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/austria",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "schooling_value": 15.92,
+      "tuition_median_usd": 30536,
+      "pisa_mean": 486.0,
+      "pisa_math": 487.0,
+      "pisa_read": 480.0,
+      "pisa_sci": 491.0,
+      "public_school_access": "Free for Legal Residents",
+      "public_school_language": "German",
+      "childcare_monthly_usd": 361,
+      "price_level_index_us_100": 84.8,
+      "schooling_value_rank": 47
+    },
+    {
+      "slug": "bahamas",
+      "country": "Bahamas",
+      "iso2": "BS",
+      "iso3": "BHS",
+      "iso3_unit": "BHS",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/bahamas",
+      "receipts": [
+        {
+          "pillar": "FAM",
+          "url": "https://www.lcis.bs/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://www.numbeo.com/cost-of-living/in/Nassau",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/bahamas",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "schooling_value": null,
+      "tuition_median_usd": 26500,
+      "pisa_mean": null,
+      "pisa_math": null,
+      "pisa_read": null,
+      "pisa_sci": null,
+      "public_school_access": "Private / International Standard",
+      "public_school_language": "English",
+      "childcare_monthly_usd": 950,
+      "price_level_index_us_100": 109.0,
+      "schooling_value_rank": null
+    },
+    {
+      "slug": "bahrain",
+      "country": "Bahrain",
+      "iso2": "BH",
+      "iso3": "BHR",
+      "iso3_unit": "BHR",
+      "region": "Middle East",
+      "hub_url": "https://pastcustoms.com/expat/bahrain",
+      "receipts": [
+        {
+          "pillar": "FAM",
+          "url": "https://www.dodea.edu/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://www.numbeo.com/cost-of-living/in/Manama",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/bahrain",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "schooling_value": null,
+      "tuition_median_usd": 18500,
+      "pisa_mean": null,
+      "pisa_math": null,
+      "pisa_read": null,
+      "pisa_sci": null,
+      "public_school_access": "Private / International Standard",
+      "public_school_language": "Arabic",
+      "childcare_monthly_usd": 520,
+      "price_level_index_us_100": 48.8,
+      "schooling_value_rank": null
+    },
+    {
+      "slug": "barbados",
+      "country": "Barbados",
+      "iso2": "BB",
+      "iso3": "BRB",
+      "iso3_unit": "BRB",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/barbados",
+      "receipts": [
+        {
+          "pillar": "FAM",
+          "url": "https://www.codrington.edu.bb/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://www.numbeo.com/cost-of-living/in/Bridgetown",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/barbados",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "schooling_value": null,
+      "tuition_median_usd": 18500,
+      "pisa_mean": null,
+      "pisa_math": null,
+      "pisa_read": null,
+      "pisa_sci": null,
+      "public_school_access": "Private / International Standard",
+      "public_school_language": "English",
+      "childcare_monthly_usd": 650,
+      "price_level_index_us_100": 131.9,
+      "schooling_value_rank": null
+    },
+    {
+      "slug": "belgium",
+      "country": "Belgium",
+      "iso2": "BE",
+      "iso3": "BEL",
+      "iso3_unit": "BEL",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/belgium",
+      "receipts": [
+        {
+          "pillar": "FAM",
+          "url": "https://www.isb.be/admissions/tuition-and-fees",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://www.numbeo.com/cost-of-living/in/Brussels",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/belgium",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "schooling_value": 10.74,
+      "tuition_median_usd": 45294,
+      "pisa_mean": 486.3,
+      "pisa_math": 489.0,
+      "pisa_read": 479.0,
+      "pisa_sci": 491.0,
+      "public_school_access": "Free (Local Language)",
+      "public_school_language": "French or Dutch (German in East Belgium)",
+      "childcare_monthly_usd": 833,
+      "price_level_index_us_100": 87.2,
+      "schooling_value_rank": 62
+    },
+    {
+      "slug": "belize",
+      "country": "Belize",
+      "iso2": "BZ",
+      "iso3": "BLZ",
+      "iso3_unit": "BLZ",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/belize",
+      "receipts": [
+        {
+          "pillar": "FAM",
+          "url": "https://resources.finalsite.net/images/v1749560085/qsiorg/utjvkxdznjoiv3g1gpop/BZEInfoPacket2025-26.pdf",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://www.numbeo.com/cost-of-living/in/Belize-City",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/belize",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "schooling_value": null,
+      "tuition_median_usd": 12900,
+      "pisa_mean": null,
+      "pisa_math": null,
+      "pisa_read": null,
+      "pisa_sci": null,
+      "public_school_access": "Free (Local Language)",
+      "public_school_language": "English",
+      "childcare_monthly_usd": 65,
+      "price_level_index_us_100": 54.4,
+      "schooling_value_rank": null
+    },
+    {
+      "slug": "bermuda",
+      "country": "Bermuda",
+      "iso2": "BM",
+      "iso3": "BMU",
+      "iso3_unit": "BMU",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/bermuda",
+      "receipts": [
+        {
+          "pillar": "FAM",
+          "url": "https://www.saltus.bm/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://www.numbeo.com/cost-of-living/in/Hamilton",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/bermuda",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "schooling_value": null,
+      "tuition_median_usd": 25000,
+      "pisa_mean": null,
+      "pisa_math": null,
+      "pisa_read": null,
+      "pisa_sci": null,
+      "public_school_access": "Private / International Standard",
+      "public_school_language": "English",
+      "childcare_monthly_usd": 1400,
+      "price_level_index_us_100": 144.1,
+      "schooling_value_rank": null
+    },
+    {
+      "slug": "bolivia",
+      "country": "Bolivia",
+      "iso2": "BO",
+      "iso3": "BOL",
+      "iso3_unit": "BOL",
+      "region": "South America",
+      "hub_url": "https://pastcustoms.com/expat/bolivia",
+      "receipts": [
+        {
+          "pillar": "FAM",
+          "url": "https://www.state.gov/wp-content/uploads/2026/07/La-Paz-2026-Fact-Sheet-Bolivia-1.pdf",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://www.numbeo.com/cost-of-living/in/La-Paz",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/bolivia",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "schooling_value": null,
+      "tuition_median_usd": 16580,
+      "pisa_mean": null,
+      "pisa_math": null,
+      "pisa_read": null,
+      "pisa_sci": null,
+      "public_school_access": "Free for Legal Residents",
+      "public_school_language": "Spanish",
+      "childcare_monthly_usd": 131,
+      "price_level_index_us_100": 39.1,
+      "schooling_value_rank": null
+    },
+    {
+      "slug": "bosnia-and-herzegovina",
+      "country": "Bosnia and Herzegovina",
+      "iso2": "BA",
+      "iso3": "BIH",
+      "iso3_unit": "BIH",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/bosnia-and-herzegovina",
+      "receipts": [
+        {
+          "pillar": "FAM",
+          "url": "https://sarajevo.qsi.org/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://www.numbeo.com/cost-of-living/in/Sarajevo",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/bosnia-and-herzegovina",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "schooling_value": null,
+      "tuition_median_usd": 18900,
+      "pisa_mean": null,
+      "pisa_math": null,
+      "pisa_read": null,
+      "pisa_sci": null,
+      "public_school_access": "Private / International Standard",
+      "public_school_language": "Bosnian / Croatian / Serbian",
+      "childcare_monthly_usd": 260,
+      "price_level_index_us_100": 44.3,
+      "schooling_value_rank": null
+    },
+    {
+      "slug": "brazil",
+      "country": "Brazil",
+      "iso2": "BR",
+      "iso3": "BRA",
+      "iso3_unit": "BRA",
+      "region": "South America",
+      "hub_url": "https://pastcustoms.com/expat/brazil",
+      "receipts": [
+        {
+          "pillar": "FAM",
+          "url": "https://www.graded.br/admissions/tuition-and-fees",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://www.numbeo.com/cost-of-living/in/Sao-Paulo",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/brazil",
+          "verified_date": "Dec 5, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "schooling_value": 14.65,
+      "tuition_median_usd": 27121,
+      "pisa_mean": 397.3,
+      "pisa_math": 379.0,
+      "pisa_read": 410.0,
+      "pisa_sci": 403.0,
+      "public_school_access": "Free for Legal Residents",
+      "public_school_language": "Portuguese",
+      "childcare_monthly_usd": 480,
+      "price_level_index_us_100": 46.2,
+      "schooling_value_rank": 53
+    },
+    {
+      "slug": "bulgaria",
+      "country": "Bulgaria",
+      "iso2": "BG",
+      "iso3": "BGR",
+      "iso3_unit": "BGR",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/bulgaria",
+      "receipts": [
+        {
+          "pillar": "FAM",
+          "url": "https://www.aas-sofia.org/admissions/tuition-and-fees",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://www.numbeo.com/cost-of-living/in/Sofia",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/bulgaria",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "schooling_value": 14.25,
+      "tuition_median_usd": 29057,
+      "pisa_mean": 414.0,
+      "pisa_math": 417.0,
+      "pisa_read": 404.0,
+      "pisa_sci": 421.0,
+      "public_school_access": "Free (Local Language)",
+      "public_school_language": "Bulgarian",
+      "childcare_monthly_usd": 449,
+      "price_level_index_us_100": 23.9,
+      "schooling_value_rank": 56
+    },
+    {
+      "slug": "cambodia",
+      "country": "Cambodia",
+      "iso2": "KH",
+      "iso3": "KHM",
+      "iso3_unit": "KHM",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/cambodia",
+      "receipts": [
+        {
+          "pillar": "FAM",
+          "url": "https://www.ispp.edu.kh/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://www.numbeo.com/cost-of-living/in/Phnom Penh",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/cambodia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "schooling_value": null,
+      "tuition_median_usd": 23500,
+      "pisa_mean": null,
+      "pisa_math": null,
+      "pisa_read": null,
+      "pisa_sci": null,
+      "public_school_access": "Private / International Standard",
+      "public_school_language": "Khmer",
+      "childcare_monthly_usd": 350,
+      "price_level_index_us_100": 36.7,
+      "schooling_value_rank": null
+    },
+    {
+      "slug": "canada",
+      "country": "Canada",
+      "iso2": "CA",
+      "iso3": "CAN",
+      "iso3_unit": "CAN",
+      "region": "North America",
+      "hub_url": "https://pastcustoms.com/expat/canada",
+      "receipts": [
+        {
+          "pillar": "FAM",
+          "url": "https://www.branksome.on.ca/admissions/tuition-and-fees",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://www.numbeo.com/cost-of-living/in/Toronto",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/canada",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "schooling_value": 17.59,
+      "tuition_median_usd": 28787,
+      "pisa_mean": 506.3,
+      "pisa_math": 497.0,
+      "pisa_read": 507.0,
+      "pisa_sci": 515.0,
+      "public_school_access": "Free for Legal Residents",
+      "public_school_language": "English or French",
+      "childcare_monthly_usd": 451,
+      "price_level_index_us_100": 90.2,
+      "schooling_value_rank": 38
+    },
+    {
+      "slug": "cape-verde",
+      "country": "Cape Verde",
+      "iso2": "CV",
+      "iso3": "CPV",
+      "iso3_unit": "CPV",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/cape-verde",
+      "receipts": [
+        {
+          "pillar": "FAM",
+          "url": "https://www.ease.gov.cv/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://www.numbeo.com/cost-of-living/in/Praia",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/cape-verde",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "schooling_value": null,
+      "tuition_median_usd": 7600,
+      "pisa_mean": null,
+      "pisa_math": null,
+      "pisa_read": null,
+      "pisa_sci": null,
+      "public_school_access": "Portuguese Local & International Options",
+      "public_school_language": "Portuguese",
+      "childcare_monthly_usd": 290,
+      "price_level_index_us_100": 54.1,
+      "schooling_value_rank": null
+    },
+    {
+      "slug": "cayman-islands",
+      "country": "Cayman Islands",
+      "iso2": "KY",
+      "iso3": "CYM",
+      "iso3_unit": "CYM",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/cayman-islands",
+      "receipts": [
+        {
+          "pillar": "FAM",
+          "url": "https://www.caymaninternationalschool.org/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://www.numbeo.com/cost-of-living/in/George Town",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/cayman-islands",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "schooling_value": null,
+      "tuition_median_usd": 25500,
+      "pisa_mean": null,
+      "pisa_math": null,
+      "pisa_read": null,
+      "pisa_sci": null,
+      "public_school_access": "Private / International Standard",
+      "public_school_language": "English",
+      "childcare_monthly_usd": 1300,
+      "price_level_index_us_100": 140.1,
+      "schooling_value_rank": null
+    },
+    {
+      "slug": "chile",
+      "country": "Chile",
+      "iso2": "CL",
+      "iso3": "CHL",
+      "iso3_unit": "CHL",
+      "region": "South America",
+      "hub_url": "https://pastcustoms.com/expat/chile",
+      "receipts": [
+        {
+          "pillar": "FAM",
+          "url": "https://www.state.gov/wp-content/uploads/2026/08/Santiago-2026-Fact-Sheet-Chile.pdf",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://www.numbeo.com/cost-of-living/in/Santiago",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/chile",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "schooling_value": 20.09,
+      "tuition_median_usd": 21643,
+      "pisa_mean": 434.7,
+      "pisa_math": 412.0,
+      "pisa_read": 448.0,
+      "pisa_sci": 444.0,
+      "public_school_access": "Free for Legal Residents",
+      "public_school_language": "Spanish",
+      "childcare_monthly_usd": 454,
+      "price_level_index_us_100": 51.2,
+      "schooling_value_rank": 24
+    },
+    {
+      "slug": "colombia",
+      "country": "Colombia",
+      "iso2": "CO",
+      "iso3": "COL",
+      "iso3_unit": "COL",
+      "region": "South America",
+      "hub_url": "https://pastcustoms.com/expat/colombia",
+      "receipts": [
+        {
+          "pillar": "FAM",
+          "url": "https://www.state.gov/wp-content/uploads/2026/07/Bogota-2026-Fact-Sheet-Colombia.pdf",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://www.numbeo.com/cost-of-living/in/Bogota",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/colombia",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "schooling_value": 24.78,
+      "tuition_median_usd": 16185,
+      "pisa_mean": 401.0,
+      "pisa_math": 383.0,
+      "pisa_read": 409.0,
+      "pisa_sci": 411.0,
+      "public_school_access": "Free for Legal Residents",
+      "public_school_language": "Spanish",
+      "childcare_monthly_usd": 435,
+      "price_level_index_us_100": 41.1,
+      "schooling_value_rank": 16
+    },
+    {
+      "slug": "costa-rica",
+      "country": "Costa Rica",
+      "iso2": "CR",
+      "iso3": "CRI",
+      "iso3_unit": "CRI",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/costa-rica",
+      "receipts": [
+        {
+          "pillar": "FAM",
+          "url": "https://www.state.gov/wp-content/uploads/2026/07/San-Jose-Lincoln-2026-Fact-Sheet-Costa-Rica.pdf",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://www.numbeo.com/cost-of-living/in/San-Jose",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/costa-rica",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "schooling_value": 26.36,
+      "tuition_median_usd": 15315,
+      "pisa_mean": 403.7,
+      "pisa_math": 385.0,
+      "pisa_read": 415.0,
+      "pisa_sci": 411.0,
+      "public_school_access": "Free for Legal Residents",
+      "public_school_language": "Spanish",
+      "childcare_monthly_usd": 1816,
+      "price_level_index_us_100": 62.5,
+      "schooling_value_rank": 12
+    },
+    {
+      "slug": "croatia",
+      "country": "Croatia",
+      "iso2": "HR",
+      "iso3": "HRV",
+      "iso3_unit": "HRV",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/croatia",
+      "receipts": [
+        {
+          "pillar": "FAM",
+          "url": "https://www.aisz.hr/admissions/tuition-and-fees",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://www.numbeo.com/cost-of-living/in/Zagreb",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/croatia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "schooling_value": 18.87,
+      "tuition_median_usd": 25104,
+      "pisa_mean": 473.7,
+      "pisa_math": 463.0,
+      "pisa_read": 475.0,
+      "pisa_sci": 483.0,
+      "public_school_access": "Free (Local Language)",
+      "public_school_language": "Croatian",
+      "childcare_monthly_usd": 374,
+      "price_level_index_us_100": 58.8,
+      "schooling_value_rank": 28
+    },
+    {
+      "slug": "curacao",
+      "country": "Curacao",
+      "iso2": "CW",
+      "iso3": "CUW",
+      "iso3_unit": "CUW",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/curacao",
+      "receipts": [
+        {
+          "pillar": "FAM",
+          "url": "https://www.isc.cw/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://www.numbeo.com/cost-of-living/in/Willemstad",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/curacao",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "schooling_value": null,
+      "tuition_median_usd": 15800,
+      "pisa_mean": null,
+      "pisa_math": null,
+      "pisa_read": null,
+      "pisa_sci": null,
+      "public_school_access": "Private / International Standard",
+      "public_school_language": "Dutch / Papiamentu",
+      "childcare_monthly_usd": 440,
+      "price_level_index_us_100": 78.7,
+      "schooling_value_rank": null
+    },
+    {
+      "slug": "cyprus",
+      "country": "Cyprus",
+      "iso2": "CY",
+      "iso3": "CYP",
+      "iso3_unit": "CYP",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/cyprus",
+      "receipts": [
+        {
+          "pillar": "FAM",
+          "url": "https://www.aisc.ac.cy/admissions/tuition-and-fees/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://www.numbeo.com/cost-of-living/in/Nicosia",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/cyprus",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "schooling_value": null,
+      "tuition_median_usd": 15810,
+      "pisa_mean": null,
+      "pisa_math": null,
+      "pisa_read": null,
+      "pisa_sci": null,
+      "public_school_access": "Free (Local Language)",
+      "public_school_language": "Greek",
+      "childcare_monthly_usd": 481,
+      "price_level_index_us_100": 66.9,
+      "schooling_value_rank": null
+    },
+    {
+      "slug": "czech-republic",
+      "country": "Czech Republic",
+      "iso2": "CZ",
+      "iso3": "CZE",
+      "iso3_unit": "CZE",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/czech-republic",
+      "receipts": [
+        {
+          "pillar": "FAM",
+          "url": "https://www.state.gov/wp-content/uploads/2026/08/Prague-2026-Fact-Sheet-Czech-Republic.pdf",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://www.numbeo.com/cost-of-living/in/Prague",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/czech-republic",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "schooling_value": 16.56,
+      "tuition_median_usd": 29662,
+      "pisa_mean": 491.3,
+      "pisa_math": 487.0,
+      "pisa_read": 489.0,
+      "pisa_sci": 498.0,
+      "public_school_access": "Free for Legal Residents",
+      "public_school_language": "Czech",
+      "childcare_monthly_usd": 1162,
+      "price_level_index_us_100": 67.0,
+      "schooling_value_rank": 43
+    },
+    {
+      "slug": "denmark",
+      "country": "Denmark",
+      "iso2": "DK",
+      "iso3": "DNK",
+      "iso3_unit": "DNK",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/denmark",
+      "receipts": [
+        {
+          "pillar": "FAM",
+          "url": "https://www.state.gov/wp-content/uploads/2026/08/Copenhagen-2026-Fact-Sheet-Denmark.pdf",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://www.numbeo.com/cost-of-living/in/Copenhagen",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/denmark",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "schooling_value": 18.17,
+      "tuition_median_usd": 27000,
+      "pisa_mean": 490.7,
+      "pisa_math": 489.0,
+      "pisa_read": 489.0,
+      "pisa_sci": 494.0,
+      "public_school_access": "Free for Legal Residents",
+      "public_school_language": "Danish",
+      "childcare_monthly_usd": 1009,
+      "price_level_index_us_100": 104.5,
+      "schooling_value_rank": 35
+    },
+    {
+      "slug": "dominica",
+      "country": "Dominica",
+      "iso2": "DM",
+      "iso3": "DMA",
+      "iso3_unit": "DMA",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/dominica",
+      "receipts": [
+        {
+          "pillar": "FAM",
+          "url": "https://windominica.gov.dm/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://www.numbeo.com/cost-of-living/in/Roseau",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/dominica",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "schooling_value": null,
+      "tuition_median_usd": 6800,
+      "pisa_mean": null,
+      "pisa_math": null,
+      "pisa_read": null,
+      "pisa_sci": null,
+      "public_school_access": "English Public & Private Options",
+      "public_school_language": "English",
+      "childcare_monthly_usd": 320,
+      "price_level_index_us_100": 57.7,
+      "schooling_value_rank": null
+    },
+    {
+      "slug": "dominican-republic",
+      "country": "Dominican Republic",
+      "iso2": "DO",
+      "iso3": "DOM",
+      "iso3_unit": "DOM",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/dominican-republic",
+      "receipts": [
+        {
+          "pillar": "FAM",
+          "url": "https://www.state.gov/wp-content/uploads/2026/07/Santo-Domingo-2026-Fact-Sheet-Dominican-Republic.pdf",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://www.numbeo.com/cost-of-living/in/Santo-Domingo",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/dominican-republic",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "schooling_value": 15.25,
+      "tuition_median_usd": 22950,
+      "pisa_mean": 350.0,
+      "pisa_math": 339.0,
+      "pisa_read": 351.0,
+      "pisa_sci": 360.0,
+      "public_school_access": "Free for Legal Residents",
+      "public_school_language": "Spanish",
+      "childcare_monthly_usd": 247,
+      "price_level_index_us_100": 38.4,
+      "schooling_value_rank": 49
+    },
+    {
+      "slug": "ecuador",
+      "country": "Ecuador",
+      "iso2": "EC",
+      "iso3": "ECU",
+      "iso3_unit": "ECU",
+      "region": "South America",
+      "hub_url": "https://pastcustoms.com/expat/ecuador",
+      "receipts": [
+        {
+          "pillar": "FAM",
+          "url": "https://www.state.gov/wp-content/uploads/2026/07/Quito-2026-Fact-Sheet-Ecuador.pdf",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://www.numbeo.com/cost-of-living/in/Quito",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/ecuador",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "schooling_value": null,
+      "tuition_median_usd": 22400,
+      "pisa_mean": null,
+      "pisa_math": null,
+      "pisa_read": null,
+      "pisa_sci": null,
+      "public_school_access": "Free for Legal Residents",
+      "public_school_language": "Spanish",
+      "childcare_monthly_usd": 743,
+      "price_level_index_us_100": 44.2,
+      "schooling_value_rank": null
+    },
+    {
+      "slug": "egypt",
+      "country": "Egypt",
+      "iso2": "EG",
+      "iso3": "EGY",
+      "iso3_unit": "EGY",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/egypt",
+      "receipts": [
+        {
+          "pillar": "FAM",
+          "url": "https://www.cacegypt.org/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://www.numbeo.com/cost-of-living/in/Cairo",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/egypt",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "schooling_value": null,
+      "tuition_median_usd": 25500,
+      "pisa_mean": null,
+      "pisa_math": null,
+      "pisa_read": null,
+      "pisa_sci": null,
+      "public_school_access": "Private / International Standard",
+      "public_school_language": "English",
+      "childcare_monthly_usd": 240,
+      "price_level_index_us_100": 15.7,
+      "schooling_value_rank": null
+    },
+    {
+      "slug": "el-salvador",
+      "country": "El Salvador",
+      "iso2": "SV",
+      "iso3": "SLV",
+      "iso3_unit": "SLV",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/el-salvador",
+      "receipts": [
+        {
+          "pillar": "FAM",
+          "url": "https://www.amschool.edu.sv/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://www.numbeo.com/cost-of-living/in/San Salvador",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/el-salvador",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "schooling_value": 29.53,
+      "tuition_median_usd": 12200,
+      "pisa_mean": 360.3,
+      "pisa_math": 343.0,
+      "pisa_read": 365.0,
+      "pisa_sci": 373.0,
+      "public_school_access": "Private / International Standard",
+      "public_school_language": "English / Spanish",
+      "childcare_monthly_usd": 380,
+      "price_level_index_us_100": 46.9,
+      "schooling_value_rank": 7
+    },
+    {
+      "slug": "england",
+      "country": "England",
+      "iso2": "GB",
+      "iso3": "GBR",
+      "iso3_unit": "GBR-ENG",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/england",
+      "receipts": [
+        {
+          "pillar": "FAM",
+          "url": "https://www.state.gov/wp-content/uploads/2026/08/London-Cobham-2026-Fact-Sheet-UK.pdf",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://www.numbeo.com/cost-of-living/in/London",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/england",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "schooling_value": 10.32,
+      "tuition_median_usd": 47887,
+      "pisa_mean": 494.3,
+      "pisa_math": 489.0,
+      "pisa_read": 494.0,
+      "pisa_sci": 500.0,
+      "public_school_access": "Free (Local Language)",
+      "public_school_language": "English",
+      "childcare_monthly_usd": 2757,
+      "price_level_index_us_100": 92.4,
+      "schooling_value_rank": 64
+    },
+    {
+      "slug": "estonia",
+      "country": "Estonia",
+      "iso2": "EE",
+      "iso3": "EST",
+      "iso3_unit": "EST",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/estonia",
+      "receipts": [
+        {
+          "pillar": "FAM",
+          "url": "https://www.state.gov/wp-content/uploads/2026/08/Tallinn-2026-Fact-Sheet-Estonia.pdf",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://www.numbeo.com/cost-of-living/in/Tallinn",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/estonia",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "schooling_value": 17.25,
+      "tuition_median_usd": 29898,
+      "pisa_mean": 515.7,
+      "pisa_math": 510.0,
+      "pisa_read": 511.0,
+      "pisa_sci": 526.0,
+      "public_school_access": "Free for Legal Residents",
+      "public_school_language": "Estonian",
+      "childcare_monthly_usd": 676,
+      "price_level_index_us_100": 75.9,
+      "schooling_value_rank": 41
+    },
+    {
+      "slug": "fiji",
+      "country": "Fiji",
+      "iso2": "FJ",
+      "iso3": "FJI",
+      "iso3_unit": "FJI",
+      "region": "Oceania",
+      "hub_url": "https://pastcustoms.com/expat/fiji",
+      "receipts": [
+        {
+          "pillar": "FAM",
+          "url": "https://www.international.school.fj/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://www.numbeo.com/cost-of-living/in/Suva / Nadi",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/fiji",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "schooling_value": null,
+      "tuition_median_usd": 11200,
+      "pisa_mean": null,
+      "pisa_math": null,
+      "pisa_read": null,
+      "pisa_sci": null,
+      "public_school_access": "Private / International Standard",
+      "public_school_language": "English",
+      "childcare_monthly_usd": 260,
+      "price_level_index_us_100": 38.7,
+      "schooling_value_rank": null
+    },
+    {
+      "slug": "finland",
+      "country": "Finland",
+      "iso2": "FI",
+      "iso3": "FIN",
+      "iso3_unit": "FIN",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/finland",
+      "receipts": [
+        {
+          "pillar": "FAM",
+          "url": "https://www.state.gov/wp-content/uploads/2026/07/Helsinki-2026-Fact-Sheet-Finland.pdf",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://www.numbeo.com/cost-of-living/in/Helsinki",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/finland",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "schooling_value": 27.66,
+      "tuition_median_usd": 17893,
+      "pisa_mean": 495.0,
+      "pisa_math": 484.0,
+      "pisa_read": 490.0,
+      "pisa_sci": 511.0,
+      "public_school_access": "Free for Legal Residents",
+      "public_school_language": "Finnish or Swedish",
+      "childcare_monthly_usd": 518,
+      "price_level_index_us_100": 90.6,
+      "schooling_value_rank": 11
+    },
+    {
+      "slug": "france",
+      "country": "France",
+      "iso2": "FR",
+      "iso3": "FRA",
+      "iso3_unit": "FRA",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/france",
+      "receipts": [
+        {
+          "pillar": "FAM",
+          "url": "https://www.state.gov/wp-content/uploads/2026/07/Paris-2026-Fact-Sheet-France.pdf",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://www.numbeo.com/cost-of-living/in/Paris",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/france",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "schooling_value": 10.41,
+      "tuition_median_usd": 45937,
+      "pisa_mean": 478.3,
+      "pisa_math": 474.0,
+      "pisa_read": 474.0,
+      "pisa_sci": 487.0,
+      "public_school_access": "Free for Legal Residents",
+      "public_school_language": "French",
+      "childcare_monthly_usd": 1825,
+      "price_level_index_us_100": 82.8,
+      "schooling_value_rank": 63
+    },
+    {
+      "slug": "georgia",
+      "country": "Georgia",
+      "iso2": "GE",
+      "iso3": "GEO",
+      "iso3_unit": "GEO",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/georgia",
+      "receipts": [
+        {
+          "pillar": "FAM",
+          "url": "https://tbilisi.qsi.org/admissions/tuition-and-fees",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://www.numbeo.com/cost-of-living/in/Tbilisi",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/georgia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "schooling_value": 15.43,
+      "tuition_median_usd": 24800,
+      "pisa_mean": 382.7,
+      "pisa_math": 390.0,
+      "pisa_read": 374.0,
+      "pisa_sci": 384.0,
+      "public_school_access": "Free (Local Language)",
+      "public_school_language": "Georgian",
+      "childcare_monthly_usd": 328,
+      "price_level_index_us_100": 39.7,
+      "schooling_value_rank": 48
+    },
+    {
+      "slug": "germany",
+      "country": "Germany",
+      "iso2": "DE",
+      "iso3": "DEU",
+      "iso3_unit": "DEU",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/germany",
+      "receipts": [
+        {
+          "pillar": "FAM",
+          "url": "https://www.state.gov/wp-content/uploads/2026/08/Berlin-BBIS-2026-Fact-Sheet-Germany.pdf",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://www.numbeo.com/cost-of-living/in/Berlin",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/germany",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "schooling_value": 18.27,
+      "tuition_median_usd": 26400,
+      "pisa_mean": 482.3,
+      "pisa_math": 475.0,
+      "pisa_read": 480.0,
+      "pisa_sci": 492.0,
+      "public_school_access": "Free for Legal Residents",
+      "public_school_language": "German",
+      "childcare_monthly_usd": 141,
+      "price_level_index_us_100": 81.2,
+      "schooling_value_rank": 32
+    },
+    {
+      "slug": "ghana",
+      "country": "Ghana",
+      "iso2": "GH",
+      "iso3": "GHA",
+      "iso3_unit": "GHA",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/ghana",
+      "receipts": [
+        {
+          "pillar": "FAM",
+          "url": "https://www.lincoln.edu.gh/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://www.numbeo.com/cost-of-living/in/Accra",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/ghana",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "schooling_value": null,
+      "tuition_median_usd": 27500,
+      "pisa_mean": null,
+      "pisa_math": null,
+      "pisa_read": null,
+      "pisa_sci": null,
+      "public_school_access": "Private / International Standard",
+      "public_school_language": "English",
+      "childcare_monthly_usd": 350,
+      "price_level_index_us_100": 41.8,
+      "schooling_value_rank": null
+    },
+    {
+      "slug": "greece",
+      "country": "Greece",
+      "iso2": "GR",
+      "iso3": "GRC",
+      "iso3_unit": "GRC",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/greece",
+      "receipts": [
+        {
+          "pillar": "FAM",
+          "url": "https://www.acs.gr/admissions/tuition-and-fees/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://www.numbeo.com/cost-of-living/in/Athens",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/greece",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "schooling_value": 25.69,
+      "tuition_median_usd": 16985,
+      "pisa_mean": 436.3,
+      "pisa_math": 430.0,
+      "pisa_read": 438.0,
+      "pisa_sci": 441.0,
+      "public_school_access": "Free (Local Language)",
+      "public_school_language": "Greek",
+      "childcare_monthly_usd": 513,
+      "price_level_index_us_100": 65.5,
+      "schooling_value_rank": 13
+    },
+    {
+      "slug": "grenada",
+      "country": "Grenada",
+      "iso2": "GD",
+      "iso3": "GRD",
+      "iso3_unit": "GRD",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/grenada",
+      "receipts": [
+        {
+          "pillar": "FAM",
+          "url": "https://www.gov.gd/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://www.numbeo.com/cost-of-living/in/St. George's",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/grenada",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "schooling_value": null,
+      "tuition_median_usd": 8600,
+      "pisa_mean": null,
+      "pisa_math": null,
+      "pisa_read": null,
+      "pisa_sci": null,
+      "public_school_access": "English Public & Private Options",
+      "public_school_language": "English",
+      "childcare_monthly_usd": 380,
+      "price_level_index_us_100": 61.8,
+      "schooling_value_rank": null
+    },
+    {
+      "slug": "guatemala",
+      "country": "Guatemala",
+      "iso2": "GT",
+      "iso3": "GTM",
+      "iso3_unit": "GTM",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/guatemala",
+      "receipts": [
+        {
+          "pillar": "FAM",
+          "url": "https://www.state.gov/wp-content/uploads/2026/08/Guatemala-City-2026-Fact-Sheet-Guatemala.pdf",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://www.numbeo.com/cost-of-living/in/Guatemala-City",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/guatemala",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "schooling_value": 19.35,
+      "tuition_median_usd": 18800,
+      "pisa_mean": 363.7,
+      "pisa_math": 344.0,
+      "pisa_read": 374.0,
+      "pisa_sci": 373.0,
+      "public_school_access": "Free for Legal Residents",
+      "public_school_language": "Spanish",
+      "childcare_monthly_usd": 340,
+      "price_level_index_us_100": 44.7,
+      "schooling_value_rank": 27
+    },
+    {
+      "slug": "honduras",
+      "country": "Honduras",
+      "iso2": "HN",
+      "iso3": "HND",
+      "iso3_unit": "HND",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/honduras",
+      "receipts": [
+        {
+          "pillar": "FAM",
+          "url": "https://www.state.gov/wp-content/uploads/2026/08/Tegucigalpa-AST-2026-Fact-Sheet-Honduras.pdf",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://www.numbeo.com/cost-of-living/in/Tegucigalpa",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/honduras",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "schooling_value": null,
+      "tuition_median_usd": 12374,
+      "pisa_mean": null,
+      "pisa_math": null,
+      "pisa_read": null,
+      "pisa_sci": null,
+      "public_school_access": "Free for Legal Residents",
+      "public_school_language": "Spanish",
+      "childcare_monthly_usd": 224,
+      "price_level_index_us_100": 48.6,
+      "schooling_value_rank": null
+    },
+    {
+      "slug": "hong-kong",
+      "country": "Hong Kong",
+      "iso2": "HK",
+      "iso3": "HKG",
+      "iso3_unit": "HKG",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/hong-kong",
+      "receipts": [
+        {
+          "pillar": "FAM",
+          "url": "https://www.esf.edu.hk/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://www.numbeo.com/cost-of-living/in/Hong Kong",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/hong-kong",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "schooling_value": 18.25,
+      "tuition_median_usd": 28500,
+      "pisa_mean": 520.0,
+      "pisa_math": 540.0,
+      "pisa_read": 500.0,
+      "pisa_sci": 520.0,
+      "public_school_access": "Free for Legal Residents (Local) / Subsidized ESF",
+      "public_school_language": "Cantonese & English",
+      "childcare_monthly_usd": 1212,
+      "price_level_index_us_100": 74.0,
+      "schooling_value_rank": 33
+    },
+    {
+      "slug": "hungary",
+      "country": "Hungary",
+      "iso2": "HU",
+      "iso3": "HUN",
+      "iso3_unit": "HUN",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/hungary",
+      "receipts": [
+        {
+          "pillar": "FAM",
+          "url": "https://www.state.gov/wp-content/uploads/2026/08/Budapest-2026-Fact-Sheet-Hungary.pdf",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://www.numbeo.com/cost-of-living/in/Budapest",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/hungary",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "schooling_value": 18.05,
+      "tuition_median_usd": 26450,
+      "pisa_mean": 477.3,
+      "pisa_math": 473.0,
+      "pisa_read": 473.0,
+      "pisa_sci": 486.0,
+      "public_school_access": "Free for Legal Residents",
+      "public_school_language": "Hungarian",
+      "childcare_monthly_usd": 573,
+      "price_level_index_us_100": 57.9,
+      "schooling_value_rank": 36
+    },
+    {
+      "slug": "iceland",
+      "country": "Iceland",
+      "iso2": "IS",
+      "iso3": "ISL",
+      "iso3_unit": "ISL",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/iceland",
+      "receipts": [
+        {
+          "pillar": "FAM",
+          "url": "https://www.internationalschool.is/admissions/tuition-and-fees",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://www.numbeo.com/cost-of-living/in/Reykjavik",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/iceland",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "schooling_value": 36.78,
+      "tuition_median_usd": 12160,
+      "pisa_mean": 447.3,
+      "pisa_math": 459.0,
+      "pisa_read": 436.0,
+      "pisa_sci": 447.0,
+      "public_school_access": "Free for Legal Residents",
+      "public_school_language": "Icelandic",
+      "childcare_monthly_usd": 353,
+      "price_level_index_us_100": 129.7,
+      "schooling_value_rank": 2
+    },
+    {
+      "slug": "india",
+      "country": "India",
+      "iso2": "IN",
+      "iso3": "IND",
+      "iso3_unit": "IND",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/india",
+      "receipts": [
+        {
+          "pillar": "FAM",
+          "url": "https://www.stonehill.in/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://www.numbeo.com/cost-of-living/in/Bengaluru",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/india",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "schooling_value": null,
+      "tuition_median_usd": 19500,
+      "pisa_mean": null,
+      "pisa_math": null,
+      "pisa_read": null,
+      "pisa_sci": null,
+      "public_school_access": "Private / International Standard",
+      "public_school_language": "English / Local State Languages",
+      "childcare_monthly_usd": 270,
+      "price_level_index_us_100": 22.8,
+      "schooling_value_rank": null
+    },
+    {
+      "slug": "indonesia",
+      "country": "Indonesia",
+      "iso2": "ID",
+      "iso3": "IDN",
+      "iso3_unit": "IDN",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/indonesia",
+      "receipts": [
+        {
+          "pillar": "FAM",
+          "url": "https://www.jisedu.or.id/admissions/tuition-and-fees",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://www.numbeo.com/cost-of-living/in/Jakarta",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/indonesia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "schooling_value": 11.19,
+      "tuition_median_usd": 33000,
+      "pisa_mean": 369.3,
+      "pisa_math": 366.0,
+      "pisa_read": 359.0,
+      "pisa_sci": 383.0,
+      "public_school_access": "Limited",
+      "public_school_language": "Indonesian (Bahasa Indonesia)",
+      "childcare_monthly_usd": 298,
+      "price_level_index_us_100": 30.7,
+      "schooling_value_rank": 61
+    },
+    {
+      "slug": "ireland",
+      "country": "Ireland",
+      "iso2": "IE",
+      "iso3": "IRL",
+      "iso3_unit": "IRL",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/ireland",
+      "receipts": [
+        {
+          "pillar": "FAM",
+          "url": "https://www.state.gov/wp-content/uploads/2026/08/Dublin-2026-Fact-Sheet-Ireland.pdf",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://www.numbeo.com/cost-of-living/in/Dublin",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/ireland",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "schooling_value": 37.02,
+      "tuition_median_usd": 13615,
+      "pisa_mean": 504.0,
+      "pisa_math": 492.0,
+      "pisa_read": 516.0,
+      "pisa_sci": 504.0,
+      "public_school_access": "Free (Local Language)",
+      "public_school_language": "English (Irish taught)",
+      "childcare_monthly_usd": 1192,
+      "price_level_index_us_100": 102.1,
+      "schooling_value_rank": 1
+    },
+    {
+      "slug": "israel",
+      "country": "Israel",
+      "iso2": "IL",
+      "iso3": "ISR",
+      "iso3_unit": "ISR",
+      "region": "Middle East",
+      "hub_url": "https://pastcustoms.com/expat/israel",
+      "receipts": [
+        {
+          "pillar": "FAM",
+          "url": "https://www.wbais.net/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://www.numbeo.com/cost-of-living/in/Tel Aviv",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/israel",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "schooling_value": null,
+      "tuition_median_usd": 29500,
+      "pisa_mean": null,
+      "pisa_math": null,
+      "pisa_read": null,
+      "pisa_sci": null,
+      "public_school_access": "Public Hebrew Schools Free (Olim/PR) / Private International",
+      "public_school_language": "Hebrew / English",
+      "childcare_monthly_usd": 1145,
+      "price_level_index_us_100": 105.9,
+      "schooling_value_rank": null
+    },
+    {
+      "slug": "italy",
+      "country": "Italy",
+      "iso2": "IT",
+      "iso3": "ITA",
+      "iso3_unit": "ITA",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/italy",
+      "receipts": [
+        {
+          "pillar": "FAM",
+          "url": "https://www.state.gov/wp-content/uploads/2026/07/Rome-AOSR-2026-Fact-Sheet-Italy.pdf",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://www.numbeo.com/cost-of-living/in/Milan",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/italy",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "schooling_value": 17.21,
+      "tuition_median_usd": 27697,
+      "pisa_mean": 476.7,
+      "pisa_math": 471.0,
+      "pisa_read": 482.0,
+      "pisa_sci": 477.0,
+      "public_school_access": "Free for Legal Residents",
+      "public_school_language": "Italian",
+      "childcare_monthly_usd": 871,
+      "price_level_index_us_100": 72.9,
+      "schooling_value_rank": 42
+    },
+    {
+      "slug": "jamaica",
+      "country": "Jamaica",
+      "iso2": "JM",
+      "iso3": "JAM",
+      "iso3_unit": "JAM",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/jamaica",
+      "receipts": [
+        {
+          "pillar": "FAM",
+          "url": "https://www.aisk.com/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://www.numbeo.com/cost-of-living/in/Kingston",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/jamaica",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "schooling_value": 21.44,
+      "tuition_median_usd": 18500,
+      "pisa_mean": 396.7,
+      "pisa_math": 377.0,
+      "pisa_read": 410.0,
+      "pisa_sci": 403.0,
+      "public_school_access": "Private / International Standard",
+      "public_school_language": "English",
+      "childcare_monthly_usd": 450,
+      "price_level_index_us_100": 61.7,
+      "schooling_value_rank": 19
+    },
+    {
+      "slug": "japan",
+      "country": "Japan",
+      "iso2": "JP",
+      "iso3": "JPN",
+      "iso3_unit": "JPN",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/japan",
+      "receipts": [
+        {
+          "pillar": "FAM",
+          "url": "https://www.asij.ac.jp/admissions/tuition-and-fees",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://www.numbeo.com/cost-of-living/in/Tokyo",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/japan",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "schooling_value": 24.97,
+      "tuition_median_usd": 21343,
+      "pisa_mean": 533.0,
+      "pisa_math": 536.0,
+      "pisa_read": 516.0,
+      "pisa_sci": 547.0,
+      "public_school_access": "Free (Local Language)",
+      "public_school_language": "Japanese",
+      "childcare_monthly_usd": 402,
+      "price_level_index_us_100": 69.0,
+      "schooling_value_rank": 15
+    },
+    {
+      "slug": "jordan",
+      "country": "Jordan",
+      "iso2": "JO",
+      "iso3": "JOR",
+      "iso3_unit": "JOR",
+      "region": "Middle East",
+      "hub_url": "https://pastcustoms.com/expat/jordan",
+      "receipts": [
+        {
+          "pillar": "FAM",
+          "url": "https://www.acsamman.edu.jo/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://www.numbeo.com/cost-of-living/in/Amman",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/jordan",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "schooling_value": 18.43,
+      "tuition_median_usd": 19500,
+      "pisa_mean": 359.3,
+      "pisa_math": 361.0,
+      "pisa_read": 342.0,
+      "pisa_sci": 375.0,
+      "public_school_access": "Private / International Standard",
+      "public_school_language": "English (American/IB)",
+      "childcare_monthly_usd": 494,
+      "price_level_index_us_100": 44.8,
+      "schooling_value_rank": 30
+    },
+    {
+      "slug": "kenya",
+      "country": "Kenya",
+      "iso2": "KE",
+      "iso3": "KEN",
+      "iso3_unit": "KEN",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/kenya",
+      "receipts": [
+        {
+          "pillar": "FAM",
+          "url": "https://www.isk.ac.ke/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://www.numbeo.com/cost-of-living/in/Nairobi",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/kenya",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "schooling_value": null,
+      "tuition_median_usd": 26500,
+      "pisa_mean": null,
+      "pisa_math": null,
+      "pisa_read": null,
+      "pisa_sci": null,
+      "public_school_access": "Private / International Standard",
+      "public_school_language": "English",
+      "childcare_monthly_usd": 360,
+      "price_level_index_us_100": 34.8,
+      "schooling_value_rank": null
+    },
+    {
+      "slug": "laos",
+      "country": "Laos",
+      "iso2": "LA",
+      "iso3": "LAO",
+      "iso3_unit": "LAO",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/laos",
+      "receipts": [
+        {
+          "pillar": "FAM",
+          "url": "https://www.vislao.com/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://www.numbeo.com/cost-of-living/in/Vientiane",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/laos",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "schooling_value": null,
+      "tuition_median_usd": 21500,
+      "pisa_mean": null,
+      "pisa_math": null,
+      "pisa_read": null,
+      "pisa_sci": null,
+      "public_school_access": "Private / International Standard",
+      "public_school_language": "Lao",
+      "childcare_monthly_usd": 300,
+      "price_level_index_us_100": 28.7,
+      "schooling_value_rank": null
+    },
+    {
+      "slug": "latvia",
+      "country": "Latvia",
+      "iso2": "LV",
+      "iso3": "LVA",
+      "iso3_unit": "LVA",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/latvia",
+      "receipts": [
+        {
+          "pillar": "FAM",
+          "url": "https://www.state.gov/wp-content/uploads/2026/10/Riga-2026-Fact-Sheet-Latvia-1.pdf",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://www.numbeo.com/cost-of-living/in/Riga",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/latvia",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "schooling_value": 28.44,
+      "tuition_median_usd": 17021,
+      "pisa_mean": 484.0,
+      "pisa_math": 483.0,
+      "pisa_read": 475.0,
+      "pisa_sci": 494.0,
+      "public_school_access": "Free for Legal Residents",
+      "public_school_language": "Latvian",
+      "childcare_monthly_usd": 750,
+      "price_level_index_us_100": 62.4,
+      "schooling_value_rank": 9
+    },
+    {
+      "slug": "lithuania",
+      "country": "Lithuania",
+      "iso2": "LT",
+      "iso3": "LTU",
+      "iso3_unit": "LTU",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/lithuania",
+      "receipts": [
+        {
+          "pillar": "FAM",
+          "url": "https://www.state.gov/wp-content/uploads/2026/08/Vilnius-2026-Fact-Sheet-Lithuania.pdf",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://www.numbeo.com/cost-of-living/in/Vilnius",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/lithuania",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "schooling_value": 19.4,
+      "tuition_median_usd": 24590,
+      "pisa_mean": 477.0,
+      "pisa_math": 475.0,
+      "pisa_read": 472.0,
+      "pisa_sci": 484.0,
+      "public_school_access": "Free for Legal Residents",
+      "public_school_language": "Lithuanian",
+      "childcare_monthly_usd": 629,
+      "price_level_index_us_100": 62.1,
+      "schooling_value_rank": 26
+    },
+    {
+      "slug": "luxembourg",
+      "country": "Luxembourg",
+      "iso2": "LU",
+      "iso3": "LUX",
+      "iso3_unit": "LUX",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/luxembourg",
+      "receipts": [
+        {
+          "pillar": "FAM",
+          "url": "https://www.islux.lu/admissions/tuition-and-fees",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://www.numbeo.com/cost-of-living/in/Luxembourg City",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/luxembourg",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "schooling_value": null,
+      "tuition_median_usd": 24036,
+      "pisa_mean": null,
+      "pisa_math": null,
+      "pisa_read": null,
+      "pisa_sci": null,
+      "public_school_access": "Free for Legal Residents (incl. Public International Schools)",
+      "public_school_language": "English / French / German / Luxembourgish",
+      "childcare_monthly_usd": 1496,
+      "price_level_index_us_100": 98.6,
+      "schooling_value_rank": null
+    },
+    {
+      "slug": "malaysia",
+      "country": "Malaysia",
+      "iso2": "MY",
+      "iso3": "MYS",
+      "iso3_unit": "MYS",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/malaysia",
+      "receipts": [
+        {
+          "pillar": "FAM",
+          "url": "https://www.iskl.edu.my/admissions/tuition-and-fees/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://www.numbeo.com/cost-of-living/in/Kuala-Lumpur",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/malaysia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "schooling_value": 14.85,
+      "tuition_median_usd": 27234,
+      "pisa_mean": 404.3,
+      "pisa_math": 409.0,
+      "pisa_read": 388.0,
+      "pisa_sci": 416.0,
+      "public_school_access": "Limited",
+      "public_school_language": "Malay (Bahasa Melayu)",
+      "childcare_monthly_usd": 334,
+      "price_level_index_us_100": 33.4,
+      "schooling_value_rank": 52
+    },
+    {
+      "slug": "malta",
+      "country": "Malta",
+      "iso2": "MT",
+      "iso3": "MLT",
+      "iso3_unit": "MLT",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/malta",
+      "receipts": [
+        {
+          "pillar": "FAM",
+          "url": "https://www.state.gov/wp-content/uploads/2026/08/Valletta-2026-Fact-Sheet-Malta.pdf",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://www.numbeo.com/cost-of-living/in/Valletta",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/malta",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "schooling_value": null,
+      "tuition_median_usd": 15817,
+      "pisa_mean": null,
+      "pisa_math": null,
+      "pisa_read": null,
+      "pisa_sci": null,
+      "public_school_access": "Free for Legal Residents",
+      "public_school_language": "Maltese and English",
+      "childcare_monthly_usd": 265,
+      "price_level_index_us_100": 69.0,
+      "schooling_value_rank": null
+    },
+    {
+      "slug": "mauritius",
+      "country": "Mauritius",
+      "iso2": "MU",
+      "iso3": "MUS",
+      "iso3_unit": "MUS",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/mauritius",
+      "receipts": [
+        {
+          "pillar": "FAM",
+          "url": "https://www.northfieldsschool.org/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://www.numbeo.com/cost-of-living/in/Port Louis / Grand Baie",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/mauritius",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "schooling_value": null,
+      "tuition_median_usd": 9400,
+      "pisa_mean": null,
+      "pisa_math": null,
+      "pisa_read": null,
+      "pisa_sci": null,
+      "public_school_access": "Private / International Standard",
+      "public_school_language": "English / French",
+      "childcare_monthly_usd": 320,
+      "price_level_index_us_100": 43.7,
+      "schooling_value_rank": null
+    },
+    {
+      "slug": "mexico",
+      "country": "Mexico",
+      "iso2": "MX",
+      "iso3": "MEX",
+      "iso3_unit": "MEX",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/mexico",
+      "receipts": [
+        {
+          "pillar": "FAM",
+          "url": "https://www.state.gov/wp-content/uploads/2026/08/Mexico-City-2026-Fact-Sheet-Mexico.pdf",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://www.numbeo.com/cost-of-living/in/Mexico-City",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/mexico",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "schooling_value": 21.14,
+      "tuition_median_usd": 19238,
+      "pisa_mean": 406.7,
+      "pisa_math": 395.0,
+      "pisa_read": 415.0,
+      "pisa_sci": 410.0,
+      "public_school_access": "Free for Legal Residents",
+      "public_school_language": "Spanish",
+      "childcare_monthly_usd": 421,
+      "price_level_index_us_100": 58.8,
+      "schooling_value_rank": 20
+    },
+    {
+      "slug": "monaco",
+      "country": "Monaco",
+      "iso2": "MC",
+      "iso3": "MCO",
+      "iso3_unit": "MCO",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/monaco",
+      "receipts": [
+        {
+          "pillar": "FAM",
+          "url": "https://www.ismonaco.org/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://www.numbeo.com/cost-of-living/in/Monaco",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/monaco",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "schooling_value": null,
+      "tuition_median_usd": 36321,
+      "pisa_mean": null,
+      "pisa_math": null,
+      "pisa_read": null,
+      "pisa_sci": null,
+      "public_school_access": "Free for Legal Residents",
+      "public_school_language": "French (strong English track)",
+      "childcare_monthly_usd": 1549,
+      "price_level_index_us_100": null,
+      "schooling_value_rank": null
+    },
+    {
+      "slug": "mongolia",
+      "country": "Mongolia",
+      "iso2": "MN",
+      "iso3": "MNG",
+      "iso3_unit": "MNG",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/mongolia",
+      "receipts": [
+        {
+          "pillar": "FAM",
+          "url": "https://www.isumongolia.edu.mn/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://www.numbeo.com/cost-of-living/in/Ulaanbaatar",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/mongolia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "schooling_value": null,
+      "tuition_median_usd": 22500,
+      "pisa_mean": null,
+      "pisa_math": null,
+      "pisa_read": null,
+      "pisa_sci": null,
+      "public_school_access": "Private / International Standard",
+      "public_school_language": "Mongolian",
+      "childcare_monthly_usd": 304,
+      "price_level_index_us_100": 33.3,
+      "schooling_value_rank": null
+    },
+    {
+      "slug": "montenegro",
+      "country": "Montenegro",
+      "iso2": "ME",
+      "iso3": "MNE",
+      "iso3_unit": "MNE",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/montenegro",
+      "receipts": [
+        {
+          "pillar": "FAM",
+          "url": "https://www.ksi-montenegro.com/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://www.numbeo.com/cost-of-living/in/Podgorica",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/montenegro",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "schooling_value": 28.06,
+      "tuition_median_usd": 14422,
+      "pisa_mean": 404.7,
+      "pisa_math": 406.0,
+      "pisa_read": 405.0,
+      "pisa_sci": 403.0,
+      "public_school_access": "Free for Legal Residents",
+      "public_school_language": "Montenegrin",
+      "childcare_monthly_usd": 374,
+      "price_level_index_us_100": 49.5,
+      "schooling_value_rank": 10
+    },
+    {
+      "slug": "morocco",
+      "country": "Morocco",
+      "iso2": "MA",
+      "iso3": "MAR",
+      "iso3_unit": "MAR",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/morocco",
+      "receipts": [
+        {
+          "pillar": "FAM",
+          "url": "https://www.cas.ac.ma/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://www.numbeo.com/cost-of-living/in/Casablanca",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/morocco",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "schooling_value": 18.56,
+      "tuition_median_usd": 19200,
+      "pisa_mean": 356.3,
+      "pisa_math": 365.0,
+      "pisa_read": 339.0,
+      "pisa_sci": 365.0,
+      "public_school_access": "Private / International Standard",
+      "public_school_language": "English / French",
+      "childcare_monthly_usd": 380,
+      "price_level_index_us_100": 42.3,
+      "schooling_value_rank": 29
+    },
+    {
+      "slug": "namibia",
+      "country": "Namibia",
+      "iso2": "NA",
+      "iso3": "NAM",
+      "iso3_unit": "NAM",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/namibia",
+      "receipts": [
+        {
+          "pillar": "FAM",
+          "url": "https://www.wis.edu.na/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://www.numbeo.com/cost-of-living/in/Windhoek",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/namibia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "schooling_value": null,
+      "tuition_median_usd": 12600,
+      "pisa_mean": null,
+      "pisa_math": null,
+      "pisa_read": null,
+      "pisa_sci": null,
+      "public_school_access": "Private / International Standard",
+      "public_school_language": "English",
+      "childcare_monthly_usd": 260,
+      "price_level_index_us_100": 41.3,
+      "schooling_value_rank": null
+    },
+    {
+      "slug": "nepal",
+      "country": "Nepal",
+      "iso2": "NP",
+      "iso3": "NPL",
+      "iso3_unit": "NPL",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/nepal",
+      "receipts": [
+        {
+          "pillar": "FAM",
+          "url": "https://www.lsnepal.com/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://www.numbeo.com/cost-of-living/in/Kathmandu (Patan)",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/nepal",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "schooling_value": null,
+      "tuition_median_usd": 25000,
+      "pisa_mean": null,
+      "pisa_math": null,
+      "pisa_read": null,
+      "pisa_sci": null,
+      "public_school_access": "Private / International Standard",
+      "public_school_language": "Nepali / English",
+      "childcare_monthly_usd": 236,
+      "price_level_index_us_100": 28.6,
+      "schooling_value_rank": null
+    },
+    {
+      "slug": "netherlands",
+      "country": "Netherlands",
+      "iso2": "NL",
+      "iso3": "NLD",
+      "iso3_unit": "NLD",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/netherlands",
+      "receipts": [
+        {
+          "pillar": "FAM",
+          "url": "https://www.state.gov/wp-content/uploads/2026/07/Amsterdam-2026-Fact-Sheet-Netherlands.pdf",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://www.numbeo.com/cost-of-living/in/Amsterdam",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/netherlands",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "schooling_value": 13.78,
+      "tuition_median_usd": 34838,
+      "pisa_mean": 480.0,
+      "pisa_math": 493.0,
+      "pisa_read": 459.0,
+      "pisa_sci": 488.0,
+      "public_school_access": "Free for Legal Residents",
+      "public_school_language": "Dutch",
+      "childcare_monthly_usd": 2580,
+      "price_level_index_us_100": 86.7,
+      "schooling_value_rank": 57
+    },
+    {
+      "slug": "new-zealand",
+      "country": "New Zealand",
+      "iso2": "NZ",
+      "iso3": "NZL",
+      "iso3_unit": "NZL",
+      "region": "Oceania",
+      "hub_url": "https://pastcustoms.com/expat/new-zealand",
+      "receipts": [
+        {
+          "pillar": "FAM",
+          "url": "https://parnellcollege.acgedu.com/admissions/fees",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://www.numbeo.com/cost-of-living/in/Auckland",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/new-zealand",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "schooling_value": 33.58,
+      "tuition_median_usd": 14730,
+      "pisa_mean": 494.7,
+      "pisa_math": 479.0,
+      "pisa_read": 501.0,
+      "pisa_sci": 504.0,
+      "public_school_access": "Free for Legal Residents",
+      "public_school_language": "English",
+      "childcare_monthly_usd": 777,
+      "price_level_index_us_100": 88.9,
+      "schooling_value_rank": 5
+    },
+    {
+      "slug": "nicaragua",
+      "country": "Nicaragua",
+      "iso2": "NI",
+      "iso3": "NIC",
+      "iso3_unit": "NIC",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/nicaragua",
+      "receipts": [
+        {
+          "pillar": "FAM",
+          "url": "https://www.ans.edu.ni/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://www.numbeo.com/cost-of-living/in/Managua / Granada",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/nicaragua",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "schooling_value": null,
+      "tuition_median_usd": 11400,
+      "pisa_mean": null,
+      "pisa_math": null,
+      "pisa_read": null,
+      "pisa_sci": null,
+      "public_school_access": "Private / International Standard",
+      "public_school_language": "Spanish",
+      "childcare_monthly_usd": 240,
+      "price_level_index_us_100": 37.0,
+      "schooling_value_rank": null
+    },
+    {
+      "slug": "north-macedonia",
+      "country": "North Macedonia",
+      "iso2": "MK",
+      "iso3": "MKD",
+      "iso3_unit": "MKD",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/north-macedonia",
+      "receipts": [
+        {
+          "pillar": "FAM",
+          "url": "https://skopje.qsi.org/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://www.numbeo.com/cost-of-living/in/Skopje",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/north-macedonia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "schooling_value": null,
+      "tuition_median_usd": 16800,
+      "pisa_mean": null,
+      "pisa_math": null,
+      "pisa_read": null,
+      "pisa_sci": null,
+      "public_school_access": "Private / International Standard",
+      "public_school_language": "Macedonian",
+      "childcare_monthly_usd": 240,
+      "price_level_index_us_100": 41.0,
+      "schooling_value_rank": null
+    },
+    {
+      "slug": "northern-ireland",
+      "country": "Northern Ireland",
+      "iso2": "GB",
+      "iso3": "GBR",
+      "iso3_unit": "GBR-NIR",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/northern-ireland",
+      "receipts": [
+        {
+          "pillar": "FAM",
+          "url": "https://www.campbellcollege.co.uk/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://www.numbeo.com/cost-of-living/in/Belfast",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/northern-ireland",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "schooling_value": 28.64,
+      "tuition_median_usd": 17257,
+      "pisa_mean": 494.3,
+      "pisa_math": 489.0,
+      "pisa_read": 494.0,
+      "pisa_sci": 500.0,
+      "public_school_access": "Free for Legal Residents",
+      "public_school_language": "English",
+      "childcare_monthly_usd": 1214,
+      "price_level_index_us_100": 92.4,
+      "schooling_value_rank": 8
+    },
+    {
+      "slug": "norway",
+      "country": "Norway",
+      "iso2": "NO",
+      "iso3": "NOR",
+      "iso3_unit": "NOR",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/norway",
+      "receipts": [
+        {
+          "pillar": "FAM",
+          "url": "https://www.state.gov/wp-content/uploads/2026/08/Oslo-2026-Fact-Sheet-Norway.pdf",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://www.numbeo.com/cost-of-living/in/Oslo",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/norway",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "schooling_value": 16.41,
+      "tuition_median_usd": 28900,
+      "pisa_mean": 474.3,
+      "pisa_math": 468.0,
+      "pisa_read": 477.0,
+      "pisa_sci": 478.0,
+      "public_school_access": "Free for Legal Residents",
+      "public_school_language": "Norwegian",
+      "childcare_monthly_usd": 215,
+      "price_level_index_us_100": 96.2,
+      "schooling_value_rank": 45
+    },
+    {
+      "slug": "oman",
+      "country": "Oman",
+      "iso2": "OM",
+      "iso3": "OMN",
+      "iso3_unit": "OMN",
+      "region": "Middle East",
+      "hub_url": "https://pastcustoms.com/expat/oman",
+      "receipts": [
+        {
+          "pillar": "FAM",
+          "url": "https://www.taism.com/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://www.numbeo.com/cost-of-living/in/Muscat",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/oman",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "schooling_value": null,
+      "tuition_median_usd": 19500,
+      "pisa_mean": null,
+      "pisa_math": null,
+      "pisa_read": null,
+      "pisa_sci": null,
+      "public_school_access": "Private / International Standard",
+      "public_school_language": "English (American/IB/British)",
+      "childcare_monthly_usd": 650,
+      "price_level_index_us_100": 47.3,
+      "schooling_value_rank": null
+    },
+    {
+      "slug": "panama",
+      "country": "Panama",
+      "iso2": "PA",
+      "iso3": "PAN",
+      "iso3_unit": "PAN",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/panama",
+      "receipts": [
+        {
+          "pillar": "FAM",
+          "url": "https://www.state.gov/wp-content/uploads/2026/08/Panama-City-2026-Fact-Sheet-Panama.pdf",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://www.numbeo.com/cost-of-living/in/Panama-City",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/panama",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "schooling_value": 22.62,
+      "tuition_median_usd": 16756,
+      "pisa_mean": 379.0,
+      "pisa_math": 357.0,
+      "pisa_read": 392.0,
+      "pisa_sci": 388.0,
+      "public_school_access": "Free for Legal Residents",
+      "public_school_language": "Spanish",
+      "childcare_monthly_usd": 517,
+      "price_level_index_us_100": 49.7,
+      "schooling_value_rank": 18
+    },
+    {
+      "slug": "paraguay",
+      "country": "Paraguay",
+      "iso2": "PY",
+      "iso3": "PRY",
+      "iso3_unit": "PRY",
+      "region": "South America",
+      "hub_url": "https://pastcustoms.com/expat/paraguay",
+      "receipts": [
+        {
+          "pillar": "FAM",
+          "url": "https://www.state.gov/wp-content/uploads/2026/08/Asuncion-2026-Fact-Sheet-Paraguay.pdf",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://www.numbeo.com/cost-of-living/in/Asuncion",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/paraguay",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "schooling_value": 35.62,
+      "tuition_median_usd": 10099,
+      "pisa_mean": 359.7,
+      "pisa_math": 338.0,
+      "pisa_read": 373.0,
+      "pisa_sci": 368.0,
+      "public_school_access": "Free for Legal Residents",
+      "public_school_language": "Spanish",
+      "childcare_monthly_usd": 178,
+      "price_level_index_us_100": 38.1,
+      "schooling_value_rank": 3
+    },
+    {
+      "slug": "peru",
+      "country": "Peru",
+      "iso2": "PE",
+      "iso3": "PER",
+      "iso3_unit": "PER",
+      "region": "South America",
+      "hub_url": "https://pastcustoms.com/expat/peru",
+      "receipts": [
+        {
+          "pillar": "FAM",
+          "url": "https://www.state.gov/wp-content/uploads/2026/08/Lima-2026-Fact-Sheet-Peru.pdf",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://www.numbeo.com/cost-of-living/in/Lima",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/peru",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "schooling_value": 21.14,
+      "tuition_median_usd": 19030,
+      "pisa_mean": 402.3,
+      "pisa_math": 391.0,
+      "pisa_read": 408.0,
+      "pisa_sci": 408.0,
+      "public_school_access": "Free for Legal Residents",
+      "public_school_language": "Spanish",
+      "childcare_monthly_usd": 372,
+      "price_level_index_us_100": 54.0,
+      "schooling_value_rank": 20
+    },
+    {
+      "slug": "philippines",
+      "country": "Philippines",
+      "iso2": "PH",
+      "iso3": "PHL",
+      "iso3_unit": "PHL",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/philippines",
+      "receipts": [
+        {
+          "pillar": "FAM",
+          "url": "https://www.ismanila.org/admissions/tuition-and-fees",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://www.numbeo.com/cost-of-living/in/Manila",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/philippines",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "schooling_value": null,
+      "tuition_median_usd": 26500,
+      "pisa_mean": null,
+      "pisa_math": null,
+      "pisa_read": null,
+      "pisa_sci": null,
+      "public_school_access": "Limited",
+      "public_school_language": "English & Filipino",
+      "childcare_monthly_usd": 281,
+      "price_level_index_us_100": 35.7,
+      "schooling_value_rank": null
+    },
+    {
+      "slug": "poland",
+      "country": "Poland",
+      "iso2": "PL",
+      "iso3": "POL",
+      "iso3_unit": "POL",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/poland",
+      "receipts": [
+        {
+          "pillar": "FAM",
+          "url": "https://www.state.gov/wp-content/uploads/2026/08/Warsaw-2026-Fact-Sheet-Poland.pdf",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://www.numbeo.com/cost-of-living/in/Warsaw",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/poland",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "schooling_value": 15.18,
+      "tuition_median_usd": 32431,
+      "pisa_mean": 492.3,
+      "pisa_math": 489.0,
+      "pisa_read": 489.0,
+      "pisa_sci": 499.0,
+      "public_school_access": "Free for Legal Residents",
+      "public_school_language": "Polish",
+      "childcare_monthly_usd": 582,
+      "price_level_index_us_100": 54.9,
+      "schooling_value_rank": 50
+    },
+    {
+      "slug": "portugal",
+      "country": "Portugal",
+      "iso2": "PT",
+      "iso3": "PRT",
+      "iso3_unit": "PRT",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/portugal",
+      "receipts": [
+        {
+          "pillar": "FAM",
+          "url": "https://www.state.gov/wp-content/uploads/2026/08/Lisbon-2026-Fact-Sheet-Portugal.pdf",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://www.numbeo.com/cost-of-living/in/Lisbon",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/portugal",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "schooling_value": 24.25,
+      "tuition_median_usd": 19699,
+      "pisa_mean": 477.7,
+      "pisa_math": 472.0,
+      "pisa_read": 477.0,
+      "pisa_sci": 484.0,
+      "public_school_access": "Free for Legal Residents",
+      "public_school_language": "Portuguese",
+      "childcare_monthly_usd": 627,
+      "price_level_index_us_100": 64.9,
+      "schooling_value_rank": 17
+    },
+    {
+      "slug": "qatar",
+      "country": "Qatar",
+      "iso2": "QA",
+      "iso3": "QAT",
+      "iso3_unit": "QAT",
+      "region": "Middle East",
+      "hub_url": "https://pastcustoms.com/expat/qatar",
+      "receipts": [
+        {
+          "pillar": "FAM",
+          "url": "https://www.asd.edu.qa/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://www.numbeo.com/cost-of-living/in/Doha",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/qatar",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "schooling_value": 17.94,
+      "tuition_median_usd": 23500,
+      "pisa_mean": 421.7,
+      "pisa_math": 414.0,
+      "pisa_read": 419.0,
+      "pisa_sci": 432.0,
+      "public_school_access": "Private / International Standard",
+      "public_school_language": "English (American/IB/British)",
+      "childcare_monthly_usd": 879,
+      "price_level_index_us_100": 75.7,
+      "schooling_value_rank": 37
+    },
+    {
+      "slug": "romania",
+      "country": "Romania",
+      "iso2": "RO",
+      "iso3": "ROU",
+      "iso3_unit": "ROU",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/romania",
+      "receipts": [
+        {
+          "pillar": "FAM",
+          "url": "https://www.aisb.ro/admissions/tuition-and-fees/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://www.numbeo.com/cost-of-living/in/Bucharest",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/romania",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "schooling_value": 15.18,
+      "tuition_median_usd": 28202,
+      "pisa_mean": 428.0,
+      "pisa_math": 428.0,
+      "pisa_read": 428.0,
+      "pisa_sci": 428.0,
+      "public_school_access": "Free (Local Language)",
+      "public_school_language": "Romanian",
+      "childcare_monthly_usd": 480,
+      "price_level_index_us_100": 48.8,
+      "schooling_value_rank": 50
+    },
+    {
+      "slug": "rwanda",
+      "country": "Rwanda",
+      "iso2": "RW",
+      "iso3": "RWA",
+      "iso3_unit": "RWA",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/rwanda",
+      "receipts": [
+        {
+          "pillar": "FAM",
+          "url": "https://www.iskr.org/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://www.numbeo.com/cost-of-living/in/Kigali",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/rwanda",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "schooling_value": null,
+      "tuition_median_usd": 18500,
+      "pisa_mean": null,
+      "pisa_math": null,
+      "pisa_read": null,
+      "pisa_sci": null,
+      "public_school_access": "Private / International Standard",
+      "public_school_language": "English",
+      "childcare_monthly_usd": 240,
+      "price_level_index_us_100": 26.1,
+      "schooling_value_rank": null
+    },
+    {
+      "slug": "saint-kitts-and-nevis",
+      "country": "Saint Kitts and Nevis",
+      "iso2": "KN",
+      "iso3": "KNA",
+      "iso3_unit": "KNA",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/saint-kitts-and-nevis",
+      "receipts": [
+        {
+          "pillar": "FAM",
+          "url": "https://ciu.gov.kn/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://www.numbeo.com/cost-of-living/in/Basseterre",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/saint-kitts-and-nevis",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "schooling_value": null,
+      "tuition_median_usd": 9600,
+      "pisa_mean": null,
+      "pisa_math": null,
+      "pisa_read": null,
+      "pisa_sci": null,
+      "public_school_access": "English Public & Private Options",
+      "public_school_language": "English",
+      "childcare_monthly_usd": 450,
+      "price_level_index_us_100": 79.5,
+      "schooling_value_rank": null
+    },
+    {
+      "slug": "saint-lucia",
+      "country": "Saint Lucia",
+      "iso2": "LC",
+      "iso3": "LCA",
+      "iso3_unit": "LCA",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/saint-lucia",
+      "receipts": [
+        {
+          "pillar": "FAM",
+          "url": "https://www.issaintlucia.org/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://www.numbeo.com/cost-of-living/in/Castries",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/saint-lucia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "schooling_value": null,
+      "tuition_median_usd": 10500,
+      "pisa_mean": null,
+      "pisa_math": null,
+      "pisa_read": null,
+      "pisa_sci": null,
+      "public_school_access": "Private / International Standard",
+      "public_school_language": "English",
+      "childcare_monthly_usd": 400,
+      "price_level_index_us_100": 59.1,
+      "schooling_value_rank": null
+    },
+    {
+      "slug": "saudi-arabia",
+      "country": "Saudi Arabia",
+      "iso2": "SA",
+      "iso3": "SAU",
+      "iso3_unit": "SAU",
+      "region": "Middle East",
+      "hub_url": "https://pastcustoms.com/expat/saudi-arabia",
+      "receipts": [
+        {
+          "pillar": "FAM",
+          "url": "https://www.aisr.org/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://www.numbeo.com/cost-of-living/in/Riyadh",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/saudi-arabia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "schooling_value": 16.14,
+      "tuition_median_usd": 24000,
+      "pisa_mean": 387.3,
+      "pisa_math": 389.0,
+      "pisa_read": 383.0,
+      "pisa_sci": 390.0,
+      "public_school_access": "Private / International Standard",
+      "public_school_language": "English (American/IB)",
+      "childcare_monthly_usd": 800,
+      "price_level_index_us_100": 49.9,
+      "schooling_value_rank": 46
+    },
+    {
+      "slug": "scotland",
+      "country": "Scotland",
+      "iso2": "GB",
+      "iso3": "GBR",
+      "iso3_unit": "GBR-SCT",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/scotland",
+      "receipts": [
+        {
+          "pillar": "FAM",
+          "url": "https://www.gwc.org.uk/admissions/fees",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://www.numbeo.com/cost-of-living/in/Edinburgh",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/scotland",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "schooling_value": 19.83,
+      "tuition_median_usd": 24926,
+      "pisa_mean": 494.3,
+      "pisa_math": 489.0,
+      "pisa_read": 494.0,
+      "pisa_sci": 500.0,
+      "public_school_access": "Free for Legal Residents",
+      "public_school_language": "English",
+      "childcare_monthly_usd": 1470,
+      "price_level_index_us_100": 92.4,
+      "schooling_value_rank": 25
+    },
+    {
+      "slug": "serbia",
+      "country": "Serbia",
+      "iso2": "RS",
+      "iso3": "SRB",
+      "iso3_unit": "SRB",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/serbia",
+      "receipts": [
+        {
+          "pillar": "FAM",
+          "url": "https://www.isb.rs/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://www.numbeo.com/cost-of-living/in/Belgrade",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/serbia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "schooling_value": null,
+      "tuition_median_usd": 20000,
+      "pisa_mean": null,
+      "pisa_math": null,
+      "pisa_read": null,
+      "pisa_sci": null,
+      "public_school_access": "Free for Legal Residents",
+      "public_school_language": "Serbian",
+      "childcare_monthly_usd": 436,
+      "price_level_index_us_100": 50.9,
+      "schooling_value_rank": null
+    },
+    {
+      "slug": "singapore",
+      "country": "Singapore",
+      "iso2": "SG",
+      "iso3": "SGP",
+      "iso3_unit": "SGP",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/singapore",
+      "receipts": [
+        {
+          "pillar": "FAM",
+          "url": "https://www.sas.edu.sg/admissions/tuition-and-fees",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://www.numbeo.com/cost-of-living/in/Singapore",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/singapore",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "schooling_value": 17.35,
+      "tuition_median_usd": 32254,
+      "pisa_mean": 559.7,
+      "pisa_math": 575.0,
+      "pisa_read": 543.0,
+      "pisa_sci": 561.0,
+      "public_school_access": "Tuition for Non-Citizens",
+      "public_school_language": "English",
+      "childcare_monthly_usd": 1229,
+      "price_level_index_us_100": 78.3,
+      "schooling_value_rank": 40
+    },
+    {
+      "slug": "slovakia",
+      "country": "Slovakia",
+      "iso2": "SK",
+      "iso3": "SVK",
+      "iso3_unit": "SVK",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/slovakia",
+      "receipts": [
+        {
+          "pillar": "FAM",
+          "url": "https://www.nordangliaeducation.com/bisb-bratislava/admissions/tuition-fees",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://www.numbeo.com/cost-of-living/in/Bratislava",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/slovakia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "schooling_value": null,
+      "tuition_median_usd": 17626,
+      "pisa_mean": null,
+      "pisa_math": null,
+      "pisa_read": null,
+      "pisa_sci": null,
+      "public_school_access": "Free for Legal Residents",
+      "public_school_language": "Slovak",
+      "childcare_monthly_usd": 588,
+      "price_level_index_us_100": 63.9,
+      "schooling_value_rank": null
+    },
+    {
+      "slug": "slovenia",
+      "country": "Slovenia",
+      "iso2": "SI",
+      "iso3": "SVN",
+      "iso3_unit": "SVN",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/slovenia",
+      "receipts": [
+        {
+          "pillar": "FAM",
+          "url": "https://ljubljana.qsi.org/admissions/tuition-and-fees",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://www.numbeo.com/cost-of-living/in/Ljubljana",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/slovenia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "schooling_value": 20.17,
+      "tuition_median_usd": 24036,
+      "pisa_mean": 484.7,
+      "pisa_math": 485.0,
+      "pisa_read": 469.0,
+      "pisa_sci": 500.0,
+      "public_school_access": "Free (Local Language)",
+      "public_school_language": "Slovenian (public Danila Kumar IB program offers subsidized English track)",
+      "childcare_monthly_usd": 406,
+      "price_level_index_us_100": 67.0,
+      "schooling_value_rank": 23
+    },
+    {
+      "slug": "south-africa",
+      "country": "South Africa",
+      "iso2": "ZA",
+      "iso3": "ZAF",
+      "iso3_unit": "ZAF",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/south-africa",
+      "receipts": [
+        {
+          "pillar": "FAM",
+          "url": "https://www.aisct.org/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://www.numbeo.com/cost-of-living/in/Cape Town",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/south-africa",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "schooling_value": null,
+      "tuition_median_usd": 19800,
+      "pisa_mean": null,
+      "pisa_math": null,
+      "pisa_read": null,
+      "pisa_sci": null,
+      "public_school_access": "Private / International Standard",
+      "public_school_language": "English",
+      "childcare_monthly_usd": 420,
+      "price_level_index_us_100": 43.3,
+      "schooling_value_rank": null
+    },
+    {
+      "slug": "south-korea",
+      "country": "South Korea",
+      "iso2": "KR",
+      "iso3": "KOR",
+      "iso3_unit": "KOR",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/south-korea",
+      "receipts": [
+        {
+          "pillar": "FAM",
+          "url": "https://www.seoulforeign.org/admissions/tuition-and-fees",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://www.numbeo.com/cost-of-living/in/Seoul",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/south-korea",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "schooling_value": 14.34,
+      "tuition_median_usd": 36500,
+      "pisa_mean": 523.3,
+      "pisa_math": 527.0,
+      "pisa_read": 515.0,
+      "pisa_sci": 528.0,
+      "public_school_access": "Free (Local Language)",
+      "public_school_language": "Korean",
+      "childcare_monthly_usd": 559,
+      "price_level_index_us_100": 61.9,
+      "schooling_value_rank": 55
+    },
+    {
+      "slug": "spain",
+      "country": "Spain",
+      "iso2": "ES",
+      "iso3": "ESP",
+      "iso3_unit": "ESP",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/spain",
+      "receipts": [
+        {
+          "pillar": "FAM",
+          "url": "https://www.state.gov/wp-content/uploads/2026/08/Madrid-2026-Fact-Sheet-Spain.pdf",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://www.numbeo.com/cost-of-living/in/Madrid",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/spain",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "schooling_value": 14.36,
+      "tuition_median_usd": 33232,
+      "pisa_mean": 477.3,
+      "pisa_math": 473.0,
+      "pisa_read": 474.0,
+      "pisa_sci": 485.0,
+      "public_school_access": "Free for Legal Residents",
+      "public_school_language": "Spanish (regional languages in some regions)",
+      "childcare_monthly_usd": 654,
+      "price_level_index_us_100": 68.7,
+      "schooling_value_rank": 54
+    },
+    {
+      "slug": "sri-lanka",
+      "country": "Sri Lanka",
+      "iso2": "LK",
+      "iso3": "LKA",
+      "iso3_unit": "LKA",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/sri-lanka",
+      "receipts": [
+        {
+          "pillar": "FAM",
+          "url": "https://www.osc.lk/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://www.numbeo.com/cost-of-living/in/Colombo",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/sri-lanka",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "schooling_value": null,
+      "tuition_median_usd": 21500,
+      "pisa_mean": null,
+      "pisa_math": null,
+      "pisa_read": null,
+      "pisa_sci": null,
+      "public_school_access": "Private / International Standard",
+      "public_school_language": "Sinhala / Tamil / English",
+      "childcare_monthly_usd": 255,
+      "price_level_index_us_100": 27.0,
+      "schooling_value_rank": null
+    },
+    {
+      "slug": "sweden",
+      "country": "Sweden",
+      "iso2": "SE",
+      "iso3": "SWE",
+      "iso3_unit": "SWE",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/sweden",
+      "receipts": [
+        {
+          "pillar": "FAM",
+          "url": "https://www.state.gov/wp-content/uploads/2026/08/Stockholm-2026-Fact-Sheet-Sweden.pdf",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://www.numbeo.com/cost-of-living/in/Stockholm",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/sweden",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "schooling_value": 29.84,
+      "tuition_median_usd": 16344,
+      "pisa_mean": 487.7,
+      "pisa_math": 482.0,
+      "pisa_read": 487.0,
+      "pisa_sci": 494.0,
+      "public_school_access": "Free for Legal Residents",
+      "public_school_language": "Swedish",
+      "childcare_monthly_usd": 150,
+      "price_level_index_us_100": 90.5,
+      "schooling_value_rank": 6
+    },
+    {
+      "slug": "switzerland",
+      "country": "Switzerland",
+      "iso2": "CH",
+      "iso3": "CHE",
+      "iso3_unit": "CHE",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/switzerland",
+      "receipts": [
+        {
+          "pillar": "FAM",
+          "url": "https://resources.finalsite.net/images/v1772098692/zurich/caj56genonzbf5irtvnw/financial_regulations_prospective_families_2026_27.pdf",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://www.numbeo.com/cost-of-living/in/Zurich",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/switzerland",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "schooling_value": 11.42,
+      "tuition_median_usd": 43593,
+      "pisa_mean": 498.0,
+      "pisa_math": 508.0,
+      "pisa_read": 483.0,
+      "pisa_sci": 503.0,
+      "public_school_access": "Free for Legal Residents",
+      "public_school_language": "German, French, or Italian (canton)",
+      "childcare_monthly_usd": 3196,
+      "price_level_index_us_100": 128.2,
+      "schooling_value_rank": 60
+    },
+    {
+      "slug": "taiwan",
+      "country": "Taiwan",
+      "iso2": "TW",
+      "iso3": "TWN",
+      "iso3_unit": "TWN",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/taiwan",
+      "receipts": [
+        {
+          "pillar": "FAM",
+          "url": "https://www.tas.edu.tw/admissions/tuition-and-fees",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://www.numbeo.com/cost-of-living/in/Taipei",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/taiwan",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "schooling_value": 18.38,
+      "tuition_median_usd": 28992,
+      "pisa_mean": 533.0,
+      "pisa_math": 547.0,
+      "pisa_read": 515.0,
+      "pisa_sci": 537.0,
+      "public_school_access": "Free (Local Language)",
+      "public_school_language": "Mandarin Chinese",
+      "childcare_monthly_usd": 544,
+      "price_level_index_us_100": null,
+      "schooling_value_rank": 31
+    },
+    {
+      "slug": "tanzania",
+      "country": "Tanzania",
+      "iso2": "TZ",
+      "iso3": "TZA",
+      "iso3_unit": "TZA",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/tanzania",
+      "receipts": [
+        {
+          "pillar": "FAM",
+          "url": "https://www.istafrica.com/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://www.numbeo.com/cost-of-living/in/Dar es Salaam",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/tanzania",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "schooling_value": null,
+      "tuition_median_usd": 23800,
+      "pisa_mean": null,
+      "pisa_math": null,
+      "pisa_read": null,
+      "pisa_sci": null,
+      "public_school_access": "Private / International Standard",
+      "public_school_language": "Swahili / English",
+      "childcare_monthly_usd": 280,
+      "price_level_index_us_100": 25.3,
+      "schooling_value_rank": null
+    },
+    {
+      "slug": "thailand",
+      "country": "Thailand",
+      "iso2": "TH",
+      "iso3": "THA",
+      "iso3_unit": "THA",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/thailand",
+      "receipts": [
+        {
+          "pillar": "FAM",
+          "url": "https://www.isb.ac.th/admissions/tuition-and-fees",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://www.numbeo.com/cost-of-living/in/Bangkok",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/thailand",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "schooling_value": 12.85,
+      "tuition_median_usd": 30667,
+      "pisa_mean": 394.0,
+      "pisa_math": 394.0,
+      "pisa_read": 379.0,
+      "pisa_sci": 409.0,
+      "public_school_access": "Limited",
+      "public_school_language": "Thai",
+      "childcare_monthly_usd": 467,
+      "price_level_index_us_100": 32.3,
+      "schooling_value_rank": 58
+    },
+    {
+      "slug": "trinidad-and-tobago",
+      "country": "Trinidad and Tobago",
+      "iso2": "TT",
+      "iso3": "TTO",
+      "iso3_unit": "TTO",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/trinidad-and-tobago",
+      "receipts": [
+        {
+          "pillar": "FAM",
+          "url": "https://www.isps.edu.tt/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://www.numbeo.com/cost-of-living/in/Port of Spain",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/trinidad-and-tobago",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "schooling_value": null,
+      "tuition_median_usd": 21500,
+      "pisa_mean": null,
+      "pisa_math": null,
+      "pisa_read": null,
+      "pisa_sci": null,
+      "public_school_access": "Private / International Standard",
+      "public_school_language": "English",
+      "childcare_monthly_usd": 450,
+      "price_level_index_us_100": 56.9,
+      "schooling_value_rank": null
+    },
+    {
+      "slug": "turkey",
+      "country": "Turkey",
+      "iso2": "TR",
+      "iso3": "TUR",
+      "iso3_unit": "TUR",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/turkey",
+      "receipts": [
+        {
+          "pillar": "FAM",
+          "url": "https://www.iics.k12.tr/admissions/tuition-and-fees",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://www.numbeo.com/cost-of-living/in/Istanbul",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/turkey",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "schooling_value": null,
+      "tuition_median_usd": 32000,
+      "pisa_mean": null,
+      "pisa_math": null,
+      "pisa_read": null,
+      "pisa_sci": null,
+      "public_school_access": "Free (Local Language)",
+      "public_school_language": "Turkish",
+      "childcare_monthly_usd": 428,
+      "price_level_index_us_100": 45.0,
+      "schooling_value_rank": null
+    },
+    {
+      "slug": "turks-and-caicos",
+      "country": "Turks and Caicos",
+      "iso2": "TC",
+      "iso3": "TCA",
+      "iso3_unit": "TCA",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/turks-and-caicos",
+      "receipts": [
+        {
+          "pillar": "FAM",
+          "url": "https://www.internationalschooltci.com/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://www.numbeo.com/cost-of-living/in/Providenciales",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/turks-and-caicos",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "schooling_value": null,
+      "tuition_median_usd": 16200,
+      "pisa_mean": null,
+      "pisa_math": null,
+      "pisa_read": null,
+      "pisa_sci": null,
+      "public_school_access": "Private / International Standard",
+      "public_school_language": "English",
+      "childcare_monthly_usd": 720,
+      "price_level_index_us_100": 131.7,
+      "schooling_value_rank": null
+    },
+    {
+      "slug": "united-arab-emirates",
+      "country": "United Arab Emirates",
+      "iso2": "AE",
+      "iso3": "ARE",
+      "iso3_unit": "ARE",
+      "region": "Middle East",
+      "hub_url": "https://pastcustoms.com/expat/united-arab-emirates",
+      "receipts": [
+        {
+          "pillar": "FAM",
+          "url": "https://www.asdubai.org/admissions/tuition-and-fees",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://www.numbeo.com/cost-of-living/in/Dubai",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/united-arab-emirates",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "schooling_value": 18.22,
+      "tuition_median_usd": 23417,
+      "pisa_mean": 426.7,
+      "pisa_math": 431.0,
+      "pisa_read": 417.0,
+      "pisa_sci": 432.0,
+      "public_school_access": "Limited",
+      "public_school_language": "Arabic (UAE nationals)",
+      "childcare_monthly_usd": 1035,
+      "price_level_index_us_100": 68.8,
+      "schooling_value_rank": 34
+    },
+    {
+      "slug": "uruguay",
+      "country": "Uruguay",
+      "iso2": "UY",
+      "iso3": "URY",
+      "iso3_unit": "URY",
+      "region": "South America",
+      "hub_url": "https://pastcustoms.com/expat/uruguay",
+      "receipts": [
+        {
+          "pillar": "FAM",
+          "url": "https://www.state.gov/wp-content/uploads/2026/08/Montevideo-2026-Fact-Sheet-Uruguay.pdf",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://www.numbeo.com/cost-of-living/in/Montevideo",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/uruguay",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "schooling_value": 17.59,
+      "tuition_median_usd": 24150,
+      "pisa_mean": 424.7,
+      "pisa_math": 409.0,
+      "pisa_read": 430.0,
+      "pisa_sci": 435.0,
+      "public_school_access": "Free for Legal Residents",
+      "public_school_language": "Spanish",
+      "childcare_monthly_usd": 588,
+      "price_level_index_us_100": 72.5,
+      "schooling_value_rank": 38
+    },
+    {
+      "slug": "vietnam",
+      "country": "Vietnam",
+      "iso2": "VN",
+      "iso3": "VNM",
+      "iso3_unit": "VNM",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/vietnam",
+      "receipts": [
+        {
+          "pillar": "FAM",
+          "url": "https://www.ssis.edu.vn/admissions/tuition-and-fees",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://www.numbeo.com/cost-of-living/in/Ho-Chi-Minh-City",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/vietnam",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "schooling_value": 16.47,
+      "tuition_median_usd": 28399,
+      "pisa_mean": 467.7,
+      "pisa_math": 469.0,
+      "pisa_read": 462.0,
+      "pisa_sci": 472.0,
+      "public_school_access": "Limited",
+      "public_school_language": "Vietnamese",
+      "childcare_monthly_usd": 365,
+      "price_level_index_us_100": 29.6,
+      "schooling_value_rank": 44
+    },
+    {
+      "slug": "wales",
+      "country": "Wales",
+      "iso2": "GB",
+      "iso3": "GBR",
+      "iso3_unit": "GBR-WLS",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/wales",
+      "receipts": [
+        {
+          "pillar": "FAM",
+          "url": "https://www.cathedral-school.co.uk/admissions/fees",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://www.numbeo.com/cost-of-living/in/Cardiff",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "FAM",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/wales",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "schooling_value": 20.9,
+      "tuition_median_usd": 23648,
+      "pisa_mean": 494.3,
+      "pisa_math": 489.0,
+      "pisa_read": 494.0,
+      "pisa_sci": 500.0,
+      "public_school_access": "Free for Legal Residents",
+      "public_school_language": "English (and Welsh-medium option)",
+      "childcare_monthly_usd": 1342,
+      "price_level_index_us_100": 92.4,
+      "schooling_value_rank": 22
+    }
+  ]
+}
