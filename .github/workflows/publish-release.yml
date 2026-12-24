@@ -6,11 +6,15 @@ on:
       tag:
         description: Release tag
         required: true
-        default: v2027.1
+        default: v2027.4
       title:
         description: Release title
         required: true
-        default: "v2027.1: Past Customs 2027 US Expat Open Data (37 Countries, 10 Datasets)"
+        default: "v2027.4: 70 Open Datasets Across 113 Countries (CC BY 4.0)"
+      notes:
+        description: Release notes
+        required: false
+        default: ""
 
 permissions:
   contents: write
@@ -23,11 +27,15 @@ jobs:
       - name: Create or update GitHub Release
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TAG: ${{ github.event.inputs.tag }}
+          TITLE: ${{ github.event.inputs.title }}
+          NOTES: ${{ github.event.inputs.notes }}
         run: |
-          TAG="${{ github.event.inputs.tag }}"
-          TITLE="${{ github.event.inputs.title }}"
+          if [ -z "$NOTES" ]; then
+            NOTES="Past Customs Open Data and Research $TAG (70 CC BY 4.0 datasets across 113 countries). Research Hub: https://pastcustoms.com/research | Zenodo: https://zenodo.org/records/25615955"
+          fi
           if gh release view "$TAG" >/dev/null 2>&1; then
-            echo "Release $TAG already exists"
+            gh release edit "$TAG" --title "$TITLE" --notes "$NOTES"
           else
-            gh release create "$TAG" --title "$TITLE" --notes "Initial v2027.1 open-data release for Past Customs (pastcustoms.com): 37 countries across 10 structured US expat datasets (CC BY 4.0)."
+            gh release create "$TAG" --title "$TITLE" --notes "$NOTES"
           fi
