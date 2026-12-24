@@ -1,0 +1,114 @@
+slug,country,iso2,iso3,iso3_unit,region,hub_url,easiest_settlement_rank,settlement_friction_score,hague_apostille_member,fbi_background_check_required,sworn_translation_required,consular_filing_required,license_exchange_class,paperwork_friction_score,biometrics_card_wait_weeks_mid,post_arrival_registration_days,years_to_permanent_residency,lowest_monthly_income_usd,receipts_count,oldest_verified_date
+albania,Albania,AL,ALB,ALB,Europe,https://pastcustoms.com/expat/albania,100,67.5,true,Yes,Yes,In-Country Allowed,No Exchange,4.0,,30,5,873,7,2026-12-20
+andorra,Andorra,AD,AND,AND,Europe,https://pastcustoms.com/expat/andorra,79,60.0,true,Yes,Yes,In-Country Allowed,Partial,4.0,,30,10,4647,7,2026-12-20
+antigua-and-barbuda,Antigua and Barbuda,AG,ATG,ATG,Central America & Caribbean,https://pastcustoms.com/expat/antigua-and-barbuda,27,41.25,true,Yes,No,In-Country Allowed,Partial,2.5,,14,4,4167,7,2026-12-20
+argentina,Argentina,AR,ARG,ARG,South America,https://pastcustoms.com/expat/argentina,100,67.5,true,Yes,Yes,In-Country Allowed,No Exchange,4.0,,,3,1252,10,2026-12-20
+armenia,Armenia,AM,ARM,ARM,Europe,https://pastcustoms.com/expat/armenia,21,40.0,true,No,Yes,In-Country Allowed,No Exchange,3.0,,30,3,,7,2026-12-20
+aruba,Aruba,AW,ABW,ABW,Central America & Caribbean,https://pastcustoms.com/expat/aruba,57,47.5,true,Yes,No,Consular Required,Partial,3.0,,14,5,2328,7,2026-12-20
+australia,Australia,AU,AUS,AUS,Oceania,https://pastcustoms.com/expat/australia,14,30.62,true,Yes,No,Both,Full Reciprocity,2.25,,,2,,6,2026-12-20
+austria,Austria,AT,AUT,AUT,Europe,https://pastcustoms.com/expat/austria,51,46.25,true,Yes,Yes,Consular Required,Full Reciprocity,3.5,,3,5,2795,9,2026-12-20
+bahamas,Bahamas,BS,BHS,BHS,Central America & Caribbean,https://pastcustoms.com/expat/bahamas,27,41.25,true,Yes,No,In-Country Allowed,Partial,2.5,,14,0,,7,2026-12-20
+bahrain,Bahrain,BH,BHR,BHR,Middle East,https://pastcustoms.com/expat/bahrain,11,27.5,true,Yes,No,In-Country Allowed,Full Reciprocity,2.0,,14,10,10638,7,2026-12-20
+barbados,Barbados,BB,BRB,BRB,Central America & Caribbean,https://pastcustoms.com/expat/barbados,27,41.25,true,Yes,No,In-Country Allowed,Partial,2.5,,14,5,4167,7,2026-12-20
+belgium,Belgium,BE,BEL,BEL,Europe,https://pastcustoms.com/expat/belgium,79,60.0,true,Yes,Yes,Consular Required,Partial,4.0,6.0,8,5,,6,2026-12-20
+belize,Belize,BZ,BLZ,BLZ,Central America & Caribbean,https://pastcustoms.com/expat/belize,27,41.25,true,Yes,No,In-Country Allowed,Partial,2.5,,,1,2000,9,2026-12-20
+bermuda,Bermuda,BM,BMU,BMU,Central America & Caribbean,https://pastcustoms.com/expat/bermuda,71,55.0,true,Yes,No,In-Country Allowed,No Exchange,3.0,,14,0,,7,2026-12-20
+bolivia,Bolivia,BO,BOL,BOL,South America,https://pastcustoms.com/expat/bolivia,72,56.88,true,Yes,Yes,Both,Partial,3.75,,,2,,8,2026-12-20
+bosnia-and-herzegovina,Bosnia and Herzegovina,BA,BIH,BIH,Europe,https://pastcustoms.com/expat/bosnia-and-herzegovina,62,53.75,true,Yes,Yes,In-Country Allowed,Partial,3.5,,2,5,,7,2026-12-20
+brazil,Brazil,BR,BRA,BRA,South America,https://pastcustoms.com/expat/brazil,79,60.0,true,Yes,Yes,Consular Required,Partial,4.0,,90,4,1500,9,2026-12-20
+bulgaria,Bulgaria,BG,BGR,BGR,Europe,https://pastcustoms.com/expat/bulgaria,107,73.75,true,Yes,Yes,Consular Required,No Exchange,4.5,4.5,5,5,589,6,2026-12-20
+cambodia,Cambodia,KH,KHM,KHM,Asia,https://pastcustoms.com/expat/cambodia,21,40.0,false,No,No,In-Country Allowed,Partial,2.0,,1,,,8,2026-12-20
+canada,Canada,CA,CAN,CAN,North America,https://pastcustoms.com/expat/canada,14,30.62,true,Yes,No,Both,Full Reciprocity,2.25,6.0,,0,,6,2026-12-20
+cape-verde,Cape Verde,CV,CPV,CPV,Africa,https://pastcustoms.com/expat/cape-verde,72,56.88,true,Yes,Yes,Both,Partial,3.75,,30,5,,7,2026-12-20
+cayman-islands,Cayman Islands,KY,CYM,CYM,Central America & Caribbean,https://pastcustoms.com/expat/cayman-islands,27,41.25,true,Yes,No,In-Country Allowed,Partial,2.5,,30,8,8333,7,2026-12-20
+chile,Chile,CL,CHL,CHL,South America,https://pastcustoms.com/expat/chile,96,64.38,true,Yes,No,Both,No Exchange,3.75,,,2,,9,2026-12-20
+colombia,Colombia,CO,COL,COL,South America,https://pastcustoms.com/expat/colombia,104,70.62,true,Yes,Yes,Both,No Exchange,4.25,,15,5,1514,10,2026-12-20
+costa-rica,Costa Rica,CR,CRI,CRI,Central America & Caribbean,https://pastcustoms.com/expat/costa-rica,39,43.12,true,Yes,Yes,Both,Full Reciprocity,3.25,,,3,1000,8,2026-12-20
+croatia,Croatia,HR,HRV,HRV,Europe,https://pastcustoms.com/expat/croatia,104,70.62,true,Yes,Yes,Both,No Exchange,4.25,3.5,3,5,427,6,2026-12-20
+curacao,Curacao,CW,CUW,CUW,Central America & Caribbean,https://pastcustoms.com/expat/curacao,45,44.38,true,Yes,No,Both,Partial,2.75,,30,5,,7,2026-12-20
+cyprus,Cyprus,CY,CYP,CYP,Europe,https://pastcustoms.com/expat/cyprus,90,61.25,true,Yes,Certified,In-Country Allowed,No Exchange,3.5,9.0,90,5,2137,6,2026-12-20
+czech-republic,Czech Republic,CZ,CZE,CZE,Europe,https://pastcustoms.com/expat/czech-republic,79,60.0,true,Conditional,Yes,Consular Required,No Exchange,4.0,60.0,3,5,3219,9,2026-12-20
+denmark,Denmark,DK,DNK,DNK,Europe,https://pastcustoms.com/expat/denmark,5,26.25,true,Conditional,Certified,Consular Required,Full Reciprocity,2.5,,,8,,8,2026-12-20
+dominica,Dominica,DM,DMA,DMA,Central America & Caribbean,https://pastcustoms.com/expat/dominica,45,44.38,true,Yes,No,Both,Partial,2.75,,90,5,4167,7,2026-12-20
+dominican-republic,Dominican Republic,DO,DOM,DOM,Central America & Caribbean,https://pastcustoms.com/expat/dominican-republic,39,43.12,true,Yes,Yes,Both,Full Reciprocity,3.25,,,0,1500,10,2026-12-20
+ecuador,Ecuador,EC,ECU,ECU,South America,https://pastcustoms.com/expat/ecuador,39,43.12,true,Yes,Yes,Both,Full Reciprocity,3.25,,,2,1446,9,2026-12-20
+egypt,Egypt,EG,EGY,EGY,Africa,https://pastcustoms.com/expat/egypt,79,60.0,false,No,Yes,In-Country Allowed,No Exchange,3.0,,30,5,,7,2026-12-20
+el-salvador,El Salvador,SV,SLV,SLV,Central America & Caribbean,https://pastcustoms.com/expat/el-salvador,79,60.0,true,Yes,Yes,In-Country Allowed,Partial,4.0,,30,3,1460,7,2026-12-20
+england,England,GB,GBR,GBR-ENG,Europe,https://pastcustoms.com/expat/england,62,53.75,true,Conditional,Certified,Consular Required,No Exchange,3.5,,,5,,9,2026-12-20
+estonia,Estonia,EE,EST,EST,Europe,https://pastcustoms.com/expat/estonia,3,23.12,true,Conditional,Certified,Both,Full Reciprocity,2.25,,,5,4807,8,2026-12-20
+fiji,Fiji,FJ,FJI,FJI,Oceania,https://pastcustoms.com/expat/fiji,27,41.25,true,Yes,No,In-Country Allowed,Partial,2.5,,30,3,1063,7,2026-12-20
+finland,Finland,FI,FIN,FIN,Europe,https://pastcustoms.com/expat/finland,5,26.25,true,Conditional,Certified,Consular Required,Full Reciprocity,2.5,,,4,,8,2026-12-20
+france,France,FR,FRA,FRA,Europe,https://pastcustoms.com/expat/france,18,32.5,true,No,Yes,Consular Required,Partial,3.0,,90,5,1524,10,2026-12-20
+georgia,Georgia,GE,GEO,GEO,Europe,https://pastcustoms.com/expat/georgia,21,40.0,true,No,Yes,In-Country Allowed,No Exchange,3.0,1.5,,10,,6,2026-12-20
+germany,Germany,DE,DEU,DEU,Europe,https://pastcustoms.com/expat/germany,39,43.12,true,Conditional,Yes,Both,Partial,3.25,,14,5,,8,2026-12-20
+ghana,Ghana,GH,GHA,GHA,Africa,https://pastcustoms.com/expat/ghana,100,67.5,false,Yes,No,Consular Required,Partial,3.0,,90,5,,7,2026-12-20
+greece,Greece,GR,GRC,GRC,Europe,https://pastcustoms.com/expat/greece,110,76.88,true,Yes,Yes,Both,No Exchange,4.75,16.0,30,5,3739,6,2026-12-20
+grenada,Grenada,GD,GRD,GRD,Central America & Caribbean,https://pastcustoms.com/expat/grenada,45,44.38,true,Yes,No,Both,Partial,2.75,,30,2,,7,2026-12-20
+guatemala,Guatemala,GT,GTM,GTM,Central America & Caribbean,https://pastcustoms.com/expat/guatemala,21,40.0,true,Yes,Yes,In-Country Allowed,Full Reciprocity,3.0,,,2,1250,9,2026-12-20
+honduras,Honduras,HN,HND,HND,Central America & Caribbean,https://pastcustoms.com/expat/honduras,72,56.88,true,Yes,Yes,Both,Partial,3.75,,,5,1500,8,2026-12-20
+hong-kong,Hong Kong,HK,HKG,HKG,Asia,https://pastcustoms.com/expat/hong-kong,1,6.25,true,No,No,Consular Required,Full Reciprocity,1.5,,30,7,,7,2026-12-20
+hungary,Hungary,HU,HUN,HUN,Europe,https://pastcustoms.com/expat/hungary,51,46.25,true,Conditional,Yes,Consular Required,Partial,3.5,,,3,3205,8,2026-12-20
+iceland,Iceland,IS,ISL,ISL,Europe,https://pastcustoms.com/expat/iceland,90,61.25,true,Yes,No,Consular Required,No Exchange,3.5,,7,4,7845,7,2026-12-20
+india,India,IN,IND,IND,Asia,https://pastcustoms.com/expat/india,90,61.25,true,Yes,No,Consular Required,No Exchange,3.5,,14,,,8,2026-12-20
+indonesia,Indonesia,ID,IDN,IDN,Asia,https://pastcustoms.com/expat/indonesia,14,30.62,true,No,No,Both,No Exchange,2.25,1.5,30,5,3000,6,2026-12-20
+ireland,Ireland,IE,IRL,IRL,Europe,https://pastcustoms.com/expat/ireland,61,50.62,true,Conditional,Certified,Both,No Exchange,3.25,,90,5,4451,8,2026-12-20
+israel,Israel,IL,ISR,ISR,Middle East,https://pastcustoms.com/expat/israel,79,60.0,true,Yes,Yes,Consular Required,Partial,4.0,1.0,14,5,,7,2026-12-20
+italy,Italy,IT,ITA,ITA,Europe,https://pastcustoms.com/expat/italy,51,46.25,true,No,Yes,Consular Required,No Exchange,3.5,,8,5,2493,10,2026-12-20
+jamaica,Jamaica,JM,JAM,JAM,Central America & Caribbean,https://pastcustoms.com/expat/jamaica,27,41.25,true,Yes,No,In-Country Allowed,Partial,2.5,,30,0,,7,2026-12-20
+japan,Japan,JP,JPN,JPN,Asia,https://pastcustoms.com/expat/japan,5,26.25,true,No,Certified,Consular Required,Partial,2.5,,14,10,5155,6,2026-12-20
+jordan,Jordan,JO,JOR,JOR,Middle East,https://pastcustoms.com/expat/jordan,79,60.0,false,Yes,Yes,In-Country Allowed,Full Reciprocity,3.0,,30,5,,7,2026-12-20
+kenya,Kenya,KE,KEN,KEN,Africa,https://pastcustoms.com/expat/kenya,90,61.25,false,Yes,No,In-Country Allowed,Partial,2.5,,90,7,4583,7,2026-12-20
+laos,Laos,LA,LAO,LAO,Asia,https://pastcustoms.com/expat/laos,112,80.0,false,Yes,Yes,Consular Required,Partial,4.0,,30,10,,7,2026-12-20
+latvia,Latvia,LV,LVA,LVA,Europe,https://pastcustoms.com/expat/latvia,79,60.0,true,Conditional,Yes,Consular Required,No Exchange,4.0,,,5,4847,8,2026-12-20
+lithuania,Lithuania,LT,LTU,LTU,Europe,https://pastcustoms.com/expat/lithuania,62,53.75,true,Conditional,Certified,Consular Required,No Exchange,3.5,,,5,,7,2026-12-20
+luxembourg,Luxembourg,LU,LUX,LUX,Europe,https://pastcustoms.com/expat/luxembourg,19,33.75,true,Yes,No,Consular Required,Full Reciprocity,2.5,,3,5,2888,6,2026-12-20
+malaysia,Malaysia,MY,MYS,MYS,Asia,https://pastcustoms.com/expat/malaysia,96,64.38,false,Conditional,No,Both,No Exchange,2.75,3.0,30,5,2000,7,2026-12-20
+malta,Malta,MT,MLT,MLT,Europe,https://pastcustoms.com/expat/malta,45,44.38,true,Conditional,No,Both,No Exchange,2.75,,,5,3739,9,2026-12-20
+mauritius,Mauritius,MU,MUS,MUS,Africa,https://pastcustoms.com/expat/mauritius,27,41.25,true,Yes,No,In-Country Allowed,Partial,2.5,,60,3,1500,7,2026-12-20
+mexico,Mexico,MX,MEX,MEX,Central America & Caribbean,https://pastcustoms.com/expat/mexico,5,26.25,true,No,Certified,Consular Required,Partial,2.5,,30,4,3973,8,2026-12-20
+monaco,Monaco,MC,MCO,MCO,Europe,https://pastcustoms.com/expat/monaco,99,66.25,true,Yes,Yes,Consular Required,Partial,4.5,,8,10,,7,2026-12-20
+mongolia,Mongolia,MN,MNG,MNG,Asia,https://pastcustoms.com/expat/mongolia,79,60.0,true,Yes,Yes,Consular Required,Partial,4.0,,21,5,,7,2026-12-20
+montenegro,Montenegro,ME,MNE,MNE,Europe,https://pastcustoms.com/expat/montenegro,62,53.75,true,Yes,Yes,In-Country Allowed,Partial,3.5,24.0,1,5,320,6,2026-12-20
+morocco,Morocco,MA,MAR,MAR,Africa,https://pastcustoms.com/expat/morocco,107,73.75,true,Yes,Yes,In-Country Allowed,No Exchange,4.5,,75,4,1159,7,2026-12-20
+namibia,Namibia,NA,NAM,NAM,Africa,https://pastcustoms.com/expat/namibia,45,44.38,true,Yes,No,Both,Partial,2.75,,30,5,2000,7,2026-12-20
+nepal,Nepal,NP,NPL,NPL,Asia,https://pastcustoms.com/expat/nepal,90,61.25,false,Yes,No,In-Country Allowed,Partial,2.5,,15,,,7,2026-12-20
+netherlands,Netherlands,NL,NLD,NLD,Europe,https://pastcustoms.com/expat/netherlands,3,23.12,true,No,Certified,Both,Partial,2.25,,5,5,,8,2026-12-20
+new-zealand,New Zealand,NZ,NZL,NZL,Oceania,https://pastcustoms.com/expat/new-zealand,14,30.62,true,Yes,No,Both,Full Reciprocity,2.25,,,2,2678,6,2026-12-20
+nicaragua,Nicaragua,NI,NIC,NIC,Central America & Caribbean,https://pastcustoms.com/expat/nicaragua,62,53.75,true,Yes,Yes,In-Country Allowed,Partial,3.5,,30,0,1000,7,2026-12-20
+north-macedonia,North Macedonia,MK,MKD,MKD,Europe,https://pastcustoms.com/expat/north-macedonia,79,60.0,true,Yes,Yes,Consular Required,Partial,4.0,,2,5,,7,2026-12-20
+northern-ireland,Northern Ireland,GB,GBR,GBR-NIR,Europe,https://pastcustoms.com/expat/northern-ireland,57,47.5,true,Conditional,No,Consular Required,No Exchange,3.0,,,5,,6,2026-12-20
+norway,Norway,NO,NOR,NOR,Europe,https://pastcustoms.com/expat/norway,21,40.0,true,Conditional,Certified,Consular Required,Partial,3.0,,,3,,8,2026-12-20
+oman,Oman,OM,OMN,OMN,Middle East,https://pastcustoms.com/expat/oman,11,27.5,true,Yes,No,In-Country Allowed,Full Reciprocity,2.0,,30,,,7,2026-12-20
+panama,Panama,PA,PAN,PAN,Central America & Caribbean,https://pastcustoms.com/expat/panama,21,40.0,true,Yes,Yes,In-Country Allowed,Full Reciprocity,3.0,,,0,1000,10,2026-12-20
+paraguay,Paraguay,PY,PRY,PRY,South America,https://pastcustoms.com/expat/paraguay,72,56.88,true,Yes,Yes,Both,Partial,3.75,,,2,,8,2026-12-20
+peru,Peru,PE,PER,PER,South America,https://pastcustoms.com/expat/peru,72,56.88,true,Yes,Yes,Both,Partial,3.75,,,3,1000,10,2026-12-20
+philippines,Philippines,PH,PHL,PHL,Asia,https://pastcustoms.com/expat/philippines,11,27.5,true,Yes,No,In-Country Allowed,Full Reciprocity,2.0,5.0,59,0,800,6,2026-12-20
+poland,Poland,PL,POL,POL,Europe,https://pastcustoms.com/expat/poland,51,46.25,true,Conditional,Yes,Consular Required,Partial,3.5,,,5,,8,2026-12-20
+portugal,Portugal,PT,PRT,PRT,Europe,https://pastcustoms.com/expat/portugal,51,46.25,true,Yes,Certified,Consular Required,Full Reciprocity,3.5,,,5,983,9,2026-12-20
+qatar,Qatar,QA,QAT,QAT,Middle East,https://pastcustoms.com/expat/qatar,62,53.75,false,Yes,No,Consular Required,Full Reciprocity,2.5,2.0,30,20,,7,2026-12-20
+romania,Romania,RO,ROU,ROU,Europe,https://pastcustoms.com/expat/romania,107,73.75,true,Yes,Yes,Consular Required,No Exchange,4.5,5.0,30,5,5175,6,2026-12-20
+rwanda,Rwanda,RW,RWA,RWA,Africa,https://pastcustoms.com/expat/rwanda,27,41.25,true,Yes,No,In-Country Allowed,Partial,2.5,,30,5,,7,2026-12-20
+saint-kitts-and-nevis,Saint Kitts and Nevis,KN,KNA,KNA,Central America & Caribbean,https://pastcustoms.com/expat/saint-kitts-and-nevis,45,44.38,true,Yes,No,Both,Partial,2.75,,30,5,,7,2026-12-20
+saint-lucia,Saint Lucia,LC,LCA,LCA,Central America & Caribbean,https://pastcustoms.com/expat/saint-lucia,27,41.25,true,Yes,No,In-Country Allowed,Partial,2.5,,14,5,,7,2026-12-20
+saudi-arabia,Saudi Arabia,SA,SAU,SAU,Middle East,https://pastcustoms.com/expat/saudi-arabia,19,33.75,true,Yes,No,Consular Required,Full Reciprocity,2.5,,90,0,,7,2026-12-20
+scotland,Scotland,GB,GBR,GBR-SCT,Europe,https://pastcustoms.com/expat/scotland,57,47.5,true,Conditional,No,Consular Required,No Exchange,3.0,,,5,,6,2026-12-20
+serbia,Serbia,RS,SRB,SRB,Europe,https://pastcustoms.com/expat/serbia,5,26.25,true,Conditional,Yes,In-Country Allowed,Full Reciprocity,2.5,24.0,1,3,,7,2026-12-20
+singapore,Singapore,SG,SGP,SGP,Asia,https://pastcustoms.com/expat/singapore,2,16.88,true,No,No,Both,Partial,1.75,1.5,14,2,,6,2026-12-20
+slovakia,Slovakia,SK,SVK,SVK,Europe,https://pastcustoms.com/expat/slovakia,110,76.88,true,Yes,Yes,Both,No Exchange,4.75,,3,5,,6,2026-12-20
+slovenia,Slovenia,SI,SVN,SVN,Europe,https://pastcustoms.com/expat/slovenia,112,80.0,true,Yes,Yes,Consular Required,No Exchange,5.0,4.5,8,5,3418,6,2026-12-20
+south-africa,South Africa,ZA,ZAF,ZAF,Africa,https://pastcustoms.com/expat/south-africa,90,61.25,true,Yes,No,Consular Required,No Exchange,3.5,,30,5,3052,7,2026-12-20
+south-korea,South Korea,KR,KOR,KOR,Asia,https://pastcustoms.com/expat/south-korea,62,53.75,true,Yes,Certified,Consular Required,Partial,3.5,4.0,90,5,5476,6,2026-12-20
+spain,Spain,ES,ESP,ESP,Europe,https://pastcustoms.com/expat/spain,104,70.62,true,Yes,Yes,Both,No Exchange,4.25,,30,5,2564,10,2026-12-20
+sri-lanka,Sri Lanka,LK,LKA,LKA,Asia,https://pastcustoms.com/expat/sri-lanka,100,67.5,false,Yes,No,Consular Required,Partial,3.0,,30,,1500,7,2026-12-20
+sweden,Sweden,SE,SWE,SWE,Europe,https://pastcustoms.com/expat/sweden,62,53.75,true,Conditional,Certified,Consular Required,No Exchange,3.5,,,4,,7,2026-12-20
+switzerland,Switzerland,CH,CHE,CHE,Europe,https://pastcustoms.com/expat/switzerland,5,26.25,true,Conditional,Certified,Consular Required,Full Reciprocity,2.5,,14,5,,9,2026-12-20
+taiwan,Taiwan,TW,TWN,TWN,Asia,https://pastcustoms.com/expat/taiwan,72,56.88,false,Conditional,Certified,Both,Partial,2.75,3.0,15,5,3333,6,2026-12-20
+tanzania,Tanzania,TZ,TZA,TZA,Africa,https://pastcustoms.com/expat/tanzania,96,64.38,false,Yes,No,Both,Partial,2.75,,30,5,,7,2026-12-20
+thailand,Thailand,TH,THA,THA,Asia,https://pastcustoms.com/expat/thailand,51,46.25,true,Conditional,Certified,Consular Required,Partial,3.5,,1,3,1898,7,2026-12-20
+trinidad-and-tobago,Trinidad and Tobago,TT,TTO,TTO,Central America & Caribbean,https://pastcustoms.com/expat/trinidad-and-tobago,27,41.25,true,Yes,No,In-Country Allowed,Partial,2.5,,30,5,,7,2026-12-20
+turkey,Turkey,TR,TUR,TUR,Europe,https://pastcustoms.com/expat/turkey,72,56.88,true,Conditional,Yes,Both,No Exchange,3.75,6.0,30,8,3000,7,2026-12-20
+turks-and-caicos,Turks and Caicos,TC,TCA,TCA,Central America & Caribbean,https://pastcustoms.com/expat/turks-and-caicos,27,41.25,true,Yes,No,In-Country Allowed,Partial,2.5,,30,0,,7,2026-12-20
+united-arab-emirates,United Arab Emirates,AE,ARE,ARE,Middle East,https://pastcustoms.com/expat/united-arab-emirates,39,43.12,false,Conditional,Certified,Both,Full Reciprocity,2.25,1.5,30,10,3500,6,2026-12-20
+uruguay,Uruguay,UY,URY,URY,South America,https://pastcustoms.com/expat/uruguay,62,53.75,true,Yes,Yes,In-Country Allowed,Partial,3.5,,,0,,10,2026-12-20
+vietnam,Vietnam,VN,VNM,VNM,Asia,https://pastcustoms.com/expat/vietnam,39,43.12,true,Yes,Yes,Both,Full Reciprocity,3.25,2.5,1,3,,6,2026-12-20
+wales,Wales,GB,GBR,GBR-WLS,Europe,https://pastcustoms.com/expat/wales,57,47.5,true,Conditional,No,Consular Required,No Exchange,3.0,,,5,,6,2026-12-20

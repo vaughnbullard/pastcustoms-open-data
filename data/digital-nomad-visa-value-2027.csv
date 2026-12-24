@@ -1,0 +1,114 @@
+slug,country,iso2,iso3,iso3_unit,region,hub_url,dnv_value_rank,dnv_value_score,dnv_status,dnv_available,dnv_program,dnv_monthly_usd,solo_modest_usd,dnv_floor_to_cost_ratio,dnv_duration_months,broadband_mbps,work_visas_count,cost_data_available,components_used,receipts_count,oldest_verified_date
+albania,Albania,AL,ALB,ALB,Europe,https://pastcustoms.com/expat/albania,4,87.17,Yes,true,Unique Permit for Digital Mobile Workers,873,1223,0.71,12.0,,3,true,"avail,ratio,dur",5,2026-12-20
+andorra,Andorra,AD,AND,AND,Europe,https://pastcustoms.com/expat/andorra,29,76.84,Yes,true,Andorra Digital Nomad Residence (Law 42/2022),4647,1724,2.7,12.0,,3,true,"avail,ratio,dur",5,2026-12-20
+antigua-and-barbuda,Antigua and Barbuda,AG,ATG,ATG,Central America & Caribbean,https://pastcustoms.com/expat/antigua-and-barbuda,6,85.59,Yes,true,Nomad Digital Residence (NDR) Visa,4167,1856,2.25,24.0,,3,true,"avail,ratio,dur",5,2026-12-20
+argentina,Argentina,AR,ARG,ARG,South America,https://pastcustoms.com/expat/argentina,47,69.6,Yes,true,Residencia Transitoria Nomada Digital,,1021,,12.0,229.3,3,true,"avail,dur,bb",6,2026-12-20
+armenia,Armenia,AM,ARM,ARM,Europe,https://pastcustoms.com/expat/armenia,75,0.0,No,false,None (Private Entrepreneur Residence Route Used),,908,,,,3,true,avail,5,2026-12-20
+aruba,Aruba,AW,ABW,ABW,Central America & Caribbean,https://pastcustoms.com/expat/aruba,40,72.73,Yes,true,One Happy Workation,,1934,,3.0,,3,true,"avail,dur",5,2026-12-20
+australia,Australia,AU,AUS,AUS,Oceania,https://pastcustoms.com/expat/australia,75,0.0,No,false,None,,2168,,,,3,true,avail,4,2026-12-20
+austria,Austria,AT,AUT,AUT,Europe,https://pastcustoms.com/expat/austria,70,6.07,No,false,None,,1963,,,189.2,3,true,"avail,bb",5,2026-12-20
+bahamas,Bahamas,BS,BHS,BHS,Central America & Caribbean,https://pastcustoms.com/expat/bahamas,17,80.16,Yes,true,BEATS Remote Work & Study Permit,,2511,,12.0,,3,true,"avail,dur",5,2026-12-20
+bahrain,Bahrain,BH,BHR,BHR,Middle East,https://pastcustoms.com/expat/bahrain,75,0.0,No,false,None,,1092,,,,3,true,avail,5,2026-12-20
+barbados,Barbados,BB,BRB,BRB,Central America & Caribbean,https://pastcustoms.com/expat/barbados,9,83.79,Yes,true,12-Month Barbados Welcome Stamp,4167,3054,1.36,12.0,,3,true,"avail,ratio,dur",5,2026-12-20
+belgium,Belgium,BE,BEL,BEL,Europe,https://pastcustoms.com/expat/belgium,75,0.0,No,false,None,,1999,,,,3,true,avail,4,2026-12-20
+belize,Belize,BZ,BLZ,BLZ,Central America & Caribbean,https://pastcustoms.com/expat/belize,54,51.69,Yes,true,Work Where You Vacation Program,6250,1208,5.17,6.0,85.2,3,true,"avail,ratio,dur,bb",6,2026-12-20
+bermuda,Bermuda,BM,BMU,BMU,Central America & Caribbean,https://pastcustoms.com/expat/bermuda,17,80.16,Yes,true,Work from Bermuda One Year Residential Certificate,,3341,,12.0,,3,true,"avail,dur",5,2026-12-20
+bolivia,Bolivia,BO,BOL,BOL,South America,https://pastcustoms.com/expat/bolivia,73,2.55,No,false,None,,872,,,128.8,3,true,"avail,bb",5,2026-12-20
+bosnia-and-herzegovina,Bosnia and Herzegovina,BA,BIH,BIH,Europe,https://pastcustoms.com/expat/bosnia-and-herzegovina,75,0.0,No,false,None,,965,,,,2,true,avail,5,2026-12-20
+brazil,Brazil,BR,BRA,BRA,South America,https://pastcustoms.com/expat/brazil,23,78.1,Yes,true,VITEM XIV Digital Nomad Visa (RN 45/2021),1500,1036,1.45,12.0,311.5,3,true,"avail,ratio,dur,bb",5,2026-12-20
+bulgaria,Bulgaria,BG,BGR,BGR,Europe,https://pastcustoms.com/expat/bulgaria,51,65.05,Yes,true,Digital Nomad Residence Permit (Foreigners Act Art. 24),2510,505,4.97,12.0,,3,true,"avail,ratio,dur",4,2026-12-20
+cambodia,Cambodia,KH,KHM,KHM,Asia,https://pastcustoms.com/expat/cambodia,75,0.0,No,false,None,,807,,,,3,true,avail,6,2026-12-20
+canada,Canada,CA,CAN,CAN,North America,https://pastcustoms.com/expat/canada,35,75.21,Yes,true,Visitor Remote Work (Digital Nomad Strategy),,2069,,6.0,,3,true,"avail,dur",4,2026-12-20
+cape-verde,Cape Verde,CV,CPV,CPV,Africa,https://pastcustoms.com/expat/cape-verde,35,75.21,Yes,true,Remote Working Cabo Verde,,1138,,6.0,,2,true,"avail,dur",5,2026-12-20
+cayman-islands,Cayman Islands,KY,CYM,CYM,Central America & Caribbean,https://pastcustoms.com/expat/cayman-islands,8,83.93,Yes,true,Global Citizen Concierge Program (GCCP),8333,3247,2.57,24.0,,3,true,"avail,ratio,dur",5,2026-12-20
+chile,Chile,CL,CHL,CHL,South America,https://pastcustoms.com/expat/chile,75,0.0,No,false,None,,1155,,,,3,true,avail,5,2026-12-20
+colombia,Colombia,CO,COL,COL,South America,https://pastcustoms.com/expat/colombia,14,82.79,Yes,true,Visa V Nomadas Digitales (Resolucion 5477/2022),1514,917,1.65,24.0,315.4,3,true,"avail,ratio,dur,bb",6,2026-12-20
+costa-rica,Costa Rica,CR,CRI,CRI,Central America & Caribbean,https://pastcustoms.com/expat/costa-rica,41,72.31,Yes,true,Estancia para Trabajadores Remotos / Digital Nomad (Ley 10008),3000,1397,2.15,12.0,227.5,3,true,"avail,ratio,dur,bb",5,2026-12-20
+croatia,Croatia,HR,HRV,HRV,Europe,https://pastcustoms.com/expat/croatia,16,80.3,Yes,true,Digital Nomad Temporary Stay (up to 18 months),3520,1327,2.65,18.0,,3,true,"avail,ratio,dur",4,2026-12-20
+curacao,Curacao,CW,CUW,CUW,Central America & Caribbean,https://pastcustoms.com/expat/curacao,35,75.21,Yes,true,@HOME in Curacao,,1798,,6.0,,3,true,"avail,dur",5,2026-12-20
+cyprus,Cyprus,CY,CYP,CYP,Europe,https://pastcustoms.com/expat/cyprus,24,78.08,Yes,true,Cyprus Digital Nomad Visa,3739,1519,2.46,12.0,,3,true,"avail,ratio,dur",4,2026-12-20
+czech-republic,Czech Republic,CZ,CZE,CZE,Europe,https://pastcustoms.com/expat/czech-republic,42,72.12,Yes,true,Digital Nomad Program (MPO - IT & Marketing),3219,1517,2.12,12.0,217.6,3,true,"avail,ratio,dur,bb",5,2026-12-20
+denmark,Denmark,DK,DNK,DNK,Europe,https://pastcustoms.com/expat/denmark,57,17.02,No,false,None,,2397,,,376.7,3,true,"avail,bb",4,2026-12-20
+dominica,Dominica,DM,DMA,DMA,Central America & Caribbean,https://pastcustoms.com/expat/dominica,31,76.36,Yes,true,Work in Nature (WIN) Visa,4167,1223,3.41,18.0,,2,true,"avail,ratio,dur",5,2026-12-20
+dominican-republic,Dominican Republic,DO,DOM,DOM,Central America & Caribbean,https://pastcustoms.com/expat/dominican-republic,74,1.42,No,false,None,,858,,,109.6,3,true,"avail,bb",6,2026-12-20
+ecuador,Ecuador,EC,ECU,ECU,South America,https://pastcustoms.com/expat/ecuador,10,83.32,Yes,true,Residencia Temporal Rentista para Trabajo Remoto (Digital Nomad),1446,984,1.47,24.0,307.0,3,true,"avail,ratio,dur,bb",5,2026-12-20
+egypt,Egypt,EG,EGY,EGY,Africa,https://pastcustoms.com/expat/egypt,17,80.16,Yes,true,Lease-Backed Non-Tourist Residency Extension,,332,,12.0,,3,true,"avail,dur",5,2026-12-20
+el-salvador,El Salvador,SV,SLV,SLV,Central America & Caribbean,https://pastcustoms.com/expat/el-salvador,5,86.84,Yes,true,Temporary Residency - Rentista (Passive / Remote Income),1460,1048,1.39,18.0,,3,true,"avail,ratio,dur",5,2026-12-20
+england,England,GB,GBR,GBR-ENG,Europe,https://pastcustoms.com/expat/england,62,13.07,No,false,None,,2118,,,308.9,3,true,"avail,bb",5,2026-12-20
+estonia,Estonia,EE,EST,EST,Europe,https://pastcustoms.com/expat/estonia,49,67.58,Yes,true,Digital Nomad Visa (Type D Long-Stay Visa),4807,1711,2.81,12.0,170.8,3,true,"avail,ratio,dur,bb",5,2026-12-20
+fiji,Fiji,FJ,FJI,FJI,Oceania,https://pastcustoms.com/expat/fiji,75,0.0,No,false,None,,854,,,,3,true,avail,5,2026-12-20
+finland,Finland,FI,FIN,FIN,Europe,https://pastcustoms.com/expat/finland,65,11.29,No,false,None,,2074,,,278.5,3,true,"avail,bb",5,2026-12-20
+france,France,FR,FRA,FRA,Europe,https://pastcustoms.com/expat/france,55,27.27,No,false,None,,1899,,,552.2,3,true,"avail,bb",6,2026-12-20
+georgia,Georgia,GE,GEO,GEO,Europe,https://pastcustoms.com/expat/georgia,15,80.33,Yes,true,365-Day Visa-Free Stay (US Citizens),,879,,12.2,,3,true,"avail,dur",4,2026-12-20
+germany,Germany,DE,DEU,DEU,Europe,https://pastcustoms.com/expat/germany,68,7.11,No,false,None,,1883,,,207.0,3,true,"avail,bb",5,2026-12-20
+ghana,Ghana,GH,GHA,GHA,Africa,https://pastcustoms.com/expat/ghana,75,0.0,No,false,None,,927,,,,3,true,avail,5,2026-12-20
+greece,Greece,GR,GRC,GRC,Europe,https://pastcustoms.com/expat/greece,25,77.82,Yes,true,Greece Digital Nomad Visa (Law 4825/2021),3739,1487,2.51,12.0,,3,true,"avail,ratio,dur",4,2026-12-20
+grenada,Grenada,GD,GRD,GRD,Central America & Caribbean,https://pastcustoms.com/expat/grenada,75,0.0,No,false,None,,1308,,,,2,true,avail,5,2026-12-20
+guatemala,Guatemala,GT,GTM,GTM,Central America & Caribbean,https://pastcustoms.com/expat/guatemala,72,3.77,No,false,None,,994,,,149.7,3,true,"avail,bb",5,2026-12-20
+honduras,Honduras,HN,HND,HND,Central America & Caribbean,https://pastcustoms.com/expat/honduras,71,4.02,No,false,None,,1080,,,154.1,3,true,"avail,bb",5,2026-12-20
+hong-kong,Hong Kong,HK,HKG,HKG,Asia,https://pastcustoms.com/expat/hong-kong,75,0.0,No,false,None (TTPS / QMAS Provide Independent Talent Entry),,1687,,,,3,true,avail,5,2026-12-20
+hungary,Hungary,HU,HUN,HUN,Europe,https://pastcustoms.com/expat/hungary,33,75.92,Yes,true,"White Card (Feher Kartya, Decree 35/2024 Sec. 52(4))",3205,1298,2.47,12.0,383.9,3,true,"avail,ratio,dur,bb",5,2026-12-20
+iceland,Iceland,IS,ISL,ISL,Europe,https://pastcustoms.com/expat/iceland,27,77.3,Yes,true,Long-Term Visa for Remote Work,7845,3003,2.61,12.0,,3,true,"avail,ratio,dur",5,2026-12-20
+india,India,IN,IND,IND,Asia,https://pastcustoms.com/expat/india,75,0.0,No,false,None,,478,,,,3,true,avail,6,2026-12-20
+indonesia,Indonesia,ID,IDN,IDN,Asia,https://pastcustoms.com/expat/indonesia,53,51.87,Yes,true,Remote Worker KITAS (Index E33G),5000,666,7.51,12.0,,3,true,"avail,ratio,dur",4,2026-12-20
+ireland,Ireland,IE,IRL,IRL,Europe,https://pastcustoms.com/expat/ireland,63,12.73,No,false,None,,2353,,,303.2,3,true,"avail,bb",5,2026-12-20
+israel,Israel,IL,ISR,ISR,Middle East,https://pastcustoms.com/expat/israel,75,0.0,No,false,None,,2440,,,,3,true,avail,5,2026-12-20
+italy,Italy,IT,ITA,ITA,Europe,https://pastcustoms.com/expat/italy,28,77.29,Yes,true,Digital Nomad / Remote Worker Visa (Art. 27(1-sexies) TUI),2493,1655,1.51,12.0,294.8,3,true,"avail,ratio,dur,bb",6,2026-12-20
+jamaica,Jamaica,JM,JAM,JAM,Central America & Caribbean,https://pastcustoms.com/expat/jamaica,75,0.0,No,false,None,,1398,,,,3,true,avail,5,2026-12-20
+japan,Japan,JP,JPN,JPN,Asia,https://pastcustoms.com/expat/japan,43,70.57,Yes,true,Digital Nomad Visa (Designated Activities),5155,1569,3.29,6.0,,3,true,"avail,ratio,dur",4,2026-12-20
+jordan,Jordan,JO,JOR,JOR,Middle East,https://pastcustoms.com/expat/jordan,75,0.0,No,false,None,,999,,,,3,true,avail,5,2026-12-20
+kenya,Kenya,KE,KEN,KEN,Africa,https://pastcustoms.com/expat/kenya,52,62.81,Yes,true,Class N Digital Nomad Permit,4583,761,6.02,18.0,,3,true,"avail,ratio,dur",5,2026-12-20
+laos,Laos,LA,LAO,LAO,Asia,https://pastcustoms.com/expat/laos,75,0.0,No,false,None,,618,,,,3,true,avail,5,2026-12-20
+latvia,Latvia,LV,LVA,LVA,Europe,https://pastcustoms.com/expat/latvia,48,68.03,Yes,true,Long-Stay Visa for Remote Work (PMLP - OECD),4847,1402,3.46,12.0,274.2,3,true,"avail,ratio,dur,bb",5,2026-12-20
+lithuania,Lithuania,LT,LTU,LTU,Europe,https://pastcustoms.com/expat/lithuania,61,13.41,No,false,None,,1403,,,314.8,3,true,"avail,bb",4,2026-12-20
+luxembourg,Luxembourg,LU,LUX,LUX,Europe,https://pastcustoms.com/expat/luxembourg,75,0.0,No,false,None,,2266,,,,3,true,avail,4,2026-12-20
+malaysia,Malaysia,MY,MYS,MYS,Asia,https://pastcustoms.com/expat/malaysia,30,76.63,Yes,true,DE Rantau Nomad Pass (MDEC),2000,730,2.74,12.0,,3,true,"avail,ratio,dur",5,2026-12-20
+malta,Malta,MT,MLT,MLT,Europe,https://pastcustoms.com/expat/malta,39,73.69,Yes,true,Nomad Residence Permit (Residency Malta),3739,1573,2.38,12.0,302.1,3,true,"avail,ratio,dur,bb",6,2026-12-20
+mauritius,Mauritius,MU,MUS,MUS,Africa,https://pastcustoms.com/expat/mauritius,13,82.86,Yes,true,Premium Visa,1500,972,1.54,12.0,,3,true,"avail,ratio,dur",5,2026-12-20
+mexico,Mexico,MX,MEX,MEX,Central America & Caribbean,https://pastcustoms.com/expat/mexico,69,6.27,No,false,None,,1309,,,192.5,3,true,"avail,bb",5,2026-12-20
+monaco,Monaco,MC,MCO,MCO,Europe,https://pastcustoms.com/expat/monaco,75,0.0,No,false,None,,,,,,3,false,avail,5,2026-12-20
+mongolia,Mongolia,MN,MNG,MNG,Asia,https://pastcustoms.com/expat/mongolia,75,0.0,No,false,None,,727,,,,3,true,avail,5,2026-12-20
+montenegro,Montenegro,ME,MNE,MNE,Europe,https://pastcustoms.com/expat/montenegro,2,88.29,Yes,true,Digital Nomad Temporary Residence Permit,1923,1110,1.73,24.0,,3,true,"avail,ratio,dur",4,2026-12-20
+morocco,Morocco,MA,MAR,MAR,Africa,https://pastcustoms.com/expat/morocco,7,84.47,Yes,true,Carte de Sejour - Financially Independent / Visitor,1159,940,1.23,12.0,,3,true,"avail,ratio,dur",5,2026-12-20
+namibia,Namibia,NA,NAM,NAM,Africa,https://pastcustoms.com/expat/namibia,32,76.28,Yes,true,Namibia Digital Nomad Visa,2000,915,2.19,6.0,,3,true,"avail,ratio,dur",5,2026-12-20
+nepal,Nepal,NP,NPL,NPL,Asia,https://pastcustoms.com/expat/nepal,75,0.0,No,false,None,,616,,,,3,true,avail,5,2026-12-20
+netherlands,Netherlands,NL,NLD,NLD,Europe,https://pastcustoms.com/expat/netherlands,59,15.58,No,false,None,,2006,,,352.0,3,true,"avail,bb",4,2026-12-20
+new-zealand,New Zealand,NZ,NZL,NZL,Oceania,https://pastcustoms.com/expat/new-zealand,26,77.69,Yes,true,Visitor Visa with Remote Work Permission,,2039,,9.0,,3,true,"avail,dur",4,2026-12-20
+nicaragua,Nicaragua,NI,NIC,NIC,Central America & Caribbean,https://pastcustoms.com/expat/nicaragua,75,0.0,No,false,None,,813,,,,3,true,avail,5,2026-12-20
+north-macedonia,North Macedonia,MK,MKD,MKD,Europe,https://pastcustoms.com/expat/north-macedonia,75,0.0,No,false,None,,893,,,,2,true,avail,5,2026-12-20
+northern-ireland,Northern Ireland,GB,GBR,GBR-NIR,Europe,https://pastcustoms.com/expat/northern-ireland,75,0.0,No,false,None,,2120,,,,3,true,avail,4,2026-12-20
+norway,Norway,NO,NOR,NOR,Europe,https://pastcustoms.com/expat/norway,66,9.63,No,false,None,,2233,,,250.1,3,true,"avail,bb",5,2026-12-20
+oman,Oman,OM,OMN,OMN,Middle East,https://pastcustoms.com/expat/oman,75,0.0,No,false,None,,1058,,,,3,true,avail,5,2026-12-20
+panama,Panama,PA,PAN,PAN,Central America & Caribbean,https://pastcustoms.com/expat/panama,46,70.51,Yes,true,Short-Stay Visa for Remote Workers (Decreto Ejecutivo 198/2021),3000,1119,2.68,9.0,286.8,3,true,"avail,ratio,dur,bb",6,2026-12-20
+paraguay,Paraguay,PY,PRY,PRY,South America,https://pastcustoms.com/expat/paraguay,67,8.09,No,false,None,,853,,,223.7,3,true,"avail,bb",5,2026-12-20
+peru,Peru,PE,PER,PER,South America,https://pastcustoms.com/expat/peru,58,15.81,Enacted (Not Active),false,Calidad Migratoria Nomada Digital (DL 1582 - Pending Regulations),,1200,,,355.9,3,true,"avail,bb",6,2026-12-20
+philippines,Philippines,PH,PHL,PHL,Asia,https://pastcustoms.com/expat/philippines,75,0.0,Enacted (Not Active),false,Philippines Digital Nomad Visa (EO 86),,782,,,,3,true,avail,4,2026-12-20
+poland,Poland,PL,POL,POL,Europe,https://pastcustoms.com/expat/poland,60,13.99,No,false,None,,1240,,,324.7,3,true,"avail,bb",5,2026-12-20
+portugal,Portugal,PT,PRT,PRT,Europe,https://pastcustoms.com/expat/portugal,12,83.03,Yes,true,D8 Digital Nomad Visa (Art. 18-B DR 84/2007),3931,1474,2.67,,372.2,3,true,"avail,ratio,bb",5,2026-12-20
+qatar,Qatar,QA,QAT,QAT,Middle East,https://pastcustoms.com/expat/qatar,75,0.0,No,false,None,,1726,,,,3,true,avail,5,2026-12-20
+romania,Romania,RO,ROU,ROU,Europe,https://pastcustoms.com/expat/romania,50,66.25,Yes,true,Romania Digital Nomad Visa (Law 22/2022),5175,1092,4.74,12.0,,3,true,"avail,ratio,dur",4,2026-12-20
+rwanda,Rwanda,RW,RWA,RWA,Africa,https://pastcustoms.com/expat/rwanda,75,0.0,No,false,None,,558,,,,3,true,avail,5,2026-12-20
+saint-kitts-and-nevis,Saint Kitts and Nevis,KN,KNA,KNA,Central America & Caribbean,https://pastcustoms.com/expat/saint-kitts-and-nevis,75,0.0,No,false,None,,1699,,,,2,true,avail,5,2026-12-20
+saint-lucia,Saint Lucia,LC,LCA,LCA,Central America & Caribbean,https://pastcustoms.com/expat/saint-lucia,17,80.16,Yes,true,Live It 1-Year Non-Immigrant Multiple-Entry Visa,,1336,,12.0,,3,true,"avail,dur",5,2026-12-20
+saudi-arabia,Saudi Arabia,SA,SAU,SAU,Middle East,https://pastcustoms.com/expat/saudi-arabia,75,0.0,No,false,None,,1118,,,,3,true,avail,5,2026-12-20
+scotland,Scotland,GB,GBR,GBR-SCT,Europe,https://pastcustoms.com/expat/scotland,75,0.0,No,false,None,,2120,,,,3,true,avail,4,2026-12-20
+serbia,Serbia,RS,SRB,SRB,Europe,https://pastcustoms.com/expat/serbia,75,0.0,No,false,None,,1142,,,,3,true,avail,5,2026-12-20
+singapore,Singapore,SG,SGP,SGP,Asia,https://pastcustoms.com/expat/singapore,75,0.0,No,false,None,,1789,,,,3,true,avail,4,2026-12-20
+slovakia,Slovakia,SK,SVK,SVK,Europe,https://pastcustoms.com/expat/slovakia,75,0.0,No,false,None,,1449,,,,3,true,avail,4,2026-12-20
+slovenia,Slovenia,SI,SVN,SVN,Europe,https://pastcustoms.com/expat/slovenia,22,79.17,Yes,true,Slovenia Digital Nomad Residence Permit,3418,1522,2.25,12.0,,3,true,"avail,ratio,dur",4,2026-12-20
+south-africa,South Africa,ZA,ZAF,ZAF,Africa,https://pastcustoms.com/expat/south-africa,3,87.23,Yes,true,Remote Work Visitor Visa (Section 11(1)(b)),3052,962,3.17,36.0,,3,true,"avail,ratio,dur",5,2026-12-20
+south-korea,South Korea,KR,KOR,KOR,Asia,https://pastcustoms.com/expat/south-korea,44,70.56,Yes,true,Workation (Digital Nomad) Visa (F-1-D),5476,1400,3.91,12.0,,3,true,"avail,ratio,dur",4,2026-12-20
+spain,Spain,ES,ESP,ESP,Europe,https://pastcustoms.com/expat/spain,11,83.26,Yes,true,"Digital Nomad Visa (Teletrabajo Internacional, Ley 28/2022)",3043,1559,1.95,24.0,371.2,3,true,"avail,ratio,dur,bb",6,2026-12-20
+sri-lanka,Sri Lanka,LK,LKA,LKA,Asia,https://pastcustoms.com/expat/sri-lanka,75,0.0,No,false,None,,578,,,,3,true,avail,5,2026-12-20
+sweden,Sweden,SE,SWE,SWE,Europe,https://pastcustoms.com/expat/sweden,64,12.13,No,false,None,,2085,,,292.9,3,true,"avail,bb",4,2026-12-20
+switzerland,Switzerland,CH,CHE,CHE,Europe,https://pastcustoms.com/expat/switzerland,56,24.2,No,false,None,,2956,,,499.6,3,true,"avail,bb",5,2026-12-20
+taiwan,Taiwan,TW,TWN,TWN,Asia,https://pastcustoms.com/expat/taiwan,1,90.08,Yes,true,Taiwan Digital Nomad Visitor Visa / Employment Gold Card,3333,,,24.0,,3,false,"avail,dur",4,2026-12-20
+tanzania,Tanzania,TZ,TZA,TZA,Africa,https://pastcustoms.com/expat/tanzania,75,0.0,No,false,None,,556,,,,2,true,avail,5,2026-12-20
+thailand,Thailand,TH,THA,THA,Asia,https://pastcustoms.com/expat/thailand,35,75.21,Yes,true,Destination Thailand Visa (DTV),,703,,6.0,,3,true,"avail,dur",5,2026-12-20
+trinidad-and-tobago,Trinidad and Tobago,TT,TTO,TTO,Central America & Caribbean,https://pastcustoms.com/expat/trinidad-and-tobago,75,0.0,No,false,None,,1282,,,,3,true,avail,5,2026-12-20
+turkey,Turkey,TR,TUR,TUR,Europe,https://pastcustoms.com/expat/turkey,34,75.33,Yes,true,Turkey Digital Nomad Visa (GoTurkiye),3000,1002,2.99,12.0,,3,true,"avail,ratio,dur",5,2026-12-20
+turks-and-caicos,Turks and Caicos,TC,TCA,TCA,Central America & Caribbean,https://pastcustoms.com/expat/turks-and-caicos,75,0.0,No,false,None,,3048,,,,3,true,avail,5,2026-12-20
+united-arab-emirates,United Arab Emirates,AE,ARE,ARE,Middle East,https://pastcustoms.com/expat/united-arab-emirates,21,79.22,Yes,true,Dubai Virtual Work Residence Visa,3500,1564,2.24,12.0,,3,true,"avail,ratio,dur",4,2026-12-20
+uruguay,Uruguay,UY,URY,URY,South America,https://pastcustoms.com/expat/uruguay,45,70.54,Yes,true,Residencia Provisoria Hoja de Identidad - Digital Nomad Permit,,1631,,12.0,249.9,3,true,"avail,dur,bb",6,2026-12-20
+vietnam,Vietnam,VN,VNM,VNM,Asia,https://pastcustoms.com/expat/vietnam,75,0.0,No,false,None (90-Day e-Visa Only),,640,,,,3,true,avail,4,2026-12-20
+wales,Wales,GB,GBR,GBR-WLS,Europe,https://pastcustoms.com/expat/wales,75,0.0,No,false,None,,2120,,,,3,true,avail,4,2026-12-20

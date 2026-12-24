@@ -1,0 +1,114 @@
+slug,country,iso2,iso3,iso3_unit,region,hub_url,residency_access_rank,residency_access_score,cost_data_available,entry_floor_usd,floor_status,solo_modest_usd,first_year_cost_usd,paperwork_penalty,components_used,receipts_count,oldest_verified_date
+albania,Albania,AL,ALB,ALB,Europe,https://pastcustoms.com/expat/albania,25,75.57,true,873,published_floor,1223,14676.0,4.0,"floor,solo,pap",7,2026-12-20
+andorra,Andorra,AD,AND,AND,Europe,https://pastcustoms.com/expat/andorra,94,45.87,true,4647,published_floor,1724,20688.0,4.0,"floor,solo,pap",7,2026-12-20
+antigua-and-barbuda,Antigua and Barbuda,AG,ATG,ATG,Central America & Caribbean,https://pastcustoms.com/expat/antigua-and-barbuda,78,52.99,true,4167,published_floor,1856,22272.0,2.5,"floor,solo,pap",7,2026-12-20
+argentina,Argentina,AR,ARG,ARG,South America,https://pastcustoms.com/expat/argentina,27,75.52,true,1252,published_floor,1021,12252.0,4.0,"floor,solo,pap",9,2026-12-20
+armenia,Armenia,AM,ARM,ARM,Europe,https://pastcustoms.com/expat/armenia,37,71.6,true,,no_published_monthly_floor,908,10896.0,3.0,"solo,pap",7,2026-12-20
+aruba,Aruba,AW,ABW,ABW,Central America & Caribbean,https://pastcustoms.com/expat/aruba,59,61.84,true,2328,published_floor,1934,23208.0,3.0,"floor,solo,pap",7,2026-12-20
+australia,Australia,AU,AUS,AUS,Oceania,https://pastcustoms.com/expat/australia,90,47.91,true,,no_published_monthly_floor,2168,26016.0,2.25,"solo,pap",6,2026-12-20
+austria,Austria,AT,AUT,AUT,Europe,https://pastcustoms.com/expat/austria,73,56.68,true,2795,published_floor,1963,23556.0,3.5,"floor,solo,pap",8,2026-12-20
+bahamas,Bahamas,BS,BHS,BHS,Central America & Caribbean,https://pastcustoms.com/expat/bahamas,105,38.06,true,,no_published_monthly_floor,2511,30132.0,2.5,"solo,pap",7,2026-12-20
+bahrain,Bahrain,BH,BHR,BHR,Middle East,https://pastcustoms.com/expat/bahrain,106,37.41,true,10638,published_floor,1092,13104.0,2.0,"floor,solo,pap",7,2026-12-20
+barbados,Barbados,BB,BRB,BRB,Central America & Caribbean,https://pastcustoms.com/expat/barbados,103,39.06,true,4167,published_floor,3054,36648.0,2.5,"floor,solo,pap",7,2026-12-20
+belgium,Belgium,BE,BEL,BEL,Europe,https://pastcustoms.com/expat/belgium,104,38.72,true,,no_published_monthly_floor,1999,23988.0,4.0,"solo,pap",6,2026-12-20
+belize,Belize,BZ,BLZ,BLZ,Central America & Caribbean,https://pastcustoms.com/expat/belize,30,74.24,true,2000,published_floor,1208,14496.0,2.5,"floor,solo,pap",8,2026-12-20
+bermuda,Bermuda,BM,BMU,BMU,Central America & Caribbean,https://pastcustoms.com/expat/bermuda,110,15.0,true,,no_published_monthly_floor,3341,40092.0,3.0,"solo,pap",7,2026-12-20
+bolivia,Bolivia,BO,BOL,BOL,South America,https://pastcustoms.com/expat/bolivia,46,66.81,true,,no_published_monthly_floor,872,10464.0,3.75,"solo,pap",7,2026-12-20
+bosnia-and-herzegovina,Bosnia and Herzegovina,BA,BIH,BIH,Europe,https://pastcustoms.com/expat/bosnia-and-herzegovina,49,66.52,true,,no_published_monthly_floor,965,11580.0,3.5,"solo,pap",7,2026-12-20
+brazil,Brazil,BR,BRA,BRA,South America,https://pastcustoms.com/expat/brazil,35,73.78,true,1500,published_floor,1036,12432.0,4.0,"floor,solo,pap",8,2026-12-20
+bulgaria,Bulgaria,BG,BGR,BGR,Europe,https://pastcustoms.com/expat/bulgaria,4,83.84,true,589,published_floor,505,6060.0,4.5,"floor,solo,pap",6,2026-12-20
+cambodia,Cambodia,KH,KHM,KHM,Asia,https://pastcustoms.com/expat/cambodia,10,81.45,true,,no_published_monthly_floor,807,9684.0,2.0,"solo,pap",8,2026-12-20
+canada,Canada,CA,CAN,CAN,North America,https://pastcustoms.com/expat/canada,85,50.21,true,,no_published_monthly_floor,2069,24828.0,2.25,"solo,pap",6,2026-12-20
+cape-verde,Cape Verde,CV,CPV,CPV,Africa,https://pastcustoms.com/expat/cape-verde,64,60.62,true,,no_published_monthly_floor,1138,13656.0,3.75,"solo,pap",7,2026-12-20
+cayman-islands,Cayman Islands,KY,CYM,CYM,Central America & Caribbean,https://pastcustoms.com/expat/cayman-islands,112,10.47,true,8333,published_floor,3247,38964.0,2.5,"floor,solo,pap",7,2026-12-20
+chile,Chile,CL,CHL,CHL,South America,https://pastcustoms.com/expat/chile,67,60.23,true,,no_published_monthly_floor,1155,13860.0,3.75,"solo,pap",8,2026-12-20
+colombia,Colombia,CO,COL,COL,South America,https://pastcustoms.com/expat/colombia,32,74.13,true,1514,published_floor,917,11004.0,4.25,"floor,solo,pap",9,2026-12-20
+costa-rica,Costa Rica,CR,CRI,CRI,Central America & Caribbean,https://pastcustoms.com/expat/costa-rica,26,75.55,true,1000,published_floor,1397,16764.0,3.25,"floor,solo,pap",7,2026-12-20
+croatia,Croatia,HR,HRV,HRV,Europe,https://pastcustoms.com/expat/croatia,21,76.24,true,427,published_floor,1327,15924.0,4.25,"floor,solo,pap",6,2026-12-20
+curacao,Curacao,CW,CUW,CUW,Central America & Caribbean,https://pastcustoms.com/expat/curacao,79,52.77,true,,no_published_monthly_floor,1798,21576.0,2.75,"solo,pap",7,2026-12-20
+cyprus,Cyprus,CY,CYP,CYP,Europe,https://pastcustoms.com/expat/cyprus,50,66.0,true,2137,published_floor,1519,18228.0,3.5,"floor,solo,pap",6,2026-12-20
+czech-republic,Czech Republic,CZ,CZE,CZE,Europe,https://pastcustoms.com/expat/czech-republic,72,57.31,true,3219,published_floor,1517,18204.0,4.0,"floor,solo,pap",8,2026-12-20
+denmark,Denmark,DK,DNK,DNK,Europe,https://pastcustoms.com/expat/denmark,100,40.71,true,,no_published_monthly_floor,2397,28764.0,2.5,"solo,pap",7,2026-12-20
+dominica,Dominica,DM,DMA,DMA,Central America & Caribbean,https://pastcustoms.com/expat/dominica,70,59.42,true,4167,published_floor,1223,14676.0,2.75,"floor,solo,pap",7,2026-12-20
+dominican-republic,Dominican Republic,DO,DOM,DOM,Central America & Caribbean,https://pastcustoms.com/expat/dominican-republic,16,78.66,true,1500,published_floor,858,10296.0,3.25,"floor,solo,pap",9,2026-12-20
+ecuador,Ecuador,EC,ECU,ECU,South America,https://pastcustoms.com/expat/ecuador,18,77.53,true,1446,published_floor,984,11808.0,3.25,"floor,solo,pap",8,2026-12-20
+egypt,Egypt,EG,EGY,EGY,Africa,https://pastcustoms.com/expat/egypt,2,85.0,true,,no_published_monthly_floor,332,3984.0,3.0,"solo,pap",7,2026-12-20
+el-salvador,El Salvador,SV,SLV,SLV,Central America & Caribbean,https://pastcustoms.com/expat/el-salvador,33,73.89,true,1460,published_floor,1048,12576.0,4.0,"floor,solo,pap",7,2026-12-20
+england,England,GB,GBR,GBR-ENG,Europe,https://pastcustoms.com/expat/england,102,39.7,true,,no_published_monthly_floor,2118,25416.0,3.5,"solo,pap",8,2026-12-20
+estonia,Estonia,EE,EST,EST,Europe,https://pastcustoms.com/expat/estonia,82,51.57,true,4807,published_floor,1711,20532.0,2.25,"floor,solo,pap",7,2026-12-20
+fiji,Fiji,FJ,FJI,FJI,Oceania,https://pastcustoms.com/expat/fiji,3,84.28,true,1063,published_floor,854,10248.0,2.5,"floor,solo,pap",7,2026-12-20
+finland,Finland,FI,FIN,FIN,Europe,https://pastcustoms.com/expat/finland,88,48.23,true,,no_published_monthly_floor,2074,24888.0,2.5,"solo,pap",7,2026-12-20
+france,France,FR,FRA,FRA,Europe,https://pastcustoms.com/expat/france,44,67.33,true,1524,published_floor,1899,22788.0,3.0,"floor,solo,pap",9,2026-12-20
+georgia,Georgia,GE,GEO,GEO,Europe,https://pastcustoms.com/expat/georgia,36,72.27,true,,no_published_monthly_floor,879,10548.0,3.0,"solo,pap",6,2026-12-20
+germany,Germany,DE,DEU,DEU,Europe,https://pastcustoms.com/expat/germany,91,47.04,true,,no_published_monthly_floor,1883,22596.0,3.25,"solo,pap",7,2026-12-20
+ghana,Ghana,GH,GHA,GHA,Africa,https://pastcustoms.com/expat/ghana,38,71.16,true,,no_published_monthly_floor,927,11124.0,3.0,"solo,pap",7,2026-12-20
+greece,Greece,GR,GRC,GRC,Europe,https://pastcustoms.com/expat/greece,83,51.56,true,3739,published_floor,1487,17844.0,4.75,"floor,solo,pap",6,2026-12-20
+grenada,Grenada,GD,GRD,GRD,Central America & Caribbean,https://pastcustoms.com/expat/grenada,55,64.17,true,,no_published_monthly_floor,1308,15696.0,2.75,"solo,pap",7,2026-12-20
+guatemala,Guatemala,GT,GTM,GTM,Central America & Caribbean,https://pastcustoms.com/expat/guatemala,14,79.59,true,1250,published_floor,994,11928.0,3.0,"floor,solo,pap",8,2026-12-20
+honduras,Honduras,HN,HND,HND,Central America & Caribbean,https://pastcustoms.com/expat/honduras,31,74.2,true,1500,published_floor,1080,12960.0,3.75,"floor,solo,pap",7,2026-12-20
+hong-kong,Hong Kong,HK,HKG,HKG,Asia,https://pastcustoms.com/expat/hong-kong,53,64.73,true,,no_published_monthly_floor,1687,20244.0,1.5,"solo,pap",7,2026-12-20
+hungary,Hungary,HU,HUN,HUN,Europe,https://pastcustoms.com/expat/hungary,60,61.82,true,3205,published_floor,1298,15576.0,3.5,"floor,solo,pap",7,2026-12-20
+iceland,Iceland,IS,ISL,ISL,Europe,https://pastcustoms.com/expat/iceland,111,12.64,true,7845,published_floor,3003,36036.0,3.5,"floor,solo,pap",7,2026-12-20
+india,India,IN,IND,IND,Asia,https://pastcustoms.com/expat/india,17,77.86,true,,no_published_monthly_floor,478,5736.0,3.5,"solo,pap",8,2026-12-20
+indonesia,Indonesia,ID,IDN,IDN,Asia,https://pastcustoms.com/expat/indonesia,29,75.16,true,3000,published_floor,666,7992.0,2.25,"floor,solo,pap",6,2026-12-20
+ireland,Ireland,IE,IRL,IRL,Europe,https://pastcustoms.com/expat/ireland,98,42.6,true,4451,published_floor,2353,28236.0,3.25,"floor,solo,pap",7,2026-12-20
+israel,Israel,IL,ISR,ISR,Middle East,https://pastcustoms.com/expat/israel,107,28.46,true,,no_published_monthly_floor,2440,29280.0,4.0,"solo,pap",7,2026-12-20
+italy,Italy,IT,ITA,ITA,Europe,https://pastcustoms.com/expat/italy,58,62.17,true,2493,published_floor,1655,19860.0,3.5,"floor,solo,pap",9,2026-12-20
+jamaica,Jamaica,JM,JAM,JAM,Central America & Caribbean,https://pastcustoms.com/expat/jamaica,56,63.95,true,,no_published_monthly_floor,1398,16776.0,2.5,"solo,pap",7,2026-12-20
+japan,Japan,JP,JPN,JPN,Asia,https://pastcustoms.com/expat/japan,86,50.09,true,5155,published_floor,1569,18828.0,2.5,"floor,solo,pap",6,2026-12-20
+jordan,Jordan,JO,JOR,JOR,Middle East,https://pastcustoms.com/expat/jordan,42,69.48,true,,no_published_monthly_floor,999,11988.0,3.0,"solo,pap",7,2026-12-20
+kenya,Kenya,KE,KEN,KEN,Africa,https://pastcustoms.com/expat/kenya,57,63.1,true,4583,published_floor,761,9132.0,2.5,"floor,solo,pap",7,2026-12-20
+laos,Laos,LA,LAO,LAO,Asia,https://pastcustoms.com/expat/laos,39,70.85,true,,no_published_monthly_floor,618,7416.0,4.0,"solo,pap",7,2026-12-20
+latvia,Latvia,LV,LVA,LVA,Europe,https://pastcustoms.com/expat/latvia,87,48.35,true,4847,published_floor,1402,16824.0,4.0,"floor,solo,pap",7,2026-12-20
+lithuania,Lithuania,LT,LTU,LTU,Europe,https://pastcustoms.com/expat/lithuania,74,56.34,true,,no_published_monthly_floor,1403,16836.0,3.5,"solo,pap",6,2026-12-20
+luxembourg,Luxembourg,LU,LUX,LUX,Europe,https://pastcustoms.com/expat/luxembourg,75,56.32,true,2888,published_floor,2266,27192.0,2.5,"floor,solo,pap",6,2026-12-20
+malaysia,Malaysia,MY,MYS,MYS,Asia,https://pastcustoms.com/expat/malaysia,15,78.86,true,2000,published_floor,730,8760.0,2.75,"floor,solo,pap",7,2026-12-20
+malta,Malta,MT,MLT,MLT,Europe,https://pastcustoms.com/expat/malta,71,58.06,true,3739,published_floor,1573,18876.0,2.75,"floor,solo,pap",8,2026-12-20
+mauritius,Mauritius,MU,MUS,MUS,Africa,https://pastcustoms.com/expat/mauritius,12,80.15,true,1500,published_floor,972,11664.0,2.5,"floor,solo,pap",7,2026-12-20
+mexico,Mexico,MX,MEX,MEX,Central America & Caribbean,https://pastcustoms.com/expat/mexico,65,60.59,true,3973,published_floor,1309,15708.0,2.5,"floor,solo,pap",7,2026-12-20
+monaco,Monaco,MC,MCO,MCO,Europe,https://pastcustoms.com/expat/monaco,,,false,,no_published_monthly_floor,,,4.5,insufficient_coverage,7,2026-12-20
+mongolia,Mongolia,MN,MNG,MNG,Asia,https://pastcustoms.com/expat/mongolia,43,68.31,true,,no_published_monthly_floor,727,8724.0,4.0,"solo,pap",7,2026-12-20
+montenegro,Montenegro,ME,MNE,MNE,Europe,https://pastcustoms.com/expat/montenegro,9,81.57,true,320,published_floor,1110,13320.0,3.5,"floor,solo,pap",6,2026-12-20
+morocco,Morocco,MA,MAR,MAR,Africa,https://pastcustoms.com/expat/morocco,28,75.17,true,1159,published_floor,940,11280.0,4.5,"floor,solo,pap",7,2026-12-20
+namibia,Namibia,NA,NAM,NAM,Africa,https://pastcustoms.com/expat/namibia,20,76.7,true,2000,published_floor,915,10980.0,2.75,"floor,solo,pap",7,2026-12-20
+nepal,Nepal,NP,NPL,NPL,Asia,https://pastcustoms.com/expat/nepal,7,82.14,true,,no_published_monthly_floor,616,7392.0,2.5,"solo,pap",7,2026-12-20
+netherlands,Netherlands,NL,NLD,NLD,Europe,https://pastcustoms.com/expat/netherlands,81,51.68,true,,no_published_monthly_floor,2006,24072.0,2.25,"solo,pap",7,2026-12-20
+new-zealand,New Zealand,NZ,NZL,NZL,Oceania,https://pastcustoms.com/expat/new-zealand,63,61.22,true,2678,published_floor,2039,24468.0,2.25,"floor,solo,pap",6,2026-12-20
+nicaragua,Nicaragua,NI,NIC,NIC,Central America & Caribbean,https://pastcustoms.com/expat/nicaragua,11,81.4,true,1000,published_floor,813,9756.0,3.5,"floor,solo,pap",7,2026-12-20
+north-macedonia,North Macedonia,MK,MKD,MKD,Europe,https://pastcustoms.com/expat/north-macedonia,54,64.45,true,,no_published_monthly_floor,893,10716.0,4.0,"solo,pap",7,2026-12-20
+northern-ireland,Northern Ireland,GB,GBR,GBR-NIR,Europe,https://pastcustoms.com/expat/northern-ireland,95,43.41,true,,no_published_monthly_floor,2120,25440.0,3.0,"solo,pap",6,2026-12-20
+norway,Norway,NO,NOR,NOR,Europe,https://pastcustoms.com/expat/norway,99,40.77,true,,no_published_monthly_floor,2233,26796.0,3.0,"solo,pap",7,2026-12-20
+oman,Oman,OM,OMN,OMN,Middle East,https://pastcustoms.com/expat/oman,24,75.61,true,,no_published_monthly_floor,1058,12696.0,2.0,"solo,pap",7,2026-12-20
+panama,Panama,PA,PAN,PAN,Central America & Caribbean,https://pastcustoms.com/expat/panama,13,79.72,true,1000,published_floor,1119,13428.0,3.0,"floor,solo,pap",9,2026-12-20
+paraguay,Paraguay,PY,PRY,PRY,South America,https://pastcustoms.com/expat/paraguay,45,67.26,true,,no_published_monthly_floor,853,10236.0,3.75,"solo,pap",7,2026-12-20
+peru,Peru,PE,PER,PER,South America,https://pastcustoms.com/expat/peru,22,75.97,true,1000,published_floor,1200,14400.0,3.75,"floor,solo,pap",9,2026-12-20
+philippines,Philippines,PH,PHL,PHL,Asia,https://pastcustoms.com/expat/philippines,1,88.65,true,800,published_floor,782,9384.0,2.0,"floor,solo,pap",6,2026-12-20
+poland,Poland,PL,POL,POL,Europe,https://pastcustoms.com/expat/poland,68,60.12,true,,no_published_monthly_floor,1240,14880.0,3.5,"solo,pap",7,2026-12-20
+portugal,Portugal,PT,PRT,PRT,Europe,https://pastcustoms.com/expat/portugal,34,73.83,true,983,published_floor,1474,17688.0,3.5,"floor,solo,pap",8,2026-12-20
+qatar,Qatar,QA,QAT,QAT,Middle East,https://pastcustoms.com/expat/qatar,75,56.32,true,,no_published_monthly_floor,1726,20712.0,2.5,"solo,pap",7,2026-12-20
+romania,Romania,RO,ROU,ROU,Europe,https://pastcustoms.com/expat/romania,89,48.0,true,5175,published_floor,1092,13104.0,4.5,"floor,solo,pap",6,2026-12-20
+rwanda,Rwanda,RW,RWA,RWA,Africa,https://pastcustoms.com/expat/rwanda,5,83.49,true,,no_published_monthly_floor,558,6696.0,2.5,"solo,pap",7,2026-12-20
+saint-kitts-and-nevis,Saint Kitts and Nevis,KN,KNA,KNA,Central America & Caribbean,https://pastcustoms.com/expat/saint-kitts-and-nevis,77,55.07,true,,no_published_monthly_floor,1699,20388.0,2.75,"solo,pap",7,2026-12-20
+saint-lucia,Saint Lucia,LC,LCA,LCA,Central America & Caribbean,https://pastcustoms.com/expat/saint-lucia,52,65.39,true,,no_published_monthly_floor,1336,16032.0,2.5,"solo,pap",7,2026-12-20
+saudi-arabia,Saudi Arabia,SA,SAU,SAU,Middle East,https://pastcustoms.com/expat/saudi-arabia,40,70.47,true,,no_published_monthly_floor,1118,13416.0,2.5,"solo,pap",7,2026-12-20
+scotland,Scotland,GB,GBR,GBR-SCT,Europe,https://pastcustoms.com/expat/scotland,95,43.41,true,,no_published_monthly_floor,2120,25440.0,3.0,"solo,pap",6,2026-12-20
+serbia,Serbia,RS,SRB,SRB,Europe,https://pastcustoms.com/expat/serbia,41,69.91,true,,no_published_monthly_floor,1142,13704.0,2.5,"solo,pap",7,2026-12-20
+singapore,Singapore,SG,SGP,SGP,Asia,https://pastcustoms.com/expat/singapore,66,60.48,true,,no_published_monthly_floor,1789,21468.0,1.75,"solo,pap",6,2026-12-20
+slovakia,Slovakia,SK,SVK,SVK,Europe,https://pastcustoms.com/expat/slovakia,93,45.89,true,,no_published_monthly_floor,1449,17388.0,4.75,"solo,pap",6,2026-12-20
+slovenia,Slovenia,SI,SVN,SVN,Europe,https://pastcustoms.com/expat/slovenia,80,52.24,true,3418,published_floor,1522,18264.0,5.0,"floor,solo,pap",6,2026-12-20
+south-africa,South Africa,ZA,ZAF,ZAF,Africa,https://pastcustoms.com/expat/south-africa,47,66.7,true,3052,published_floor,962,11544.0,3.5,"floor,solo,pap",7,2026-12-20
+south-korea,South Korea,KR,KOR,KOR,Asia,https://pastcustoms.com/expat/south-korea,92,46.27,true,5476,published_floor,1400,16800.0,3.5,"floor,solo,pap",6,2026-12-20
+spain,Spain,ES,ESP,ESP,Europe,https://pastcustoms.com/expat/spain,69,60.02,true,2564,published_floor,1559,18708.0,4.25,"floor,solo,pap",9,2026-12-20
+sri-lanka,Sri Lanka,LK,LKA,LKA,Asia,https://pastcustoms.com/expat/sri-lanka,6,82.85,true,1500,published_floor,578,6936.0,3.0,"floor,solo,pap",7,2026-12-20
+sweden,Sweden,SE,SWE,SWE,Europe,https://pastcustoms.com/expat/sweden,101,40.47,true,,no_published_monthly_floor,2085,25020.0,3.5,"solo,pap",6,2026-12-20
+switzerland,Switzerland,CH,CHE,CHE,Europe,https://pastcustoms.com/expat/switzerland,108,27.7,true,,no_published_monthly_floor,2956,35472.0,2.5,"solo,pap",8,2026-12-20
+taiwan,Taiwan,TW,TWN,TWN,Asia,https://pastcustoms.com/expat/taiwan,,,false,3333,published_floor,,,2.75,insufficient_coverage,6,2026-12-20
+tanzania,Tanzania,TZ,TZA,TZA,Africa,https://pastcustoms.com/expat/tanzania,8,81.67,true,,no_published_monthly_floor,556,6672.0,2.75,"solo,pap",7,2026-12-20
+thailand,Thailand,TH,THA,THA,Asia,https://pastcustoms.com/expat/thailand,19,77.0,true,1898,published_floor,703,8436.0,3.5,"floor,solo,pap",7,2026-12-20
+trinidad-and-tobago,Trinidad and Tobago,TT,TTO,TTO,Central America & Caribbean,https://pastcustoms.com/expat/trinidad-and-tobago,48,66.65,true,,no_published_monthly_floor,1282,15384.0,2.5,"solo,pap",7,2026-12-20
+turkey,Turkey,TR,TUR,TUR,Europe,https://pastcustoms.com/expat/turkey,51,65.62,true,3000,published_floor,1002,12024.0,3.75,"floor,solo,pap",7,2026-12-20
+turks-and-caicos,Turks and Caicos,TC,TCA,TCA,Central America & Caribbean,https://pastcustoms.com/expat/turks-and-caicos,109,25.57,true,,no_published_monthly_floor,3048,36576.0,2.5,"solo,pap",7,2026-12-20
+united-arab-emirates,United Arab Emirates,AE,ARE,ARE,Middle East,https://pastcustoms.com/expat/united-arab-emirates,62,61.55,true,3500,published_floor,1564,18768.0,2.25,"floor,solo,pap",6,2026-12-20
+uruguay,Uruguay,UY,URY,URY,South America,https://pastcustoms.com/expat/uruguay,84,51.03,true,,no_published_monthly_floor,1631,19572.0,3.5,"solo,pap",9,2026-12-20
+vietnam,Vietnam,VN,VNM,VNM,Asia,https://pastcustoms.com/expat/vietnam,23,75.96,true,,no_published_monthly_floor,640,7680.0,3.25,"solo,pap",6,2026-12-20
+wales,Wales,GB,GBR,GBR-WLS,Europe,https://pastcustoms.com/expat/wales,95,43.41,true,,no_published_monthly_floor,2120,25440.0,3.0,"solo,pap",6,2026-12-20

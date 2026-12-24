@@ -1,0 +1,5222 @@
+{
+  "_meta": {
+    "dataset_number": 18,
+    "slug": "citizenship-clock-vs-cost-2027",
+    "title": "2027 Citizenship Clock Versus Cost of Living for US Citizens",
+    "group": "Group 2: Visa and Citizenship",
+    "description": "Compares statutory years to naturalization, dual citizenship rules, and annual couple living costs across 113 countries to identify fast, affordable second-citizenship paths for Americans.",
+    "headline_press_angle": "The fastest citizenship paths for Americans abroad, and what each year of residence costs.",
+    "methodology_note": "citizenship_value_score weights inverse years_to_citizenship (45%), cost advantage vs US baseline (35%), and dual citizenship allowance (20%). Monaco and Taiwan emit explicit null for cost-derived fields.",
+    "author": "Vaughn Bullard",
+    "publisher": "Past Customs",
+    "canonical_url": "https://pastcustoms.com/research/citizenship-clock-vs-cost-2027",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "version": "1.0",
+    "formula_version": "1.0",
+    "generated_date": "2026-12-24",
+    "input_snapshot": "2026-12-24",
+    "country_count": 113,
+    "sources": [
+      {
+        "pillar": "CIT",
+        "name": "2027 Citizenship & Permanent Residency Clock Index",
+        "url": "https://pastcustoms.com/research/citizenship-residency-clock-2027",
+        "license": "CC BY 4.0"
+      },
+      {
+        "pillar": "AFF",
+        "name": "2027 US Expat Cost & Visa Affordability Index",
+        "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+        "license": "CC BY 4.0"
+      },
+      {
+        "pillar": "VIS",
+        "name": "2027 US Expat Visa Income Threshold Tracker",
+        "url": "https://pastcustoms.com/research/visa-income-thresholds-2027",
+        "license": "CC BY 4.0"
+      }
+    ],
+    "licenses": [
+      "CC BY 4.0"
+    ],
+    "null_policy": "Null means not published or not applicable. Never imputed, never coerced to zero, and excluded from ranks and percentiles.",
+    "pli_dependent_columns": [
+      "cost_per_citizenship_year_usd",
+      "couple_pct_vs_us_baseline",
+      "fast_track_affordable_flag",
+      "citizenship_value_score",
+      "citizenship_value_rank"
+    ],
+    "display_columns": [
+      "citizenship_value_rank",
+      "country",
+      "citizenship_value_score",
+      "years_to_citizenship_num",
+      "dual_allowed_class",
+      "cost_per_citizenship_year_usd",
+      "fast_track_affordable_flag"
+    ],
+    "kpis": [
+      {
+        "value": "47 / 113",
+        "label": "5 Years or Less",
+        "sub": "Fastest statutory naturalization clocks"
+      },
+      {
+        "value": "43 / 111",
+        "label": "Fast & Cheaper Than US",
+        "sub": "<=5 years AND below US baseline cost"
+      },
+      {
+        "value": "69 / 113",
+        "label": "Full Dual Citizenship",
+        "sub": "Keep US passport without renunciation"
+      },
+      {
+        "value": "2 Years",
+        "label": "Shortest Clock",
+        "sub": "Argentina and Dominican Republic"
+      }
+    ]
+  },
+  "columns": [
+    {
+      "key": "slug",
+      "label": "Slug",
+      "type": "string",
+      "unit": "",
+      "nullable": false,
+      "source": "REG",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "country",
+      "label": "Country",
+      "type": "string",
+      "unit": "",
+      "nullable": false,
+      "source": "REG",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "iso2",
+      "label": "ISO-2",
+      "type": "string",
+      "unit": "",
+      "nullable": false,
+      "source": "REG",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "iso3",
+      "label": "ISO-3",
+      "type": "string",
+      "unit": "",
+      "nullable": false,
+      "source": "QOL/CALC",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "iso3_unit",
+      "label": "ISO-3 Unit",
+      "type": "string",
+      "unit": "",
+      "nullable": false,
+      "source": "Crosswalk",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "region",
+      "label": "Region",
+      "type": "string",
+      "unit": "",
+      "nullable": false,
+      "source": "REG",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "hub_url",
+      "label": "Guide URL",
+      "type": "string",
+      "unit": "",
+      "nullable": false,
+      "source": "REG",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "citizenship_value_rank",
+      "label": "Citizenship Value Rank",
+      "type": "integer",
+      "unit": "rank",
+      "nullable": true,
+      "source": "Derived",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "citizenship_value_score",
+      "label": "Citizenship Value Score",
+      "type": "number",
+      "unit": "score_0_100",
+      "nullable": true,
+      "source": "Derived",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "years_to_citizenship_num",
+      "label": "Years to Citizenship",
+      "type": "number",
+      "unit": "years",
+      "nullable": true,
+      "source": "CIT",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "years_to_permanent_residency",
+      "label": "Years to PR",
+      "type": "number",
+      "unit": "years",
+      "nullable": true,
+      "source": "CIT",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "dual_allowed_class",
+      "label": "Dual Citizenship Class",
+      "type": "string",
+      "unit": "",
+      "nullable": false,
+      "source": "CIT",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "cost_data_available",
+      "label": "Cost Data Available",
+      "type": "boolean",
+      "unit": "",
+      "nullable": false,
+      "source": "AFF",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "cost_per_citizenship_year_usd",
+      "label": "Annual Couple Cost ($/yr)",
+      "type": "number",
+      "unit": "usd_annual",
+      "nullable": true,
+      "source": "Derived",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "couple_pct_vs_us_baseline",
+      "label": "Cost vs US Baseline (%)",
+      "type": "number",
+      "unit": "pct",
+      "nullable": true,
+      "source": "AFF",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "fast_track_affordable_flag",
+      "label": "Fast Track & Cheaper Than US",
+      "type": "boolean",
+      "unit": "",
+      "nullable": true,
+      "source": "Derived",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "lowest_monthly_income_usd",
+      "label": "Lowest Visa Floor ($/mo)",
+      "type": "number",
+      "unit": "usd_monthly",
+      "nullable": true,
+      "source": "VIS",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "receipts_count",
+      "label": "Source Receipts",
+      "type": "integer",
+      "unit": "count",
+      "nullable": false,
+      "source": "RCP",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "oldest_verified_date",
+      "label": "Oldest Verified",
+      "type": "string",
+      "unit": "date",
+      "nullable": false,
+      "source": "RCP",
+      "license": "CC BY 4.0"
+    }
+  ],
+  "rows": [
+    {
+      "slug": "albania",
+      "country": "Albania",
+      "iso2": "AL",
+      "iso3": "ALB",
+      "iso3_unit": "ALB",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/albania",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://e-albania.al/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://al.usembassy.gov/entering-and-residing/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://e-albania.al/",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "citizenship_value_rank": 27,
+      "citizenship_value_score": 81.59,
+      "years_to_citizenship_num": 7,
+      "years_to_permanent_residency": 5,
+      "dual_allowed_class": "yes",
+      "cost_data_available": true,
+      "cost_per_citizenship_year_usd": 26460.0,
+      "couple_pct_vs_us_baseline": -47.0,
+      "fast_track_affordable_flag": false,
+      "lowest_monthly_income_usd": 873
+    },
+    {
+      "slug": "andorra",
+      "country": "Andorra",
+      "iso2": "AD",
+      "iso3": "AND",
+      "iso3_unit": "AND",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/andorra",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.immigracio.ad/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://www.immigracio.ad/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://www.govern.ad/",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "citizenship_value_rank": 108,
+      "citizenship_value_score": 34.88,
+      "years_to_citizenship_num": 20,
+      "years_to_permanent_residency": 10,
+      "dual_allowed_class": "no",
+      "cost_data_available": true,
+      "cost_per_citizenship_year_usd": 37284.0,
+      "couple_pct_vs_us_baseline": -25.4,
+      "fast_track_affordable_flag": false,
+      "lowest_monthly_income_usd": 4647
+    },
+    {
+      "slug": "antigua-and-barbuda",
+      "country": "Antigua and Barbuda",
+      "iso2": "AG",
+      "iso3": "ATG",
+      "iso3_unit": "ATG",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/antigua-and-barbuda",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://immigration.gov.ag/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://immigration.gov.ag/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://cip.gov.ag/",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "citizenship_value_rank": 54,
+      "citizenship_value_score": 74.24,
+      "years_to_citizenship_num": 7,
+      "years_to_permanent_residency": 4,
+      "dual_allowed_class": "yes",
+      "cost_data_available": true,
+      "cost_per_citizenship_year_usd": 40128.0,
+      "couple_pct_vs_us_baseline": -19.7,
+      "fast_track_affordable_flag": false,
+      "lowest_monthly_income_usd": 4167
+    },
+    {
+      "slug": "argentina",
+      "country": "Argentina",
+      "iso2": "AR",
+      "iso3": "ARG",
+      "iso3_unit": "ARG",
+      "region": "South America",
+      "hub_url": "https://pastcustoms.com/expat/argentina",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.argentina.gob.ar/normativa/nacional/norma-48854/actualizacion",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.argentina.gob.ar/servicio/obtener-ciudadania-argentina-por-naturalizacion",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://www.argentina.gob.ar/servicio/obtener-una-residencia-transitoria-como-nomada-digital",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://www.argentina.gob.ar/normativa/nacional/norma-384788/actualizacion",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://www.argentina.gob.ar/servicio/obtener-un-permiso-de-ingreso-temporario-como-rentista-o-pensionado",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 6,
+      "oldest_verified_date": "2026-12-20",
+      "citizenship_value_rank": 4,
+      "citizenship_value_score": 92.0,
+      "years_to_citizenship_num": 2,
+      "years_to_permanent_residency": 3,
+      "dual_allowed_class": "yes",
+      "cost_data_available": true,
+      "cost_per_citizenship_year_usd": 22104.0,
+      "couple_pct_vs_us_baseline": -55.8,
+      "fast_track_affordable_flag": true,
+      "lowest_monthly_income_usd": 1252
+    },
+    {
+      "slug": "armenia",
+      "country": "Armenia",
+      "iso2": "AM",
+      "iso3": "ARM",
+      "iso3_unit": "ARM",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/armenia",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://migration.mia.gov.am/en/acquiring-temporary-residence-status/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://migration.mia.gov.am/en/acquiring-temporary-residence-status/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://www.mfa.am/en/visa/",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "citizenship_value_rank": 5,
+      "citizenship_value_score": 91.66,
+      "years_to_citizenship_num": 3,
+      "years_to_permanent_residency": 3,
+      "dual_allowed_class": "yes",
+      "cost_data_available": true,
+      "cost_per_citizenship_year_usd": 19716.0,
+      "couple_pct_vs_us_baseline": -60.5,
+      "fast_track_affordable_flag": true,
+      "lowest_monthly_income_usd": null
+    },
+    {
+      "slug": "aruba",
+      "country": "Aruba",
+      "iso2": "AW",
+      "iso3": "ABW",
+      "iso3_unit": "ABW",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/aruba",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.dimasaruba.aw/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://www.dimasaruba.aw/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://www.impuesto.aw/",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "citizenship_value_rank": 101,
+      "citizenship_value_score": 56.54,
+      "years_to_citizenship_num": 5,
+      "years_to_permanent_residency": 5,
+      "dual_allowed_class": "no",
+      "cost_data_available": true,
+      "cost_per_citizenship_year_usd": 41820.0,
+      "couple_pct_vs_us_baseline": -16.3,
+      "fast_track_affordable_flag": true,
+      "lowest_monthly_income_usd": 2328
+    },
+    {
+      "slug": "australia",
+      "country": "Australia",
+      "iso2": "AU",
+      "iso3": "AUS",
+      "iso3_unit": "AUS",
+      "region": "Oceania",
+      "hub_url": "https://pastcustoms.com/expat/australia",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://immi.homeaffairs.gov.au/citizenship/become-a-citizen/permanent-resident",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skills-in-demand-visa-subclass-482",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "citizenship_value_rank": 50,
+      "citizenship_value_score": 75.42,
+      "years_to_citizenship_num": 4,
+      "years_to_permanent_residency": 2,
+      "dual_allowed_class": "yes",
+      "cost_data_available": true,
+      "cost_per_citizenship_year_usd": 46872.0,
+      "couple_pct_vs_us_baseline": -6.2,
+      "fast_track_affordable_flag": true,
+      "lowest_monthly_income_usd": null
+    },
+    {
+      "slug": "austria",
+      "country": "Austria",
+      "iso2": "AT",
+      "iso3": "AUT",
+      "iso3_unit": "AUT",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/austria",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.oesterreich.gv.at/en/themen/menschen_aus_anderen_staaten/staatsbuergerschaft/Seite.260421",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.bmeia.gv.at/en/travel-stay/living-abroad/citizenship-and-union-citizenship/citizenship-for-persecuted-persons-and-their-direct-descendants",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://www.oesterreich.gv.at/de/themen/menschen_aus_anderen_staaten/aufenthalt/3/2/Seite.120302",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://www.ris.bka.gv.at/geltendeFassung.wxe?abfrage=bundesnormen&gesetzesnummer=20004242",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "citizenship_value_rank": 96,
+      "citizenship_value_score": 58.2,
+      "years_to_citizenship_num": 10,
+      "years_to_permanent_residency": 5,
+      "dual_allowed_class": "restricted",
+      "cost_data_available": true,
+      "cost_per_citizenship_year_usd": 42360.0,
+      "couple_pct_vs_us_baseline": -15.2,
+      "fast_track_affordable_flag": false,
+      "lowest_monthly_income_usd": 2795
+    },
+    {
+      "slug": "bahamas",
+      "country": "Bahamas",
+      "iso2": "BS",
+      "iso3": "BHS",
+      "iso3_unit": "BHS",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/bahamas",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.immigration.gov.bs/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://www.immigration.gov.bs/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://www.bia.gov.bs/",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "citizenship_value_rank": 107,
+      "citizenship_value_score": 41.79,
+      "years_to_citizenship_num": 10,
+      "years_to_permanent_residency": 0,
+      "dual_allowed_class": "no",
+      "cost_data_available": true,
+      "cost_per_citizenship_year_usd": 54264.0,
+      "couple_pct_vs_us_baseline": 8.6,
+      "fast_track_affordable_flag": false,
+      "lowest_monthly_income_usd": null
+    },
+    {
+      "slug": "bahrain",
+      "country": "Bahrain",
+      "iso2": "BH",
+      "iso3": "BHR",
+      "iso3_unit": "BHR",
+      "region": "Middle East",
+      "hub_url": "https://pastcustoms.com/expat/bahrain",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.bahrain.bh/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://www.bahrain.bh/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://www.lmra.gov.bh/",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "citizenship_value_rank": 109,
+      "citizenship_value_score": 34.2,
+      "years_to_citizenship_num": 25,
+      "years_to_permanent_residency": 10,
+      "dual_allowed_class": "no",
+      "cost_data_available": true,
+      "cost_per_citizenship_year_usd": 23652.0,
+      "couple_pct_vs_us_baseline": -52.7,
+      "fast_track_affordable_flag": false,
+      "lowest_monthly_income_usd": 10638
+    },
+    {
+      "slug": "barbados",
+      "country": "Barbados",
+      "iso2": "BB",
+      "iso3": "BRB",
+      "iso3_unit": "BRB",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/barbados",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://immigration.gov.bb/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://immigration.gov.bb/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://www.barbadoswelcomestamp.bb/",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "citizenship_value_rank": 93,
+      "citizenship_value_score": 60.31,
+      "years_to_citizenship_num": 7,
+      "years_to_permanent_residency": 5,
+      "dual_allowed_class": "yes",
+      "cost_data_available": true,
+      "cost_per_citizenship_year_usd": 65928.0,
+      "couple_pct_vs_us_baseline": 32.0,
+      "fast_track_affordable_flag": false,
+      "lowest_monthly_income_usd": 4167
+    },
+    {
+      "slug": "belgium",
+      "country": "Belgium",
+      "iso2": "BE",
+      "iso3": "BEL",
+      "iso3_unit": "BEL",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/belgium",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://diplomatie.belgium.be/en/belgians-abroad/nationality",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://dofi.ibz.be/en",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "citizenship_value_rank": 49,
+      "citizenship_value_score": 75.81,
+      "years_to_citizenship_num": 5,
+      "years_to_permanent_residency": 5,
+      "dual_allowed_class": "yes",
+      "cost_data_available": true,
+      "cost_per_citizenship_year_usd": 43176.0,
+      "couple_pct_vs_us_baseline": -13.6,
+      "fast_track_affordable_flag": true,
+      "lowest_monthly_income_usd": null
+    },
+    {
+      "slug": "belize",
+      "country": "Belize",
+      "iso2": "BZ",
+      "iso3": "BLZ",
+      "iso3_unit": "BLZ",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/belize",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://immigration.gov.bz/citizenship/citizenship-do-i-qualify/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://agm.gov.bz/uploads/laws/63976edf24469_CAP_161_Belizean_Nationality_Act.pdf",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://www.belizetourismboard.org/programs-events/retirement-program/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://www.travelbelize.org/work-where-you-vacation/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://www.belizetourismboard.org/wp-content/uploads/2026/09/QRP-INVESTOR-BROCHURE-FINAL-07.17.2026.pdf",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 6,
+      "oldest_verified_date": "2026-12-20",
+      "citizenship_value_rank": 25,
+      "citizenship_value_score": 83.36,
+      "years_to_citizenship_num": 6,
+      "years_to_permanent_residency": 1,
+      "dual_allowed_class": "yes",
+      "cost_data_available": true,
+      "cost_per_citizenship_year_usd": 26196.0,
+      "couple_pct_vs_us_baseline": -47.6,
+      "fast_track_affordable_flag": false,
+      "lowest_monthly_income_usd": 2000
+    },
+    {
+      "slug": "bermuda",
+      "country": "Bermuda",
+      "iso2": "BM",
+      "iso3": "BMU",
+      "iso3_unit": "BMU",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/bermuda",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.gov.bm/department/immigration",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://www.gov.bm/work-from-bermuda",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://www.gov.bm/economic-investment-residential-certificate",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "citizenship_value_rank": 104,
+      "citizenship_value_score": 52.14,
+      "years_to_citizenship_num": 10,
+      "years_to_permanent_residency": 0,
+      "dual_allowed_class": "yes",
+      "cost_data_available": true,
+      "cost_per_citizenship_year_usd": 72120.0,
+      "couple_pct_vs_us_baseline": 44.4,
+      "fast_track_affordable_flag": false,
+      "lowest_monthly_income_usd": null
+    },
+    {
+      "slug": "bolivia",
+      "country": "Bolivia",
+      "iso2": "BO",
+      "iso3": "BOL",
+      "iso3_unit": "BOL",
+      "region": "South America",
+      "hub_url": "https://pastcustoms.com/expat/bolivia",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://bolivia.infoleyes.com/articulo/9343",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.migracion.gob.bo/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://migracion.gob.bo/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://consulados.cancilleria.gob.bo/base/visas/",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "citizenship_value_rank": 3,
+      "citizenship_value_score": 92.09,
+      "years_to_citizenship_num": 3,
+      "years_to_permanent_residency": 2,
+      "dual_allowed_class": "yes",
+      "cost_data_available": true,
+      "cost_per_citizenship_year_usd": 18912.0,
+      "couple_pct_vs_us_baseline": -62.1,
+      "fast_track_affordable_flag": true,
+      "lowest_monthly_income_usd": null
+    },
+    {
+      "slug": "bosnia-and-herzegovina",
+      "country": "Bosnia and Herzegovina",
+      "iso2": "BA",
+      "iso3": "BIH",
+      "iso3_unit": "BIH",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/bosnia-and-herzegovina",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://sps.gov.ba/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://sps.gov.ba/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/BosniaandHerzegovina.html",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "citizenship_value_rank": 59,
+      "citizenship_value_score": 72.95,
+      "years_to_citizenship_num": 8,
+      "years_to_permanent_residency": 5,
+      "dual_allowed_class": "restricted",
+      "cost_data_available": true,
+      "cost_per_citizenship_year_usd": 21000.0,
+      "couple_pct_vs_us_baseline": -58.0,
+      "fast_track_affordable_flag": false,
+      "lowest_monthly_income_usd": null
+    },
+    {
+      "slug": "brazil",
+      "country": "Brazil",
+      "iso2": "BR",
+      "iso3": "BRA",
+      "iso3_unit": "BRA",
+      "region": "South America",
+      "hub_url": "https://pastcustoms.com/expat/brazil",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.gov.br/pt-br/servicos/solicitar-naturalizacao-ordinaria",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc131.htm",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://www.gov.br/mre/pt-br/consulado-boston/servicos/visa/types-of-visa/vitem-xiv",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://www.gov.br/mj/pt-br/assuntos/seus-direitos/migracoes/portal-de-imigracao-laboral/navegacao-guiada-1/possui-autorizacao-de-residencia/o-que-deseja/qual-a-finalidade-desejada-1/investidor-pessoa-fisica/investidor-pessoa-fisica",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "citizenship_value_rank": 11,
+      "citizenship_value_score": 88.6,
+      "years_to_citizenship_num": 4,
+      "years_to_permanent_residency": 4,
+      "dual_allowed_class": "yes",
+      "cost_data_available": true,
+      "cost_per_citizenship_year_usd": 22440.0,
+      "couple_pct_vs_us_baseline": -55.1,
+      "fast_track_affordable_flag": true,
+      "lowest_monthly_income_usd": 1500
+    },
+    {
+      "slug": "bulgaria",
+      "country": "Bulgaria",
+      "iso2": "BG",
+      "iso3": "BGR",
+      "iso3_unit": "BGR",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/bulgaria",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.justice.government.bg/home/index/21b78290-9f5e-4e43-8a7f-f0024956108b",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://www.mfa.bg/en/services-travel/consular-services/travel-bulgaria/visa-bulgaria",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "citizenship_value_rank": 52,
+      "citizenship_value_score": 75.1,
+      "years_to_citizenship_num": 10,
+      "years_to_permanent_residency": 5,
+      "dual_allowed_class": "restricted",
+      "cost_data_available": true,
+      "cost_per_citizenship_year_usd": 11016.0,
+      "couple_pct_vs_us_baseline": -77.9,
+      "fast_track_affordable_flag": false,
+      "lowest_monthly_income_usd": 589
+    },
+    {
+      "slug": "cambodia",
+      "country": "Cambodia",
+      "iso2": "KH",
+      "iso3": "KHM",
+      "iso3_unit": "KHM",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/cambodia",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://immigration.gov.kh/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://immigration.gov.kh/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://www.evisa.gov.kh/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://fwcms.mlvt.gov.kh/",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "citizenship_value_rank": 18,
+      "citizenship_value_score": 86.41,
+      "years_to_citizenship_num": 7,
+      "years_to_permanent_residency": null,
+      "dual_allowed_class": "yes",
+      "cost_data_available": true,
+      "cost_per_citizenship_year_usd": 17532.0,
+      "couple_pct_vs_us_baseline": -64.9,
+      "fast_track_affordable_flag": false,
+      "lowest_monthly_income_usd": null
+    },
+    {
+      "slug": "canada",
+      "country": "Canada",
+      "iso2": "CA",
+      "iso3": "CAN",
+      "iso3_unit": "CAN",
+      "region": "North America",
+      "hub_url": "https://pastcustoms.com/expat/canada",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/canadian-citizenship/become-canadian-citizen/eligibility.html",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/documents/proof-funds.html",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "citizenship_value_rank": 43,
+      "citizenship_value_score": 78.18,
+      "years_to_citizenship_num": 3,
+      "years_to_permanent_residency": 0,
+      "dual_allowed_class": "yes",
+      "cost_data_available": true,
+      "cost_per_citizenship_year_usd": 44700.0,
+      "couple_pct_vs_us_baseline": -10.5,
+      "fast_track_affordable_flag": true,
+      "lowest_monthly_income_usd": null
+    },
+    {
+      "slug": "cape-verde",
+      "country": "Cape Verde",
+      "iso2": "CV",
+      "iso3": "CPV",
+      "iso3_unit": "CPV",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/cape-verde",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/CaboVerde.html",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://www.ease.gov.cv/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/CaboVerde.html",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "citizenship_value_rank": 19,
+      "citizenship_value_score": 85.7,
+      "years_to_citizenship_num": 5,
+      "years_to_permanent_residency": 5,
+      "dual_allowed_class": "yes",
+      "cost_data_available": true,
+      "cost_per_citizenship_year_usd": 24852.0,
+      "couple_pct_vs_us_baseline": -50.3,
+      "fast_track_affordable_flag": true,
+      "lowest_monthly_income_usd": null
+    },
+    {
+      "slug": "cayman-islands",
+      "country": "Cayman Islands",
+      "iso2": "KY",
+      "iso3": "CYM",
+      "iso3_unit": "CYM",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/cayman-islands",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.worc.ky/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://www.worc.ky/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://www.visitcaymanislands.com/en-us/global-citizen-concierge",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "citizenship_value_rank": 105,
+      "citizenship_value_score": 48.43,
+      "years_to_citizenship_num": 13,
+      "years_to_permanent_residency": 8,
+      "dual_allowed_class": "yes",
+      "cost_data_available": true,
+      "cost_per_citizenship_year_usd": 70092.0,
+      "couple_pct_vs_us_baseline": 40.3,
+      "fast_track_affordable_flag": false,
+      "lowest_monthly_income_usd": 8333
+    },
+    {
+      "slug": "chile",
+      "country": "Chile",
+      "iso2": "CL",
+      "iso3": "CHL",
+      "iso3_unit": "CHL",
+      "region": "South America",
+      "hub_url": "https://pastcustoms.com/expat/chile",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://serviciomigraciones.cl/nacionalidad/carta-de-nacionalizacion/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://serviciomigraciones.cl/residencia-definitiva/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://serviciomigraciones.cl/residencia-temporal/subcategorias/jubilados-y-rentistas/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://serviciomigraciones.cl/en/residencia-temporal-permit/subcategories/investors/",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "citizenship_value_rank": 20,
+      "citizenship_value_score": 85.59,
+      "years_to_citizenship_num": 5,
+      "years_to_permanent_residency": 2,
+      "dual_allowed_class": "yes",
+      "cost_data_available": true,
+      "cost_per_citizenship_year_usd": 25008.0,
+      "couple_pct_vs_us_baseline": -49.9,
+      "fast_track_affordable_flag": true,
+      "lowest_monthly_income_usd": null
+    },
+    {
+      "slug": "colombia",
+      "country": "Colombia",
+      "iso2": "CO",
+      "iso3": "COL",
+      "iso3_unit": "COL",
+      "region": "South America",
+      "hub_url": "https://pastcustoms.com/expat/colombia",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.cancilleria.gov.co/tramites_servicios/nacionalidad/adquisicion",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.cancilleria.gov.co/tramites_servicios/visa",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://cancilleria.gov.co/node/26950",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://cancilleria.gov.co/node/26976",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://cancilleria.gov.co/node/26959",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 6,
+      "oldest_verified_date": "2026-12-20",
+      "citizenship_value_rank": 33,
+      "citizenship_value_score": 80.33,
+      "years_to_citizenship_num": 10,
+      "years_to_permanent_residency": 5,
+      "dual_allowed_class": "yes",
+      "cost_data_available": true,
+      "cost_per_citizenship_year_usd": 19884.0,
+      "couple_pct_vs_us_baseline": -60.2,
+      "fast_track_affordable_flag": false,
+      "lowest_monthly_income_usd": 1514
+    },
+    {
+      "slug": "costa-rica",
+      "country": "Costa Rica",
+      "iso2": "CR",
+      "iso3": "CRI",
+      "iso3_unit": "CRI",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/costa-rica",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.tse.go.cr/servicios_naturalizaciones.htm",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.migracion.go.cr/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://migracion.go.cr/Paginas/Categor%C3%ADa%20Migratorias%20(Extranjer%C3%ADa)/Digital-Nomads.aspx",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://migracion.go.cr/Paginas/Categor%C3%ADa%20Migratorias%20%28Extranjer%C3%ADa%29/Primera-Vez.aspx",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "citizenship_value_rank": 39,
+      "citizenship_value_score": 79.54,
+      "years_to_citizenship_num": 7,
+      "years_to_permanent_residency": 3,
+      "dual_allowed_class": "yes",
+      "cost_data_available": true,
+      "cost_per_citizenship_year_usd": 30288.0,
+      "couple_pct_vs_us_baseline": -39.4,
+      "fast_track_affordable_flag": false,
+      "lowest_monthly_income_usd": 1000
+    },
+    {
+      "slug": "croatia",
+      "country": "Croatia",
+      "iso2": "HR",
+      "iso3": "HRV",
+      "iso3_unit": "HRV",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/croatia",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://mup.gov.hr/citizenship-281598/281598",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://mup.gov.hr/aliens-281621/stay-and-work/temporary-stay-of-digital-nomads/286833",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "citizenship_value_rank": 74,
+      "citizenship_value_score": 68.74,
+      "years_to_citizenship_num": 8,
+      "years_to_permanent_residency": 5,
+      "dual_allowed_class": "restricted",
+      "cost_data_available": true,
+      "cost_per_citizenship_year_usd": 28752.0,
+      "couple_pct_vs_us_baseline": -42.4,
+      "fast_track_affordable_flag": false,
+      "lowest_monthly_income_usd": 427
+    },
+    {
+      "slug": "curacao",
+      "country": "Curacao",
+      "iso2": "CW",
+      "iso3": "CUW",
+      "iso3_unit": "CUW",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/curacao",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.gobiernu.cw/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://www.athomeincuracao.com/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://www.belastingdienst.cw/",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "citizenship_value_rank": 97,
+      "citizenship_value_score": 58.12,
+      "years_to_citizenship_num": 5,
+      "years_to_permanent_residency": 5,
+      "dual_allowed_class": "no",
+      "cost_data_available": true,
+      "cost_per_citizenship_year_usd": 38868.0,
+      "couple_pct_vs_us_baseline": -22.2,
+      "fast_track_affordable_flag": true,
+      "lowest_monthly_income_usd": null
+    },
+    {
+      "slug": "cyprus",
+      "country": "Cyprus",
+      "iso2": "CY",
+      "iso3": "CYP",
+      "iso3_unit": "CYP",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/cyprus",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.mip.gov.cy/dmm/md.nsf/home_en/home_en",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://www.mip.gov.cy/dmm/md.nsf/home_en/home_en",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "citizenship_value_rank": 47,
+      "citizenship_value_score": 76.53,
+      "years_to_citizenship_num": 8,
+      "years_to_permanent_residency": 5,
+      "dual_allowed_class": "yes",
+      "cost_data_available": true,
+      "cost_per_citizenship_year_usd": 32880.0,
+      "couple_pct_vs_us_baseline": -34.2,
+      "fast_track_affordable_flag": false,
+      "lowest_monthly_income_usd": 2137
+    },
+    {
+      "slug": "czech-republic",
+      "country": "Czech Republic",
+      "iso2": "CZ",
+      "iso3": "CZE",
+      "iso3_unit": "CZE",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/czech-republic",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://mv.gov.cz/mvcren/article/granting-of-citizenship-of-the-czech-republic.aspx",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://ipc.gov.cz/en/visa-and-residence-permit-types/third-country-nationals/permanent-residence-permit/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://mpo.gov.cz/en/foreign-trade/economic-migration/digital-nomad-program--275799",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://mpo.gov.cz/assets/en/foreign-trade/economic-migration/programs-and-projects/2025/7/Digital-Nomad-EN.pdf",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "citizenship_value_rank": 58,
+      "citizenship_value_score": 73.35,
+      "years_to_citizenship_num": 10,
+      "years_to_permanent_residency": 5,
+      "dual_allowed_class": "yes",
+      "cost_data_available": true,
+      "cost_per_citizenship_year_usd": 32820.0,
+      "couple_pct_vs_us_baseline": -34.3,
+      "fast_track_affordable_flag": false,
+      "lowest_monthly_income_usd": 3219
+    },
+    {
+      "slug": "denmark",
+      "country": "Denmark",
+      "iso2": "DK",
+      "iso3": "DNK",
+      "iso3_unit": "DNK",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/denmark",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://uim.dk/arbejdsomraader/statsborgerskab/in-english/conditions-for-foreign-citizens-acquisition-of-danish-citizenship/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.nyidanmark.dk/en-GB/You-want-to-apply/Permanent-residence-permit",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://www.nyidanmark.dk/en-GB/You-want-to-apply",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "citizenship_value_rank": 79,
+      "citizenship_value_score": 64.72,
+      "years_to_citizenship_num": 9,
+      "years_to_permanent_residency": 8,
+      "dual_allowed_class": "yes",
+      "cost_data_available": true,
+      "cost_per_citizenship_year_usd": 51792.0,
+      "couple_pct_vs_us_baseline": 3.7,
+      "fast_track_affordable_flag": false,
+      "lowest_monthly_income_usd": null
+    },
+    {
+      "slug": "dominica",
+      "country": "Dominica",
+      "iso2": "DM",
+      "iso3": "DMA",
+      "iso3_unit": "DMA",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/dominica",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://cbiu.gov.dm/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://windominica.gov.dm/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://cbiu.gov.dm/",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "citizenship_value_rank": 30,
+      "citizenship_value_score": 81.48,
+      "years_to_citizenship_num": 7,
+      "years_to_permanent_residency": 5,
+      "dual_allowed_class": "yes",
+      "cost_data_available": true,
+      "cost_per_citizenship_year_usd": 26676.0,
+      "couple_pct_vs_us_baseline": -46.6,
+      "fast_track_affordable_flag": false,
+      "lowest_monthly_income_usd": 4167
+    },
+    {
+      "slug": "dominican-republic",
+      "country": "Dominican Republic",
+      "iso2": "DO",
+      "iso3": "DOM",
+      "iso3_unit": "DOM",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/dominican-republic",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://mip.gob.do/wp-content/uploads/2026/02/Ley-No.1683-Sobre-Naturalizacion.pdf",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://mip.gob.do/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://migracion.gob.do/en/servicio/residence-for-investment-in-quality-of-retired-or-pensioned/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://migracion.gob.do/en/servicio/renter-residence/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://migracion.gob.do/servicio/solicitud-de-residencia-en-calidad-de-inversionista/",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 6,
+      "oldest_verified_date": "2026-12-20",
+      "citizenship_value_rank": 1,
+      "citizenship_value_score": 93.89,
+      "years_to_citizenship_num": 2,
+      "years_to_permanent_residency": 0,
+      "dual_allowed_class": "yes",
+      "cost_data_available": true,
+      "cost_per_citizenship_year_usd": 18588.0,
+      "couple_pct_vs_us_baseline": -62.8,
+      "fast_track_affordable_flag": true,
+      "lowest_monthly_income_usd": 1500
+    },
+    {
+      "slug": "ecuador",
+      "country": "Ecuador",
+      "iso2": "EC",
+      "iso3": "ECU",
+      "iso3_unit": "ECU",
+      "region": "South America",
+      "hub_url": "https://pastcustoms.com/expat/ecuador",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.cancilleria.gob.ec/2020/06/29/carta-de-naturalizacion/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.cancilleria.gob.ec/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://www.gob.ec/mremh/tramites/concesion-visa-residencia-temporal-rentista",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://www.gob.ec/mremh/tramites/concesion-visa-residencia-temporal-jubilado",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "citizenship_value_rank": 8,
+      "citizenship_value_score": 90.8,
+      "years_to_citizenship_num": 3,
+      "years_to_permanent_residency": 2,
+      "dual_allowed_class": "yes",
+      "cost_data_available": true,
+      "cost_per_citizenship_year_usd": 21348.0,
+      "couple_pct_vs_us_baseline": -57.3,
+      "fast_track_affordable_flag": true,
+      "lowest_monthly_income_usd": 1446
+    },
+    {
+      "slug": "egypt",
+      "country": "Egypt",
+      "iso2": "EG",
+      "iso3": "EGY",
+      "iso3_unit": "EGY",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/egypt",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.gafi.gov.eg/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://visa2egypt.gov.eg/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://www.gafi.gov.eg/",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "citizenship_value_rank": 15,
+      "citizenship_value_score": 87.14,
+      "years_to_citizenship_num": 10,
+      "years_to_permanent_residency": 5,
+      "dual_allowed_class": "yes",
+      "cost_data_available": true,
+      "cost_per_citizenship_year_usd": 7248.0,
+      "couple_pct_vs_us_baseline": -85.5,
+      "fast_track_affordable_flag": false,
+      "lowest_monthly_income_usd": null
+    },
+    {
+      "slug": "el-salvador",
+      "country": "El Salvador",
+      "iso2": "SV",
+      "iso3": "SLV",
+      "iso3_unit": "SLV",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/el-salvador",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.migracion.gob.sv/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://www.migracion.gob.sv/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://sv.usembassy.gov/",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "citizenship_value_rank": 17,
+      "citizenship_value_score": 86.85,
+      "years_to_citizenship_num": 5,
+      "years_to_permanent_residency": 3,
+      "dual_allowed_class": "yes",
+      "cost_data_available": true,
+      "cost_per_citizenship_year_usd": 22704.0,
+      "couple_pct_vs_us_baseline": -54.6,
+      "fast_track_affordable_flag": true,
+      "lowest_monthly_income_usd": 1460
+    },
+    {
+      "slug": "england",
+      "country": "England",
+      "iso2": "GB",
+      "iso3": "GBR",
+      "iso3_unit": "GBR-ENG",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/england",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.gov.uk/apply-citizenship-indefinite-leave-to-remain",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.gov.uk/government/consultations/earned-settlement",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://www.gov.uk/browse/visas-immigration/work-visas",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://www.gov.uk/innovator-founder-visa",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "citizenship_value_rank": 60,
+      "citizenship_value_score": 72.8,
+      "years_to_citizenship_num": 6,
+      "years_to_permanent_residency": 5,
+      "dual_allowed_class": "yes",
+      "cost_data_available": true,
+      "cost_per_citizenship_year_usd": 45780.0,
+      "couple_pct_vs_us_baseline": -8.4,
+      "fast_track_affordable_flag": false,
+      "lowest_monthly_income_usd": null
+    },
+    {
+      "slug": "estonia",
+      "country": "Estonia",
+      "iso2": "EE",
+      "iso3": "EST",
+      "iso3_unit": "EST",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/estonia",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.politsei.ee/en/instructions/estonian-citizenship-for-an-adult",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.politsei.ee/en/instructions/long-term-residents-residence-permit",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://www.e-resident.gov.ee/nomadvisa/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://www.riigiteataja.ee/akt/509042026005",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "citizenship_value_rank": 83,
+      "citizenship_value_score": 64.3,
+      "years_to_citizenship_num": 8,
+      "years_to_permanent_residency": 5,
+      "dual_allowed_class": "restricted",
+      "cost_data_available": true,
+      "cost_per_citizenship_year_usd": 37032.0,
+      "couple_pct_vs_us_baseline": -25.9,
+      "fast_track_affordable_flag": false,
+      "lowest_monthly_income_usd": 4807
+    },
+    {
+      "slug": "fiji",
+      "country": "Fiji",
+      "iso2": "FJ",
+      "iso3": "FJI",
+      "iso3_unit": "FJI",
+      "region": "Oceania",
+      "hub_url": "https://pastcustoms.com/expat/fiji",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.immigration.gov.fj/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://www.immigration.gov.fj/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://www.investmentfiji.org.fj/",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "citizenship_value_rank": 9,
+      "citizenship_value_score": 89.09,
+      "years_to_citizenship_num": 5,
+      "years_to_permanent_residency": 3,
+      "dual_allowed_class": "yes",
+      "cost_data_available": true,
+      "cost_per_citizenship_year_usd": 18540.0,
+      "couple_pct_vs_us_baseline": -62.9,
+      "fast_track_affordable_flag": true,
+      "lowest_monthly_income_usd": 1063
+    },
+    {
+      "slug": "finland",
+      "country": "Finland",
+      "iso2": "FI",
+      "iso3": "FIN",
+      "iso3_unit": "FIN",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/finland",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://migri.fi/en/period-of-residence",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://migri.fi/en/-/longer-period-of-residence-required-for-citizenship-as-of-1-october-2024",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://migri.fi/en/i-want-a-residence-permit",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://migri.fi/en/entrepreneur",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "citizenship_value_rank": 72,
+      "citizenship_value_score": 70.09,
+      "years_to_citizenship_num": 8,
+      "years_to_permanent_residency": 4,
+      "dual_allowed_class": "yes",
+      "cost_data_available": true,
+      "cost_per_citizenship_year_usd": 44832.0,
+      "couple_pct_vs_us_baseline": -10.3,
+      "fast_track_affordable_flag": false,
+      "lowest_monthly_income_usd": null
+    },
+    {
+      "slug": "france",
+      "country": "France",
+      "iso2": "FR",
+      "iso3": "FRA",
+      "iso3_unit": "FRA",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/france",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F11926",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000053164463/2026-01-14",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042776442",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F302",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://france-visas.gouv.fr/web/france-visas/sejour-touristique-de-plus-de-3-mois",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 6,
+      "oldest_verified_date": "2026-12-20",
+      "citizenship_value_rank": 46,
+      "citizenship_value_score": 76.94,
+      "years_to_citizenship_num": 5,
+      "years_to_permanent_residency": 5,
+      "dual_allowed_class": "yes",
+      "cost_data_available": true,
+      "cost_per_citizenship_year_usd": 41052.0,
+      "couple_pct_vs_us_baseline": -17.8,
+      "fast_track_affordable_flag": true,
+      "lowest_monthly_income_usd": 1524
+    },
+    {
+      "slug": "georgia",
+      "country": "Georgia",
+      "iso2": "GE",
+      "iso3": "GEO",
+      "iso3_unit": "GEO",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/georgia",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://sda.gov.ge/?page_id=5046&lang=en",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://www.geoconsul.gov.ge/en/entering-georgia",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "citizenship_value_rank": 70,
+      "citizenship_value_score": 70.78,
+      "years_to_citizenship_num": 10,
+      "years_to_permanent_residency": 10,
+      "dual_allowed_class": "conditional",
+      "cost_data_available": true,
+      "cost_per_citizenship_year_usd": 19032.0,
+      "couple_pct_vs_us_baseline": -61.9,
+      "fast_track_affordable_flag": false,
+      "lowest_monthly_income_usd": null
+    },
+    {
+      "slug": "germany",
+      "country": "Germany",
+      "iso2": "DE",
+      "iso3": "DEU",
+      "iso3_unit": "DEU",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/germany",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.bmi.bund.de/SharedDocs/gesetzgebungsverfahren/DE/VII5/gesetz-6-aenderung-des-staatsangehoerigkeitsrechts.html",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.auswaertiges-amt.de/en/229970-229970",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://www.make-it-in-germany.com/en/visa-recognition/visa-types/other/self-employment",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://www.make-it-in-germany.com/fileadmin/1_Rebrush_2022/a_Fachkraefte/PDF-Dateien/3_Visum_u_Aufenthalt/Visagrafik_EN/Lebensunterhaltssicherung_Uebersicht_EN.pdf",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "citizenship_value_rank": 45,
+      "citizenship_value_score": 77.16,
+      "years_to_citizenship_num": 5,
+      "years_to_permanent_residency": 5,
+      "dual_allowed_class": "yes",
+      "cost_data_available": true,
+      "cost_per_citizenship_year_usd": 40644.0,
+      "couple_pct_vs_us_baseline": -18.6,
+      "fast_track_affordable_flag": true,
+      "lowest_monthly_income_usd": null
+    },
+    {
+      "slug": "ghana",
+      "country": "Ghana",
+      "iso2": "GH",
+      "iso3": "GHA",
+      "iso3_unit": "GHA",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/ghana",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://home.gis.gov.gh/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://home.gis.gov.gh/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://gipc.gov.gh/",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "citizenship_value_rank": 22,
+      "citizenship_value_score": 85.04,
+      "years_to_citizenship_num": 7,
+      "years_to_permanent_residency": 5,
+      "dual_allowed_class": "yes",
+      "cost_data_available": true,
+      "cost_per_citizenship_year_usd": 20100.0,
+      "couple_pct_vs_us_baseline": -59.8,
+      "fast_track_affordable_flag": false,
+      "lowest_monthly_income_usd": null
+    },
+    {
+      "slug": "greece",
+      "country": "Greece",
+      "iso2": "GR",
+      "iso3": "GRC",
+      "iso3_unit": "GRC",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/greece",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.ypes.gr/en/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://migration.gov.gr/en/golden-visa/",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "citizenship_value_rank": 42,
+      "citizenship_value_score": 78.52,
+      "years_to_citizenship_num": 7,
+      "years_to_permanent_residency": 5,
+      "dual_allowed_class": "yes",
+      "cost_data_available": true,
+      "cost_per_citizenship_year_usd": 32172.0,
+      "couple_pct_vs_us_baseline": -35.6,
+      "fast_track_affordable_flag": false,
+      "lowest_monthly_income_usd": 3739
+    },
+    {
+      "slug": "grenada",
+      "country": "Grenada",
+      "iso2": "GD",
+      "iso3": "GRD",
+      "iso3_unit": "GRD",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/grenada",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.gov.gd/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://www.gov.gd/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Grenada.html",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "citizenship_value_rank": 32,
+      "citizenship_value_score": 80.49,
+      "years_to_citizenship_num": 7,
+      "years_to_permanent_residency": 2,
+      "dual_allowed_class": "yes",
+      "cost_data_available": true,
+      "cost_per_citizenship_year_usd": 28536.0,
+      "couple_pct_vs_us_baseline": -42.9,
+      "fast_track_affordable_flag": false,
+      "lowest_monthly_income_usd": null
+    },
+    {
+      "slug": "guatemala",
+      "country": "Guatemala",
+      "iso2": "GT",
+      "iso3": "GTM",
+      "iso3_unit": "GTM",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/guatemala",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.jurista.com.gt/laws/ley-nacionalidad/articulo-33",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://igm.gob.gt/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://extranjeria.igm.gob.gt/files/normativa/24.1.4-Reglamento-de-Residencias-Guatemaltecas-Acdo-IGM-016-2025-AMN-05-2025.pdf",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://extranjeria.igm.gob.gt/files/residencias/residencias-temporales/10.%20Residencia-Temporal-para-inversionistas.pdf",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "citizenship_value_rank": 44,
+      "citizenship_value_score": 77.47,
+      "years_to_citizenship_num": 5,
+      "years_to_permanent_residency": 2,
+      "dual_allowed_class": "restricted",
+      "cost_data_available": true,
+      "cost_per_citizenship_year_usd": 21540.0,
+      "couple_pct_vs_us_baseline": -56.9,
+      "fast_track_affordable_flag": true,
+      "lowest_monthly_income_usd": 1250
+    },
+    {
+      "slug": "honduras",
+      "country": "Honduras",
+      "iso2": "HN",
+      "iso3": "HND",
+      "iso3_unit": "HND",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/honduras",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.se.gob.hn/media/files/archivoinstitucional/documentos/Constitucion_de_la_Republica_Honduras.pdf",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://inm.gob.hn/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://www.inm.gob.hn/residencias.html",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://tramitedigital.sgjd.gob.hn/SimpleA/assets/sitios/documentos/ATC-%20Inversionista.pdf",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "citizenship_value_rank": 38,
+      "citizenship_value_score": 79.69,
+      "years_to_citizenship_num": 3,
+      "years_to_permanent_residency": 5,
+      "dual_allowed_class": "conditional",
+      "cost_data_available": true,
+      "cost_per_citizenship_year_usd": 23400.0,
+      "couple_pct_vs_us_baseline": -53.2,
+      "fast_track_affordable_flag": true,
+      "lowest_monthly_income_usd": 1500
+    },
+    {
+      "slug": "hong-kong",
+      "country": "Hong Kong",
+      "iso2": "HK",
+      "iso3": "HKG",
+      "iso3_unit": "HKG",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/hong-kong",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.immd.gov.hk/eng/services/roa/eligible.html",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://www.immd.gov.hk/eng/services/visas/TTPS.html",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://www.immd.gov.hk/eng/services/visas/GEP.html",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "citizenship_value_rank": 102,
+      "citizenship_value_score": 56.2,
+      "years_to_citizenship_num": 7,
+      "years_to_permanent_residency": 7,
+      "dual_allowed_class": "no",
+      "cost_data_available": true,
+      "cost_per_citizenship_year_usd": 36468.0,
+      "couple_pct_vs_us_baseline": -27.0,
+      "fast_track_affordable_flag": false,
+      "lowest_monthly_income_usd": null
+    },
+    {
+      "slug": "hungary",
+      "country": "Hungary",
+      "iso2": "HU",
+      "iso3": "HUN",
+      "iso3_unit": "HUN",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/hungary",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://washington.mfa.gov.hu/eng/page/hungarian-citizenship",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://oif.gov.hu/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://oif.gov.hu/index.php/factsheets/white-card-residency-for-digital-nomads",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://oif.gov.hu/factsheets/residence-permit-for-guest-investor",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "citizenship_value_rank": 41,
+      "citizenship_value_score": 79.09,
+      "years_to_citizenship_num": 8,
+      "years_to_permanent_residency": 3,
+      "dual_allowed_class": "yes",
+      "cost_data_available": true,
+      "cost_per_citizenship_year_usd": 28140.0,
+      "couple_pct_vs_us_baseline": -43.7,
+      "fast_track_affordable_flag": false,
+      "lowest_monthly_income_usd": 3205
+    },
+    {
+      "slug": "iceland",
+      "country": "Iceland",
+      "iso2": "IS",
+      "iso3": "ISL",
+      "iso3_unit": "ISL",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/iceland",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://island.is/en/o/directorate-of-immigration",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://island.is/reglugerdir/nr/1048-2020",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://island.is/en/o/directorate-of-immigration",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "citizenship_value_rank": 90,
+      "citizenship_value_score": 60.92,
+      "years_to_citizenship_num": 7,
+      "years_to_permanent_residency": 4,
+      "dual_allowed_class": "yes",
+      "cost_data_available": true,
+      "cost_per_citizenship_year_usd": 64788.0,
+      "couple_pct_vs_us_baseline": 29.7,
+      "fast_track_affordable_flag": false,
+      "lowest_monthly_income_usd": 7845
+    },
+    {
+      "slug": "india",
+      "country": "India",
+      "iso2": "IN",
+      "iso3": "IND",
+      "iso3_unit": "IND",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/india",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://ociservices.gov.in/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://indianvisaonline.gov.in/evisa/tvoa.html",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://indianfrro.gov.in/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://ociservices.gov.in/",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "citizenship_value_rank": 89,
+      "citizenship_value_score": 62.2,
+      "years_to_citizenship_num": 12,
+      "years_to_permanent_residency": null,
+      "dual_allowed_class": "no",
+      "cost_data_available": true,
+      "cost_per_citizenship_year_usd": 10464.0,
+      "couple_pct_vs_us_baseline": -79.1,
+      "fast_track_affordable_flag": false,
+      "lowest_monthly_income_usd": null
+    },
+    {
+      "slug": "indonesia",
+      "country": "Indonesia",
+      "iso2": "ID",
+      "iso3": "IDN",
+      "iso3_unit": "IDN",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/indonesia",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://ahu.go.id/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://evisa.imigrasi.go.id/",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "citizenship_value_rank": 69,
+      "citizenship_value_score": 71.27,
+      "years_to_citizenship_num": 5,
+      "years_to_permanent_residency": 5,
+      "dual_allowed_class": "no",
+      "cost_data_available": true,
+      "cost_per_citizenship_year_usd": 14472.0,
+      "couple_pct_vs_us_baseline": -71.0,
+      "fast_track_affordable_flag": true,
+      "lowest_monthly_income_usd": 3000
+    },
+    {
+      "slug": "ireland",
+      "country": "Ireland",
+      "iso2": "IE",
+      "iso3": "IRL",
+      "iso3_unit": "IRL",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/ireland",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.irishimmigration.ie/how-to-become-a-citizen/become-an-irish-citizen-by-naturalisation/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.ireland.ie/en/dfa/citizenship/born-abroad/registering-a-foreign-birth/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://www.irishimmigration.ie/coming-to-live-in-ireland/i-want-to-retire-to-ireland/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://www.irishimmigration.ie/coming-to-live-in-ireland/i-want-to-invest-in-ireland/",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "citizenship_value_rank": 68,
+      "citizenship_value_score": 71.69,
+      "years_to_citizenship_num": 5,
+      "years_to_permanent_residency": 5,
+      "dual_allowed_class": "yes",
+      "cost_data_available": true,
+      "cost_per_citizenship_year_usd": 50808.0,
+      "couple_pct_vs_us_baseline": 1.7,
+      "fast_track_affordable_flag": false,
+      "lowest_monthly_income_usd": 4451
+    },
+    {
+      "slug": "israel",
+      "country": "Israel",
+      "iso2": "IL",
+      "iso3": "ISR",
+      "iso3_unit": "ISR",
+      "region": "Middle East",
+      "hub_url": "https://pastcustoms.com/expat/israel",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.gov.il/en/departments/population_and_immigration_authority/govil-landing-page",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://israel-entry.piba.gov.il/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://www.gov.il/en/service/foreign_experts_permit_application",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "citizenship_value_rank": 55,
+      "citizenship_value_score": 73.88,
+      "years_to_citizenship_num": 3,
+      "years_to_permanent_residency": 5,
+      "dual_allowed_class": "yes",
+      "cost_data_available": true,
+      "cost_per_citizenship_year_usd": 52680.0,
+      "couple_pct_vs_us_baseline": 5.5,
+      "fast_track_affordable_flag": false,
+      "lowest_monthly_income_usd": null
+    },
+    {
+      "slug": "italy",
+      "country": "Italy",
+      "iso2": "IT",
+      "iso3": "ITA",
+      "iso3_unit": "ITA",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/italy",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.normattiva.it/eli/id/2025/05/23/25G00082/ORIGINAL",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.interno.gov.it/it/temi/cittadinanza-e-altri-diritti-civili/cittadinanza",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://consnewyork.esteri.it/en/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/visti/visas-to-enter-italy/digital-nomad-remote-worker-visa/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://consnewyork.esteri.it/en/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/visti/visas-to-enter-italy/elective-residency/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://investorvisa.mise.gov.it/index.php/en/",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 6,
+      "oldest_verified_date": "2026-12-20",
+      "citizenship_value_rank": 67,
+      "citizenship_value_score": 71.73,
+      "years_to_citizenship_num": 10,
+      "years_to_permanent_residency": 5,
+      "dual_allowed_class": "yes",
+      "cost_data_available": true,
+      "cost_per_citizenship_year_usd": 35808.0,
+      "couple_pct_vs_us_baseline": -28.3,
+      "fast_track_affordable_flag": false,
+      "lowest_monthly_income_usd": 2493
+    },
+    {
+      "slug": "jamaica",
+      "country": "Jamaica",
+      "iso2": "JM",
+      "iso3": "JAM",
+      "iso3_unit": "JAM",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/jamaica",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.pica.gov.jm/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://www.pica.gov.jm/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://www.mlss.gov.jm/",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "citizenship_value_rank": 26,
+      "citizenship_value_score": 82.79,
+      "years_to_citizenship_num": 5,
+      "years_to_permanent_residency": 0,
+      "dual_allowed_class": "yes",
+      "cost_data_available": true,
+      "cost_per_citizenship_year_usd": 30228.0,
+      "couple_pct_vs_us_baseline": -39.5,
+      "fast_track_affordable_flag": true,
+      "lowest_monthly_income_usd": null
+    },
+    {
+      "slug": "japan",
+      "country": "Japan",
+      "iso2": "JP",
+      "iso3": "JPN",
+      "iso3_unit": "JPN",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/japan",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.moj.go.jp/ENGLISH/information/tnl-01.html",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://www.mofa.go.jp/ca/fna/pagewe_000001_00046.html",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "citizenship_value_rank": 91,
+      "citizenship_value_score": 60.79,
+      "years_to_citizenship_num": 5,
+      "years_to_permanent_residency": 10,
+      "dual_allowed_class": "no",
+      "cost_data_available": true,
+      "cost_per_citizenship_year_usd": 33936.0,
+      "couple_pct_vs_us_baseline": -32.1,
+      "fast_track_affordable_flag": true,
+      "lowest_monthly_income_usd": 5155
+    },
+    {
+      "slug": "jordan",
+      "country": "Jordan",
+      "iso2": "JO",
+      "iso3": "JOR",
+      "iso3_unit": "JOR",
+      "region": "Middle East",
+      "hub_url": "https://pastcustoms.com/expat/jordan",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.moin.gov.jo/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://eservices.moi.gov.jo/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://www.moin.gov.jo/",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "citizenship_value_rank": 10,
+      "citizenship_value_score": 89.03,
+      "years_to_citizenship_num": 4,
+      "years_to_permanent_residency": 5,
+      "dual_allowed_class": "yes",
+      "cost_data_available": true,
+      "cost_per_citizenship_year_usd": 21648.0,
+      "couple_pct_vs_us_baseline": -56.7,
+      "fast_track_affordable_flag": true,
+      "lowest_monthly_income_usd": null
+    },
+    {
+      "slug": "kenya",
+      "country": "Kenya",
+      "iso2": "KE",
+      "iso3": "KEN",
+      "iso3_unit": "KEN",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/kenya",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://fns.immigration.go.ke/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://fns.immigration.go.ke/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://www.etakenya.go.ke/",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "citizenship_value_rank": 16,
+      "citizenship_value_score": 86.95,
+      "years_to_citizenship_num": 7,
+      "years_to_permanent_residency": 7,
+      "dual_allowed_class": "yes",
+      "cost_data_available": true,
+      "cost_per_citizenship_year_usd": 16560.0,
+      "couple_pct_vs_us_baseline": -66.9,
+      "fast_track_affordable_flag": false,
+      "lowest_monthly_income_usd": 4583
+    },
+    {
+      "slug": "laos",
+      "country": "Laos",
+      "iso2": "LA",
+      "iso3": "LAO",
+      "iso3_unit": "LAO",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/laos",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.mofa.gov.la/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://laoevisa.gov.la/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://www.mofa.gov.la/",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "citizenship_value_rank": 85,
+      "citizenship_value_score": 63.8,
+      "years_to_citizenship_num": 10,
+      "years_to_permanent_residency": 10,
+      "dual_allowed_class": "no",
+      "cost_data_available": true,
+      "cost_per_citizenship_year_usd": 13440.0,
+      "couple_pct_vs_us_baseline": -73.1,
+      "fast_track_affordable_flag": false,
+      "lowest_monthly_income_usd": null
+    },
+    {
+      "slug": "latvia",
+      "country": "Latvia",
+      "iso2": "LV",
+      "iso3": "LVA",
+      "iso3_unit": "LVA",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/latvia",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.pmlp.gov.lv/en/naturalisation",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.pmlp.gov.lv/en/dual-citizenship",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://www.pmlp.gov.lv/en/article/obtaining-long-stay-visa-remote-work",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://www.pmlp.gov.lv/en/necessary-subsistence-0",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "citizenship_value_rank": 53,
+      "citizenship_value_score": 74.69,
+      "years_to_citizenship_num": 10,
+      "years_to_permanent_residency": 5,
+      "dual_allowed_class": "yes",
+      "cost_data_available": true,
+      "cost_per_citizenship_year_usd": 30336.0,
+      "couple_pct_vs_us_baseline": -39.3,
+      "fast_track_affordable_flag": false,
+      "lowest_monthly_income_usd": 4847
+    },
+    {
+      "slug": "lithuania",
+      "country": "Lithuania",
+      "iso2": "LT",
+      "iso3": "LTU",
+      "iso3_unit": "LTU",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/lithuania",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://usa.mfa.lt/en/travel-and-residence/consular-issues/citizenship-of-lithuania/123",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.migracija.lt/en/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://www.migracija.lt/en/",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "citizenship_value_rank": 80,
+      "citizenship_value_score": 64.69,
+      "years_to_citizenship_num": 10,
+      "years_to_permanent_residency": 5,
+      "dual_allowed_class": "restricted",
+      "cost_data_available": true,
+      "cost_per_citizenship_year_usd": 30348.0,
+      "couple_pct_vs_us_baseline": -39.3,
+      "fast_track_affordable_flag": false,
+      "lowest_monthly_income_usd": null
+    },
+    {
+      "slug": "luxembourg",
+      "country": "Luxembourg",
+      "iso2": "LU",
+      "iso3": "LUX",
+      "iso3_unit": "LUX",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/luxembourg",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://guichet.public.lu/en/citoyens/citoyennete/nationalite-luxembourgeoise/acquisition-recouvrement/naturalisation.html",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://guichet.public.lu/en/citoyens/immigration/vivre/non-luxembourg/immigration/pays-tiers/hautement-qualifie/salarie-hautement-qualifie.html",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "citizenship_value_rank": 65,
+      "citizenship_value_score": 72.68,
+      "years_to_citizenship_num": 5,
+      "years_to_permanent_residency": 5,
+      "dual_allowed_class": "yes",
+      "cost_data_available": true,
+      "cost_per_citizenship_year_usd": 48972.0,
+      "couple_pct_vs_us_baseline": -2.0,
+      "fast_track_affordable_flag": true,
+      "lowest_monthly_income_usd": 2888
+    },
+    {
+      "slug": "malaysia",
+      "country": "Malaysia",
+      "iso2": "MY",
+      "iso3": "MYS",
+      "iso3_unit": "MYS",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/malaysia",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.jpn.gov.my/en/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://mdec.my/derantau",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://www.motac.gov.my/en/services/mm2h",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "citizenship_value_rank": 95,
+      "citizenship_value_score": 59.3,
+      "years_to_citizenship_num": 12,
+      "years_to_permanent_residency": 5,
+      "dual_allowed_class": "no",
+      "cost_data_available": true,
+      "cost_per_citizenship_year_usd": 15840.0,
+      "couple_pct_vs_us_baseline": -68.3,
+      "fast_track_affordable_flag": false,
+      "lowest_monthly_income_usd": 2000
+    },
+    {
+      "slug": "malta",
+      "country": "Malta",
+      "iso2": "MT",
+      "iso3": "MLT",
+      "iso3_unit": "MLT",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/malta",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://legislation.mt/eli/cap/188/eng/pdf",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://komunita.gov.mt/en/services/acquisition-of-citizenship/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://nomad.residencymalta.gov.mt/new-faqs/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://residencymalta.gov.mt/legal-framework-mprp-2/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://mtca.gov.mt/personal-tax/individual/special-schemes",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 6,
+      "oldest_verified_date": "2026-12-20",
+      "citizenship_value_rank": 31,
+      "citizenship_value_score": 80.74,
+      "years_to_citizenship_num": 5,
+      "years_to_permanent_residency": 5,
+      "dual_allowed_class": "yes",
+      "cost_data_available": true,
+      "cost_per_citizenship_year_usd": 33996.0,
+      "couple_pct_vs_us_baseline": -31.9,
+      "fast_track_affordable_flag": true,
+      "lowest_monthly_income_usd": 3739
+    },
+    {
+      "slug": "mauritius",
+      "country": "Mauritius",
+      "iso2": "MU",
+      "iso3": "MUS",
+      "iso3_unit": "MUS",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/mauritius",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://edbmauritius.org/work-and-live-in-mauritius",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://edbmauritius.org/premium-visa",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://edbmauritius.org/work-and-live-in-mauritius",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "citizenship_value_rank": 13,
+      "citizenship_value_score": 87.72,
+      "years_to_citizenship_num": 5,
+      "years_to_permanent_residency": 3,
+      "dual_allowed_class": "yes",
+      "cost_data_available": true,
+      "cost_per_citizenship_year_usd": 21084.0,
+      "couple_pct_vs_us_baseline": -57.8,
+      "fast_track_affordable_flag": true,
+      "lowest_monthly_income_usd": 1500
+    },
+    {
+      "slug": "mexico",
+      "country": "Mexico",
+      "iso2": "MX",
+      "iso3": "MEX",
+      "iso3_unit": "MEX",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/mexico",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://sre.gob.mx/carta-de-naturalizacion-por-residencia",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.gob.mx/inm",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://consulmex.sre.gob.mx/washington/images/2026/visas/eng/Temporary_resident.pdf",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://consulmex.sre.gob.mx/sandiego/images/visasingles2026/5a_Temporary_Resident_Visa_-_Economic_Solvency.pdf",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "citizenship_value_rank": 24,
+      "citizenship_value_score": 83.76,
+      "years_to_citizenship_num": 5,
+      "years_to_permanent_residency": 4,
+      "dual_allowed_class": "yes",
+      "cost_data_available": true,
+      "cost_per_citizenship_year_usd": 28404.0,
+      "couple_pct_vs_us_baseline": -43.1,
+      "fast_track_affordable_flag": true,
+      "lowest_monthly_income_usd": 3973
+    },
+    {
+      "slug": "monaco",
+      "country": "Monaco",
+      "iso2": "MC",
+      "iso3": "MCO",
+      "iso3_unit": "MCO",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/monaco",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://monservicepublic.gouv.mc/en/themes/nationality-and-residency/residency/new-entrants/how-to-apply-for-a-residence-permit",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://monservicepublic.gouv.mc/en/themes/nationality-and-residency/residency/new-entrants/how-to-apply-for-a-residence-permit",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://france-visas.gouv.fr/",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "citizenship_value_rank": null,
+      "citizenship_value_score": null,
+      "years_to_citizenship_num": 10,
+      "years_to_permanent_residency": 10,
+      "dual_allowed_class": "no",
+      "cost_data_available": false,
+      "cost_per_citizenship_year_usd": null,
+      "couple_pct_vs_us_baseline": null,
+      "fast_track_affordable_flag": null,
+      "lowest_monthly_income_usd": null
+    },
+    {
+      "slug": "mongolia",
+      "country": "Mongolia",
+      "iso2": "MN",
+      "iso3": "MNG",
+      "iso3_unit": "MNG",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/mongolia",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://immigration.gov.mn/en/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://immigration.gov.mn/en/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://burtgel.gov.mn/",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "citizenship_value_rank": 71,
+      "citizenship_value_score": 70.57,
+      "years_to_citizenship_num": 5,
+      "years_to_permanent_residency": 5,
+      "dual_allowed_class": "no",
+      "cost_data_available": true,
+      "cost_per_citizenship_year_usd": 15780.0,
+      "couple_pct_vs_us_baseline": -68.4,
+      "fast_track_affordable_flag": true,
+      "lowest_monthly_income_usd": null
+    },
+    {
+      "slug": "montenegro",
+      "country": "Montenegro",
+      "iso2": "ME",
+      "iso3": "MNE",
+      "iso3_unit": "MNE",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/montenegro",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://natlex.ilo.org/dyn/natlex2/natlex2/files/download/109229/MGO-109229%20CONSOLID%20(EN).pdf",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://digitalnomads.gov.me/article/legal-status-for-nomads",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "citizenship_value_rank": 98,
+      "citizenship_value_score": 58.09,
+      "years_to_citizenship_num": 10,
+      "years_to_permanent_residency": 5,
+      "dual_allowed_class": "no",
+      "cost_data_available": true,
+      "cost_per_citizenship_year_usd": 24024.0,
+      "couple_pct_vs_us_baseline": -51.9,
+      "fast_track_affordable_flag": false,
+      "lowest_monthly_income_usd": 320
+    },
+    {
+      "slug": "morocco",
+      "country": "Morocco",
+      "iso2": "MA",
+      "iso3": "MAR",
+      "iso3_unit": "MAR",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/morocco",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://ma.usembassy.gov/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://www.tax.gov.ma/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://ma.usembassy.gov/",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "citizenship_value_rank": 12,
+      "citizenship_value_score": 88.09,
+      "years_to_citizenship_num": 5,
+      "years_to_permanent_residency": 4,
+      "dual_allowed_class": "yes",
+      "cost_data_available": true,
+      "cost_per_citizenship_year_usd": 20364.0,
+      "couple_pct_vs_us_baseline": -59.2,
+      "fast_track_affordable_flag": true,
+      "lowest_monthly_income_usd": 1159
+    },
+    {
+      "slug": "namibia",
+      "country": "Namibia",
+      "iso2": "NA",
+      "iso3": "NAM",
+      "iso3_unit": "NAM",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/namibia",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://eservices.mhaiss.gov.na/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://nipdb.com/nomadvisa/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://eservices.mhaiss.gov.na/",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "citizenship_value_rank": 92,
+      "citizenship_value_score": 60.35,
+      "years_to_citizenship_num": 10,
+      "years_to_permanent_residency": 5,
+      "dual_allowed_class": "no",
+      "cost_data_available": true,
+      "cost_per_citizenship_year_usd": 19848.0,
+      "couple_pct_vs_us_baseline": -60.3,
+      "fast_track_affordable_flag": false,
+      "lowest_monthly_income_usd": 2000
+    },
+    {
+      "slug": "nepal",
+      "country": "Nepal",
+      "iso2": "NP",
+      "iso3": "NPL",
+      "iso3_unit": "NPL",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/nepal",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.immigration.gov.np/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://www.immigration.gov.np/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://doind.gov.np/",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "citizenship_value_rank": 103,
+      "citizenship_value_score": 55.79,
+      "years_to_citizenship_num": 15,
+      "years_to_permanent_residency": null,
+      "dual_allowed_class": "no",
+      "cost_data_available": true,
+      "cost_per_citizenship_year_usd": 13392.0,
+      "couple_pct_vs_us_baseline": -73.2,
+      "fast_track_affordable_flag": false,
+      "lowest_monthly_income_usd": null
+    },
+    {
+      "slug": "netherlands",
+      "country": "Netherlands",
+      "iso2": "NL",
+      "iso3": "NLD",
+      "iso3_unit": "NLD",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/netherlands",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://ind.nl/en/dutch-citizenship/becoming-a-dutch-national-through-naturalisation",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://wetgevingskalender.overheid.nl/Regeling/WGK027351",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://ind.nl/en/residence-permits/work/residence-permit-self-employed-person",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "citizenship_value_rank": 78,
+      "citizenship_value_score": 65.73,
+      "years_to_citizenship_num": 5,
+      "years_to_permanent_residency": 5,
+      "dual_allowed_class": "restricted",
+      "cost_data_available": true,
+      "cost_per_citizenship_year_usd": 43308.0,
+      "couple_pct_vs_us_baseline": -13.3,
+      "fast_track_affordable_flag": true,
+      "lowest_monthly_income_usd": null
+    },
+    {
+      "slug": "new-zealand",
+      "country": "New Zealand",
+      "iso2": "NZ",
+      "iso3": "NZL",
+      "iso3_unit": "NZL",
+      "region": "Oceania",
+      "hub_url": "https://pastcustoms.com/expat/new-zealand",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.govt.nz/browse/passports-citizenship-and-identity/nz-citizenship/requirements-for-nz-citizenship/presence-requirements/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://www.immigration.govt.nz/new-zealand-visas",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "citizenship_value_rank": 51,
+      "citizenship_value_score": 75.32,
+      "years_to_citizenship_num": 5,
+      "years_to_permanent_residency": 2,
+      "dual_allowed_class": "yes",
+      "cost_data_available": true,
+      "cost_per_citizenship_year_usd": 44064.0,
+      "couple_pct_vs_us_baseline": -11.8,
+      "fast_track_affordable_flag": true,
+      "lowest_monthly_income_usd": 2678
+    },
+    {
+      "slug": "nicaragua",
+      "country": "Nicaragua",
+      "iso2": "NI",
+      "iso3": "NIC",
+      "iso3_unit": "NIC",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/nicaragua",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Nicaragua.html",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Nicaragua.html",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://www.dgi.gob.ni/",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "citizenship_value_rank": 6,
+      "citizenship_value_score": 91.16,
+      "years_to_citizenship_num": 4,
+      "years_to_permanent_residency": 0,
+      "dual_allowed_class": "yes",
+      "cost_data_available": true,
+      "cost_per_citizenship_year_usd": 17664.0,
+      "couple_pct_vs_us_baseline": -64.6,
+      "fast_track_affordable_flag": true,
+      "lowest_monthly_income_usd": 1000
+    },
+    {
+      "slug": "north-macedonia",
+      "country": "North Macedonia",
+      "iso2": "MK",
+      "iso3": "MKD",
+      "iso3_unit": "MKD",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/north-macedonia",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.mfa.gov.mk/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://www.mfa.gov.mk/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/NorthMacedonia.html",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "citizenship_value_rank": 57,
+      "citizenship_value_score": 73.78,
+      "years_to_citizenship_num": 8,
+      "years_to_permanent_residency": 5,
+      "dual_allowed_class": "restricted",
+      "cost_data_available": true,
+      "cost_per_citizenship_year_usd": 19428.0,
+      "couple_pct_vs_us_baseline": -61.1,
+      "fast_track_affordable_flag": false,
+      "lowest_monthly_income_usd": null
+    },
+    {
+      "slug": "northern-ireland",
+      "country": "Northern Ireland",
+      "iso2": "GB",
+      "iso3": "GBR",
+      "iso3_unit": "GBR-NIR",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/northern-ireland",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.gov.uk/apply-citizenship-indefinite-leave-to-remain",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://www.gov.uk/skilled-worker-visa",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "citizenship_value_rank": 61,
+      "citizenship_value_score": 72.77,
+      "years_to_citizenship_num": 6,
+      "years_to_permanent_residency": 5,
+      "dual_allowed_class": "yes",
+      "cost_data_available": true,
+      "cost_per_citizenship_year_usd": 45816.0,
+      "couple_pct_vs_us_baseline": -8.3,
+      "fast_track_affordable_flag": false,
+      "lowest_monthly_income_usd": null
+    },
+    {
+      "slug": "norway",
+      "country": "Norway",
+      "iso2": "NO",
+      "iso3": "NOR",
+      "iso3_unit": "NOR",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/norway",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.udi.no/en/want-to-apply/citizenship/citizenship-for-people-who-hold-a-residence-permit-in-norway/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.udi.no/en/want-to-apply/permanent-residence/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://www.udi.no/en/word-definitions/remote-work-in-norway",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://www.udi.no/en/word-definitions/svalbard/",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "citizenship_value_rank": 75,
+      "citizenship_value_score": 68.26,
+      "years_to_citizenship_num": 8,
+      "years_to_permanent_residency": 3,
+      "dual_allowed_class": "yes",
+      "cost_data_available": true,
+      "cost_per_citizenship_year_usd": 48216.0,
+      "couple_pct_vs_us_baseline": -3.5,
+      "fast_track_affordable_flag": false,
+      "lowest_monthly_income_usd": null
+    },
+    {
+      "slug": "oman",
+      "country": "Oman",
+      "iso2": "OM",
+      "iso3": "OMN",
+      "iso3_unit": "OMN",
+      "region": "Middle East",
+      "hub_url": "https://pastcustoms.com/expat/oman",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.rop.gov.om/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://evisa.rop.gov.om/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://www.business.gov.om/",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "citizenship_value_rank": 106,
+      "citizenship_value_score": 42.61,
+      "years_to_citizenship_num": 20,
+      "years_to_permanent_residency": null,
+      "dual_allowed_class": "no",
+      "cost_data_available": true,
+      "cost_per_citizenship_year_usd": 22908.0,
+      "couple_pct_vs_us_baseline": -54.1,
+      "fast_track_affordable_flag": false,
+      "lowest_monthly_income_usd": null
+    },
+    {
+      "slug": "panama",
+      "country": "Panama",
+      "iso2": "PA",
+      "iso3": "PAN",
+      "iso3_unit": "PAN",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/panama",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.migracion.gob.pa/wp-content/uploads/2025/09/REQUISITOS-DE-NATURALIZACION-ACTUALIZADO.pdf",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.migracion.gob.pa/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://www.migracion.gob.pa/wp-content/uploads/2026/09/Decreto-Ejecutivo-No.-17-de-8-9-2026.pdf",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://mici.gob.pa/inversionista-calificado/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://www.gacetaoficial.gob.pa/storage/gacetas/2021/05/29290_A/GacetaNo_29290a_20210520.pdf",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 6,
+      "oldest_verified_date": "2026-12-20",
+      "citizenship_value_rank": 48,
+      "citizenship_value_score": 76.02,
+      "years_to_citizenship_num": 5,
+      "years_to_permanent_residency": 0,
+      "dual_allowed_class": "conditional",
+      "cost_data_available": true,
+      "cost_per_citizenship_year_usd": 24228.0,
+      "couple_pct_vs_us_baseline": -51.5,
+      "fast_track_affordable_flag": true,
+      "lowest_monthly_income_usd": 1000
+    },
+    {
+      "slug": "paraguay",
+      "country": "Paraguay",
+      "iso2": "PY",
+      "iso3": "PRY",
+      "iso3_unit": "PRY",
+      "region": "South America",
+      "hub_url": "https://pastcustoms.com/expat/paraguay",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.migraciones.gov.py/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.pj.gov.py/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://migraciones.gov.py/residencia-temporal/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://migraciones.gov.py/residencia-permanente-para-inversionistas-extranjeros-suace/",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "citizenship_value_rank": 40,
+      "citizenship_value_score": 79.15,
+      "years_to_citizenship_num": 5,
+      "years_to_permanent_residency": 2,
+      "dual_allowed_class": "restricted",
+      "cost_data_available": true,
+      "cost_per_citizenship_year_usd": 18456.0,
+      "couple_pct_vs_us_baseline": -63.1,
+      "fast_track_affordable_flag": true,
+      "lowest_monthly_income_usd": null
+    },
+    {
+      "slug": "peru",
+      "country": "Peru",
+      "iso2": "PE",
+      "iso3": "PER",
+      "iso3_unit": "PER",
+      "region": "South America",
+      "hub_url": "https://pastcustoms.com/expat/peru",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.gob.pe/institucion/migraciones/noticias/1227835-conoce-los-principales-cambios-en-la-nueva-ley-de-nacionalidad",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://busquedas.elperuano.pe/dispositivo/NL/2428226-2",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://www.gob.pe/12875-solicitar-visa-de-calidad-migratoria-rentista-residente",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://www.gob.pe/institucion/migraciones/pages/12879-solicitar-calidad-migratoria-de-residente-para-inversionista",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://www.gob.pe/institucion/migraciones/noticias/868954-nueva-calidad-migratoria-nomada-digital-facilitara-a-extranjeros-teletrabajar-desde-el-peru",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 6,
+      "oldest_verified_date": "2026-12-20",
+      "citizenship_value_rank": 21,
+      "citizenship_value_score": 85.05,
+      "years_to_citizenship_num": 5,
+      "years_to_permanent_residency": 3,
+      "dual_allowed_class": "yes",
+      "cost_data_available": true,
+      "cost_per_citizenship_year_usd": 26028.0,
+      "couple_pct_vs_us_baseline": -47.9,
+      "fast_track_affordable_flag": true,
+      "lowest_monthly_income_usd": 1000
+    },
+    {
+      "slug": "philippines",
+      "country": "Philippines",
+      "iso2": "PH",
+      "iso3": "PHL",
+      "iso3_unit": "PHL",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/philippines",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://immigration.gov.ph/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://pra.gov.ph/srrv/",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "citizenship_value_rank": 66,
+      "citizenship_value_score": 71.86,
+      "years_to_citizenship_num": 10,
+      "years_to_permanent_residency": 0,
+      "dual_allowed_class": "restricted",
+      "cost_data_available": true,
+      "cost_per_citizenship_year_usd": 17016.0,
+      "couple_pct_vs_us_baseline": -65.9,
+      "fast_track_affordable_flag": false,
+      "lowest_monthly_income_usd": 800
+    },
+    {
+      "slug": "poland",
+      "country": "Poland",
+      "iso2": "PL",
+      "iso3": "POL",
+      "iso3_unit": "POL",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/poland",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.gov.pl/web/mswia-en/apply-to-be-recognised-as-a-polish-citizen",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://sip.lex.pl/akty-prawne/dzu-dziennik-ustaw/obywatelstwo-polskie-17773790/art-30",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://www.mos.cudzoziemcy.gov.pl/en/categories-information/possibilities-legalization/non-eu-continued-stay/permit-temporary/other-circumstances/permits-discretionary-decision/permit-other/requirements/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://cudzoziemcy.e-wojewoda.pl/en/slownik-pojec/sufficient-means-subsistence-polandsufficient-financial",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "citizenship_value_rank": 37,
+      "citizenship_value_score": 79.79,
+      "years_to_citizenship_num": 8,
+      "years_to_permanent_residency": 5,
+      "dual_allowed_class": "yes",
+      "cost_data_available": true,
+      "cost_per_citizenship_year_usd": 26832.0,
+      "couple_pct_vs_us_baseline": -46.3,
+      "fast_track_affordable_flag": false,
+      "lowest_monthly_income_usd": null
+    },
+    {
+      "slug": "portugal",
+      "country": "Portugal",
+      "iso2": "PT",
+      "iso3": "PRT",
+      "iso3_unit": "PRT",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/portugal",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2026-1123539996",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.gov.pt/servicos/pedir-a-nacionalidade-portuguesa",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://vistos.mne.gov.pt/pt/vistos-nacionais/documentacao-instrutoria/meios-de-subsistencia",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://aima.gov.pt/pt/viver/autorizacao-de-residencia-para-investimento-art-90-o-a",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "citizenship_value_rank": 56,
+      "citizenship_value_score": 73.86,
+      "years_to_citizenship_num": 10,
+      "years_to_permanent_residency": 5,
+      "dual_allowed_class": "yes",
+      "cost_data_available": true,
+      "cost_per_citizenship_year_usd": 31884.0,
+      "couple_pct_vs_us_baseline": -36.2,
+      "fast_track_affordable_flag": false,
+      "lowest_monthly_income_usd": 983
+    },
+    {
+      "slug": "qatar",
+      "country": "Qatar",
+      "iso2": "QA",
+      "iso3": "QAT",
+      "iso3_unit": "QAT",
+      "region": "Middle East",
+      "hub_url": "https://pastcustoms.com/expat/qatar",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://portal.moi.gov.qa/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://portal.moi.gov.qa/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://www.moj.gov.qa/",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "citizenship_value_rank": 111,
+      "citizenship_value_score": 26.79,
+      "years_to_citizenship_num": 25,
+      "years_to_permanent_residency": 20,
+      "dual_allowed_class": "no",
+      "cost_data_available": true,
+      "cost_per_citizenship_year_usd": 37344.0,
+      "couple_pct_vs_us_baseline": -25.2,
+      "fast_track_affordable_flag": false,
+      "lowest_monthly_income_usd": null
+    },
+    {
+      "slug": "romania",
+      "country": "Romania",
+      "iso2": "RO",
+      "iso3": "ROU",
+      "iso3_unit": "ROU",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/romania",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://cetatenie.just.ro/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://igi.mai.gov.ro/en/",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "citizenship_value_rank": 29,
+      "citizenship_value_score": 81.52,
+      "years_to_citizenship_num": 8,
+      "years_to_permanent_residency": 5,
+      "dual_allowed_class": "yes",
+      "cost_data_available": true,
+      "cost_per_citizenship_year_usd": 23652.0,
+      "couple_pct_vs_us_baseline": -52.7,
+      "fast_track_affordable_flag": false,
+      "lowest_monthly_income_usd": 5175
+    },
+    {
+      "slug": "rwanda",
+      "country": "Rwanda",
+      "iso2": "RW",
+      "iso3": "RWA",
+      "iso3_unit": "RWA",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/rwanda",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.migration.gov.rw/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://www.migration.gov.rw/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://irembo.gov.rw/",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "citizenship_value_rank": 2,
+      "citizenship_value_score": 92.54,
+      "years_to_citizenship_num": 5,
+      "years_to_permanent_residency": 5,
+      "dual_allowed_class": "yes",
+      "cost_data_available": true,
+      "cost_per_citizenship_year_usd": 12132.0,
+      "couple_pct_vs_us_baseline": -75.7,
+      "fast_track_affordable_flag": true,
+      "lowest_monthly_income_usd": null
+    },
+    {
+      "slug": "saint-kitts-and-nevis",
+      "country": "Saint Kitts and Nevis",
+      "iso2": "KN",
+      "iso3": "KNA",
+      "iso3_unit": "KNA",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/saint-kitts-and-nevis",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://ciu.gov.kn/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://ciu.gov.kn/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/SaintKittsandNevis.html",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "citizenship_value_rank": 81,
+      "citizenship_value_score": 64.66,
+      "years_to_citizenship_num": 14,
+      "years_to_permanent_residency": 5,
+      "dual_allowed_class": "yes",
+      "cost_data_available": true,
+      "cost_per_citizenship_year_usd": 37008.0,
+      "couple_pct_vs_us_baseline": -25.9,
+      "fast_track_affordable_flag": false,
+      "lowest_monthly_income_usd": null
+    },
+    {
+      "slug": "saint-lucia",
+      "country": "Saint Lucia",
+      "iso2": "LC",
+      "iso3": "LCA",
+      "iso3_unit": "LCA",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/saint-lucia",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.cipsaintlucia.com/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://www.stlucia.org/en/liveit/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://www.cipsaintlucia.com/",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "citizenship_value_rank": 34,
+      "citizenship_value_score": 80.27,
+      "years_to_citizenship_num": 7,
+      "years_to_permanent_residency": 5,
+      "dual_allowed_class": "yes",
+      "cost_data_available": true,
+      "cost_per_citizenship_year_usd": 28908.0,
+      "couple_pct_vs_us_baseline": -42.1,
+      "fast_track_affordable_flag": false,
+      "lowest_monthly_income_usd": null
+    },
+    {
+      "slug": "saudi-arabia",
+      "country": "Saudi Arabia",
+      "iso2": "SA",
+      "iso3": "SAU",
+      "iso3_unit": "SAU",
+      "region": "Middle East",
+      "hub_url": "https://pastcustoms.com/expat/saudi-arabia",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://pr.gov.sa/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://pr.gov.sa/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://www.mofa.gov.sa/",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "citizenship_value_rank": 99,
+      "citizenship_value_score": 57.98,
+      "years_to_citizenship_num": 10,
+      "years_to_permanent_residency": 0,
+      "dual_allowed_class": "no",
+      "cost_data_available": true,
+      "cost_per_citizenship_year_usd": 24204.0,
+      "couple_pct_vs_us_baseline": -51.5,
+      "fast_track_affordable_flag": false,
+      "lowest_monthly_income_usd": null
+    },
+    {
+      "slug": "scotland",
+      "country": "Scotland",
+      "iso2": "GB",
+      "iso3": "GBR",
+      "iso3_unit": "GBR-SCT",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/scotland",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.gov.uk/apply-citizenship-indefinite-leave-to-remain",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://www.gov.uk/skilled-worker-visa",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "citizenship_value_rank": 61,
+      "citizenship_value_score": 72.77,
+      "years_to_citizenship_num": 6,
+      "years_to_permanent_residency": 5,
+      "dual_allowed_class": "yes",
+      "cost_data_available": true,
+      "cost_per_citizenship_year_usd": 45816.0,
+      "couple_pct_vs_us_baseline": -8.3,
+      "fast_track_affordable_flag": false,
+      "lowest_monthly_income_usd": null
+    },
+    {
+      "slug": "serbia",
+      "country": "Serbia",
+      "iso2": "RS",
+      "iso3": "SRB",
+      "iso3_unit": "SRB",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/serbia",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://welcometoserbia.gov.rs/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://welcometoserbia.gov.rs/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://mfa.gov.rs/en/citizens/travel-serbia/visa-regime/sjedinjene-americke-drzave",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "citizenship_value_rank": 84,
+      "citizenship_value_score": 64.14,
+      "years_to_citizenship_num": 6,
+      "years_to_permanent_residency": 3,
+      "dual_allowed_class": "no",
+      "cost_data_available": true,
+      "cost_per_citizenship_year_usd": 24732.0,
+      "couple_pct_vs_us_baseline": -50.5,
+      "fast_track_affordable_flag": false,
+      "lowest_monthly_income_usd": null
+    },
+    {
+      "slug": "singapore",
+      "country": "Singapore",
+      "iso2": "SG",
+      "iso3": "SGP",
+      "iso3_unit": "SGP",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/singapore",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.ica.gov.sg/reside/citizenship/apply",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://www.mom.gov.sg/passes-and-permits/employment-pass/eligibility",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "citizenship_value_rank": 94,
+      "citizenship_value_score": 59.84,
+      "years_to_citizenship_num": 4,
+      "years_to_permanent_residency": 2,
+      "dual_allowed_class": "no",
+      "cost_data_available": true,
+      "cost_per_citizenship_year_usd": 38652.0,
+      "couple_pct_vs_us_baseline": -22.6,
+      "fast_track_affordable_flag": true,
+      "lowest_monthly_income_usd": null
+    },
+    {
+      "slug": "slovakia",
+      "country": "Slovakia",
+      "iso2": "SK",
+      "iso3": "SVK",
+      "iso3_unit": "SVK",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/slovakia",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://mic.iom.sk/en/citizenship/conditions-for-granting-slovak-citizenship.html",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://mic.iom.sk/en/residence/temporary-residence/236-modra-karta-eu-2.html",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "citizenship_value_rank": 76,
+      "citizenship_value_score": 67.37,
+      "years_to_citizenship_num": 8,
+      "years_to_permanent_residency": 5,
+      "dual_allowed_class": "restricted",
+      "cost_data_available": true,
+      "cost_per_citizenship_year_usd": 31344.0,
+      "couple_pct_vs_us_baseline": -37.3,
+      "fast_track_affordable_flag": false,
+      "lowest_monthly_income_usd": null
+    },
+    {
+      "slug": "slovenia",
+      "country": "Slovenia",
+      "iso2": "SI",
+      "iso3": "SVN",
+      "iso3_unit": "SVN",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/slovenia",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.gov.si/en/topics/citizenship/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://www.gov.si/en/topics/entry-and-residence/",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "citizenship_value_rank": 87,
+      "citizenship_value_score": 63.29,
+      "years_to_citizenship_num": 10,
+      "years_to_permanent_residency": 5,
+      "dual_allowed_class": "restricted",
+      "cost_data_available": true,
+      "cost_per_citizenship_year_usd": 32916.0,
+      "couple_pct_vs_us_baseline": -34.1,
+      "fast_track_affordable_flag": false,
+      "lowest_monthly_income_usd": 3418
+    },
+    {
+      "slug": "south-africa",
+      "country": "South Africa",
+      "iso2": "ZA",
+      "iso3": "ZAF",
+      "iso3_unit": "ZAF",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/south-africa",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.dha.gov.za/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://www.dha.gov.za/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://www.sars.gov.za/",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "citizenship_value_rank": 36,
+      "citizenship_value_score": 79.81,
+      "years_to_citizenship_num": 10,
+      "years_to_permanent_residency": 5,
+      "dual_allowed_class": "yes",
+      "cost_data_available": true,
+      "cost_per_citizenship_year_usd": 20844.0,
+      "couple_pct_vs_us_baseline": -58.3,
+      "fast_track_affordable_flag": false,
+      "lowest_monthly_income_usd": 3052
+    },
+    {
+      "slug": "south-korea",
+      "country": "South Korea",
+      "iso2": "KR",
+      "iso3": "KOR",
+      "iso3_unit": "KOR",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/south-korea",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.hikorea.go.kr/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://www.hikorea.go.kr/",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "citizenship_value_rank": 64,
+      "citizenship_value_score": 72.73,
+      "years_to_citizenship_num": 5,
+      "years_to_permanent_residency": 5,
+      "dual_allowed_class": "restricted",
+      "cost_data_available": true,
+      "cost_per_citizenship_year_usd": 30324.0,
+      "couple_pct_vs_us_baseline": -39.3,
+      "fast_track_affordable_flag": true,
+      "lowest_monthly_income_usd": 5476
+    },
+    {
+      "slug": "spain",
+      "country": "Spain",
+      "iso2": "ES",
+      "iso3": "ESP",
+      "iso3_unit": "ESP",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/spain",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.mjusticia.gob.es/es/ciudadania/tramites/nacionalidad-residencia",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://examenes.cervantes.es/es/ccse/que-es",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://www.exteriores.gob.es/Consulados/losangeles/en/ServiciosConsulares/Paginas/Consular/Visado-de-residencia-no-lucrativa.aspx",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://inclusion.gob.es/web/migraciones/w/autorizacion-inicial-de-residencia-temporal-no-lucrativa",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/vivienda-agenda-urbana/paginas/2025/020425-fin-golden-visa.aspx",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 6,
+      "oldest_verified_date": "2026-12-20",
+      "citizenship_value_rank": 88,
+      "citizenship_value_score": 62.86,
+      "years_to_citizenship_num": 10,
+      "years_to_permanent_residency": 5,
+      "dual_allowed_class": "restricted",
+      "cost_data_available": true,
+      "cost_per_citizenship_year_usd": 33744.0,
+      "couple_pct_vs_us_baseline": -32.5,
+      "fast_track_affordable_flag": false,
+      "lowest_monthly_income_usd": 2564
+    },
+    {
+      "slug": "sri-lanka",
+      "country": "Sri Lanka",
+      "iso2": "LK",
+      "iso3": "LKA",
+      "iso3_unit": "LKA",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/sri-lanka",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.immigration.gov.lk/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://www.immigration.gov.lk/pages_e.php?id=17",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://www.eta.gov.lk/",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "citizenship_value_rank": 77,
+      "citizenship_value_score": 66.22,
+      "years_to_citizenship_num": 15,
+      "years_to_permanent_residency": null,
+      "dual_allowed_class": "restricted",
+      "cost_data_available": true,
+      "cost_per_citizenship_year_usd": 12576.0,
+      "couple_pct_vs_us_baseline": -74.8,
+      "fast_track_affordable_flag": false,
+      "lowest_monthly_income_usd": 1500
+    },
+    {
+      "slug": "sweden",
+      "country": "Sweden",
+      "iso2": "SE",
+      "iso3": "SWE",
+      "iso3_unit": "SWE",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/sweden",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.migrationsverket.se/en/news/2026-05-06-new-rules-for-swedish-citizenship-from-6-june-2026.html",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.riksdagen.se/en/news/articles/2026/apr/29/more-stringent-requirements-for-swedish_cmsda89d1d5-5403-402f-9a7c-61b4ed37538den/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://www.migrationsverket.se/en/you-want-to-apply/work/employee-or-self-employed/self-employed-people.html",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "citizenship_value_rank": 73,
+      "citizenship_value_score": 69.96,
+      "years_to_citizenship_num": 8,
+      "years_to_permanent_residency": 4,
+      "dual_allowed_class": "yes",
+      "cost_data_available": true,
+      "cost_per_citizenship_year_usd": 45036.0,
+      "couple_pct_vs_us_baseline": -9.8,
+      "fast_track_affordable_flag": false,
+      "lowest_monthly_income_usd": null
+    },
+    {
+      "slug": "switzerland",
+      "country": "Switzerland",
+      "iso2": "CH",
+      "iso3": "CHE",
+      "iso3_unit": "CHE",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/switzerland",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.sem.admin.ch/sem/en/home/integration-einbuergerung/schweizer-werden/ordentlich.html",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.schweiz-vereinigtestaatenvonamerika.eda.admin.ch/en/dual-citizenship",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://www.sem.admin.ch/dam/de/sd-web/18D9drpVemZ0/fs-nichterwerbstaetige.pdf",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://www.efd.admin.ch/en/lump-sum-taxation/",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "citizenship_value_rank": 100,
+      "citizenship_value_score": 56.62,
+      "years_to_citizenship_num": 10,
+      "years_to_permanent_residency": 5,
+      "dual_allowed_class": "yes",
+      "cost_data_available": true,
+      "cost_per_citizenship_year_usd": 63852.0,
+      "couple_pct_vs_us_baseline": 27.8,
+      "fast_track_affordable_flag": false,
+      "lowest_monthly_income_usd": null
+    },
+    {
+      "slug": "taiwan",
+      "country": "Taiwan",
+      "iso2": "TW",
+      "iso3": "TWN",
+      "iso3_unit": "TWN",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/taiwan",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.ris.gov.tw/app/en",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://goldcard.nat.gov.tw/en/",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "citizenship_value_rank": null,
+      "citizenship_value_score": null,
+      "years_to_citizenship_num": 5,
+      "years_to_permanent_residency": 5,
+      "dual_allowed_class": "restricted",
+      "cost_data_available": false,
+      "cost_per_citizenship_year_usd": null,
+      "couple_pct_vs_us_baseline": null,
+      "fast_track_affordable_flag": null,
+      "lowest_monthly_income_usd": 3333
+    },
+    {
+      "slug": "tanzania",
+      "country": "Tanzania",
+      "iso2": "TZ",
+      "iso3": "TZA",
+      "iso3_unit": "TZA",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/tanzania",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Tanzania.html",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Tanzania.html",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://tz.usembassy.gov/",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "citizenship_value_rank": 82,
+      "citizenship_value_score": 64.56,
+      "years_to_citizenship_num": 10,
+      "years_to_permanent_residency": 5,
+      "dual_allowed_class": "no",
+      "cost_data_available": true,
+      "cost_per_citizenship_year_usd": 12060.0,
+      "couple_pct_vs_us_baseline": -75.9,
+      "fast_track_affordable_flag": false,
+      "lowest_monthly_income_usd": null
+    },
+    {
+      "slug": "thailand",
+      "country": "Thailand",
+      "iso2": "TH",
+      "iso3": "THA",
+      "iso3_unit": "THA",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/thailand",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.immigration.go.th/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://www.thaievisa.go.th/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://ltr.boi.go.th/",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "citizenship_value_rank": 7,
+      "citizenship_value_score": 90.84,
+      "years_to_citizenship_num": 5,
+      "years_to_permanent_residency": 3,
+      "dual_allowed_class": "yes",
+      "cost_data_available": true,
+      "cost_per_citizenship_year_usd": 15276.0,
+      "couple_pct_vs_us_baseline": -69.4,
+      "fast_track_affordable_flag": true,
+      "lowest_monthly_income_usd": 1898
+    },
+    {
+      "slug": "trinidad-and-tobago",
+      "country": "Trinidad and Tobago",
+      "iso2": "TT",
+      "iso3": "TTO",
+      "iso3_unit": "TTO",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/trinidad-and-tobago",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://nationalsecurity.gov.tt/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://www.ttbizlink.gov.tt/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://nationalsecurity.gov.tt/",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "citizenship_value_rank": 23,
+      "citizenship_value_score": 84.11,
+      "years_to_citizenship_num": 5,
+      "years_to_permanent_residency": 5,
+      "dual_allowed_class": "yes",
+      "cost_data_available": true,
+      "cost_per_citizenship_year_usd": 27792.0,
+      "couple_pct_vs_us_baseline": -44.4,
+      "fast_track_affordable_flag": true,
+      "lowest_monthly_income_usd": null
+    },
+    {
+      "slug": "turkey",
+      "country": "Turkey",
+      "iso2": "TR",
+      "iso3": "TUR",
+      "iso3_unit": "TUR",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/turkey",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.nvi.gov.tr/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://digitalnomads.goturkiye.com/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://en.goc.gov.tr/",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "citizenship_value_rank": 14,
+      "citizenship_value_score": 87.37,
+      "years_to_citizenship_num": 5,
+      "years_to_permanent_residency": 8,
+      "dual_allowed_class": "yes",
+      "cost_data_available": true,
+      "cost_per_citizenship_year_usd": 21732.0,
+      "couple_pct_vs_us_baseline": -56.5,
+      "fast_track_affordable_flag": true,
+      "lowest_monthly_income_usd": 3000
+    },
+    {
+      "slug": "turks-and-caicos",
+      "country": "Turks and Caicos",
+      "iso2": "TC",
+      "iso3": "TCA",
+      "iso3_unit": "TCA",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/turks-and-caicos",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.gov.tc/immigration/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://www.gov.tc/immigration/",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/TurksandCaicosIslands.html",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 4,
+      "oldest_verified_date": "2026-12-20",
+      "citizenship_value_rank": 86,
+      "citizenship_value_score": 63.58,
+      "years_to_citizenship_num": 5,
+      "years_to_permanent_residency": 0,
+      "dual_allowed_class": "yes",
+      "cost_data_available": true,
+      "cost_per_citizenship_year_usd": 65820.0,
+      "couple_pct_vs_us_baseline": 31.8,
+      "fast_track_affordable_flag": false,
+      "lowest_monthly_income_usd": null
+    },
+    {
+      "slug": "united-arab-emirates",
+      "country": "United Arab Emirates",
+      "iso2": "AE",
+      "iso3": "ARE",
+      "iso3_unit": "ARE",
+      "region": "Middle East",
+      "hub_url": "https://pastcustoms.com/expat/united-arab-emirates",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://u.ae/en/information-and-services/passports-and-traveling/emirati-nationality",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://u.ae/en/information-and-services/visa-and-emirates-id/residence-visas",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "citizenship_value_rank": 110,
+      "citizenship_value_score": 30.67,
+      "years_to_citizenship_num": 30,
+      "years_to_permanent_residency": 10,
+      "dual_allowed_class": "conditional",
+      "cost_data_available": true,
+      "cost_per_citizenship_year_usd": 33828.0,
+      "couple_pct_vs_us_baseline": -32.3,
+      "fast_track_affordable_flag": false,
+      "lowest_monthly_income_usd": 3500
+    },
+    {
+      "slug": "uruguay",
+      "country": "Uruguay",
+      "iso2": "UY",
+      "iso3": "URY",
+      "iso3_unit": "URY",
+      "region": "South America",
+      "hub_url": "https://pastcustoms.com/expat/uruguay",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.gub.uy/corte-electoral/tramites-y-servicios/tramites/carta-ciudadania",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "CIT",
+          "url": "https://www.gub.uy/tramites/residencia-legal",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://www.gub.uy/ministerio-interior/comunicacion/publicaciones/types-of-residencies-in-uruguay",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://www.gub.uy/tramites/residencia-legal",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://www.gub.uy/direccion-general-impositiva/comunicacion/publicaciones/regimen-impatriados-residencia-fiscal-partir-del-01012026-opcion-irnr-10",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 6,
+      "oldest_verified_date": "2026-12-20",
+      "citizenship_value_rank": 35,
+      "citizenship_value_score": 80.04,
+      "years_to_citizenship_num": 5,
+      "years_to_permanent_residency": 0,
+      "dual_allowed_class": "yes",
+      "cost_data_available": true,
+      "cost_per_citizenship_year_usd": 35304.0,
+      "couple_pct_vs_us_baseline": -29.3,
+      "fast_track_affordable_flag": true,
+      "lowest_monthly_income_usd": null
+    },
+    {
+      "slug": "vietnam",
+      "country": "Vietnam",
+      "iso2": "VN",
+      "iso3": "VNM",
+      "iso3_unit": "VNM",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/vietnam",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://moj.gov.vn/en/Pages/home.aspx",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://evisa.gov.vn/",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "citizenship_value_rank": 28,
+      "citizenship_value_score": 81.57,
+      "years_to_citizenship_num": 5,
+      "years_to_permanent_residency": 3,
+      "dual_allowed_class": "restricted",
+      "cost_data_available": true,
+      "cost_per_citizenship_year_usd": 13920.0,
+      "couple_pct_vs_us_baseline": -72.1,
+      "fast_track_affordable_flag": true,
+      "lowest_monthly_income_usd": null
+    },
+    {
+      "slug": "wales",
+      "country": "Wales",
+      "iso2": "GB",
+      "iso3": "GBR",
+      "iso3_unit": "GBR-WLS",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/wales",
+      "receipts": [
+        {
+          "pillar": "CIT",
+          "url": "https://www.gov.uk/apply-citizenship-indefinite-leave-to-remain",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "VIS",
+          "url": "https://www.gov.uk/skilled-worker-visa",
+          "verified_date": "2026-12-20"
+        }
+      ],
+      "receipts_count": 3,
+      "oldest_verified_date": "2026-12-20",
+      "citizenship_value_rank": 61,
+      "citizenship_value_score": 72.77,
+      "years_to_citizenship_num": 6,
+      "years_to_permanent_residency": 5,
+      "dual_allowed_class": "yes",
+      "cost_data_available": true,
+      "cost_per_citizenship_year_usd": 45816.0,
+      "couple_pct_vs_us_baseline": -8.3,
+      "fast_track_affordable_flag": false,
+      "lowest_monthly_income_usd": null
+    }
+  ]
+}
