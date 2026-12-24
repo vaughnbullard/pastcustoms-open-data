@@ -1,0 +1,114 @@
+slug,country,iso2,iso3,iso3_unit,region,hub_url,eligibility_rank,has_passive_retirement_visa,passive_program,passive_monthly_usd,ssa_single_2027_usd,ssa_to_passive_floor_ratio,ssa_floor_gap_usd,couple_floor_ratio,qualifies_single_ssa,ssa_table_qualifies_status,eligibility_basis,path_to_pr_years,receipts_count,oldest_verified_date
+albania,Albania,AL,ALB,ALB,Europe,https://pastcustoms.com/expat/albania,5,true,Retiree / Pensioner Residence Permit,890,2170,2.44,1280.0,3.77,true,Yes,published_income_floor,5,8,2026-12-20
+andorra,Andorra,AD,AND,AND,Europe,https://pastcustoms.com/expat/andorra,35,true,Passive Residency (Residencia sense treball),4647,2170,0.47,-2477.0,0.72,false,No,published_income_floor,10,8,2026-12-20
+antigua-and-barbuda,Antigua and Barbuda,AG,ATG,ATG,Central America & Caribbean,https://pastcustoms.com/expat/antigua-and-barbuda,,false,None,,2170,,,,,No Visa Track,no_passive_route,4,8,2026-12-20
+argentina,Argentina,AR,ARG,ARG,South America,https://pastcustoms.com/expat/argentina,13,true,Residencia Temporaria Rentista / Pensionado,1252,2170,1.73,918.0,2.68,true,Yes,published_income_floor,3,10,2026-12-20
+armenia,Armenia,AM,ARM,ARM,Europe,https://pastcustoms.com/expat/armenia,,false,None (180-Day Visa-Free / Family or Business Ties),,2170,,,,,No Visa Track,no_passive_route,3,8,2026-12-20
+aruba,Aruba,AW,ABW,ABW,Central America & Caribbean,https://pastcustoms.com/expat/aruba,24,true,Pensionado Residence Permit (DIMAS),2328,2170,0.93,-158.0,1.44,false,No,published_income_floor,5,8,2026-12-20
+australia,Australia,AU,AUS,AUS,Oceania,https://pastcustoms.com/expat/australia,,false,None (Subclass 405 Closed),,2170,,,,,No Visa Track,no_passive_route,2,7,2026-12-20
+austria,Austria,AT,AUT,AUT,Europe,https://pastcustoms.com/expat/austria,28,true,Settlement Permit - Gainful Employment Excepted (Niederlassungsbewilligung - ausgenommen Erwerbstaetigkeit),2795,2170,0.78,-625.0,1.2,false,No,published_income_floor,5,9,2026-12-20
+bahamas,Bahamas,BS,BHS,BHS,Central America & Caribbean,https://pastcustoms.com/expat/bahamas,,true,Annual Residence Permit (Homeowner / Retiree),,2170,,,,,Case-by-Case,no_published_income_floor,0,8,2026-12-20
+bahrain,Bahrain,BH,BHR,BHR,Middle East,https://pastcustoms.com/expat/bahrain,36,true,Golden Residency Visa (Retiree),10638,2170,0.2,-8468.0,0.32,false,No,published_income_floor,10,8,2026-12-20
+barbados,Barbados,BB,BRB,BRB,Central America & Caribbean,https://pastcustoms.com/expat/barbados,,false,None,,2170,,,,,No Visa Track,no_passive_route,5,8,2026-12-20
+belgium,Belgium,BE,BEL,BEL,Europe,https://pastcustoms.com/expat/belgium,,true,Sufficient Means / Economically Inactive Stay (Long-Stay D),,2170,,,,,Case-by-Case,no_published_income_floor,5,7,2026-12-20
+belize,Belize,BZ,BLZ,BLZ,Central America & Caribbean,https://pastcustoms.com/expat/belize,21,true,Qualified Retirement Program (QRP),2000,2170,1.08,170.0,1.68,true,Yes,published_income_floor,1,10,2026-12-20
+bermuda,Bermuda,BM,BMU,BMU,Central America & Caribbean,https://pastcustoms.com/expat/bermuda,,false,None,,2170,,,,,No Visa Track,no_passive_route,0,8,2026-12-20
+bolivia,Bolivia,BO,BOL,BOL,South America,https://pastcustoms.com/expat/bolivia,,true,Residencia Temporal por Objeto Determinado (Rentista / Jubilado),,2170,,,,,Case-by-Case,no_published_income_floor,2,9,2026-12-20
+bosnia-and-herzegovina,Bosnia and Herzegovina,BA,BIH,BIH,Europe,https://pastcustoms.com/expat/bosnia-and-herzegovina,,true,Property-Owner Temporary Residence,,2170,,,,,Case-by-Case,no_published_income_floor,5,8,2026-12-20
+brazil,Brazil,BR,BRA,BRA,South America,https://pastcustoms.com/expat/brazil,21,true,VITEM XIV Retirement / Pension Visa (RN 40/2019),2000,2170,1.08,170.0,1.68,true,Yes,published_income_floor,4,9,2026-12-20
+bulgaria,Bulgaria,BG,BGR,BGR,Europe,https://pastcustoms.com/expat/bulgaria,3,true,D-Type Long-Stay Visa for Pensioners (Art. 24(1)(10)),589,2170,3.68,1581.0,5.7,true,Yes,published_income_floor,5,7,2026-12-20
+cambodia,Cambodia,KH,KHM,KHM,Asia,https://pastcustoms.com/expat/cambodia,,true,Ordinary (E-Class) Visa + ER Retirement Extension (55+),,2170,,,,,Case-by-Case,no_published_income_floor,,9,2026-12-20
+canada,Canada,CA,CAN,CAN,North America,https://pastcustoms.com/expat/canada,,false,None,,2170,,,,,No Visa Track,no_passive_route,0,7,2026-12-20
+cape-verde,Cape Verde,CV,CPV,CPV,Africa,https://pastcustoms.com/expat/cape-verde,,true,DEF Temporary Residence (Retiree / Passive),,2170,,,,,Case-by-Case,no_published_income_floor,5,8,2026-12-20
+cayman-islands,Cayman Islands,KY,CYM,CYM,Central America & Caribbean,https://pastcustoms.com/expat/cayman-islands,,false,None,,2170,,,,,No Visa Track,no_passive_route,8,8,2026-12-20
+chile,Chile,CL,CHL,CHL,South America,https://pastcustoms.com/expat/chile,,true,Residencia Temporal para Jubilados y Rentistas (Decreto 177/2022),,2170,,,,,Case-by-Case,no_published_income_floor,2,9,2026-12-20
+colombia,Colombia,CO,COL,COL,South America,https://pastcustoms.com/expat/colombia,18,true,Visa M Pensionado (3x SMMLV) / Visa V Rentista (10x SMMLV),1514,2170,1.43,656.0,2.22,true,Yes,published_income_floor,5,10,2026-12-20
+costa-rica,Costa Rica,CR,CRI,CRI,Central America & Caribbean,https://pastcustoms.com/expat/costa-rica,7,true,"Residencia Temporal Pensionado ($1,000) / Rentista ($2,500)",1000,2170,2.17,1170.0,3.35,true,Yes,published_income_floor,3,9,2026-12-20
+croatia,Croatia,HR,HRV,HRV,Europe,https://pastcustoms.com/expat/croatia,2,true,Temporary Stay for Other Purposes (Non-Lucrative),427,2170,5.08,1743.0,7.86,true,Yes,published_income_floor,5,7,2026-12-20
+curacao,Curacao,CW,CUW,CUW,Central America & Caribbean,https://pastcustoms.com/expat/curacao,,true,Penshonado / Rentier & DAFT Permit,,2170,,,,,Case-by-Case,no_published_income_floor,5,8,2026-12-20
+cyprus,Cyprus,CY,CYP,CYP,Europe,https://pastcustoms.com/expat/cyprus,23,true,Category F / Visitor Temporary Residence (Pink Slip),2137,2170,1.02,33.0,1.57,true,Yes,published_income_floor,5,7,2026-12-20
+czech-republic,Czech Republic,CZ,CZE,CZE,Europe,https://pastcustoms.com/expat/czech-republic,,false,None,,2170,,,,,No Visa Track,no_passive_route,5,9,2026-12-20
+denmark,Denmark,DK,DNK,DNK,Europe,https://pastcustoms.com/expat/denmark,,false,None,,2170,,,,,No Visa Track,no_passive_route,8,8,2026-12-20
+dominica,Dominica,DM,DMA,DMA,Central America & Caribbean,https://pastcustoms.com/expat/dominica,,false,None,,2170,,,,,No Visa Track,no_passive_route,5,8,2026-12-20
+dominican-republic,Dominican Republic,DO,DOM,DOM,Central America & Caribbean,https://pastcustoms.com/expat/dominican-republic,15,true,"Residencia por Inversion - Pensionado ($1,500) / Rentista ($2,000)",1500,2170,1.45,670.0,2.24,true,Yes,published_income_floor,0,10,2026-12-20
+ecuador,Ecuador,EC,ECU,ECU,South America,https://pastcustoms.com/expat/ecuador,14,true,Residencia Temporal Jubilado / Rentista,1446,2170,1.5,724.0,2.32,true,Yes,published_income_floor,2,9,2026-12-20
+egypt,Egypt,EG,EGY,EGY,Africa,https://pastcustoms.com/expat/egypt,,false,None,,2170,,,,,No Visa Track,no_passive_route,5,8,2026-12-20
+el-salvador,El Salvador,SV,SLV,SLV,Central America & Caribbean,https://pastcustoms.com/expat/el-salvador,,false,None,,2170,,,,,No Visa Track,no_passive_route,3,8,2026-12-20
+england,England,GB,GBR,GBR-ENG,Europe,https://pastcustoms.com/expat/england,,false,None,,2170,,,,,No Visa Track,no_passive_route,5,9,2026-12-20
+estonia,Estonia,EE,EST,EST,Europe,https://pastcustoms.com/expat/estonia,,false,None,,2170,,,,,No Visa Track,no_passive_route,5,9,2026-12-20
+fiji,Fiji,FJ,FJI,FJI,Oceania,https://pastcustoms.com/expat/fiji,11,true,Permit to Reside on Assured Income,1063,2170,2.04,1107.0,3.16,true,Yes,published_income_floor,3,8,2026-12-20
+finland,Finland,FI,FIN,FIN,Europe,https://pastcustoms.com/expat/finland,,false,None,,2170,,,,,No Visa Track,no_passive_route,4,9,2026-12-20
+france,France,FR,FRA,FRA,Europe,https://pastcustoms.com/expat/france,19,true,"VLS-TS Visiteur (Long-Stay Visitor Visa, CESEDA Art. L426-20)",1524,2170,1.42,646.0,2.2,true,Yes,published_income_floor,5,10,2026-12-20
+georgia,Georgia,GE,GEO,GEO,Europe,https://pastcustoms.com/expat/georgia,,true,Short-Term Property Residence Permit,,2170,,,,,Case-by-Case,no_published_income_floor,10,7,2026-12-20
+germany,Germany,DE,DEU,DEU,Europe,https://pastcustoms.com/expat/germany,,false,None,,2170,,,,,No Visa Track,no_passive_route,5,9,2026-12-20
+ghana,Ghana,GH,GHA,GHA,Africa,https://pastcustoms.com/expat/ghana,,false,None,,2170,,,,,No Visa Track,no_passive_route,5,8,2026-12-20
+greece,Greece,GR,GRC,GRC,Europe,https://pastcustoms.com/expat/greece,31,true,Financially Independent Person (FIP) Permit (Law 5038/2023),3739,2170,0.58,-1569.0,0.9,false,No,published_income_floor,5,7,2026-12-20
+grenada,Grenada,GD,GRD,GRD,Central America & Caribbean,https://pastcustoms.com/expat/grenada,,false,None,,2170,,,,,No Visa Track,no_passive_route,2,8,2026-12-20
+guatemala,Guatemala,GT,GTM,GTM,Central America & Caribbean,https://pastcustoms.com/expat/guatemala,12,true,Residencia Permanente como Rentista o Pensionado (Acuerdo IGM-016-2025),1250,2170,1.74,920.0,2.68,true,Yes,published_income_floor,2,9,2026-12-20
+honduras,Honduras,HN,HND,HND,Central America & Caribbean,https://pastcustoms.com/expat/honduras,15,true,"Residencia en Calidad de Pensionado ($1,500) / Rentista ($2,500)",1500,2170,1.45,670.0,2.24,true,Yes,published_income_floor,5,9,2026-12-20
+hong-kong,Hong Kong,HK,HKG,HKG,Asia,https://pastcustoms.com/expat/hong-kong,,false,None (New Capital Investment Entrant Scheme HK$30M),,2170,,,,,No Visa Track,no_passive_route,7,8,2026-12-20
+hungary,Hungary,HU,HUN,HUN,Europe,https://pastcustoms.com/expat/hungary,,false,None,,2170,,,,,No Visa Track,no_passive_route,3,9,2026-12-20
+iceland,Iceland,IS,ISL,ISL,Europe,https://pastcustoms.com/expat/iceland,,false,None,,2170,,,,,No Visa Track,no_passive_route,4,8,2026-12-20
+india,India,IN,IND,IND,Asia,https://pastcustoms.com/expat/india,,true,Overseas Citizen of India (OCI) Card,,2170,,,,,Case-by-Case,no_published_income_floor,,9,2026-12-20
+indonesia,Indonesia,ID,IDN,IDN,Asia,https://pastcustoms.com/expat/indonesia,30,true,Silver Hair Retirement KITAS (Index E33F),3000,2170,0.72,-830.0,1.12,false,No,published_income_floor,5,7,2026-12-20
+ireland,Ireland,IE,IRL,IRL,Europe,https://pastcustoms.com/expat/ireland,34,true,Stamp 0 - Person of Independent Means (ISD),4451,2170,0.49,-2281.0,0.75,false,No,published_income_floor,5,9,2026-12-20
+israel,Israel,IL,ISR,ISR,Middle East,https://pastcustoms.com/expat/israel,,true,Aliyah (Law of Return) / A/1 Temporary Resident,,2170,,,,,Case-by-Case,no_published_income_floor,5,8,2026-12-20
+italy,Italy,IT,ITA,ITA,Europe,https://pastcustoms.com/expat/italy,27,true,Elective Residence Visa (Residenza Elettiva),2760,2170,0.79,-590.0,1.22,false,No,published_income_floor,5,10,2026-12-20
+jamaica,Jamaica,JM,JAM,JAM,Central America & Caribbean,https://pastcustoms.com/expat/jamaica,,false,None,,2170,,,,,No Visa Track,no_passive_route,0,8,2026-12-20
+japan,Japan,JP,JPN,JPN,Asia,https://pastcustoms.com/expat/japan,,false,None (Designated Activities Wealthy Tourist only),,2170,,,,,No Visa Track,no_passive_route,10,7,2026-12-20
+jordan,Jordan,JO,JOR,JOR,Middle East,https://pastcustoms.com/expat/jordan,,true,Annual Residency Permit (Work / Self-Sufficiency / Property),,2170,,,,,Case-by-Case,no_published_income_floor,5,8,2026-12-20
+kenya,Kenya,KE,KEN,KEN,Africa,https://pastcustoms.com/expat/kenya,,false,None,,2170,,,,,No Visa Track,no_passive_route,7,8,2026-12-20
+laos,Laos,LA,LAO,LAO,Asia,https://pastcustoms.com/expat/laos,,false,None,,2170,,,,,No Visa Track,no_passive_route,10,8,2026-12-20
+latvia,Latvia,LV,LVA,LVA,Europe,https://pastcustoms.com/expat/latvia,,false,None,,2170,,,,,No Visa Track,no_passive_route,5,9,2026-12-20
+lithuania,Lithuania,LT,LTU,LTU,Europe,https://pastcustoms.com/expat/lithuania,,false,None,,2170,,,,,No Visa Track,no_passive_route,5,8,2026-12-20
+luxembourg,Luxembourg,LU,LUX,LUX,Europe,https://pastcustoms.com/expat/luxembourg,29,true,Residence Permit for Private Reasons,2888,2170,0.75,-718.0,1.16,false,No,published_income_floor,5,7,2026-12-20
+malaysia,Malaysia,MY,MYS,MYS,Asia,https://pastcustoms.com/expat/malaysia,,true,Malaysia My Second Home (MM2H - Silver Tier),,2170,,,,,Case-by-Case,no_published_income_floor,5,8,2026-12-20
+malta,Malta,MT,MLT,MLT,Europe,https://pastcustoms.com/expat/malta,,true,Global Residence Programme (GRP - Non-EU),,2170,,,,,Case-by-Case,no_published_income_floor,5,10,2026-12-20
+mauritius,Mauritius,MU,MUS,MUS,Africa,https://pastcustoms.com/expat/mauritius,,false,None,,2170,,,,,No Visa Track,no_passive_route,3,8,2026-12-20
+mexico,Mexico,MX,MEX,MEX,Central America & Caribbean,https://pastcustoms.com/expat/mexico,32,true,Temporary Resident Visa - Economic Solvency (SRE/SEGOB UMA Rules),3973,2170,0.55,-1803.0,0.84,false,No,published_income_floor,4,9,2026-12-20
+monaco,Monaco,MC,MCO,MCO,Europe,https://pastcustoms.com/expat/monaco,,true,Carte de Sejour (Financially Self-Sufficient),,2170,,,,,Case-by-Case,no_published_income_floor,10,8,2026-12-20
+mongolia,Mongolia,MN,MNG,MNG,Asia,https://pastcustoms.com/expat/mongolia,,false,None,,2170,,,,,No Visa Track,no_passive_route,5,8,2026-12-20
+montenegro,Montenegro,ME,MNE,MNE,Europe,https://pastcustoms.com/expat/montenegro,1,true,Property Ownership Temporary Residence,320,2170,6.78,1850.0,10.48,true,Yes,published_income_floor,5,7,2026-12-20
+morocco,Morocco,MA,MAR,MAR,Africa,https://pastcustoms.com/expat/morocco,,false,None,,2170,,,,,No Visa Track,no_passive_route,4,8,2026-12-20
+namibia,Namibia,NA,NAM,NAM,Africa,https://pastcustoms.com/expat/namibia,,false,None,,2170,,,,,No Visa Track,no_passive_route,5,8,2026-12-20
+nepal,Nepal,NP,NPL,NPL,Asia,https://pastcustoms.com/expat/nepal,,false,None,,2170,,,,,No Visa Track,no_passive_route,,8,2026-12-20
+netherlands,Netherlands,NL,NLD,NLD,Europe,https://pastcustoms.com/expat/netherlands,,false,None,,2170,,,,,No Visa Track,no_passive_route,5,8,2026-12-20
+new-zealand,New Zealand,NZ,NZL,NZL,Oceania,https://pastcustoms.com/expat/new-zealand,26,true,Temporary Retirement Visitor Visa,2678,2170,0.81,-508.0,1.25,false,No,published_income_floor,2,7,2026-12-20
+nicaragua,Nicaragua,NI,NIC,NIC,Central America & Caribbean,https://pastcustoms.com/expat/nicaragua,7,true,Pensionado Residency (Law 694),1000,2170,2.17,1170.0,3.35,true,Yes,published_income_floor,0,8,2026-12-20
+north-macedonia,North Macedonia,MK,MKD,MKD,Europe,https://pastcustoms.com/expat/north-macedonia,,false,None,,2170,,,,,No Visa Track,no_passive_route,5,8,2026-12-20
+northern-ireland,Northern Ireland,GB,GBR,GBR-NIR,Europe,https://pastcustoms.com/expat/northern-ireland,,false,None,,2170,,,,,No Visa Track,no_passive_route,5,7,2026-12-20
+norway,Norway,NO,NOR,NOR,Europe,https://pastcustoms.com/expat/norway,,false,None,,2170,,,,,No Visa Track,no_passive_route,3,9,2026-12-20
+oman,Oman,OM,OMN,OMN,Middle East,https://pastcustoms.com/expat/oman,,true,ITC Freehold Property Owner Residence Visa,,2170,,,,,Case-by-Case,no_published_income_floor,,8,2026-12-20
+panama,Panama,PA,PAN,PAN,Central America & Caribbean,https://pastcustoms.com/expat/panama,7,true,Visa de Turista Pensionado (Ley 9/1987),1000,2170,2.17,1170.0,3.35,true,Yes,published_income_floor,0,10,2026-12-20
+paraguay,Paraguay,PY,PRY,PRY,South America,https://pastcustoms.com/expat/paraguay,,true,Residencia Temporal / Permanente (Ley 6984/2022),,2170,,,,,Case-by-Case,no_published_income_floor,2,9,2026-12-20
+peru,Peru,PE,PER,PER,South America,https://pastcustoms.com/expat/peru,7,true,Calidad Migratoria Rentista Residente,1000,2170,2.17,1170.0,3.35,true,Yes,published_income_floor,3,10,2026-12-20
+philippines,Philippines,PH,PHL,PHL,Asia,https://pastcustoms.com/expat/philippines,4,true,Special Resident Retiree's Visa (SRRV Classic / Smile),800,2170,2.71,1370.0,4.19,true,Yes,published_income_floor,0,7,2026-12-20
+poland,Poland,PL,POL,POL,Europe,https://pastcustoms.com/expat/poland,,false,None,,2170,,,,,No Visa Track,no_passive_route,5,9,2026-12-20
+portugal,Portugal,PT,PRT,PRT,Europe,https://pastcustoms.com/expat/portugal,6,true,D7 Passive Income / Retirement Visa,983,2170,2.21,1187.0,3.41,true,Yes,published_income_floor,5,9,2026-12-20
+qatar,Qatar,QA,QAT,QAT,Middle East,https://pastcustoms.com/expat/qatar,,false,None,,2170,,,,,No Visa Track,no_passive_route,20,8,2026-12-20
+romania,Romania,RO,ROU,ROU,Europe,https://pastcustoms.com/expat/romania,,false,None (Long-Stay Other Purposes),,2170,,,,,No Visa Track,no_passive_route,5,7,2026-12-20
+rwanda,Rwanda,RW,RWA,RWA,Africa,https://pastcustoms.com/expat/rwanda,,false,None,,2170,,,,,No Visa Track,no_passive_route,5,8,2026-12-20
+saint-kitts-and-nevis,Saint Kitts and Nevis,KN,KNA,KNA,Central America & Caribbean,https://pastcustoms.com/expat/saint-kitts-and-nevis,,true,Annual Residence Permit,,2170,,,,,Case-by-Case,no_published_income_floor,5,8,2026-12-20
+saint-lucia,Saint Lucia,LC,LCA,LCA,Central America & Caribbean,https://pastcustoms.com/expat/saint-lucia,,false,None,,2170,,,,,No Visa Track,no_passive_route,5,8,2026-12-20
+saudi-arabia,Saudi Arabia,SA,SAU,SAU,Middle East,https://pastcustoms.com/expat/saudi-arabia,,false,None,,2170,,,,,No Visa Track,no_passive_route,0,8,2026-12-20
+scotland,Scotland,GB,GBR,GBR-SCT,Europe,https://pastcustoms.com/expat/scotland,,false,None,,2170,,,,,No Visa Track,no_passive_route,5,7,2026-12-20
+serbia,Serbia,RS,SRB,SRB,Europe,https://pastcustoms.com/expat/serbia,,false,None (Property Ownership Residence Available),,2170,,,,,No Visa Track,no_passive_route,3,8,2026-12-20
+singapore,Singapore,SG,SGP,SGP,Asia,https://pastcustoms.com/expat/singapore,,false,None,,2170,,,,,No Visa Track,no_passive_route,2,7,2026-12-20
+slovakia,Slovakia,SK,SVK,SVK,Europe,https://pastcustoms.com/expat/slovakia,,false,None,,2170,,,,,No Visa Track,no_passive_route,5,7,2026-12-20
+slovenia,Slovenia,SI,SVN,SVN,Europe,https://pastcustoms.com/expat/slovenia,,false,None,,2170,,,,,No Visa Track,no_passive_route,5,7,2026-12-20
+south-africa,South Africa,ZA,ZAF,ZAF,Africa,https://pastcustoms.com/expat/south-africa,,false,None,,2170,,,,,No Visa Track,no_passive_route,5,8,2026-12-20
+south-korea,South Korea,KR,KOR,KOR,Asia,https://pastcustoms.com/expat/south-korea,,false,None,,2170,,,,,No Visa Track,no_passive_route,5,7,2026-12-20
+spain,Spain,ES,ESP,ESP,Europe,https://pastcustoms.com/expat/spain,25,true,Non-Lucrative Residence Visa (Residencia No Lucrativa),2564,2170,0.85,-394.0,1.31,false,No,published_income_floor,5,10,2026-12-20
+sri-lanka,Sri Lanka,LK,LKA,LKA,Asia,https://pastcustoms.com/expat/sri-lanka,15,true,My Dream Home Residence Visa (55+),1500,2170,1.45,670.0,2.24,true,Yes,published_income_floor,,8,2026-12-20
+sweden,Sweden,SE,SWE,SWE,Europe,https://pastcustoms.com/expat/sweden,,false,None,,2170,,,,,No Visa Track,no_passive_route,4,8,2026-12-20
+switzerland,Switzerland,CH,CHE,CHE,Europe,https://pastcustoms.com/expat/switzerland,,true,"B Permit Without Gainful Employment (Retirees 55+, AIG Art. 28)",,2170,,,,,Case-by-Case,no_published_income_floor,5,9,2026-12-20
+taiwan,Taiwan,TW,TWN,TWN,Asia,https://pastcustoms.com/expat/taiwan,,false,None,,2170,,,,,No Visa Track,no_passive_route,5,7,2026-12-20
+tanzania,Tanzania,TZ,TZA,TZA,Africa,https://pastcustoms.com/expat/tanzania,,true,Class C Residence Permit (Retiree / NGO),,2170,,,,,Case-by-Case,no_published_income_floor,5,8,2026-12-20
+thailand,Thailand,TH,THA,THA,Asia,https://pastcustoms.com/expat/thailand,20,true,Non-Immigrant O-A Retirement Visa (Age 50+),1898,2170,1.14,272.0,1.77,true,Yes,published_income_floor,3,8,2026-12-20
+trinidad-and-tobago,Trinidad and Tobago,TT,TTO,TTO,Central America & Caribbean,https://pastcustoms.com/expat/trinidad-and-tobago,,false,None,,2170,,,,,No Visa Track,no_passive_route,5,8,2026-12-20
+turkey,Turkey,TR,TUR,TUR,Europe,https://pastcustoms.com/expat/turkey,,true,Short-Term Property Residence Permit (Tapu Ikamet),,2170,,,,,Case-by-Case,no_published_income_floor,8,8,2026-12-20
+turks-and-caicos,Turks and Caicos,TC,TCA,TCA,Central America & Caribbean,https://pastcustoms.com/expat/turks-and-caicos,,true,Annual Residence Permit (Home Owner / Independent Means),,2170,,,,,Case-by-Case,no_published_income_floor,0,8,2026-12-20
+united-arab-emirates,United Arab Emirates,AE,ARE,ARE,Middle East,https://pastcustoms.com/expat/united-arab-emirates,33,true,UAE 5-Year Retirement Visa (Age 55+),4084,2170,0.53,-1914.0,0.82,false,No,published_income_floor,10,7,2026-12-20
+uruguay,Uruguay,UY,URY,URY,South America,https://pastcustoms.com/expat/uruguay,,true,Residencia Legal Permanente - Rentista / Pensionado (Decreto 394/009),,2170,,,,,Case-by-Case,no_published_income_floor,0,10,2026-12-20
+vietnam,Vietnam,VN,VNM,VNM,Asia,https://pastcustoms.com/expat/vietnam,,false,None,,2170,,,,,No Visa Track,no_passive_route,3,7,2026-12-20
+wales,Wales,GB,GBR,GBR-WLS,Europe,https://pastcustoms.com/expat/wales,,false,None,,2170,,,,,No Visa Track,no_passive_route,5,7,2026-12-20

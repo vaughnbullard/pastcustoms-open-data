@@ -1,0 +1,114 @@
+slug,country,iso2,iso3,iso3_unit,region,hub_url,stack_rank,stack_score,stack_class,us_income_tax_treaty,ssa_totalization,treaty_age_years,totalization_age_years,local_tax_exempt,roth_protection_class,saving_clause_flag,lowest_monthly_income_usd,receipts_count,oldest_verified_date
+albania,Albania,AL,ALB,ALB,Europe,https://pastcustoms.com/expat/albania,101,0.0,neither,false,false,,,false,no_treaty,false,873,10,2026-12-20
+andorra,Andorra,AD,AND,AND,Europe,https://pastcustoms.com/expat/andorra,82,15.0,neither,false,false,,,false,local_exempt_or_zero_tax,false,4647,10,2026-12-20
+antigua-and-barbuda,Antigua and Barbuda,AG,ATG,ATG,Central America & Caribbean,https://pastcustoms.com/expat/antigua-and-barbuda,56,30.0,neither,false,false,,,true,local_exempt_or_zero_tax,false,4167,10,2026-12-20
+argentina,Argentina,AR,ARG,ARG,South America,https://pastcustoms.com/expat/argentina,101,0.0,neither,false,false,,,false,no_treaty,false,1252,11,2026-12-20
+armenia,Armenia,AM,ARM,ARM,Europe,https://pastcustoms.com/expat/armenia,53,40.0,treaty_only,true,false,54,,false,treaty_no_explicit_protection,false,,10,2026-12-20
+aruba,Aruba,AW,ABW,ABW,Central America & Caribbean,https://pastcustoms.com/expat/aruba,56,30.0,neither,false,false,,,true,local_exempt_or_zero_tax,false,2328,10,2026-12-20
+australia,Australia,AU,AUS,AUS,Oceania,https://pastcustoms.com/expat/australia,1,100.0,both,true,true,45,25,true,explicit_treaty_protection,true,,9,2026-12-20
+austria,Austria,AT,AUT,AUT,Europe,https://pastcustoms.com/expat/austria,1,100.0,both,true,true,31,36,true,explicit_treaty_protection,true,2795,10,2026-12-20
+bahamas,Bahamas,BS,BHS,BHS,Central America & Caribbean,https://pastcustoms.com/expat/bahamas,82,15.0,neither,false,false,,,false,local_exempt_or_zero_tax,false,,10,2026-12-20
+bahrain,Bahrain,BH,BHR,BHR,Middle East,https://pastcustoms.com/expat/bahrain,56,30.0,neither,false,false,,,true,local_exempt_or_zero_tax,false,10638,10,2026-12-20
+barbados,Barbados,BB,BRB,BRB,Central America & Caribbean,https://pastcustoms.com/expat/barbados,31,70.0,treaty_only,true,false,41,,true,explicit_treaty_protection,true,4167,10,2026-12-20
+belgium,Belgium,BE,BEL,BEL,Europe,https://pastcustoms.com/expat/belgium,1,100.0,both,true,true,21,43,true,explicit_treaty_protection,true,,9,2026-12-20
+belize,Belize,BZ,BLZ,BLZ,Central America & Caribbean,https://pastcustoms.com/expat/belize,56,30.0,neither,false,false,,,true,local_exempt_or_zero_tax,false,2000,11,2026-12-20
+bermuda,Bermuda,BM,BMU,BMU,Central America & Caribbean,https://pastcustoms.com/expat/bermuda,82,15.0,neither,false,false,,,false,local_exempt_or_zero_tax,false,,10,2026-12-20
+bolivia,Bolivia,BO,BOL,BOL,South America,https://pastcustoms.com/expat/bolivia,56,30.0,neither,false,false,,,true,local_exempt_or_zero_tax,false,,10,2026-12-20
+bosnia-and-herzegovina,Bosnia and Herzegovina,BA,BIH,BIH,Europe,https://pastcustoms.com/expat/bosnia-and-herzegovina,56,30.0,neither,false,false,,,true,local_exempt_or_zero_tax,false,,10,2026-12-20
+brazil,Brazil,BR,BRA,BRA,South America,https://pastcustoms.com/expat/brazil,56,30.0,totalization_only,false,true,,9,false,no_treaty,false,1500,10,2026-12-20
+bulgaria,Bulgaria,BG,BGR,BGR,Europe,https://pastcustoms.com/expat/bulgaria,31,70.0,treaty_only,true,false,20,,true,explicit_treaty_protection,true,589,9,2026-12-20
+cambodia,Cambodia,KH,KHM,KHM,Asia,https://pastcustoms.com/expat/cambodia,101,0.0,neither,false,false,,,false,no_treaty,false,,11,2026-12-20
+canada,Canada,CA,CAN,CAN,North America,https://pastcustoms.com/expat/canada,31,70.0,both,true,true,47,43,false,treaty_no_explicit_protection,true,,9,2026-12-20
+cape-verde,Cape Verde,CV,CPV,CPV,Africa,https://pastcustoms.com/expat/cape-verde,82,15.0,neither,false,false,,,true,no_treaty,false,,10,2026-12-20
+cayman-islands,Cayman Islands,KY,CYM,CYM,Central America & Caribbean,https://pastcustoms.com/expat/cayman-islands,82,15.0,neither,false,false,,,false,local_exempt_or_zero_tax,false,8333,10,2026-12-20
+chile,Chile,CL,CHL,CHL,South America,https://pastcustoms.com/expat/chile,1,100.0,both,true,true,17,26,true,explicit_treaty_protection,true,,10,2026-12-20
+colombia,Colombia,CO,COL,COL,South America,https://pastcustoms.com/expat/colombia,82,15.0,neither,false,false,,,false,local_exempt_or_zero_tax,false,1514,11,2026-12-20
+costa-rica,Costa Rica,CR,CRI,CRI,Central America & Caribbean,https://pastcustoms.com/expat/costa-rica,56,30.0,neither,false,false,,,true,local_exempt_or_zero_tax,false,1000,10,2026-12-20
+croatia,Croatia,HR,HRV,HRV,Europe,https://pastcustoms.com/expat/croatia,101,0.0,neither,false,false,,,false,no_treaty,false,427,9,2026-12-20
+curacao,Curacao,CW,CUW,CUW,Central America & Caribbean,https://pastcustoms.com/expat/curacao,56,30.0,neither,false,false,,,true,local_exempt_or_zero_tax,false,,10,2026-12-20
+cyprus,Cyprus,CY,CYP,CYP,Europe,https://pastcustoms.com/expat/cyprus,31,70.0,treaty_only,true,false,43,,true,explicit_treaty_protection,true,2137,9,2026-12-20
+czech-republic,Czech Republic,CZ,CZE,CZE,Europe,https://pastcustoms.com/expat/czech-republic,1,100.0,both,true,true,34,18,true,explicit_treaty_protection,true,3219,10,2026-12-20
+denmark,Denmark,DK,DNK,DNK,Europe,https://pastcustoms.com/expat/denmark,1,100.0,both,true,true,28,19,true,explicit_treaty_protection,true,,9,2026-12-20
+dominica,Dominica,DM,DMA,DMA,Central America & Caribbean,https://pastcustoms.com/expat/dominica,56,30.0,neither,false,false,,,true,local_exempt_or_zero_tax,false,4167,10,2026-12-20
+dominican-republic,Dominican Republic,DO,DOM,DOM,Central America & Caribbean,https://pastcustoms.com/expat/dominican-republic,56,30.0,neither,false,false,,,true,local_exempt_or_zero_tax,false,1500,11,2026-12-20
+ecuador,Ecuador,EC,ECU,ECU,South America,https://pastcustoms.com/expat/ecuador,101,0.0,neither,false,false,,,false,no_treaty,false,1446,10,2026-12-20
+egypt,Egypt,EG,EGY,EGY,Africa,https://pastcustoms.com/expat/egypt,49,55.0,treaty_only,true,false,46,,true,treaty_no_explicit_protection,true,,10,2026-12-20
+el-salvador,El Salvador,SV,SLV,SLV,Central America & Caribbean,https://pastcustoms.com/expat/el-salvador,56,30.0,neither,false,false,,,true,local_exempt_or_zero_tax,false,1460,10,2026-12-20
+england,England,GB,GBR,GBR-ENG,Europe,https://pastcustoms.com/expat/england,17,85.0,both,true,true,26,42,false,explicit_treaty_protection,true,,10,2026-12-20
+estonia,Estonia,EE,EST,EST,Europe,https://pastcustoms.com/expat/estonia,31,70.0,treaty_only,true,false,29,,true,explicit_treaty_protection,true,4807,10,2026-12-20
+fiji,Fiji,FJ,FJI,FJI,Oceania,https://pastcustoms.com/expat/fiji,82,15.0,neither,false,false,,,true,no_treaty,false,1063,10,2026-12-20
+finland,Finland,FI,FIN,FIN,Europe,https://pastcustoms.com/expat/finland,1,100.0,both,true,true,38,35,true,explicit_treaty_protection,true,,10,2026-12-20
+france,France,FR,FRA,FRA,Europe,https://pastcustoms.com/expat/france,1,100.0,both,true,true,33,39,true,explicit_treaty_protection,false,1524,11,2026-12-20
+georgia,Georgia,GE,GEO,GEO,Europe,https://pastcustoms.com/expat/georgia,31,70.0,treaty_only,true,false,54,,true,local_exempt_or_zero_tax,false,,9,2026-12-20
+germany,Germany,DE,DEU,DEU,Europe,https://pastcustoms.com/expat/germany,17,85.0,both,true,true,38,48,false,explicit_treaty_protection,true,,10,2026-12-20
+ghana,Ghana,GH,GHA,GHA,Africa,https://pastcustoms.com/expat/ghana,101,0.0,neither,false,false,,,false,no_treaty,false,,10,2026-12-20
+greece,Greece,GR,GRC,GRC,Europe,https://pastcustoms.com/expat/greece,17,85.0,both,true,true,77,33,false,explicit_treaty_protection,true,3739,9,2026-12-20
+grenada,Grenada,GD,GRD,GRD,Central America & Caribbean,https://pastcustoms.com/expat/grenada,82,15.0,neither,false,false,,,true,no_treaty,false,,10,2026-12-20
+guatemala,Guatemala,GT,GTM,GTM,Central America & Caribbean,https://pastcustoms.com/expat/guatemala,56,30.0,neither,false,false,,,true,local_exempt_or_zero_tax,false,1250,10,2026-12-20
+honduras,Honduras,HN,HND,HND,Central America & Caribbean,https://pastcustoms.com/expat/honduras,56,30.0,neither,false,false,,,true,local_exempt_or_zero_tax,false,1500,10,2026-12-20
+hong-kong,Hong Kong,HK,HKG,HKG,Asia,https://pastcustoms.com/expat/hong-kong,56,30.0,neither,false,false,,,true,local_exempt_or_zero_tax,false,,10,2026-12-20
+hungary,Hungary,HU,HUN,HUN,Europe,https://pastcustoms.com/expat/hungary,56,30.0,totalization_only,false,true,3,11,false,no_treaty,false,3205,11,2026-12-20
+iceland,Iceland,IS,ISL,ISL,Europe,https://pastcustoms.com/expat/iceland,17,85.0,both,true,true,20,8,false,explicit_treaty_protection,true,7845,10,2026-12-20
+india,India,IN,IND,IND,Asia,https://pastcustoms.com/expat/india,53,40.0,treaty_only,true,false,37,,false,treaty_no_explicit_protection,true,,11,2026-12-20
+indonesia,Indonesia,ID,IDN,IDN,Asia,https://pastcustoms.com/expat/indonesia,31,70.0,treaty_only,true,false,39,,true,explicit_treaty_protection,true,3000,9,2026-12-20
+ireland,Ireland,IE,IRL,IRL,Europe,https://pastcustoms.com/expat/ireland,17,85.0,both,true,true,30,34,false,explicit_treaty_protection,true,4451,10,2026-12-20
+israel,Israel,IL,ISR,ISR,Middle East,https://pastcustoms.com/expat/israel,49,55.0,treaty_only,true,false,32,,false,explicit_treaty_protection,true,,10,2026-12-20
+italy,Italy,IT,ITA,ITA,Europe,https://pastcustoms.com/expat/italy,17,85.0,both,true,true,28,49,false,explicit_treaty_protection,true,2493,11,2026-12-20
+jamaica,Jamaica,JM,JAM,JAM,Central America & Caribbean,https://pastcustoms.com/expat/jamaica,31,70.0,treaty_only,true,false,46,,true,explicit_treaty_protection,true,,10,2026-12-20
+japan,Japan,JP,JPN,JPN,Asia,https://pastcustoms.com/expat/japan,17,85.0,both,true,true,24,22,false,explicit_treaty_protection,true,5155,9,2026-12-20
+jordan,Jordan,JO,JOR,JOR,Middle East,https://pastcustoms.com/expat/jordan,82,15.0,neither,false,false,,,false,local_exempt_or_zero_tax,false,,10,2026-12-20
+kenya,Kenya,KE,KEN,KEN,Africa,https://pastcustoms.com/expat/kenya,82,15.0,neither,false,false,,,true,no_treaty,false,4583,10,2026-12-20
+laos,Laos,LA,LAO,LAO,Asia,https://pastcustoms.com/expat/laos,101,0.0,neither,false,false,,,false,no_treaty,false,,10,2026-12-20
+latvia,Latvia,LV,LVA,LVA,Europe,https://pastcustoms.com/expat/latvia,31,70.0,treaty_only,true,false,29,,true,explicit_treaty_protection,true,4847,10,2026-12-20
+lithuania,Lithuania,LT,LTU,LTU,Europe,https://pastcustoms.com/expat/lithuania,31,70.0,treaty_only,true,false,29,,true,explicit_treaty_protection,true,,9,2026-12-20
+luxembourg,Luxembourg,LU,LUX,LUX,Europe,https://pastcustoms.com/expat/luxembourg,17,85.0,both,true,true,31,34,true,treaty_no_explicit_protection,true,2888,9,2026-12-20
+malaysia,Malaysia,MY,MYS,MYS,Asia,https://pastcustoms.com/expat/malaysia,56,30.0,neither,false,false,,,true,local_exempt_or_zero_tax,false,2000,10,2026-12-20
+malta,Malta,MT,MLT,MLT,Europe,https://pastcustoms.com/expat/malta,31,70.0,treaty_only,true,false,19,,true,explicit_treaty_protection,true,3739,11,2026-12-20
+mauritius,Mauritius,MU,MUS,MUS,Africa,https://pastcustoms.com/expat/mauritius,82,15.0,neither,false,false,,,true,no_treaty,false,1500,10,2026-12-20
+mexico,Mexico,MX,MEX,MEX,Central America & Caribbean,https://pastcustoms.com/expat/mexico,31,70.0,treaty_only,true,false,35,,true,explicit_treaty_protection,true,3973,10,2026-12-20
+monaco,Monaco,MC,MCO,MCO,Europe,https://pastcustoms.com/expat/monaco,56,30.0,neither,false,false,,,true,local_exempt_or_zero_tax,false,,10,2026-12-20
+mongolia,Mongolia,MN,MNG,MNG,Asia,https://pastcustoms.com/expat/mongolia,101,0.0,neither,false,false,,,false,no_treaty,false,,10,2026-12-20
+montenegro,Montenegro,ME,MNE,MNE,Europe,https://pastcustoms.com/expat/montenegro,101,0.0,neither,false,false,,,false,no_treaty,false,320,9,2026-12-20
+morocco,Morocco,MA,MAR,MAR,Africa,https://pastcustoms.com/expat/morocco,31,70.0,treaty_only,true,false,46,,true,explicit_treaty_protection,true,1159,10,2026-12-20
+namibia,Namibia,NA,NAM,NAM,Africa,https://pastcustoms.com/expat/namibia,82,15.0,neither,false,false,,,true,no_treaty,false,2000,10,2026-12-20
+nepal,Nepal,NP,NPL,NPL,Asia,https://pastcustoms.com/expat/nepal,101,0.0,neither,false,false,,,false,no_treaty,false,,10,2026-12-20
+netherlands,Netherlands,NL,NLD,NLD,Europe,https://pastcustoms.com/expat/netherlands,1,100.0,both,true,true,35,37,true,explicit_treaty_protection,true,,9,2026-12-20
+new-zealand,New Zealand,NZ,NZL,NZL,Oceania,https://pastcustoms.com/expat/new-zealand,31,70.0,treaty_only,true,false,45,,true,explicit_treaty_protection,true,2678,9,2026-12-20
+nicaragua,Nicaragua,NI,NIC,NIC,Central America & Caribbean,https://pastcustoms.com/expat/nicaragua,56,30.0,neither,false,false,,,true,local_exempt_or_zero_tax,false,1000,10,2026-12-20
+north-macedonia,North Macedonia,MK,MKD,MKD,Europe,https://pastcustoms.com/expat/north-macedonia,82,15.0,neither,false,false,,,true,no_treaty,false,,10,2026-12-20
+northern-ireland,Northern Ireland,GB,GBR,GBR-NIR,Europe,https://pastcustoms.com/expat/northern-ireland,17,85.0,both,true,true,26,42,false,explicit_treaty_protection,true,,9,2026-12-20
+norway,Norway,NO,NOR,NOR,Europe,https://pastcustoms.com/expat/norway,1,100.0,both,true,true,56,43,true,explicit_treaty_protection,true,,10,2026-12-20
+oman,Oman,OM,OMN,OMN,Middle East,https://pastcustoms.com/expat/oman,82,15.0,neither,false,false,,,false,local_exempt_or_zero_tax,false,,10,2026-12-20
+panama,Panama,PA,PAN,PAN,Central America & Caribbean,https://pastcustoms.com/expat/panama,56,30.0,neither,false,false,,,true,local_exempt_or_zero_tax,false,1000,11,2026-12-20
+paraguay,Paraguay,PY,PRY,PRY,South America,https://pastcustoms.com/expat/paraguay,56,30.0,neither,false,false,,,true,local_exempt_or_zero_tax,false,,10,2026-12-20
+peru,Peru,PE,PER,PER,South America,https://pastcustoms.com/expat/peru,101,0.0,neither,false,false,,,false,no_treaty,false,1000,11,2026-12-20
+philippines,Philippines,PH,PHL,PHL,Asia,https://pastcustoms.com/expat/philippines,31,70.0,treaty_only,true,false,51,,true,local_exempt_or_zero_tax,true,800,9,2026-12-20
+poland,Poland,PL,POL,POL,Europe,https://pastcustoms.com/expat/poland,17,85.0,both,true,true,53,18,false,explicit_treaty_protection,true,,10,2026-12-20
+portugal,Portugal,PT,PRT,PRT,Europe,https://pastcustoms.com/expat/portugal,1,100.0,both,true,true,33,38,true,explicit_treaty_protection,true,983,10,2026-12-20
+qatar,Qatar,QA,QAT,QAT,Middle East,https://pastcustoms.com/expat/qatar,82,15.0,neither,false,false,,,false,local_exempt_or_zero_tax,false,,10,2026-12-20
+romania,Romania,RO,ROU,ROU,Europe,https://pastcustoms.com/expat/romania,1,100.0,both,true,true,54,1,true,explicit_treaty_protection,true,5175,9,2026-12-20
+rwanda,Rwanda,RW,RWA,RWA,Africa,https://pastcustoms.com/expat/rwanda,101,0.0,neither,false,false,,,false,no_treaty,false,,10,2026-12-20
+saint-kitts-and-nevis,Saint Kitts and Nevis,KN,KNA,KNA,Central America & Caribbean,https://pastcustoms.com/expat/saint-kitts-and-nevis,56,30.0,neither,false,false,,,true,local_exempt_or_zero_tax,false,,10,2026-12-20
+saint-lucia,Saint Lucia,LC,LCA,LCA,Central America & Caribbean,https://pastcustoms.com/expat/saint-lucia,82,15.0,neither,false,false,,,false,local_exempt_or_zero_tax,false,,10,2026-12-20
+saudi-arabia,Saudi Arabia,SA,SAU,SAU,Middle East,https://pastcustoms.com/expat/saudi-arabia,82,15.0,neither,false,false,,,false,local_exempt_or_zero_tax,false,,10,2026-12-20
+scotland,Scotland,GB,GBR,GBR-SCT,Europe,https://pastcustoms.com/expat/scotland,17,85.0,both,true,true,26,42,false,explicit_treaty_protection,true,,9,2026-12-20
+serbia,Serbia,RS,SRB,SRB,Europe,https://pastcustoms.com/expat/serbia,101,0.0,neither,false,false,,,false,no_treaty,false,,10,2026-12-20
+singapore,Singapore,SG,SGP,SGP,Asia,https://pastcustoms.com/expat/singapore,56,30.0,neither,false,false,,,true,local_exempt_or_zero_tax,false,,9,2026-12-20
+slovakia,Slovakia,SK,SVK,SVK,Europe,https://pastcustoms.com/expat/slovakia,1,100.0,both,true,true,34,13,true,explicit_treaty_protection,true,,8,2026-12-20
+slovenia,Slovenia,SI,SVN,SVN,Europe,https://pastcustoms.com/expat/slovenia,1,100.0,both,true,true,28,8,true,explicit_treaty_protection,true,3418,9,2026-12-20
+south-africa,South Africa,ZA,ZAF,ZAF,Africa,https://pastcustoms.com/expat/south-africa,49,55.0,treaty_only,true,false,29,,true,treaty_no_explicit_protection,true,3052,10,2026-12-20
+south-korea,South Korea,KR,KOR,KOR,Asia,https://pastcustoms.com/expat/south-korea,1,100.0,both,true,true,51,26,true,explicit_treaty_protection,true,5476,9,2026-12-20
+spain,Spain,ES,ESP,ESP,Europe,https://pastcustoms.com/expat/spain,17,85.0,both,true,true,37,39,false,explicit_treaty_protection,true,2564,11,2026-12-20
+sri-lanka,Sri Lanka,LK,LKA,LKA,Asia,https://pastcustoms.com/expat/sri-lanka,53,40.0,treaty_only,true,false,23,,false,treaty_no_explicit_protection,true,1500,10,2026-12-20
+sweden,Sweden,SE,SWE,SWE,Europe,https://pastcustoms.com/expat/sweden,1,100.0,both,true,true,33,40,true,explicit_treaty_protection,true,,9,2026-12-20
+switzerland,Switzerland,CH,CHE,CHE,Europe,https://pastcustoms.com/expat/switzerland,17,85.0,both,true,true,31,47,false,explicit_treaty_protection,true,,10,2026-12-20
+taiwan,Taiwan,TW,TWN,TWN,Asia,https://pastcustoms.com/expat/taiwan,56,30.0,neither,false,false,,,true,local_exempt_or_zero_tax,false,3333,9,2026-12-20
+tanzania,Tanzania,TZ,TZA,TZA,Africa,https://pastcustoms.com/expat/tanzania,82,15.0,neither,false,false,,,true,no_treaty,false,,10,2026-12-20
+thailand,Thailand,TH,THA,THA,Asia,https://pastcustoms.com/expat/thailand,31,70.0,treaty_only,true,false,31,,true,local_exempt_or_zero_tax,true,1898,10,2026-12-20
+trinidad-and-tobago,Trinidad and Tobago,TT,TTO,TTO,Central America & Caribbean,https://pastcustoms.com/expat/trinidad-and-tobago,49,55.0,treaty_only,true,false,57,,true,treaty_no_explicit_protection,true,,10,2026-12-20
+turkey,Turkey,TR,TUR,TUR,Europe,https://pastcustoms.com/expat/turkey,31,70.0,treaty_only,true,false,31,,true,explicit_treaty_protection,true,3000,10,2026-12-20
+turks-and-caicos,Turks and Caicos,TC,TCA,TCA,Central America & Caribbean,https://pastcustoms.com/expat/turks-and-caicos,56,30.0,neither,false,false,,,true,local_exempt_or_zero_tax,false,,10,2026-12-20
+united-arab-emirates,United Arab Emirates,AE,ARE,ARE,Middle East,https://pastcustoms.com/expat/united-arab-emirates,56,30.0,neither,false,false,,,true,local_exempt_or_zero_tax,false,3500,9,2026-12-20
+uruguay,Uruguay,UY,URY,URY,South America,https://pastcustoms.com/expat/uruguay,48,60.0,totalization_only,false,true,,9,true,local_exempt_or_zero_tax,false,,11,2026-12-20
+vietnam,Vietnam,VN,VNM,VNM,Asia,https://pastcustoms.com/expat/vietnam,82,15.0,neither,false,false,,,false,local_exempt_or_zero_tax,false,,9,2026-12-20
+wales,Wales,GB,GBR,GBR-WLS,Europe,https://pastcustoms.com/expat/wales,17,85.0,both,true,true,26,42,false,explicit_treaty_protection,true,,9,2026-12-20
