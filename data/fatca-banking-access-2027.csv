@@ -1,0 +1,114 @@
+slug,country,iso2,iso3,iso3_unit,region,hub_url,banking_access_rank,access_score,iga_class,fatca_friction_tier,friction_score,non_resident_account_possible,eu_basic_payment_account_right,local_tax_id_required,days_to_open_mid,us_income_tax_treaty,price_level_index_us_100,receipts_count,oldest_verified_date
+albania,Albania,AL,ALB,ALB,Europe,https://pastcustoms.com/expat/albania,87,20.0,No IGA,Moderate,4.0,false,true,Yes,6.5,false,54.3,9,2026-12-20
+andorra,Andorra,AD,AND,AND,Europe,https://pastcustoms.com/expat/andorra,107,0.0,No IGA,High,5.0,false,true,Yes,60.0,false,75.6,9,2026-12-20
+antigua-and-barbuda,Antigua and Barbuda,AG,ATG,ATG,Central America & Caribbean,https://pastcustoms.com/expat/antigua-and-barbuda,87,20.0,Model 1,Moderate,4.0,false,true,Yes,22.0,false,81.2,9,2026-12-20
+argentina,Argentina,AR,ARG,ARG,South America,https://pastcustoms.com/expat/argentina,105,15.0,Model 1,High,4.0,false,false,Yes,15.5,false,45.3,8,2026-12-20
+armenia,Armenia,AM,ARM,ARM,Europe,https://pastcustoms.com/expat/armenia,2,85.0,Model 2,Low,2.0,true,false,No,3.0,true,41.0,7,2026-12-20
+aruba,Aruba,AW,ABW,ABW,Central America & Caribbean,https://pastcustoms.com/expat/aruba,44,45.0,Model 1,Moderate,3.0,false,true,Yes,14.0,false,84.5,9,2026-12-20
+australia,Australia,AU,AUS,AUS,Oceania,https://pastcustoms.com/expat/australia,10,75.0,Model 1,Low,2.0,true,false,Yes,3.0,true,94.4,8,2026-12-20
+austria,Austria,AT,AUT,AUT,Europe,https://pastcustoms.com/expat/austria,77,30.0,Model 2,High,4.0,false,true,Partial,9.5,true,84.8,9,2026-12-20
+bahamas,Bahamas,BS,BHS,BHS,Central America & Caribbean,https://pastcustoms.com/expat/bahamas,87,20.0,Model 1,Moderate,4.0,false,true,Yes,15.5,false,109.0,9,2026-12-20
+bahrain,Bahrain,BH,BHR,BHR,Middle East,https://pastcustoms.com/expat/bahrain,87,20.0,Model 1,Low,4.0,false,true,Yes,6.5,false,48.8,9,2026-12-20
+barbados,Barbados,BB,BRB,BRB,Central America & Caribbean,https://pastcustoms.com/expat/barbados,87,20.0,Model 1,Moderate,4.0,false,true,Yes,21.0,true,131.9,9,2026-12-20
+belgium,Belgium,BE,BEL,BEL,Europe,https://pastcustoms.com/expat/belgium,87,20.0,Model 1,High,4.0,false,true,Yes,10.5,true,87.2,9,2026-12-20
+belize,Belize,BZ,BLZ,BLZ,Central America & Caribbean,https://pastcustoms.com/expat/belize,74,35.0,No IGA,High,4.0,true,false,No,22.0,false,54.4,8,2026-12-20
+bermuda,Bermuda,BM,BMU,BMU,Central America & Caribbean,https://pastcustoms.com/expat/bermuda,87,20.0,Model 2,Moderate,4.0,false,true,Yes,31.5,false,144.1,9,2026-12-20
+bolivia,Bolivia,BO,BOL,BOL,South America,https://pastcustoms.com/expat/bolivia,107,0.0,No IGA,High,5.0,false,false,No,15.5,false,39.1,8,2026-12-20
+bosnia-and-herzegovina,Bosnia and Herzegovina,BA,BIH,BIH,Europe,https://pastcustoms.com/expat/bosnia-and-herzegovina,44,45.0,No IGA,Moderate,3.0,false,true,Yes,9.5,false,44.3,9,2026-12-20
+brazil,Brazil,BR,BRA,BRA,South America,https://pastcustoms.com/expat/brazil,67,40.0,Model 1,Moderate,3.0,false,false,Yes,9.5,false,46.2,8,2026-12-20
+bulgaria,Bulgaria,BG,BGR,BGR,Europe,https://pastcustoms.com/expat/bulgaria,26,55.0,Model 1,Moderate,3.0,true,true,Yes,6.5,true,23.9,9,2026-12-20
+cambodia,Cambodia,KH,KHM,KHM,Asia,https://pastcustoms.com/expat/cambodia,15,70.0,Model 1,Low,2.0,false,true,Yes,2.0,false,36.7,9,2026-12-20
+canada,Canada,CA,CAN,CAN,North America,https://pastcustoms.com/expat/canada,1,100.0,Model 1,Low,1.0,true,false,Yes,2.0,true,90.2,8,2026-12-20
+cape-verde,Cape Verde,CV,CPV,CPV,Africa,https://pastcustoms.com/expat/cape-verde,87,20.0,Model 1,Low,4.0,false,true,Yes,6.5,false,54.1,9,2026-12-20
+cayman-islands,Cayman Islands,KY,CYM,CYM,Central America & Caribbean,https://pastcustoms.com/expat/cayman-islands,87,20.0,Model 1,Moderate,4.0,false,true,Yes,21.0,false,140.1,9,2026-12-20
+chile,Chile,CL,CHL,CHL,South America,https://pastcustoms.com/expat/chile,67,40.0,Model 2,Moderate,3.0,false,false,Yes,11.0,true,51.2,8,2026-12-20
+colombia,Colombia,CO,COL,COL,South America,https://pastcustoms.com/expat/colombia,34,50.0,Model 1,Moderate,3.0,false,false,Partial,7.5,false,41.1,8,2026-12-20
+costa-rica,Costa Rica,CR,CRI,CRI,Central America & Caribbean,https://pastcustoms.com/expat/costa-rica,74,35.0,Model 1,High,4.0,true,false,Partial,15.5,false,62.5,8,2026-12-20
+croatia,Croatia,HR,HRV,HRV,Europe,https://pastcustoms.com/expat/croatia,26,55.0,Model 1,Moderate,3.0,true,true,Yes,5.0,false,58.8,9,2026-12-20
+curacao,Curacao,CW,CUW,CUW,Central America & Caribbean,https://pastcustoms.com/expat/curacao,44,45.0,Model 1,Moderate,3.0,false,true,Yes,19.0,false,78.7,9,2026-12-20
+cyprus,Cyprus,CY,CYP,CYP,Europe,https://pastcustoms.com/expat/cyprus,26,55.0,Model 1,Moderate,3.0,true,true,Yes,14.0,true,66.9,9,2026-12-20
+czech-republic,Czech Republic,CZ,CZE,CZE,Europe,https://pastcustoms.com/expat/czech-republic,26,55.0,Model 1,Moderate,3.0,false,true,No,5.0,true,67.0,9,2026-12-20
+denmark,Denmark,DK,DNK,DNK,Europe,https://pastcustoms.com/expat/denmark,44,45.0,Model 1,Moderate,3.0,false,true,Yes,15.5,true,104.5,9,2026-12-20
+dominica,Dominica,DM,DMA,DMA,Central America & Caribbean,https://pastcustoms.com/expat/dominica,44,45.0,Model 1,Moderate,3.0,false,true,Yes,10.5,false,57.7,9,2026-12-20
+dominican-republic,Dominican Republic,DO,DOM,DOM,Central America & Caribbean,https://pastcustoms.com/expat/dominican-republic,2,85.0,Model 1,Moderate,2.0,true,false,No,7.5,false,38.4,8,2026-12-20
+ecuador,Ecuador,EC,ECU,ECU,South America,https://pastcustoms.com/expat/ecuador,34,50.0,No IGA,Moderate,3.0,false,false,Partial,9.5,false,44.2,8,2026-12-20
+egypt,Egypt,EG,EGY,EGY,Africa,https://pastcustoms.com/expat/egypt,107,0.0,No IGA,Moderate,5.0,false,true,Yes,22.0,true,15.7,9,2026-12-20
+el-salvador,El Salvador,SV,SLV,SLV,Central America & Caribbean,https://pastcustoms.com/expat/el-salvador,44,45.0,No IGA,Low,3.0,false,true,Yes,10.5,false,46.9,9,2026-12-20
+england,England,GB,GBR,GBR-ENG,Europe,https://pastcustoms.com/expat/england,10,75.0,Model 1,Moderate,2.0,false,false,No,3.0,true,92.4,8,2026-12-20
+estonia,Estonia,EE,EST,EST,Europe,https://pastcustoms.com/expat/estonia,87,20.0,Model 1,High,4.0,false,true,Yes,9.5,true,75.9,9,2026-12-20
+fiji,Fiji,FJ,FJI,FJI,Oceania,https://pastcustoms.com/expat/fiji,44,45.0,No IGA,Moderate,3.0,false,true,Yes,9.5,false,38.7,9,2026-12-20
+finland,Finland,FI,FIN,FIN,Europe,https://pastcustoms.com/expat/finland,44,45.0,Model 1,Moderate,3.0,false,true,Yes,15.5,true,90.6,9,2026-12-20
+france,France,FR,FRA,FRA,Europe,https://pastcustoms.com/expat/france,67,40.0,Model 1,High,4.0,true,true,No,11.0,true,82.8,9,2026-12-20
+georgia,Georgia,GE,GEO,GEO,Europe,https://pastcustoms.com/expat/georgia,2,85.0,Model 1,Low,2.0,true,false,No,2.0,true,39.7,8,2026-12-20
+germany,Germany,DE,DEU,DEU,Europe,https://pastcustoms.com/expat/germany,77,30.0,Model 1,High,4.0,false,true,Partial,9.5,true,81.2,9,2026-12-20
+ghana,Ghana,GH,GHA,GHA,Africa,https://pastcustoms.com/expat/ghana,44,45.0,No IGA,Low,3.0,false,true,Yes,14.0,false,41.8,9,2026-12-20
+greece,Greece,GR,GRC,GRC,Europe,https://pastcustoms.com/expat/greece,77,30.0,Model 1,High,4.0,true,true,Yes,14.0,true,65.5,9,2026-12-20
+grenada,Grenada,GD,GRD,GRD,Central America & Caribbean,https://pastcustoms.com/expat/grenada,87,20.0,Model 1,Low,4.0,false,true,Yes,10.5,false,61.8,9,2026-12-20
+guatemala,Guatemala,GT,GTM,GTM,Central America & Caribbean,https://pastcustoms.com/expat/guatemala,34,50.0,No IGA,Moderate,3.0,false,false,Partial,10.5,false,44.7,8,2026-12-20
+honduras,Honduras,HN,HND,HND,Central America & Caribbean,https://pastcustoms.com/expat/honduras,67,40.0,Model 1,Moderate,3.0,false,false,Yes,10.5,false,48.6,8,2026-12-20
+hong-kong,Hong Kong,HK,HKG,HKG,Asia,https://pastcustoms.com/expat/hong-kong,2,85.0,Model 2,Low,2.0,true,false,No,4.0,false,74.0,7,2026-12-20
+hungary,Hungary,HU,HUN,HUN,Europe,https://pastcustoms.com/expat/hungary,26,55.0,Model 1,Moderate,3.0,false,true,Partial,5.0,false,57.9,10,2026-12-20
+iceland,Iceland,IS,ISL,ISL,Europe,https://pastcustoms.com/expat/iceland,77,30.0,Model 1,Moderate,4.0,true,true,Yes,9.5,true,129.7,9,2026-12-20
+india,India,IN,IND,IND,Asia,https://pastcustoms.com/expat/india,87,20.0,Model 1,Moderate,4.0,false,true,Yes,9.5,true,22.8,9,2026-12-20
+indonesia,Indonesia,ID,IDN,IDN,Asia,https://pastcustoms.com/expat/indonesia,34,50.0,Model 1,Moderate,3.0,false,false,Partial,6.5,true,30.7,8,2026-12-20
+ireland,Ireland,IE,IRL,IRL,Europe,https://pastcustoms.com/expat/ireland,6,80.0,Model 1,Moderate,2.0,false,true,No,5.0,true,102.1,9,2026-12-20
+israel,Israel,IL,ISR,ISR,Middle East,https://pastcustoms.com/expat/israel,44,45.0,Model 1,Moderate,3.0,false,true,Yes,6.5,true,105.9,9,2026-12-20
+italy,Italy,IT,ITA,ITA,Europe,https://pastcustoms.com/expat/italy,26,55.0,Model 1,Moderate,3.0,true,true,Yes,9.5,true,72.9,9,2026-12-20
+jamaica,Jamaica,JM,JAM,JAM,Central America & Caribbean,https://pastcustoms.com/expat/jamaica,87,20.0,Model 1,High,4.0,false,true,Yes,31.5,true,61.7,9,2026-12-20
+japan,Japan,JP,JPN,JPN,Asia,https://pastcustoms.com/expat/japan,105,15.0,Model 2,High,4.0,false,false,Yes,9.5,true,69.0,8,2026-12-20
+jordan,Jordan,JO,JOR,JOR,Middle East,https://pastcustoms.com/expat/jordan,44,45.0,No IGA,Low,3.0,false,true,Yes,5.0,false,44.8,9,2026-12-20
+kenya,Kenya,KE,KEN,KEN,Africa,https://pastcustoms.com/expat/kenya,44,45.0,No IGA,Low,3.0,false,true,Yes,10.5,false,34.8,9,2026-12-20
+laos,Laos,LA,LAO,LAO,Asia,https://pastcustoms.com/expat/laos,87,20.0,No IGA,Moderate,4.0,false,true,Yes,5.0,false,28.7,9,2026-12-20
+latvia,Latvia,LV,LVA,LVA,Europe,https://pastcustoms.com/expat/latvia,77,30.0,Model 1,High,4.0,false,true,Partial,11.0,true,62.4,9,2026-12-20
+lithuania,Lithuania,LT,LTU,LTU,Europe,https://pastcustoms.com/expat/lithuania,77,30.0,Model 1,High,4.0,false,true,Partial,11.0,true,62.1,9,2026-12-20
+luxembourg,Luxembourg,LU,LUX,LUX,Europe,https://pastcustoms.com/expat/luxembourg,20,60.0,Model 1,Moderate,3.0,true,false,No,9.5,true,98.6,8,2026-12-20
+malaysia,Malaysia,MY,MYS,MYS,Asia,https://pastcustoms.com/expat/malaysia,34,50.0,Model 1,Moderate,3.0,false,false,Partial,6.5,false,33.4,8,2026-12-20
+malta,Malta,MT,MLT,MLT,Europe,https://pastcustoms.com/expat/malta,77,30.0,Model 1,High,4.0,false,true,Partial,22.0,true,69.0,9,2026-12-20
+mauritius,Mauritius,MU,MUS,MUS,Africa,https://pastcustoms.com/expat/mauritius,44,45.0,Model 1,Low,3.0,false,true,Yes,9.5,false,43.7,9,2026-12-20
+mexico,Mexico,MX,MEX,MEX,Central America & Caribbean,https://pastcustoms.com/expat/mexico,10,75.0,Model 1,Low,2.0,true,false,Yes,3.0,true,58.8,8,2026-12-20
+monaco,Monaco,MC,MCO,MCO,Europe,https://pastcustoms.com/expat/monaco,107,0.0,No IGA,High,5.0,false,true,Yes,60.0,false,,9,2026-12-20
+mongolia,Mongolia,MN,MNG,MNG,Asia,https://pastcustoms.com/expat/mongolia,44,45.0,No IGA,Moderate,3.0,false,true,Yes,3.5,false,33.3,9,2026-12-20
+montenegro,Montenegro,ME,MNE,MNE,Europe,https://pastcustoms.com/expat/montenegro,84,25.0,Model 1,High,4.0,false,false,No,10.0,false,49.5,8,2026-12-20
+morocco,Morocco,MA,MAR,MAR,Africa,https://pastcustoms.com/expat/morocco,87,20.0,No IGA,Moderate,4.0,false,true,Yes,14.0,true,42.3,9,2026-12-20
+namibia,Namibia,NA,NAM,NAM,Africa,https://pastcustoms.com/expat/namibia,44,45.0,No IGA,Low,3.0,false,true,Yes,10.5,false,41.3,9,2026-12-20
+nepal,Nepal,NP,NPL,NPL,Asia,https://pastcustoms.com/expat/nepal,107,0.0,No IGA,High,5.0,false,true,Yes,9.5,false,28.6,9,2026-12-20
+netherlands,Netherlands,NL,NLD,NLD,Europe,https://pastcustoms.com/expat/netherlands,87,20.0,Model 1,High,4.0,false,true,Yes,6.5,true,86.7,9,2026-12-20
+new-zealand,New Zealand,NZ,NZL,NZL,Oceania,https://pastcustoms.com/expat/new-zealand,10,75.0,Model 1,Low,2.0,true,false,Yes,4.5,true,88.9,8,2026-12-20
+nicaragua,Nicaragua,NI,NIC,NIC,Central America & Caribbean,https://pastcustoms.com/expat/nicaragua,44,45.0,No IGA,Moderate,3.0,false,true,Yes,14.0,false,37.0,9,2026-12-20
+north-macedonia,North Macedonia,MK,MKD,MKD,Europe,https://pastcustoms.com/expat/north-macedonia,44,45.0,No IGA,Moderate,3.0,false,true,Yes,6.5,false,41.0,9,2026-12-20
+northern-ireland,Northern Ireland,GB,GBR,GBR-NIR,Europe,https://pastcustoms.com/expat/northern-ireland,20,60.0,Model 1,Moderate,3.0,true,false,No,4.0,true,92.4,8,2026-12-20
+norway,Norway,NO,NOR,NOR,Europe,https://pastcustoms.com/expat/norway,67,40.0,Model 1,Moderate,3.0,false,false,Yes,15.5,true,96.2,8,2026-12-20
+oman,Oman,OM,OMN,OMN,Middle East,https://pastcustoms.com/expat/oman,15,70.0,No IGA,Low,2.0,false,true,Yes,4.5,false,47.3,9,2026-12-20
+panama,Panama,PA,PAN,PAN,Central America & Caribbean,https://pastcustoms.com/expat/panama,74,35.0,Model 1,High,4.0,true,false,No,22.0,false,49.7,8,2026-12-20
+paraguay,Paraguay,PY,PRY,PRY,South America,https://pastcustoms.com/expat/paraguay,34,50.0,Model 2,Moderate,3.0,false,false,Partial,11.0,false,38.1,8,2026-12-20
+peru,Peru,PE,PER,PER,South America,https://pastcustoms.com/expat/peru,34,50.0,Model 1,Moderate,3.0,false,false,Partial,7.5,false,54.0,8,2026-12-20
+philippines,Philippines,PH,PHL,PHL,Asia,https://pastcustoms.com/expat/philippines,34,50.0,Model 1,Moderate,3.0,false,false,No,6.5,true,35.7,8,2026-12-20
+poland,Poland,PL,POL,POL,Europe,https://pastcustoms.com/expat/poland,6,80.0,Model 1,Moderate,2.0,false,true,Partial,4.5,true,54.9,9,2026-12-20
+portugal,Portugal,PT,PRT,PRT,Europe,https://pastcustoms.com/expat/portugal,6,80.0,Model 1,Moderate,2.0,true,true,Yes,6.5,true,64.9,9,2026-12-20
+qatar,Qatar,QA,QAT,QAT,Middle East,https://pastcustoms.com/expat/qatar,15,70.0,Model 1,Low,2.0,false,true,Yes,3.5,false,75.7,9,2026-12-20
+romania,Romania,RO,ROU,ROU,Europe,https://pastcustoms.com/expat/romania,44,45.0,Model 1,Moderate,3.0,false,true,Yes,6.5,true,48.8,9,2026-12-20
+rwanda,Rwanda,RW,RWA,RWA,Africa,https://pastcustoms.com/expat/rwanda,44,45.0,No IGA,Low,3.0,false,true,Yes,6.5,false,26.1,9,2026-12-20
+saint-kitts-and-nevis,Saint Kitts and Nevis,KN,KNA,KNA,Central America & Caribbean,https://pastcustoms.com/expat/saint-kitts-and-nevis,44,45.0,Model 1,Moderate,3.0,false,true,Yes,15.5,false,79.5,9,2026-12-20
+saint-lucia,Saint Lucia,LC,LCA,LCA,Central America & Caribbean,https://pastcustoms.com/expat/saint-lucia,87,20.0,Model 1,Moderate,4.0,false,true,Yes,21.0,false,59.1,9,2026-12-20
+saudi-arabia,Saudi Arabia,SA,SAU,SAU,Middle East,https://pastcustoms.com/expat/saudi-arabia,15,70.0,Model 1,Low,2.0,false,true,Yes,2.0,false,49.9,9,2026-12-20
+scotland,Scotland,GB,GBR,GBR-SCT,Europe,https://pastcustoms.com/expat/scotland,20,60.0,Model 1,Moderate,3.0,true,false,No,4.0,true,92.4,8,2026-12-20
+serbia,Serbia,RS,SRB,SRB,Europe,https://pastcustoms.com/expat/serbia,84,25.0,Model 1,Moderate,4.0,false,false,No,8.5,false,50.9,7,2026-12-20
+singapore,Singapore,SG,SGP,SGP,Asia,https://pastcustoms.com/expat/singapore,19,65.0,Model 1,Low,2.0,false,false,Yes,3.0,false,78.3,8,2026-12-20
+slovakia,Slovakia,SK,SVK,SVK,Europe,https://pastcustoms.com/expat/slovakia,20,60.0,Model 1,Moderate,3.0,true,false,No,6.5,true,63.9,7,2026-12-20
+slovenia,Slovenia,SI,SVN,SVN,Europe,https://pastcustoms.com/expat/slovenia,26,55.0,Model 1,Moderate,3.0,true,true,Yes,6.5,true,67.0,9,2026-12-20
+south-africa,South Africa,ZA,ZAF,ZAF,Africa,https://pastcustoms.com/expat/south-africa,26,55.0,Model 1,Low,3.0,true,true,Yes,9.5,true,43.3,9,2026-12-20
+south-korea,South Korea,KR,KOR,KOR,Asia,https://pastcustoms.com/expat/south-korea,67,40.0,Model 1,Moderate,3.0,false,false,Yes,3.0,true,61.9,8,2026-12-20
+spain,Spain,ES,ESP,ESP,Europe,https://pastcustoms.com/expat/spain,6,80.0,Model 1,Moderate,2.0,true,true,Yes,6.5,true,68.7,9,2026-12-20
+sri-lanka,Sri Lanka,LK,LKA,LKA,Asia,https://pastcustoms.com/expat/sri-lanka,87,20.0,No IGA,Moderate,4.0,false,true,Yes,9.5,true,27.0,9,2026-12-20
+sweden,Sweden,SE,SWE,SWE,Europe,https://pastcustoms.com/expat/sweden,44,45.0,Model 1,Moderate,3.0,false,true,Yes,15.5,true,90.5,9,2026-12-20
+switzerland,Switzerland,CH,CHE,CHE,Europe,https://pastcustoms.com/expat/switzerland,107,0.0,Model 2,High,5.0,false,false,No,11.0,true,128.2,8,2026-12-20
+taiwan,Taiwan,TW,TWN,TWN,Asia,https://pastcustoms.com/expat/taiwan,67,40.0,Model 2,Moderate,3.0,false,false,Yes,4.5,false,,8,2026-12-20
+tanzania,Tanzania,TZ,TZA,TZA,Africa,https://pastcustoms.com/expat/tanzania,44,45.0,No IGA,Moderate,3.0,false,true,Yes,9.5,false,25.3,9,2026-12-20
+thailand,Thailand,TH,THA,THA,Asia,https://pastcustoms.com/expat/thailand,34,50.0,Model 1,Moderate,3.0,false,false,No,3.0,true,32.3,8,2026-12-20
+trinidad-and-tobago,Trinidad and Tobago,TT,TTO,TTO,Central America & Caribbean,https://pastcustoms.com/expat/trinidad-and-tobago,107,0.0,Model 1,High,5.0,false,true,Yes,31.5,true,56.9,9,2026-12-20
+turkey,Turkey,TR,TUR,TUR,Europe,https://pastcustoms.com/expat/turkey,34,50.0,Model 1,Moderate,3.0,true,false,Yes,4.5,true,45.0,8,2026-12-20
+turks-and-caicos,Turks and Caicos,TC,TCA,TCA,Central America & Caribbean,https://pastcustoms.com/expat/turks-and-caicos,44,45.0,Model 1,Low,3.0,false,true,Yes,14.0,false,131.7,9,2026-12-20
+united-arab-emirates,United Arab Emirates,AE,ARE,ARE,Middle East,https://pastcustoms.com/expat/united-arab-emirates,10,75.0,Model 1,Low,2.0,false,false,No,4.5,false,68.8,8,2026-12-20
+uruguay,Uruguay,UY,URY,URY,South America,https://pastcustoms.com/expat/uruguay,20,60.0,No IGA,Moderate,3.0,true,false,No,11.0,false,72.5,8,2026-12-20
+vietnam,Vietnam,VN,VNM,VNM,Asia,https://pastcustoms.com/expat/vietnam,84,25.0,Model 1,High,4.0,false,false,No,9.5,false,29.6,8,2026-12-20
+wales,Wales,GB,GBR,GBR-WLS,Europe,https://pastcustoms.com/expat/wales,20,60.0,Model 1,Moderate,3.0,true,false,No,4.0,true,92.4,8,2026-12-20
