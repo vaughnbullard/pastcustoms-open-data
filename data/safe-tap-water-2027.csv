@@ -1,0 +1,114 @@
+slug,country,iso2,iso3,iso3_unit,region,hub_url,water_safety_rank,safely_managed_drinking_water_pct,basic_water_pct,water_safety_tier,price_level_index_us_100,external_geo_level,uk_national_proxy,receipts_count,oldest_verified_date
+albania,Albania,AL,ALB,ALB,Europe,https://pastcustoms.com/expat/albania,62,70.8,95.1,Caution (<75%),54.3,country,false,4,2026-12-20
+andorra,Andorra,AD,AND,AND,Europe,https://pastcustoms.com/expat/andorra,46,90.6,100.0,Moderate (75-94%),75.6,country,false,4,2026-12-20
+antigua-and-barbuda,Antigua and Barbuda,AG,ATG,ATG,Central America & Caribbean,https://pastcustoms.com/expat/antigua-and-barbuda,,,98.9,Basic Only Reported,81.2,country,false,4,2026-12-20
+argentina,Argentina,AR,ARG,ARG,South America,https://pastcustoms.com/expat/argentina,,,,,45.3,country,false,4,2026-12-20
+armenia,Armenia,AM,ARM,ARM,Europe,https://pastcustoms.com/expat/armenia,54,82.1,99.9,Moderate (75-94%),41.0,country,false,4,2026-12-20
+aruba,Aruba,AW,ABW,ABW,Central America & Caribbean,https://pastcustoms.com/expat/aruba,,,,,84.5,country,false,4,2026-12-20
+australia,Australia,AU,AUS,AUS,Oceania,https://pastcustoms.com/expat/australia,,,100.0,Basic Only Reported,94.4,country,false,4,2026-12-20
+austria,Austria,AT,AUT,AUT,Europe,https://pastcustoms.com/expat/austria,29,98.9,100.0,High (>=95%),84.8,country,false,4,2026-12-20
+bahamas,Bahamas,BS,BHS,BHS,Central America & Caribbean,https://pastcustoms.com/expat/bahamas,,,,,109.0,country,false,4,2026-12-20
+bahrain,Bahrain,BH,BHR,BHR,Middle East,https://pastcustoms.com/expat/bahrain,28,98.9,99.9,High (>=95%),48.8,country,false,4,2026-12-20
+barbados,Barbados,BB,BRB,BRB,Central America & Caribbean,https://pastcustoms.com/expat/barbados,,,99.2,Basic Only Reported,131.9,country,false,4,2026-12-20
+belgium,Belgium,BE,BEL,BEL,Europe,https://pastcustoms.com/expat/belgium,22,99.5,100.0,High (>=95%),87.2,country,false,4,2026-12-20
+belize,Belize,BZ,BLZ,BLZ,Central America & Caribbean,https://pastcustoms.com/expat/belize,,,94.8,Basic Only Reported,54.4,country,false,4,2026-12-20
+bermuda,Bermuda,BM,BMU,BMU,Central America & Caribbean,https://pastcustoms.com/expat/bermuda,,,100.0,Basic Only Reported,144.1,country,false,4,2026-12-20
+bolivia,Bolivia,BO,BOL,BOL,South America,https://pastcustoms.com/expat/bolivia,,,93.4,Basic Only Reported,39.1,country,false,4,2026-12-20
+bosnia-and-herzegovina,Bosnia and Herzegovina,BA,BIH,BIH,Europe,https://pastcustoms.com/expat/bosnia-and-herzegovina,51,86.4,96.1,Moderate (75-94%),44.3,country,false,4,2026-12-20
+brazil,Brazil,BR,BRA,BRA,South America,https://pastcustoms.com/expat/brazil,49,88.6,100.0,Moderate (75-94%),46.2,country,false,4,2026-12-20
+bulgaria,Bulgaria,BG,BGR,BGR,Europe,https://pastcustoms.com/expat/bulgaria,40,96.2,99.2,High (>=95%),23.9,country,false,4,2026-12-20
+cambodia,Cambodia,KH,KHM,KHM,Asia,https://pastcustoms.com/expat/cambodia,83,30.0,82.8,Caution (<75%),36.7,country,false,4,2026-12-20
+canada,Canada,CA,CAN,CAN,North America,https://pastcustoms.com/expat/canada,35,96.9,98.3,High (>=95%),90.2,country,false,4,2026-12-20
+cape-verde,Cape Verde,CV,CPV,CPV,Africa,https://pastcustoms.com/expat/cape-verde,,,92.3,Basic Only Reported,54.1,country,false,4,2026-12-20
+cayman-islands,Cayman Islands,KY,CYM,CYM,Central America & Caribbean,https://pastcustoms.com/expat/cayman-islands,,,95.5,Basic Only Reported,140.1,country,false,4,2026-12-20
+chile,Chile,CL,CHL,CHL,South America,https://pastcustoms.com/expat/chile,33,97.8,99.1,High (>=95%),51.2,country,false,4,2026-12-20
+colombia,Colombia,CO,COL,COL,South America,https://pastcustoms.com/expat/colombia,61,74.3,97.1,Caution (<75%),41.1,country,false,4,2026-12-20
+costa-rica,Costa Rica,CR,CRI,CRI,Central America & Caribbean,https://pastcustoms.com/expat/costa-rica,56,80.5,99.8,Moderate (75-94%),62.5,country,false,4,2026-12-20
+croatia,Croatia,HR,HRV,HRV,Europe,https://pastcustoms.com/expat/croatia,50,87.3,99.9,Moderate (75-94%),58.8,country,false,4,2026-12-20
+curacao,Curacao,CW,CUW,CUW,Central America & Caribbean,https://pastcustoms.com/expat/curacao,,,100.0,Basic Only Reported,78.7,country,false,4,2026-12-20
+cyprus,Cyprus,CY,CYP,CYP,Europe,https://pastcustoms.com/expat/cyprus,16,99.7,99.7,High (>=95%),66.9,country,false,4,2026-12-20
+czech-republic,Czech Republic,CZ,CZE,CZE,Europe,https://pastcustoms.com/expat/czech-republic,32,98.1,98.7,High (>=95%),67.0,country,false,4,2026-12-20
+denmark,Denmark,DK,DNK,DNK,Europe,https://pastcustoms.com/expat/denmark,8,99.9,100.0,High (>=95%),104.5,country,false,4,2026-12-20
+dominica,Dominica,DM,DMA,DMA,Central America & Caribbean,https://pastcustoms.com/expat/dominica,,,97.0,Basic Only Reported,57.7,country,false,4,2026-12-20
+dominican-republic,Dominican Republic,DO,DOM,DOM,Central America & Caribbean,https://pastcustoms.com/expat/dominican-republic,75,45.3,97.5,Caution (<75%),38.4,country,false,4,2026-12-20
+ecuador,Ecuador,EC,ECU,ECU,South America,https://pastcustoms.com/expat/ecuador,64,69.9,92.1,Caution (<75%),44.2,country,false,4,2026-12-20
+egypt,Egypt,EG,EGY,EGY,Africa,https://pastcustoms.com/expat/egypt,58,78.9,97.3,Moderate (75-94%),15.7,country,false,4,2026-12-20
+el-salvador,El Salvador,SV,SLV,SLV,Central America & Caribbean,https://pastcustoms.com/expat/el-salvador,,,91.6,Basic Only Reported,46.9,country,false,4,2026-12-20
+england,England,GB,GBR,GBR-ENG,Europe,https://pastcustoms.com/expat/england,11,99.8,100.0,High (>=95%),92.4,sovereign (UK-wide),true,4,2026-12-20
+estonia,Estonia,EE,EST,EST,Europe,https://pastcustoms.com/expat/estonia,27,98.9,100.0,High (>=95%),75.9,country,false,4,2026-12-20
+fiji,Fiji,FJ,FJI,FJI,Oceania,https://pastcustoms.com/expat/fiji,79,42.1,95.6,Caution (<75%),38.7,country,false,4,2026-12-20
+finland,Finland,FI,FIN,FIN,Europe,https://pastcustoms.com/expat/finland,19,99.6,100.0,High (>=95%),90.6,country,false,4,2026-12-20
+france,France,FR,FRA,FRA,Europe,https://pastcustoms.com/expat/france,17,99.7,100.0,High (>=95%),82.8,country,false,4,2026-12-20
+georgia,Georgia,GE,GEO,GEO,Europe,https://pastcustoms.com/expat/georgia,63,70.5,97.3,Caution (<75%),39.7,country,false,4,2026-12-20
+germany,Germany,DE,DEU,DEU,Europe,https://pastcustoms.com/expat/germany,9,99.9,100.0,High (>=95%),81.2,country,false,4,2026-12-20
+ghana,Ghana,GH,GHA,GHA,Africa,https://pastcustoms.com/expat/ghana,78,42.9,89.9,Caution (<75%),41.8,country,false,4,2026-12-20
+greece,Greece,GR,GRC,GRC,Europe,https://pastcustoms.com/expat/greece,39,96.7,100.0,High (>=95%),65.5,country,false,4,2026-12-20
+grenada,Grenada,GD,GRD,GRD,Central America & Caribbean,https://pastcustoms.com/expat/grenada,,,,,61.8,country,false,4,2026-12-20
+guatemala,Guatemala,GT,GTM,GTM,Central America & Caribbean,https://pastcustoms.com/expat/guatemala,71,48.8,93.2,Caution (<75%),44.7,country,false,4,2026-12-20
+honduras,Honduras,HN,HND,HND,Central America & Caribbean,https://pastcustoms.com/expat/honduras,67,65.5,95.7,Caution (<75%),48.6,country,false,4,2026-12-20
+hong-kong,Hong Kong,HK,HKG,HKG,Asia,https://pastcustoms.com/expat/hong-kong,1,100.0,100.0,High (>=95%),74.0,country,false,4,2026-12-20
+hungary,Hungary,HU,HUN,HUN,Europe,https://pastcustoms.com/expat/hungary,1,100.0,100.0,High (>=95%),57.9,country,false,4,2026-12-20
+iceland,Iceland,IS,ISL,ISL,Europe,https://pastcustoms.com/expat/iceland,1,100.0,100.0,High (>=95%),129.7,country,false,4,2026-12-20
+india,India,IN,IND,IND,Asia,https://pastcustoms.com/expat/india,59,76.4,95.7,Moderate (75-94%),22.8,country,false,4,2026-12-20
+indonesia,Indonesia,ID,IDN,IDN,Asia,https://pastcustoms.com/expat/indonesia,82,30.5,89.0,Caution (<75%),30.7,country,false,4,2026-12-20
+ireland,Ireland,IE,IRL,IRL,Europe,https://pastcustoms.com/expat/ireland,41,96.1,97.1,High (>=95%),102.1,country,false,4,2026-12-20
+israel,Israel,IL,ISR,ISR,Middle East,https://pastcustoms.com/expat/israel,23,99.5,100.0,High (>=95%),105.9,country,false,4,2026-12-20
+italy,Italy,IT,ITA,ITA,Europe,https://pastcustoms.com/expat/italy,36,96.8,99.9,High (>=95%),72.9,country,false,4,2026-12-20
+jamaica,Jamaica,JM,JAM,JAM,Central America & Caribbean,https://pastcustoms.com/expat/jamaica,,,87.6,Basic Only Reported,61.7,country,false,4,2026-12-20
+japan,Japan,JP,JPN,JPN,Asia,https://pastcustoms.com/expat/japan,30,98.7,99.2,High (>=95%),69.0,country,false,4,2026-12-20
+jordan,Jordan,JO,JOR,JOR,Middle East,https://pastcustoms.com/expat/jordan,47,89.0,99.3,Moderate (75-94%),44.8,country,false,4,2026-12-20
+kenya,Kenya,KE,KEN,KEN,Africa,https://pastcustoms.com/expat/kenya,,,65.6,Basic Only Reported,34.8,country,false,4,2026-12-20
+laos,Laos,LA,LAO,LAO,Asia,https://pastcustoms.com/expat/laos,80,35.2,95.9,Caution (<75%),28.7,country,false,4,2026-12-20
+latvia,Latvia,LV,LVA,LVA,Europe,https://pastcustoms.com/expat/latvia,34,97.0,98.8,High (>=95%),62.4,country,false,4,2026-12-20
+lithuania,Lithuania,LT,LTU,LTU,Europe,https://pastcustoms.com/expat/lithuania,37,96.7,99.9,High (>=95%),62.1,country,false,4,2026-12-20
+luxembourg,Luxembourg,LU,LUX,LUX,Europe,https://pastcustoms.com/expat/luxembourg,18,99.7,100.0,High (>=95%),98.6,country,false,4,2026-12-20
+malaysia,Malaysia,MY,MYS,MYS,Asia,https://pastcustoms.com/expat/malaysia,44,94.7,97.9,Moderate (75-94%),33.4,country,false,4,2026-12-20
+malta,Malta,MT,MLT,MLT,Europe,https://pastcustoms.com/expat/malta,10,99.8,100.0,High (>=95%),69.0,country,false,4,2026-12-20
+mauritius,Mauritius,MU,MUS,MUS,Africa,https://pastcustoms.com/expat/mauritius,,,99.9,Basic Only Reported,43.7,country,false,4,2026-12-20
+mexico,Mexico,MX,MEX,MEX,Central America & Caribbean,https://pastcustoms.com/expat/mexico,77,43.0,99.5,Caution (<75%),58.8,country,false,4,2026-12-20
+monaco,Monaco,MC,MCO,MCO,Europe,https://pastcustoms.com/expat/monaco,1,100.0,100.0,High (>=95%),,country,false,4,2026-12-20
+mongolia,Mongolia,MN,MNG,MNG,Asia,https://pastcustoms.com/expat/mongolia,76,43.4,86.1,Caution (<75%),33.3,country,false,4,2026-12-20
+montenegro,Montenegro,ME,MNE,MNE,Europe,https://pastcustoms.com/expat/montenegro,52,85.5,99.3,Moderate (75-94%),49.5,country,false,4,2026-12-20
+morocco,Morocco,MA,MAR,MAR,Africa,https://pastcustoms.com/expat/morocco,57,80.0,92.2,Moderate (75-94%),42.3,country,false,4,2026-12-20
+namibia,Namibia,NA,NAM,NAM,Africa,https://pastcustoms.com/expat/namibia,,,86.5,Basic Only Reported,41.3,country,false,4,2026-12-20
+nepal,Nepal,NP,NPL,NPL,Asia,https://pastcustoms.com/expat/nepal,84,16.5,93.6,Caution (<75%),28.6,country,false,4,2026-12-20
+netherlands,Netherlands,NL,NLD,NLD,Europe,https://pastcustoms.com/expat/netherlands,7,100.0,100.0,High (>=95%),86.7,country,false,4,2026-12-20
+new-zealand,New Zealand,NZ,NZL,NZL,Oceania,https://pastcustoms.com/expat/new-zealand,1,100.0,100.0,High (>=95%),88.9,country,false,4,2026-12-20
+nicaragua,Nicaragua,NI,NIC,NIC,Central America & Caribbean,https://pastcustoms.com/expat/nicaragua,,,,,37.0,country,false,4,2026-12-20
+north-macedonia,North Macedonia,MK,MKD,MKD,Europe,https://pastcustoms.com/expat/north-macedonia,55,80.8,98.2,Moderate (75-94%),41.0,country,false,4,2026-12-20
+northern-ireland,Northern Ireland,GB,GBR,GBR-NIR,Europe,https://pastcustoms.com/expat/northern-ireland,11,99.8,100.0,High (>=95%),92.4,sovereign (UK-wide),true,4,2026-12-20
+norway,Norway,NO,NOR,NOR,Europe,https://pastcustoms.com/expat/norway,26,99.1,100.0,High (>=95%),96.2,country,false,4,2026-12-20
+oman,Oman,OM,OMN,OMN,Middle East,https://pastcustoms.com/expat/oman,45,91.1,92.7,Moderate (75-94%),47.3,country,false,4,2026-12-20
+panama,Panama,PA,PAN,PAN,Central America & Caribbean,https://pastcustoms.com/expat/panama,,,95.3,Basic Only Reported,49.7,country,false,4,2026-12-20
+paraguay,Paraguay,PY,PRY,PRY,South America,https://pastcustoms.com/expat/paraguay,68,64.4,99.6,Caution (<75%),38.1,country,false,4,2026-12-20
+peru,Peru,PE,PER,PER,South America,https://pastcustoms.com/expat/peru,70,49.4,95.6,Caution (<75%),54.0,country,false,4,2026-12-20
+philippines,Philippines,PH,PHL,PHL,Asia,https://pastcustoms.com/expat/philippines,72,48.5,95.9,Caution (<75%),35.7,country,false,4,2026-12-20
+poland,Poland,PL,POL,POL,Europe,https://pastcustoms.com/expat/poland,48,88.7,90.1,Moderate (75-94%),54.9,country,false,4,2026-12-20
+portugal,Portugal,PT,PRT,PRT,Europe,https://pastcustoms.com/expat/portugal,43,95.2,99.3,High (>=95%),64.9,country,false,4,2026-12-20
+qatar,Qatar,QA,QAT,QAT,Middle East,https://pastcustoms.com/expat/qatar,42,95.3,100.0,High (>=95%),75.7,country,false,4,2026-12-20
+romania,Romania,RO,ROU,ROU,Europe,https://pastcustoms.com/expat/romania,53,82.2,100.0,Moderate (75-94%),48.8,country,false,4,2026-12-20
+rwanda,Rwanda,RW,RWA,RWA,Africa,https://pastcustoms.com/expat/rwanda,,,61.4,Basic Only Reported,26.1,country,false,4,2026-12-20
+saint-kitts-and-nevis,Saint Kitts and Nevis,KN,KNA,KNA,Central America & Caribbean,https://pastcustoms.com/expat/saint-kitts-and-nevis,,,,,79.5,country,false,4,2026-12-20
+saint-lucia,Saint Lucia,LC,LCA,LCA,Central America & Caribbean,https://pastcustoms.com/expat/saint-lucia,,,98.1,Basic Only Reported,59.1,country,false,4,2026-12-20
+saudi-arabia,Saudi Arabia,SA,SAU,SAU,Middle East,https://pastcustoms.com/expat/saudi-arabia,,,99.0,Basic Only Reported,49.9,country,false,4,2026-12-20
+scotland,Scotland,GB,GBR,GBR-SCT,Europe,https://pastcustoms.com/expat/scotland,11,99.8,100.0,High (>=95%),92.4,sovereign (UK-wide),true,4,2026-12-20
+serbia,Serbia,RS,SRB,SRB,Europe,https://pastcustoms.com/expat/serbia,60,75.0,95.4,Caution (<75%),50.9,country,false,4,2026-12-20
+singapore,Singapore,SG,SGP,SGP,Asia,https://pastcustoms.com/expat/singapore,1,100.0,100.0,High (>=95%),78.3,country,false,4,2026-12-20
+slovakia,Slovakia,SK,SVK,SVK,Europe,https://pastcustoms.com/expat/slovakia,21,99.6,99.8,High (>=95%),63.9,country,false,4,2026-12-20
+slovenia,Slovenia,SI,SVN,SVN,Europe,https://pastcustoms.com/expat/slovenia,20,99.6,99.6,High (>=95%),67.0,country,false,4,2026-12-20
+south-africa,South Africa,ZA,ZAF,ZAF,Africa,https://pastcustoms.com/expat/south-africa,66,68.0,90.2,Caution (<75%),43.3,country,false,4,2026-12-20
+south-korea,South Korea,KR,KOR,KOR,Asia,https://pastcustoms.com/expat/south-korea,25,99.3,100.0,High (>=95%),61.9,country,false,4,2026-12-20
+spain,Spain,ES,ESP,ESP,Europe,https://pastcustoms.com/expat/spain,24,99.5,99.9,High (>=95%),68.7,country,false,4,2026-12-20
+sri-lanka,Sri Lanka,LK,LKA,LKA,Asia,https://pastcustoms.com/expat/sri-lanka,74,46.9,90.2,Caution (<75%),27.0,country,false,4,2026-12-20
+sweden,Sweden,SE,SWE,SWE,Europe,https://pastcustoms.com/expat/sweden,15,99.8,99.8,High (>=95%),90.5,country,false,4,2026-12-20
+switzerland,Switzerland,CH,CHE,CHE,Europe,https://pastcustoms.com/expat/switzerland,38,96.7,100.0,High (>=95%),128.2,country,false,4,2026-12-20
+taiwan,Taiwan,TW,TWN,TWN,Asia,https://pastcustoms.com/expat/taiwan,,,,,,country,false,4,2026-12-20
+tanzania,Tanzania,TZ,TZA,TZA,Africa,https://pastcustoms.com/expat/tanzania,81,31.3,64.6,Caution (<75%),25.3,country,false,4,2026-12-20
+thailand,Thailand,TH,THA,THA,Asia,https://pastcustoms.com/expat/thailand,,,100.0,Basic Only Reported,32.3,country,false,4,2026-12-20
+trinidad-and-tobago,Trinidad and Tobago,TT,TTO,TTO,Central America & Caribbean,https://pastcustoms.com/expat/trinidad-and-tobago,65,69.4,99.3,Caution (<75%),56.9,country,false,4,2026-12-20
+turkey,Turkey,TR,TUR,TUR,Europe,https://pastcustoms.com/expat/turkey,,,96.0,Basic Only Reported,45.0,country,false,4,2026-12-20
+turks-and-caicos,Turks and Caicos,TC,TCA,TCA,Central America & Caribbean,https://pastcustoms.com/expat/turks-and-caicos,73,47.0,98.8,Caution (<75%),131.7,country,false,4,2026-12-20
+united-arab-emirates,United Arab Emirates,AE,ARE,ARE,Middle East,https://pastcustoms.com/expat/united-arab-emirates,31,98.6,100.0,High (>=95%),68.8,country,false,4,2026-12-20
+uruguay,Uruguay,UY,URY,URY,South America,https://pastcustoms.com/expat/uruguay,,,99.6,Basic Only Reported,72.5,country,false,4,2026-12-20
+vietnam,Vietnam,VN,VNM,VNM,Asia,https://pastcustoms.com/expat/vietnam,69,58.6,98.8,Caution (<75%),29.6,country,false,4,2026-12-20
+wales,Wales,GB,GBR,GBR-WLS,Europe,https://pastcustoms.com/expat/wales,11,99.8,100.0,High (>=95%),92.4,sovereign (UK-wide),true,4,2026-12-20

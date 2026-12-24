@@ -1,0 +1,5994 @@
+{
+  "_meta": {
+    "dataset_number": 50,
+    "slug": "electricity-reliability-and-cost-2027",
+    "title": "2027 Electricity Access, Reliability, and Cost Context for Americans Abroad",
+    "group": "External World-Open-Data Pairings (Datasets 41 to 70)",
+    "description": "Pairs IEA/World Bank electricity access rates and renewable energy shares with 2027 solo living costs across 113 countries.",
+    "headline_press_angle": "Where US remote workers get universal grid access and cleaner power alongside lower living costs.",
+    "methodology_note": "utility_reliability_score weights electricity access (70%, fixed scale 50% to 100%) and renewable energy share (30%, fixed scale 0% to 100%). World Bank Enterprise Survey firm outage counts (IC.ELC.OUTG) were archived in WB API v2 and are omitted rather than imputed.",
+    "author": "Vaughn Bullard",
+    "publisher": "Past Customs",
+    "canonical_url": "https://pastcustoms.com/research/electricity-reliability-and-cost-2027",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "version": "1.0",
+    "formula_version": "1.0",
+    "generated_date": "2026-12-24",
+    "input_snapshot": "2026-12-24",
+    "country_count": 113,
+    "sources": [
+      {
+        "pillar": "AFF",
+        "name": "2027 US Expat Cost & Visa Affordability Index",
+        "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+        "license": "CC BY 4.0"
+      },
+      {
+        "pillar": "WRK",
+        "name": "Past Customs Work & Remote Visa Reference",
+        "url": "https://pastcustoms.com/research",
+        "license": "CC BY 4.0"
+      },
+      {
+        "pillar": "QOL",
+        "name": "Past Customs Country Quality of Life Indicators",
+        "url": "https://pastcustoms.com/research",
+        "license": "CC BY 4.0"
+      },
+      {
+        "name": "World Bank WDI / IEA Electricity Access & Renewables (EG.ELC.ACCS.ZS, EG.FEC.RNEW.ZS)",
+        "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS",
+        "license": "CC BY 4.0"
+      }
+    ],
+    "licenses": [
+      "CC BY 4.0"
+    ],
+    "null_policy": "Null means not published or not applicable. Never imputed, never coerced to zero, and excluded from ranks and percentiles.",
+    "pli_dependent_columns": [
+      "solo_modest_usd"
+    ],
+    "display_columns": [
+      "utility_reliability_rank",
+      "country",
+      "utility_reliability_score",
+      "electricity_access_pct",
+      "renewables_share_pct",
+      "solo_modest_usd"
+    ],
+    "kpis": [
+      {
+        "value": "86 / 113",
+        "label": "Near-Universal Grid (>=99.5%)",
+        "sub": "IEA/World Bank electricity access"
+      },
+      {
+        "value": "70 / 30",
+        "label": "Composite Weights",
+        "sub": "Grid access (70%) + renewables share (30%)"
+      },
+      {
+        "value": "CC BY 4.0",
+        "label": "Open Data License",
+        "sub": "World Bank WDI / IEA mirror"
+      },
+      {
+        "value": "111 / 113",
+        "label": "PLI Cost Context",
+        "sub": "Monaco & Taiwan emit explicit null"
+      }
+    ]
+  },
+  "columns": [
+    {
+      "key": "slug",
+      "label": "Slug",
+      "type": "string",
+      "unit": "",
+      "nullable": false,
+      "source": "REG",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "country",
+      "label": "Country",
+      "type": "string",
+      "unit": "",
+      "nullable": false,
+      "source": "REG",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "iso2",
+      "label": "ISO-2",
+      "type": "string",
+      "unit": "",
+      "nullable": false,
+      "source": "REG",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "iso3",
+      "label": "ISO-3",
+      "type": "string",
+      "unit": "",
+      "nullable": false,
+      "source": "QOL/CALC",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "iso3_unit",
+      "label": "ISO-3 Unit",
+      "type": "string",
+      "unit": "",
+      "nullable": false,
+      "source": "Crosswalk",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "region",
+      "label": "Region",
+      "type": "string",
+      "unit": "",
+      "nullable": false,
+      "source": "REG",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "hub_url",
+      "label": "Guide URL",
+      "type": "string",
+      "unit": "",
+      "nullable": false,
+      "source": "REG",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "utility_reliability_rank",
+      "label": "Utility Rank",
+      "type": "integer",
+      "unit": "rank",
+      "nullable": true,
+      "source": "Derived",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "utility_reliability_score",
+      "label": "Utility & Clean Power Score",
+      "type": "number",
+      "unit": "score_0_100",
+      "nullable": true,
+      "source": "Derived",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "electricity_access_pct",
+      "label": "Electricity Access (% Pop)",
+      "type": "number",
+      "unit": "pct",
+      "nullable": true,
+      "source": "WB WDI / IEA",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "renewables_share_pct",
+      "label": "Renewables Share (% Energy)",
+      "type": "number",
+      "unit": "pct",
+      "nullable": true,
+      "source": "WB WDI / IEA",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "solo_modest_usd",
+      "label": "Solo Living Cost ($/mo)",
+      "type": "number",
+      "unit": "usd_monthly",
+      "nullable": true,
+      "source": "AFF",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "external_geo_level",
+      "label": "External Geo Level",
+      "type": "string",
+      "unit": "",
+      "nullable": false,
+      "source": "Crosswalk",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "uk_national_proxy",
+      "label": "UK Sovereign Proxy",
+      "type": "boolean",
+      "unit": "",
+      "nullable": false,
+      "source": "Crosswalk",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "receipts_count",
+      "label": "Source Receipts",
+      "type": "integer",
+      "unit": "count",
+      "nullable": false,
+      "source": "RCP",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "oldest_verified_date",
+      "label": "Oldest Verified",
+      "type": "string",
+      "unit": "date",
+      "nullable": false,
+      "source": "RCP",
+      "license": "CC BY 4.0"
+    }
+  ],
+  "rows": [
+    {
+      "slug": "albania",
+      "country": "Albania",
+      "iso2": "AL",
+      "iso3": "ALB",
+      "iso3_unit": "ALB",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/albania",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "WRK",
+          "url": "https://pastcustoms.com/expat/albania",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/albania",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.ELC.ACCS.ZS",
+          "name": "Access to electricity (% pop)",
+          "year": "2024",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.FEC.RNEW.ZS",
+          "name": "Renewable energy consumption (% total)",
+          "year": "2021",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "utility_reliability_rank": 13,
+      "utility_reliability_score": 82.57,
+      "electricity_access_pct": 100.0,
+      "renewables_share_pct": 41.9,
+      "solo_modest_usd": 1223
+    },
+    {
+      "slug": "andorra",
+      "country": "Andorra",
+      "iso2": "AD",
+      "iso3": "AND",
+      "iso3_unit": "AND",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/andorra",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "WRK",
+          "url": "https://pastcustoms.com/expat/andorra",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/andorra",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.ELC.ACCS.ZS",
+          "name": "Access to electricity (% pop)",
+          "year": "2024",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.FEC.RNEW.ZS",
+          "name": "Renewable energy consumption (% total)",
+          "year": "2022",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "utility_reliability_rank": 45,
+      "utility_reliability_score": 75.61,
+      "electricity_access_pct": 100.0,
+      "renewables_share_pct": 18.7,
+      "solo_modest_usd": 1724
+    },
+    {
+      "slug": "antigua-and-barbuda",
+      "country": "Antigua and Barbuda",
+      "iso2": "AG",
+      "iso3": "ATG",
+      "iso3_unit": "ATG",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/antigua-and-barbuda",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "WRK",
+          "url": "https://pastcustoms.com/expat/antigua-and-barbuda",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/antigua-and-barbuda",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.ELC.ACCS.ZS",
+          "name": "Access to electricity (% pop)",
+          "year": "2024",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.FEC.RNEW.ZS",
+          "name": "Renewable energy consumption (% total)",
+          "year": "2022",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "utility_reliability_rank": 93,
+      "utility_reliability_score": 70.27,
+      "electricity_access_pct": 100.0,
+      "renewables_share_pct": 0.9,
+      "solo_modest_usd": 1856
+    },
+    {
+      "slug": "argentina",
+      "country": "Argentina",
+      "iso2": "AR",
+      "iso3": "ARG",
+      "iso3_unit": "ARG",
+      "region": "South America",
+      "hub_url": "https://pastcustoms.com/expat/argentina",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "WRK",
+          "url": "https://pastcustoms.com/expat/argentina",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/argentina",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.ELC.ACCS.ZS",
+          "name": "Access to electricity (% pop)",
+          "year": "2024",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.FEC.RNEW.ZS",
+          "name": "Renewable energy consumption (% total)",
+          "year": "2021",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "utility_reliability_rank": 87,
+      "utility_reliability_score": 70.52,
+      "electricity_access_pct": 98.4,
+      "renewables_share_pct": 9.2,
+      "solo_modest_usd": 1021
+    },
+    {
+      "slug": "armenia",
+      "country": "Armenia",
+      "iso2": "AM",
+      "iso3": "ARM",
+      "iso3_unit": "ARM",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/armenia",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "WRK",
+          "url": "https://pastcustoms.com/expat/armenia",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/armenia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.ELC.ACCS.ZS",
+          "name": "Access to electricity (% pop)",
+          "year": "2024",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.FEC.RNEW.ZS",
+          "name": "Renewable energy consumption (% total)",
+          "year": "2021",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "utility_reliability_rank": 74,
+      "utility_reliability_score": 72.73,
+      "electricity_access_pct": 100.0,
+      "renewables_share_pct": 9.1,
+      "solo_modest_usd": 908
+    },
+    {
+      "slug": "aruba",
+      "country": "Aruba",
+      "iso2": "AW",
+      "iso3": "ABW",
+      "iso3_unit": "ABW",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/aruba",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "WRK",
+          "url": "https://pastcustoms.com/expat/aruba",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/aruba",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.ELC.ACCS.ZS",
+          "name": "Access to electricity (% pop)",
+          "year": "2024",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.FEC.RNEW.ZS",
+          "name": "Renewable energy consumption (% total)",
+          "year": "2022",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "utility_reliability_rank": 76,
+      "utility_reliability_score": 72.64,
+      "electricity_access_pct": 100.0,
+      "renewables_share_pct": 8.8,
+      "solo_modest_usd": 1934
+    },
+    {
+      "slug": "australia",
+      "country": "Australia",
+      "iso2": "AU",
+      "iso3": "AUS",
+      "iso3_unit": "AUS",
+      "region": "Oceania",
+      "hub_url": "https://pastcustoms.com/expat/australia",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "WRK",
+          "url": "https://pastcustoms.com/expat/australia",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/australia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.ELC.ACCS.ZS",
+          "name": "Access to electricity (% pop)",
+          "year": "2024",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.FEC.RNEW.ZS",
+          "name": "Renewable energy consumption (% total)",
+          "year": "2021",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "utility_reliability_rank": 59,
+      "utility_reliability_score": 73.69,
+      "electricity_access_pct": 100.0,
+      "renewables_share_pct": 12.3,
+      "solo_modest_usd": 2168
+    },
+    {
+      "slug": "austria",
+      "country": "Austria",
+      "iso2": "AT",
+      "iso3": "AUT",
+      "iso3_unit": "AUT",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/austria",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "WRK",
+          "url": "https://pastcustoms.com/expat/austria",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/austria",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.ELC.ACCS.ZS",
+          "name": "Access to electricity (% pop)",
+          "year": "2024",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.FEC.RNEW.ZS",
+          "name": "Renewable energy consumption (% total)",
+          "year": "2021",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "utility_reliability_rank": 18,
+      "utility_reliability_score": 80.8,
+      "electricity_access_pct": 100.0,
+      "renewables_share_pct": 36.0,
+      "solo_modest_usd": 1963
+    },
+    {
+      "slug": "bahamas",
+      "country": "Bahamas",
+      "iso2": "BS",
+      "iso3": "BHS",
+      "iso3_unit": "BHS",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/bahamas",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "WRK",
+          "url": "https://pastcustoms.com/expat/bahamas",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/bahamas",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.ELC.ACCS.ZS",
+          "name": "Access to electricity (% pop)",
+          "year": "2024",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.FEC.RNEW.ZS",
+          "name": "Renewable energy consumption (% total)",
+          "year": "2022",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "utility_reliability_rank": 90,
+      "utility_reliability_score": 70.33,
+      "electricity_access_pct": 100.0,
+      "renewables_share_pct": 1.1,
+      "solo_modest_usd": 2511
+    },
+    {
+      "slug": "bahrain",
+      "country": "Bahrain",
+      "iso2": "BH",
+      "iso3": "BHR",
+      "iso3_unit": "BHR",
+      "region": "Middle East",
+      "hub_url": "https://pastcustoms.com/expat/bahrain",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "WRK",
+          "url": "https://pastcustoms.com/expat/bahrain",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/bahrain",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.ELC.ACCS.ZS",
+          "name": "Access to electricity (% pop)",
+          "year": "2024",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.FEC.RNEW.ZS",
+          "name": "Renewable energy consumption (% total)",
+          "year": "2021",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "utility_reliability_rank": 100,
+      "utility_reliability_score": 70.0,
+      "electricity_access_pct": 100.0,
+      "renewables_share_pct": 0.0,
+      "solo_modest_usd": 1092
+    },
+    {
+      "slug": "barbados",
+      "country": "Barbados",
+      "iso2": "BB",
+      "iso3": "BRB",
+      "iso3_unit": "BRB",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/barbados",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "WRK",
+          "url": "https://pastcustoms.com/expat/barbados",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/barbados",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.ELC.ACCS.ZS",
+          "name": "Access to electricity (% pop)",
+          "year": "2024",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.FEC.RNEW.ZS",
+          "name": "Renewable energy consumption (% total)",
+          "year": "2022",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "utility_reliability_rank": 83,
+      "utility_reliability_score": 71.65,
+      "electricity_access_pct": 100.0,
+      "renewables_share_pct": 5.5,
+      "solo_modest_usd": 3054
+    },
+    {
+      "slug": "belgium",
+      "country": "Belgium",
+      "iso2": "BE",
+      "iso3": "BEL",
+      "iso3_unit": "BEL",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/belgium",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "WRK",
+          "url": "https://pastcustoms.com/expat/belgium",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/belgium",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.ELC.ACCS.ZS",
+          "name": "Access to electricity (% pop)",
+          "year": "2024",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.FEC.RNEW.ZS",
+          "name": "Renewable energy consumption (% total)",
+          "year": "2021",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "utility_reliability_rank": 68,
+      "utility_reliability_score": 73.51,
+      "electricity_access_pct": 100.0,
+      "renewables_share_pct": 11.7,
+      "solo_modest_usd": 1999
+    },
+    {
+      "slug": "belize",
+      "country": "Belize",
+      "iso2": "BZ",
+      "iso3": "BLZ",
+      "iso3_unit": "BLZ",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/belize",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "WRK",
+          "url": "https://pastcustoms.com/expat/belize",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/belize",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.ELC.ACCS.ZS",
+          "name": "Access to electricity (% pop)",
+          "year": "2024",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.FEC.RNEW.ZS",
+          "name": "Renewable energy consumption (% total)",
+          "year": "2022",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "utility_reliability_rank": 25,
+      "utility_reliability_score": 78.68,
+      "electricity_access_pct": 99.6,
+      "renewables_share_pct": 30.8,
+      "solo_modest_usd": 1208
+    },
+    {
+      "slug": "bermuda",
+      "country": "Bermuda",
+      "iso2": "BM",
+      "iso3": "BMU",
+      "iso3_unit": "BMU",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/bermuda",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "WRK",
+          "url": "https://pastcustoms.com/expat/bermuda",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/bermuda",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.ELC.ACCS.ZS",
+          "name": "Access to electricity (% pop)",
+          "year": "2024",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.FEC.RNEW.ZS",
+          "name": "Renewable energy consumption (% total)",
+          "year": "2022",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "utility_reliability_rank": 93,
+      "utility_reliability_score": 70.27,
+      "electricity_access_pct": 100.0,
+      "renewables_share_pct": 0.9,
+      "solo_modest_usd": 3341
+    },
+    {
+      "slug": "bolivia",
+      "country": "Bolivia",
+      "iso2": "BO",
+      "iso3": "BOL",
+      "iso3_unit": "BOL",
+      "region": "South America",
+      "hub_url": "https://pastcustoms.com/expat/bolivia",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "WRK",
+          "url": "https://pastcustoms.com/expat/bolivia",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/bolivia",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.ELC.ACCS.ZS",
+          "name": "Access to electricity (% pop)",
+          "year": "2024",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.FEC.RNEW.ZS",
+          "name": "Renewable energy consumption (% total)",
+          "year": "2021",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "utility_reliability_rank": 106,
+      "utility_reliability_score": 69.08,
+      "electricity_access_pct": 96.6,
+      "renewables_share_pct": 12.8,
+      "solo_modest_usd": 872
+    },
+    {
+      "slug": "bosnia-and-herzegovina",
+      "country": "Bosnia and Herzegovina",
+      "iso2": "BA",
+      "iso3": "BIH",
+      "iso3_unit": "BIH",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/bosnia-and-herzegovina",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "WRK",
+          "url": "https://pastcustoms.com/expat/bosnia-and-herzegovina",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/bosnia-and-herzegovina",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.ELC.ACCS.ZS",
+          "name": "Access to electricity (% pop)",
+          "year": "2024",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.FEC.RNEW.ZS",
+          "name": "Renewable energy consumption (% total)",
+          "year": "2021",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "utility_reliability_rank": 17,
+      "utility_reliability_score": 80.98,
+      "electricity_access_pct": 100.0,
+      "renewables_share_pct": 36.6,
+      "solo_modest_usd": 965
+    },
+    {
+      "slug": "brazil",
+      "country": "Brazil",
+      "iso2": "BR",
+      "iso3": "BRA",
+      "iso3_unit": "BRA",
+      "region": "South America",
+      "hub_url": "https://pastcustoms.com/expat/brazil",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "WRK",
+          "url": "https://pastcustoms.com/expat/brazil",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/brazil",
+          "verified_date": "Dec 5, 202"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.ELC.ACCS.ZS",
+          "name": "Access to electricity (% pop)",
+          "year": "2024",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.FEC.RNEW.ZS",
+          "name": "Renewable energy consumption (% total)",
+          "year": "2021",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "utility_reliability_rank": 11,
+      "utility_reliability_score": 83.67,
+      "electricity_access_pct": 99.8,
+      "renewables_share_pct": 46.5,
+      "solo_modest_usd": 1036
+    },
+    {
+      "slug": "bulgaria",
+      "country": "Bulgaria",
+      "iso2": "BG",
+      "iso3": "BGR",
+      "iso3_unit": "BGR",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/bulgaria",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "WRK",
+          "url": "https://pastcustoms.com/expat/bulgaria",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/bulgaria",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.ELC.ACCS.ZS",
+          "name": "Access to electricity (% pop)",
+          "year": "2024",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.FEC.RNEW.ZS",
+          "name": "Renewable energy consumption (% total)",
+          "year": "2021",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "utility_reliability_rank": 38,
+      "utility_reliability_score": 76.12,
+      "electricity_access_pct": 100.0,
+      "renewables_share_pct": 20.4,
+      "solo_modest_usd": 505
+    },
+    {
+      "slug": "cambodia",
+      "country": "Cambodia",
+      "iso2": "KH",
+      "iso3": "KHM",
+      "iso3_unit": "KHM",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/cambodia",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "WRK",
+          "url": "https://pastcustoms.com/expat/cambodia",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/cambodia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.ELC.ACCS.ZS",
+          "name": "Access to electricity (% pop)",
+          "year": "2024",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.FEC.RNEW.ZS",
+          "name": "Renewable energy consumption (% total)",
+          "year": "2021",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "utility_reliability_rank": 10,
+      "utility_reliability_score": 84.6,
+      "electricity_access_pct": 99.2,
+      "renewables_share_pct": 52.4,
+      "solo_modest_usd": 807
+    },
+    {
+      "slug": "canada",
+      "country": "Canada",
+      "iso2": "CA",
+      "iso3": "CAN",
+      "iso3_unit": "CAN",
+      "region": "North America",
+      "hub_url": "https://pastcustoms.com/expat/canada",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "WRK",
+          "url": "https://pastcustoms.com/expat/canada",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/canada",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.ELC.ACCS.ZS",
+          "name": "Access to electricity (% pop)",
+          "year": "2024",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.FEC.RNEW.ZS",
+          "name": "Renewable energy consumption (% total)",
+          "year": "2021",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "utility_reliability_rank": 33,
+      "utility_reliability_score": 77.14,
+      "electricity_access_pct": 100.0,
+      "renewables_share_pct": 23.8,
+      "solo_modest_usd": 2069
+    },
+    {
+      "slug": "cape-verde",
+      "country": "Cape Verde",
+      "iso2": "CV",
+      "iso3": "CPV",
+      "iso3_unit": "CPV",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/cape-verde",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "WRK",
+          "url": "https://pastcustoms.com/expat/cape-verde",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/cape-verde",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.ELC.ACCS.ZS",
+          "name": "Access to electricity (% pop)",
+          "year": "2024",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.FEC.RNEW.ZS",
+          "name": "Renewable energy consumption (% total)",
+          "year": "2022",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "utility_reliability_rank": 55,
+      "utility_reliability_score": 74.3,
+      "electricity_access_pct": 98.4,
+      "renewables_share_pct": 21.8,
+      "solo_modest_usd": 1138
+    },
+    {
+      "slug": "cayman-islands",
+      "country": "Cayman Islands",
+      "iso2": "KY",
+      "iso3": "CYM",
+      "iso3_unit": "CYM",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/cayman-islands",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "WRK",
+          "url": "https://pastcustoms.com/expat/cayman-islands",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/cayman-islands",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.ELC.ACCS.ZS",
+          "name": "Access to electricity (% pop)",
+          "year": "2024",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.FEC.RNEW.ZS",
+          "name": "Renewable energy consumption (% total)",
+          "year": "2022",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "utility_reliability_rank": 100,
+      "utility_reliability_score": 70.0,
+      "electricity_access_pct": 100.0,
+      "renewables_share_pct": 0.0,
+      "solo_modest_usd": 3247
+    },
+    {
+      "slug": "chile",
+      "country": "Chile",
+      "iso2": "CL",
+      "iso3": "CHL",
+      "iso3_unit": "CHL",
+      "region": "South America",
+      "hub_url": "https://pastcustoms.com/expat/chile",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "WRK",
+          "url": "https://pastcustoms.com/expat/chile",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/chile",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.ELC.ACCS.ZS",
+          "name": "Access to electricity (% pop)",
+          "year": "2024",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.FEC.RNEW.ZS",
+          "name": "Renewable energy consumption (% total)",
+          "year": "2021",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "utility_reliability_rank": 41,
+      "utility_reliability_score": 75.86,
+      "electricity_access_pct": 99.0,
+      "renewables_share_pct": 24.2,
+      "solo_modest_usd": 1155
+    },
+    {
+      "slug": "colombia",
+      "country": "Colombia",
+      "iso2": "CO",
+      "iso3": "COL",
+      "iso3_unit": "COL",
+      "region": "South America",
+      "hub_url": "https://pastcustoms.com/expat/colombia",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "WRK",
+          "url": "https://pastcustoms.com/expat/colombia",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/colombia",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.ELC.ACCS.ZS",
+          "name": "Access to electricity (% pop)",
+          "year": "2024",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.FEC.RNEW.ZS",
+          "name": "Renewable energy consumption (% total)",
+          "year": "2021",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "utility_reliability_rank": 31,
+      "utility_reliability_score": 77.37,
+      "electricity_access_pct": 98.9,
+      "renewables_share_pct": 29.7,
+      "solo_modest_usd": 917
+    },
+    {
+      "slug": "costa-rica",
+      "country": "Costa Rica",
+      "iso2": "CR",
+      "iso3": "CRI",
+      "iso3_unit": "CRI",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/costa-rica",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "WRK",
+          "url": "https://pastcustoms.com/expat/costa-rica",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/costa-rica",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.ELC.ACCS.ZS",
+          "name": "Access to electricity (% pop)",
+          "year": "2024",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.FEC.RNEW.ZS",
+          "name": "Renewable energy consumption (% total)",
+          "year": "2021",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "utility_reliability_rank": 21,
+      "utility_reliability_score": 79.98,
+      "electricity_access_pct": 99.8,
+      "renewables_share_pct": 34.2,
+      "solo_modest_usd": 1397
+    },
+    {
+      "slug": "croatia",
+      "country": "Croatia",
+      "iso2": "HR",
+      "iso3": "HRV",
+      "iso3_unit": "HRV",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/croatia",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "WRK",
+          "url": "https://pastcustoms.com/expat/croatia",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/croatia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.ELC.ACCS.ZS",
+          "name": "Access to electricity (% pop)",
+          "year": "2024",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.FEC.RNEW.ZS",
+          "name": "Renewable energy consumption (% total)",
+          "year": "2021",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "utility_reliability_rank": 20,
+      "utility_reliability_score": 80.23,
+      "electricity_access_pct": 100.0,
+      "renewables_share_pct": 34.1,
+      "solo_modest_usd": 1327
+    },
+    {
+      "slug": "curacao",
+      "country": "Curacao",
+      "iso2": "CW",
+      "iso3": "CUW",
+      "iso3_unit": "CUW",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/curacao",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "WRK",
+          "url": "https://pastcustoms.com/expat/curacao",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/curacao",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.ELC.ACCS.ZS",
+          "name": "Access to electricity (% pop)",
+          "year": "2024",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.FEC.RNEW.ZS",
+          "name": "Renewable energy consumption (% total)",
+          "year": "2021",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "utility_reliability_rank": 86,
+      "utility_reliability_score": 70.84,
+      "electricity_access_pct": 100.0,
+      "renewables_share_pct": 2.8,
+      "solo_modest_usd": 1798
+    },
+    {
+      "slug": "cyprus",
+      "country": "Cyprus",
+      "iso2": "CY",
+      "iso3": "CYP",
+      "iso3_unit": "CYP",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/cyprus",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "WRK",
+          "url": "https://pastcustoms.com/expat/cyprus",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/cyprus",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.ELC.ACCS.ZS",
+          "name": "Access to electricity (% pop)",
+          "year": "2024",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.FEC.RNEW.ZS",
+          "name": "Renewable energy consumption (% total)",
+          "year": "2021",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "utility_reliability_rank": 52,
+      "utility_reliability_score": 74.68,
+      "electricity_access_pct": 100.0,
+      "renewables_share_pct": 15.6,
+      "solo_modest_usd": 1519
+    },
+    {
+      "slug": "czech-republic",
+      "country": "Czech Republic",
+      "iso2": "CZ",
+      "iso3": "CZE",
+      "iso3_unit": "CZE",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/czech-republic",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "WRK",
+          "url": "https://pastcustoms.com/expat/czech-republic",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/czech-republic",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.ELC.ACCS.ZS",
+          "name": "Access to electricity (% pop)",
+          "year": "2024",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.FEC.RNEW.ZS",
+          "name": "Renewable energy consumption (% total)",
+          "year": "2021",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "utility_reliability_rank": 49,
+      "utility_reliability_score": 75.16,
+      "electricity_access_pct": 100.0,
+      "renewables_share_pct": 17.2,
+      "solo_modest_usd": 1517
+    },
+    {
+      "slug": "denmark",
+      "country": "Denmark",
+      "iso2": "DK",
+      "iso3": "DNK",
+      "iso3_unit": "DNK",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/denmark",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "WRK",
+          "url": "https://pastcustoms.com/expat/denmark",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/denmark",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.ELC.ACCS.ZS",
+          "name": "Access to electricity (% pop)",
+          "year": "2024",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.FEC.RNEW.ZS",
+          "name": "Renewable energy consumption (% total)",
+          "year": "2021",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "utility_reliability_rank": 15,
+      "utility_reliability_score": 81.85,
+      "electricity_access_pct": 100.0,
+      "renewables_share_pct": 39.5,
+      "solo_modest_usd": 2397
+    },
+    {
+      "slug": "dominica",
+      "country": "Dominica",
+      "iso2": "DM",
+      "iso3": "DMA",
+      "iso3_unit": "DMA",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/dominica",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "WRK",
+          "url": "https://pastcustoms.com/expat/dominica",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/dominica",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.ELC.ACCS.ZS",
+          "name": "Access to electricity (% pop)",
+          "year": "2024",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.FEC.RNEW.ZS",
+          "name": "Renewable energy consumption (% total)",
+          "year": "2022",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "utility_reliability_rank": 75,
+      "utility_reliability_score": 72.67,
+      "electricity_access_pct": 100.0,
+      "renewables_share_pct": 8.9,
+      "solo_modest_usd": 1223
+    },
+    {
+      "slug": "dominican-republic",
+      "country": "Dominican Republic",
+      "iso2": "DO",
+      "iso3": "DOM",
+      "iso3_unit": "DOM",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/dominican-republic",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "WRK",
+          "url": "https://pastcustoms.com/expat/dominican-republic",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/dominican-republic",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.ELC.ACCS.ZS",
+          "name": "Access to electricity (% pop)",
+          "year": "2024",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.FEC.RNEW.ZS",
+          "name": "Renewable energy consumption (% total)",
+          "year": "2021",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "utility_reliability_rank": 58,
+      "utility_reliability_score": 73.74,
+      "electricity_access_pct": 99.5,
+      "renewables_share_pct": 14.8,
+      "solo_modest_usd": 858
+    },
+    {
+      "slug": "ecuador",
+      "country": "Ecuador",
+      "iso2": "EC",
+      "iso3": "ECU",
+      "iso3_unit": "ECU",
+      "region": "South America",
+      "hub_url": "https://pastcustoms.com/expat/ecuador",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "WRK",
+          "url": "https://pastcustoms.com/expat/ecuador",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/ecuador",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.ELC.ACCS.ZS",
+          "name": "Access to electricity (% pop)",
+          "year": "2024",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.FEC.RNEW.ZS",
+          "name": "Renewable energy consumption (% total)",
+          "year": "2021",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "utility_reliability_rank": 67,
+      "utility_reliability_score": 73.57,
+      "electricity_access_pct": 98.5,
+      "renewables_share_pct": 18.9,
+      "solo_modest_usd": 984
+    },
+    {
+      "slug": "egypt",
+      "country": "Egypt",
+      "iso2": "EG",
+      "iso3": "EGY",
+      "iso3_unit": "EGY",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/egypt",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "WRK",
+          "url": "https://pastcustoms.com/expat/egypt",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/egypt",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.ELC.ACCS.ZS",
+          "name": "Access to electricity (% pop)",
+          "year": "2024",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.FEC.RNEW.ZS",
+          "name": "Renewable energy consumption (% total)",
+          "year": "2021",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "utility_reliability_rank": 82,
+      "utility_reliability_score": 71.83,
+      "electricity_access_pct": 100.0,
+      "renewables_share_pct": 6.1,
+      "solo_modest_usd": 332
+    },
+    {
+      "slug": "el-salvador",
+      "country": "El Salvador",
+      "iso2": "SV",
+      "iso3": "SLV",
+      "iso3_unit": "SLV",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/el-salvador",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "WRK",
+          "url": "https://pastcustoms.com/expat/el-salvador",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/el-salvador",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.ELC.ACCS.ZS",
+          "name": "Access to electricity (% pop)",
+          "year": "2024",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.FEC.RNEW.ZS",
+          "name": "Renewable energy consumption (% total)",
+          "year": "2021",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "utility_reliability_rank": 51,
+      "utility_reliability_score": 74.75,
+      "electricity_access_pct": 98.7,
+      "renewables_share_pct": 21.9,
+      "solo_modest_usd": 1048
+    },
+    {
+      "slug": "england",
+      "country": "England",
+      "iso2": "GB",
+      "iso3": "GBR",
+      "iso3_unit": "GBR-ENG",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/england",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "WRK",
+          "url": "https://pastcustoms.com/expat/england",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/england",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.ELC.ACCS.ZS",
+          "name": "Access to electricity (% pop)",
+          "year": "2024",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.FEC.RNEW.ZS",
+          "name": "Renewable energy consumption (% total)",
+          "year": "2021",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "sovereign (UK-wide)",
+      "uk_national_proxy": true,
+      "utility_reliability_rank": 60,
+      "utility_reliability_score": 73.66,
+      "electricity_access_pct": 100.0,
+      "renewables_share_pct": 12.2,
+      "solo_modest_usd": 2118
+    },
+    {
+      "slug": "estonia",
+      "country": "Estonia",
+      "iso2": "EE",
+      "iso3": "EST",
+      "iso3_unit": "EST",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/estonia",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "WRK",
+          "url": "https://pastcustoms.com/expat/estonia",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/estonia",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.ELC.ACCS.ZS",
+          "name": "Access to electricity (% pop)",
+          "year": "2024",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.FEC.RNEW.ZS",
+          "name": "Renewable energy consumption (% total)",
+          "year": "2021",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "utility_reliability_rank": 16,
+      "utility_reliability_score": 81.4,
+      "electricity_access_pct": 100.0,
+      "renewables_share_pct": 38.0,
+      "solo_modest_usd": 1711
+    },
+    {
+      "slug": "fiji",
+      "country": "Fiji",
+      "iso2": "FJ",
+      "iso3": "FJI",
+      "iso3_unit": "FJI",
+      "region": "Oceania",
+      "hub_url": "https://pastcustoms.com/expat/fiji",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "WRK",
+          "url": "https://pastcustoms.com/expat/fiji",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/fiji",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.ELC.ACCS.ZS",
+          "name": "Access to electricity (% pop)",
+          "year": "2024",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.FEC.RNEW.ZS",
+          "name": "Renewable energy consumption (% total)",
+          "year": "2022",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "utility_reliability_rank": 73,
+      "utility_reliability_score": 72.78,
+      "electricity_access_pct": 95.9,
+      "renewables_share_pct": 28.4,
+      "solo_modest_usd": 854
+    },
+    {
+      "slug": "finland",
+      "country": "Finland",
+      "iso2": "FI",
+      "iso3": "FIN",
+      "iso3_unit": "FIN",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/finland",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "WRK",
+          "url": "https://pastcustoms.com/expat/finland",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/finland",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.ELC.ACCS.ZS",
+          "name": "Access to electricity (% pop)",
+          "year": "2024",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.FEC.RNEW.ZS",
+          "name": "Renewable energy consumption (% total)",
+          "year": "2021",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "utility_reliability_rank": 8,
+      "utility_reliability_score": 85.06,
+      "electricity_access_pct": 100.0,
+      "renewables_share_pct": 50.2,
+      "solo_modest_usd": 2074
+    },
+    {
+      "slug": "france",
+      "country": "France",
+      "iso2": "FR",
+      "iso3": "FRA",
+      "iso3_unit": "FRA",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/france",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "WRK",
+          "url": "https://pastcustoms.com/expat/france",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/france",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.ELC.ACCS.ZS",
+          "name": "Access to electricity (% pop)",
+          "year": "2024",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.FEC.RNEW.ZS",
+          "name": "Renewable energy consumption (% total)",
+          "year": "2021",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "utility_reliability_rank": 50,
+      "utility_reliability_score": 74.86,
+      "electricity_access_pct": 100.0,
+      "renewables_share_pct": 16.2,
+      "solo_modest_usd": 1899
+    },
+    {
+      "slug": "georgia",
+      "country": "Georgia",
+      "iso2": "GE",
+      "iso3": "GEO",
+      "iso3_unit": "GEO",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/georgia",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "WRK",
+          "url": "https://pastcustoms.com/expat/georgia",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/georgia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.ELC.ACCS.ZS",
+          "name": "Access to electricity (% pop)",
+          "year": "2024",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.FEC.RNEW.ZS",
+          "name": "Renewable energy consumption (% total)",
+          "year": "2021",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "utility_reliability_rank": 29,
+      "utility_reliability_score": 77.56,
+      "electricity_access_pct": 100.0,
+      "renewables_share_pct": 25.2,
+      "solo_modest_usd": 879
+    },
+    {
+      "slug": "germany",
+      "country": "Germany",
+      "iso2": "DE",
+      "iso3": "DEU",
+      "iso3_unit": "DEU",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/germany",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "WRK",
+          "url": "https://pastcustoms.com/expat/germany",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/germany",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.ELC.ACCS.ZS",
+          "name": "Access to electricity (% pop)",
+          "year": "2024",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.FEC.RNEW.ZS",
+          "name": "Renewable energy consumption (% total)",
+          "year": "2021",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "utility_reliability_rank": 47,
+      "utility_reliability_score": 75.28,
+      "electricity_access_pct": 100.0,
+      "renewables_share_pct": 17.6,
+      "solo_modest_usd": 1883
+    },
+    {
+      "slug": "ghana",
+      "country": "Ghana",
+      "iso2": "GH",
+      "iso3": "GHA",
+      "iso3_unit": "GHA",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/ghana",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "WRK",
+          "url": "https://pastcustoms.com/expat/ghana",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/ghana",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.ELC.ACCS.ZS",
+          "name": "Access to electricity (% pop)",
+          "year": "2024",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.FEC.RNEW.ZS",
+          "name": "Renewable energy consumption (% total)",
+          "year": "2021",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "utility_reliability_rank": 89,
+      "utility_reliability_score": 70.36,
+      "electricity_access_pct": 91.9,
+      "renewables_share_pct": 39.0,
+      "solo_modest_usd": 927
+    },
+    {
+      "slug": "greece",
+      "country": "Greece",
+      "iso2": "GR",
+      "iso3": "GRC",
+      "iso3_unit": "GRC",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/greece",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "WRK",
+          "url": "https://pastcustoms.com/expat/greece",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/greece",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.ELC.ACCS.ZS",
+          "name": "Access to electricity (% pop)",
+          "year": "2024",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.FEC.RNEW.ZS",
+          "name": "Renewable energy consumption (% total)",
+          "year": "2021",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "utility_reliability_rank": 36,
+      "utility_reliability_score": 76.45,
+      "electricity_access_pct": 100.0,
+      "renewables_share_pct": 21.5,
+      "solo_modest_usd": 1487
+    },
+    {
+      "slug": "grenada",
+      "country": "Grenada",
+      "iso2": "GD",
+      "iso3": "GRD",
+      "iso3_unit": "GRD",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/grenada",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "WRK",
+          "url": "https://pastcustoms.com/expat/grenada",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/grenada",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.ELC.ACCS.ZS",
+          "name": "Access to electricity (% pop)",
+          "year": "2024",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.FEC.RNEW.ZS",
+          "name": "Renewable energy consumption (% total)",
+          "year": "2022",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "utility_reliability_rank": 107,
+      "utility_reliability_score": 66.84,
+      "electricity_access_pct": 95.6,
+      "renewables_share_pct": 10.0,
+      "solo_modest_usd": 1308
+    },
+    {
+      "slug": "guatemala",
+      "country": "Guatemala",
+      "iso2": "GT",
+      "iso3": "GTM",
+      "iso3_unit": "GTM",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/guatemala",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "WRK",
+          "url": "https://pastcustoms.com/expat/guatemala",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/guatemala",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.ELC.ACCS.ZS",
+          "name": "Access to electricity (% pop)",
+          "year": "2024",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.FEC.RNEW.ZS",
+          "name": "Renewable energy consumption (% total)",
+          "year": "2021",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "utility_reliability_rank": 40,
+      "utility_reliability_score": 75.89,
+      "electricity_access_pct": 90.9,
+      "renewables_share_pct": 62.1,
+      "solo_modest_usd": 994
+    },
+    {
+      "slug": "honduras",
+      "country": "Honduras",
+      "iso2": "HN",
+      "iso3": "HND",
+      "iso3_unit": "HND",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/honduras",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "WRK",
+          "url": "https://pastcustoms.com/expat/honduras",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/honduras",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.ELC.ACCS.ZS",
+          "name": "Access to electricity (% pop)",
+          "year": "2024",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.FEC.RNEW.ZS",
+          "name": "Renewable energy consumption (% total)",
+          "year": "2021",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "utility_reliability_rank": 30,
+      "utility_reliability_score": 77.47,
+      "electricity_access_pct": 95.5,
+      "renewables_share_pct": 45.9,
+      "solo_modest_usd": 1080
+    },
+    {
+      "slug": "hong-kong",
+      "country": "Hong Kong",
+      "iso2": "HK",
+      "iso3": "HKG",
+      "iso3_unit": "HKG",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/hong-kong",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "WRK",
+          "url": "https://pastcustoms.com/expat/hong-kong",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/hong-kong",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.ELC.ACCS.ZS",
+          "name": "Access to electricity (% pop)",
+          "year": "2024",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.FEC.RNEW.ZS",
+          "name": "Renewable energy consumption (% total)",
+          "year": "2021",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "utility_reliability_rank": 97,
+      "utility_reliability_score": 70.12,
+      "electricity_access_pct": 100.0,
+      "renewables_share_pct": 0.4,
+      "solo_modest_usd": 1687
+    },
+    {
+      "slug": "hungary",
+      "country": "Hungary",
+      "iso2": "HU",
+      "iso3": "HUN",
+      "iso3_unit": "HUN",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/hungary",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "WRK",
+          "url": "https://pastcustoms.com/expat/hungary",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/hungary",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.ELC.ACCS.ZS",
+          "name": "Access to electricity (% pop)",
+          "year": "2024",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.FEC.RNEW.ZS",
+          "name": "Renewable energy consumption (% total)",
+          "year": "2021",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "utility_reliability_rank": 53,
+      "utility_reliability_score": 74.59,
+      "electricity_access_pct": 100.0,
+      "renewables_share_pct": 15.3,
+      "solo_modest_usd": 1298
+    },
+    {
+      "slug": "iceland",
+      "country": "Iceland",
+      "iso2": "IS",
+      "iso3": "ISL",
+      "iso3_unit": "ISL",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/iceland",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "WRK",
+          "url": "https://pastcustoms.com/expat/iceland",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/iceland",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.ELC.ACCS.ZS",
+          "name": "Access to electricity (% pop)",
+          "year": "2024",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.FEC.RNEW.ZS",
+          "name": "Renewable energy consumption (% total)",
+          "year": "2021",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "utility_reliability_rank": 2,
+      "utility_reliability_score": 94.72,
+      "electricity_access_pct": 100.0,
+      "renewables_share_pct": 82.4,
+      "solo_modest_usd": 3003
+    },
+    {
+      "slug": "india",
+      "country": "India",
+      "iso2": "IN",
+      "iso3": "IND",
+      "iso3_unit": "IND",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/india",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "WRK",
+          "url": "https://pastcustoms.com/expat/india",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/india",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.ELC.ACCS.ZS",
+          "name": "Access to electricity (% pop)",
+          "year": "2024",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.FEC.RNEW.ZS",
+          "name": "Renewable energy consumption (% total)",
+          "year": "2021",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "utility_reliability_rank": 19,
+      "utility_reliability_score": 80.33,
+      "electricity_access_pct": 99.9,
+      "renewables_share_pct": 34.9,
+      "solo_modest_usd": 478
+    },
+    {
+      "slug": "indonesia",
+      "country": "Indonesia",
+      "iso2": "ID",
+      "iso3": "IDN",
+      "iso3_unit": "IDN",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/indonesia",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "WRK",
+          "url": "https://pastcustoms.com/expat/indonesia",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/indonesia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.ELC.ACCS.ZS",
+          "name": "Access to electricity (% pop)",
+          "year": "2024",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.FEC.RNEW.ZS",
+          "name": "Renewable energy consumption (% total)",
+          "year": "2021",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "utility_reliability_rank": 39,
+      "utility_reliability_score": 75.92,
+      "electricity_access_pct": 99.9,
+      "renewables_share_pct": 20.2,
+      "solo_modest_usd": 666
+    },
+    {
+      "slug": "ireland",
+      "country": "Ireland",
+      "iso2": "IE",
+      "iso3": "IRL",
+      "iso3_unit": "IRL",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/ireland",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "WRK",
+          "url": "https://pastcustoms.com/expat/ireland",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/ireland",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.ELC.ACCS.ZS",
+          "name": "Access to electricity (% pop)",
+          "year": "2024",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.FEC.RNEW.ZS",
+          "name": "Renewable energy consumption (% total)",
+          "year": "2021",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "utility_reliability_rank": 57,
+      "utility_reliability_score": 73.81,
+      "electricity_access_pct": 100.0,
+      "renewables_share_pct": 12.7,
+      "solo_modest_usd": 2353
+    },
+    {
+      "slug": "israel",
+      "country": "Israel",
+      "iso2": "IL",
+      "iso3": "ISR",
+      "iso3_unit": "ISR",
+      "region": "Middle East",
+      "hub_url": "https://pastcustoms.com/expat/israel",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "WRK",
+          "url": "https://pastcustoms.com/expat/israel",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/israel",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.ELC.ACCS.ZS",
+          "name": "Access to electricity (% pop)",
+          "year": "2024",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.FEC.RNEW.ZS",
+          "name": "Renewable energy consumption (% total)",
+          "year": "2021",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "utility_reliability_rank": 81,
+      "utility_reliability_score": 71.86,
+      "electricity_access_pct": 100.0,
+      "renewables_share_pct": 6.2,
+      "solo_modest_usd": 2440
+    },
+    {
+      "slug": "italy",
+      "country": "Italy",
+      "iso2": "IT",
+      "iso3": "ITA",
+      "iso3_unit": "ITA",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/italy",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "WRK",
+          "url": "https://pastcustoms.com/expat/italy",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/italy",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.ELC.ACCS.ZS",
+          "name": "Access to electricity (% pop)",
+          "year": "2024",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.FEC.RNEW.ZS",
+          "name": "Renewable energy consumption (% total)",
+          "year": "2021",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "utility_reliability_rank": 48,
+      "utility_reliability_score": 75.25,
+      "electricity_access_pct": 100.0,
+      "renewables_share_pct": 17.5,
+      "solo_modest_usd": 1655
+    },
+    {
+      "slug": "jamaica",
+      "country": "Jamaica",
+      "iso2": "JM",
+      "iso3": "JAM",
+      "iso3_unit": "JAM",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/jamaica",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "WRK",
+          "url": "https://pastcustoms.com/expat/jamaica",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/jamaica",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.ELC.ACCS.ZS",
+          "name": "Access to electricity (% pop)",
+          "year": "2024",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.FEC.RNEW.ZS",
+          "name": "Renewable energy consumption (% total)",
+          "year": "2021",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "utility_reliability_rank": 103,
+      "utility_reliability_score": 69.93,
+      "electricity_access_pct": 97.7,
+      "renewables_share_pct": 10.5,
+      "solo_modest_usd": 1398
+    },
+    {
+      "slug": "japan",
+      "country": "Japan",
+      "iso2": "JP",
+      "iso3": "JPN",
+      "iso3_unit": "JPN",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/japan",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "WRK",
+          "url": "https://pastcustoms.com/expat/japan",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/japan",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.ELC.ACCS.ZS",
+          "name": "Access to electricity (% pop)",
+          "year": "2024",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.FEC.RNEW.ZS",
+          "name": "Renewable energy consumption (% total)",
+          "year": "2021",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "utility_reliability_rank": 76,
+      "utility_reliability_score": 72.64,
+      "electricity_access_pct": 100.0,
+      "renewables_share_pct": 8.8,
+      "solo_modest_usd": 1569
+    },
+    {
+      "slug": "jordan",
+      "country": "Jordan",
+      "iso2": "JO",
+      "iso3": "JOR",
+      "iso3_unit": "JOR",
+      "region": "Middle East",
+      "hub_url": "https://pastcustoms.com/expat/jordan",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "WRK",
+          "url": "https://pastcustoms.com/expat/jordan",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/jordan",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.ELC.ACCS.ZS",
+          "name": "Access to electricity (% pop)",
+          "year": "2024",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.FEC.RNEW.ZS",
+          "name": "Renewable energy consumption (% total)",
+          "year": "2021",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "utility_reliability_rank": 69,
+      "utility_reliability_score": 73.45,
+      "electricity_access_pct": 100.0,
+      "renewables_share_pct": 11.5,
+      "solo_modest_usd": 999
+    },
+    {
+      "slug": "kenya",
+      "country": "Kenya",
+      "iso2": "KE",
+      "iso3": "KEN",
+      "iso3_unit": "KEN",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/kenya",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "WRK",
+          "url": "https://pastcustoms.com/expat/kenya",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/kenya",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.ELC.ACCS.ZS",
+          "name": "Access to electricity (% pop)",
+          "year": "2024",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.FEC.RNEW.ZS",
+          "name": "Renewable energy consumption (% total)",
+          "year": "2021",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "utility_reliability_rank": 109,
+      "utility_reliability_score": 58.11,
+      "electricity_access_pct": 77.0,
+      "renewables_share_pct": 67.7,
+      "solo_modest_usd": 761
+    },
+    {
+      "slug": "laos",
+      "country": "Laos",
+      "iso2": "LA",
+      "iso3": "LAO",
+      "iso3_unit": "LAO",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/laos",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "WRK",
+          "url": "https://pastcustoms.com/expat/laos",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/laos",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.ELC.ACCS.ZS",
+          "name": "Access to electricity (% pop)",
+          "year": "2024",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.FEC.RNEW.ZS",
+          "name": "Renewable energy consumption (% total)",
+          "year": "2022",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "utility_reliability_rank": 23,
+      "utility_reliability_score": 79.86,
+      "electricity_access_pct": 96.5,
+      "renewables_share_pct": 49.2,
+      "solo_modest_usd": 618
+    },
+    {
+      "slug": "latvia",
+      "country": "Latvia",
+      "iso2": "LV",
+      "iso3": "LVA",
+      "iso3_unit": "LVA",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/latvia",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "WRK",
+          "url": "https://pastcustoms.com/expat/latvia",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/latvia",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.ELC.ACCS.ZS",
+          "name": "Access to electricity (% pop)",
+          "year": "2024",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.FEC.RNEW.ZS",
+          "name": "Renewable energy consumption (% total)",
+          "year": "2021",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "utility_reliability_rank": 12,
+      "utility_reliability_score": 83.2,
+      "electricity_access_pct": 100.0,
+      "renewables_share_pct": 44.0,
+      "solo_modest_usd": 1402
+    },
+    {
+      "slug": "lithuania",
+      "country": "Lithuania",
+      "iso2": "LT",
+      "iso3": "LTU",
+      "iso3_unit": "LTU",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/lithuania",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "WRK",
+          "url": "https://pastcustoms.com/expat/lithuania",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/lithuania",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.ELC.ACCS.ZS",
+          "name": "Access to electricity (% pop)",
+          "year": "2024",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.FEC.RNEW.ZS",
+          "name": "Renewable energy consumption (% total)",
+          "year": "2021",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "utility_reliability_rank": 22,
+      "utility_reliability_score": 79.96,
+      "electricity_access_pct": 100.0,
+      "renewables_share_pct": 33.2,
+      "solo_modest_usd": 1403
+    },
+    {
+      "slug": "luxembourg",
+      "country": "Luxembourg",
+      "iso2": "LU",
+      "iso3": "LUX",
+      "iso3_unit": "LUX",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/luxembourg",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "WRK",
+          "url": "https://pastcustoms.com/expat/luxembourg",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/luxembourg",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.ELC.ACCS.ZS",
+          "name": "Access to electricity (% pop)",
+          "year": "2024",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.FEC.RNEW.ZS",
+          "name": "Renewable energy consumption (% total)",
+          "year": "2021",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "utility_reliability_rank": 37,
+      "utility_reliability_score": 76.15,
+      "electricity_access_pct": 100.0,
+      "renewables_share_pct": 20.5,
+      "solo_modest_usd": 2266
+    },
+    {
+      "slug": "malaysia",
+      "country": "Malaysia",
+      "iso2": "MY",
+      "iso3": "MYS",
+      "iso3_unit": "MYS",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/malaysia",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "WRK",
+          "url": "https://pastcustoms.com/expat/malaysia",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/malaysia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.ELC.ACCS.ZS",
+          "name": "Access to electricity (% pop)",
+          "year": "2024",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.FEC.RNEW.ZS",
+          "name": "Renewable energy consumption (% total)",
+          "year": "2021",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "utility_reliability_rank": 80,
+      "utility_reliability_score": 72.25,
+      "electricity_access_pct": 100.0,
+      "renewables_share_pct": 7.5,
+      "solo_modest_usd": 730
+    },
+    {
+      "slug": "malta",
+      "country": "Malta",
+      "iso2": "MT",
+      "iso3": "MLT",
+      "iso3_unit": "MLT",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/malta",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "WRK",
+          "url": "https://pastcustoms.com/expat/malta",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/malta",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.ELC.ACCS.ZS",
+          "name": "Access to electricity (% pop)",
+          "year": "2024",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.FEC.RNEW.ZS",
+          "name": "Renewable energy consumption (% total)",
+          "year": "2021",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "utility_reliability_rank": 78,
+      "utility_reliability_score": 72.58,
+      "electricity_access_pct": 100.0,
+      "renewables_share_pct": 8.6,
+      "solo_modest_usd": 1573
+    },
+    {
+      "slug": "mauritius",
+      "country": "Mauritius",
+      "iso2": "MU",
+      "iso3": "MUS",
+      "iso3_unit": "MUS",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/mauritius",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "WRK",
+          "url": "https://pastcustoms.com/expat/mauritius",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/mauritius",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.ELC.ACCS.ZS",
+          "name": "Access to electricity (% pop)",
+          "year": "2024",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.FEC.RNEW.ZS",
+          "name": "Renewable energy consumption (% total)",
+          "year": "2021",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "utility_reliability_rank": 78,
+      "utility_reliability_score": 72.58,
+      "electricity_access_pct": 100.0,
+      "renewables_share_pct": 8.6,
+      "solo_modest_usd": 972
+    },
+    {
+      "slug": "mexico",
+      "country": "Mexico",
+      "iso2": "MX",
+      "iso3": "MEX",
+      "iso3_unit": "MEX",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/mexico",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "WRK",
+          "url": "https://pastcustoms.com/expat/mexico",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/mexico",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.ELC.ACCS.ZS",
+          "name": "Access to electricity (% pop)",
+          "year": "2024",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.FEC.RNEW.ZS",
+          "name": "Renewable energy consumption (% total)",
+          "year": "2021",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "utility_reliability_rank": 65,
+      "utility_reliability_score": 73.62,
+      "electricity_access_pct": 99.8,
+      "renewables_share_pct": 13.0,
+      "solo_modest_usd": 1309
+    },
+    {
+      "slug": "monaco",
+      "country": "Monaco",
+      "iso2": "MC",
+      "iso3": "MCO",
+      "iso3_unit": "MCO",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/monaco",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "WRK",
+          "url": "https://pastcustoms.com/expat/monaco",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/monaco",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.ELC.ACCS.ZS",
+          "name": "Access to electricity (% pop)",
+          "year": "2024",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.FEC.RNEW.ZS",
+          "name": "Renewable energy consumption (% total)",
+          "year": "N/A",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "utility_reliability_rank": 1,
+      "utility_reliability_score": 100.0,
+      "electricity_access_pct": 100.0,
+      "renewables_share_pct": null,
+      "solo_modest_usd": null
+    },
+    {
+      "slug": "mongolia",
+      "country": "Mongolia",
+      "iso2": "MN",
+      "iso3": "MNG",
+      "iso3_unit": "MNG",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/mongolia",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "WRK",
+          "url": "https://pastcustoms.com/expat/mongolia",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/mongolia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.ELC.ACCS.ZS",
+          "name": "Access to electricity (% pop)",
+          "year": "2024",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.FEC.RNEW.ZS",
+          "name": "Renewable energy consumption (% total)",
+          "year": "2021",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "utility_reliability_rank": 104,
+      "utility_reliability_score": 69.64,
+      "electricity_access_pct": 99.1,
+      "renewables_share_pct": 3.0,
+      "solo_modest_usd": 727
+    },
+    {
+      "slug": "montenegro",
+      "country": "Montenegro",
+      "iso2": "ME",
+      "iso3": "MNE",
+      "iso3_unit": "MNE",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/montenegro",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "WRK",
+          "url": "https://pastcustoms.com/expat/montenegro",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/montenegro",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.ELC.ACCS.ZS",
+          "name": "Access to electricity (% pop)",
+          "year": "2024",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.FEC.RNEW.ZS",
+          "name": "Renewable energy consumption (% total)",
+          "year": "2021",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "utility_reliability_rank": 14,
+      "utility_reliability_score": 81.88,
+      "electricity_access_pct": 100.0,
+      "renewables_share_pct": 39.6,
+      "solo_modest_usd": 1110
+    },
+    {
+      "slug": "morocco",
+      "country": "Morocco",
+      "iso2": "MA",
+      "iso3": "MAR",
+      "iso3_unit": "MAR",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/morocco",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "WRK",
+          "url": "https://pastcustoms.com/expat/morocco",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/morocco",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.ELC.ACCS.ZS",
+          "name": "Access to electricity (% pop)",
+          "year": "2024",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.FEC.RNEW.ZS",
+          "name": "Renewable energy consumption (% total)",
+          "year": "2021",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "utility_reliability_rank": 70,
+      "utility_reliability_score": 73.27,
+      "electricity_access_pct": 100.0,
+      "renewables_share_pct": 10.9,
+      "solo_modest_usd": 940
+    },
+    {
+      "slug": "namibia",
+      "country": "Namibia",
+      "iso2": "NA",
+      "iso3": "NAM",
+      "iso3_unit": "NAM",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/namibia",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "WRK",
+          "url": "https://pastcustoms.com/expat/namibia",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/namibia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.ELC.ACCS.ZS",
+          "name": "Access to electricity (% pop)",
+          "year": "2024",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.FEC.RNEW.ZS",
+          "name": "Renewable energy consumption (% total)",
+          "year": "2021",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "utility_reliability_rank": 112,
+      "utility_reliability_score": 22.02,
+      "electricity_access_pct": 59.3,
+      "renewables_share_pct": 30.0,
+      "solo_modest_usd": 915
+    },
+    {
+      "slug": "nepal",
+      "country": "Nepal",
+      "iso2": "NP",
+      "iso3": "NPL",
+      "iso3_unit": "NPL",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/nepal",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "WRK",
+          "url": "https://pastcustoms.com/expat/nepal",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/nepal",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.ELC.ACCS.ZS",
+          "name": "Access to electricity (% pop)",
+          "year": "2024",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.FEC.RNEW.ZS",
+          "name": "Renewable energy consumption (% total)",
+          "year": "2021",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "utility_reliability_rank": 3,
+      "utility_reliability_score": 89.17,
+      "electricity_access_pct": 97.9,
+      "renewables_share_pct": 73.7,
+      "solo_modest_usd": 616
+    },
+    {
+      "slug": "netherlands",
+      "country": "Netherlands",
+      "iso2": "NL",
+      "iso3": "NLD",
+      "iso3_unit": "NLD",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/netherlands",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "WRK",
+          "url": "https://pastcustoms.com/expat/netherlands",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/netherlands",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.ELC.ACCS.ZS",
+          "name": "Access to electricity (% pop)",
+          "year": "2024",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.FEC.RNEW.ZS",
+          "name": "Renewable energy consumption (% total)",
+          "year": "2021",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "utility_reliability_rank": 60,
+      "utility_reliability_score": 73.66,
+      "electricity_access_pct": 100.0,
+      "renewables_share_pct": 12.2,
+      "solo_modest_usd": 2006
+    },
+    {
+      "slug": "new-zealand",
+      "country": "New Zealand",
+      "iso2": "NZ",
+      "iso3": "NZL",
+      "iso3_unit": "NZL",
+      "region": "Oceania",
+      "hub_url": "https://pastcustoms.com/expat/new-zealand",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "WRK",
+          "url": "https://pastcustoms.com/expat/new-zealand",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/new-zealand",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.ELC.ACCS.ZS",
+          "name": "Access to electricity (% pop)",
+          "year": "2024",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.FEC.RNEW.ZS",
+          "name": "Renewable energy consumption (% total)",
+          "year": "2021",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "utility_reliability_rank": 26,
+      "utility_reliability_score": 78.67,
+      "electricity_access_pct": 100.0,
+      "renewables_share_pct": 28.9,
+      "solo_modest_usd": 2039
+    },
+    {
+      "slug": "nicaragua",
+      "country": "Nicaragua",
+      "iso2": "NI",
+      "iso3": "NIC",
+      "iso3_unit": "NIC",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/nicaragua",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "WRK",
+          "url": "https://pastcustoms.com/expat/nicaragua",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/nicaragua",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.ELC.ACCS.ZS",
+          "name": "Access to electricity (% pop)",
+          "year": "2024",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.FEC.RNEW.ZS",
+          "name": "Renewable energy consumption (% total)",
+          "year": "2021",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "utility_reliability_rank": 105,
+      "utility_reliability_score": 69.3,
+      "electricity_access_pct": 88.7,
+      "renewables_share_pct": 50.4,
+      "solo_modest_usd": 813
+    },
+    {
+      "slug": "north-macedonia",
+      "country": "North Macedonia",
+      "iso2": "MK",
+      "iso3": "MKD",
+      "iso3_unit": "MKD",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/north-macedonia",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "WRK",
+          "url": "https://pastcustoms.com/expat/north-macedonia",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/north-macedonia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.ELC.ACCS.ZS",
+          "name": "Access to electricity (% pop)",
+          "year": "2024",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.FEC.RNEW.ZS",
+          "name": "Renewable energy consumption (% total)",
+          "year": "2021",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "utility_reliability_rank": 42,
+      "utility_reliability_score": 75.85,
+      "electricity_access_pct": 100.0,
+      "renewables_share_pct": 19.5,
+      "solo_modest_usd": 893
+    },
+    {
+      "slug": "northern-ireland",
+      "country": "Northern Ireland",
+      "iso2": "GB",
+      "iso3": "GBR",
+      "iso3_unit": "GBR-NIR",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/northern-ireland",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "WRK",
+          "url": "https://pastcustoms.com/expat/northern-ireland",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/northern-ireland",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.ELC.ACCS.ZS",
+          "name": "Access to electricity (% pop)",
+          "year": "2024",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.FEC.RNEW.ZS",
+          "name": "Renewable energy consumption (% total)",
+          "year": "2021",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "sovereign (UK-wide)",
+      "uk_national_proxy": true,
+      "utility_reliability_rank": 60,
+      "utility_reliability_score": 73.66,
+      "electricity_access_pct": 100.0,
+      "renewables_share_pct": 12.2,
+      "solo_modest_usd": 2120
+    },
+    {
+      "slug": "norway",
+      "country": "Norway",
+      "iso2": "NO",
+      "iso3": "NOR",
+      "iso3_unit": "NOR",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/norway",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "WRK",
+          "url": "https://pastcustoms.com/expat/norway",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/norway",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.ELC.ACCS.ZS",
+          "name": "Access to electricity (% pop)",
+          "year": "2024",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.FEC.RNEW.ZS",
+          "name": "Renewable energy consumption (% total)",
+          "year": "2021",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "utility_reliability_rank": 4,
+      "utility_reliability_score": 88.42,
+      "electricity_access_pct": 100.0,
+      "renewables_share_pct": 61.4,
+      "solo_modest_usd": 2233
+    },
+    {
+      "slug": "oman",
+      "country": "Oman",
+      "iso2": "OM",
+      "iso3": "OMN",
+      "iso3_unit": "OMN",
+      "region": "Middle East",
+      "hub_url": "https://pastcustoms.com/expat/oman",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "WRK",
+          "url": "https://pastcustoms.com/expat/oman",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/oman",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.ELC.ACCS.ZS",
+          "name": "Access to electricity (% pop)",
+          "year": "2024",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.FEC.RNEW.ZS",
+          "name": "Renewable energy consumption (% total)",
+          "year": "2021",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "utility_reliability_rank": 98,
+      "utility_reliability_score": 70.03,
+      "electricity_access_pct": 100.0,
+      "renewables_share_pct": 0.1,
+      "solo_modest_usd": 1058
+    },
+    {
+      "slug": "panama",
+      "country": "Panama",
+      "iso2": "PA",
+      "iso3": "PAN",
+      "iso3_unit": "PAN",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/panama",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "WRK",
+          "url": "https://pastcustoms.com/expat/panama",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/panama",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.ELC.ACCS.ZS",
+          "name": "Access to electricity (% pop)",
+          "year": "2024",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.FEC.RNEW.ZS",
+          "name": "Renewable energy consumption (% total)",
+          "year": "2021",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "utility_reliability_rank": 72,
+      "utility_reliability_score": 72.8,
+      "electricity_access_pct": 96.0,
+      "renewables_share_pct": 28.0,
+      "solo_modest_usd": 1119
+    },
+    {
+      "slug": "paraguay",
+      "country": "Paraguay",
+      "iso2": "PY",
+      "iso3": "PRY",
+      "iso3_unit": "PRY",
+      "region": "South America",
+      "hub_url": "https://pastcustoms.com/expat/paraguay",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "WRK",
+          "url": "https://pastcustoms.com/expat/paraguay",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/paraguay",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.ELC.ACCS.ZS",
+          "name": "Access to electricity (% pop)",
+          "year": "2024",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.FEC.RNEW.ZS",
+          "name": "Renewable energy consumption (% total)",
+          "year": "2021",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "utility_reliability_rank": 6,
+      "utility_reliability_score": 87.36,
+      "electricity_access_pct": 99.8,
+      "renewables_share_pct": 58.8,
+      "solo_modest_usd": 853
+    },
+    {
+      "slug": "peru",
+      "country": "Peru",
+      "iso2": "PE",
+      "iso3": "PER",
+      "iso3_unit": "PER",
+      "region": "South America",
+      "hub_url": "https://pastcustoms.com/expat/peru",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "WRK",
+          "url": "https://pastcustoms.com/expat/peru",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/peru",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.ELC.ACCS.ZS",
+          "name": "Access to electricity (% pop)",
+          "year": "2024",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.FEC.RNEW.ZS",
+          "name": "Renewable energy consumption (% total)",
+          "year": "2021",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "utility_reliability_rank": 56,
+      "utility_reliability_score": 74.28,
+      "electricity_access_pct": 96.5,
+      "renewables_share_pct": 30.6,
+      "solo_modest_usd": 1200
+    },
+    {
+      "slug": "philippines",
+      "country": "Philippines",
+      "iso2": "PH",
+      "iso3": "PHL",
+      "iso3_unit": "PHL",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/philippines",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "WRK",
+          "url": "https://pastcustoms.com/expat/philippines",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/philippines",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.ELC.ACCS.ZS",
+          "name": "Access to electricity (% pop)",
+          "year": "2024",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.FEC.RNEW.ZS",
+          "name": "Renewable energy consumption (% total)",
+          "year": "2021",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "utility_reliability_rank": 84,
+      "utility_reliability_score": 71.12,
+      "electricity_access_pct": 94.8,
+      "renewables_share_pct": 28.0,
+      "solo_modest_usd": 782
+    },
+    {
+      "slug": "poland",
+      "country": "Poland",
+      "iso2": "PL",
+      "iso3": "POL",
+      "iso3_unit": "POL",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/poland",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "WRK",
+          "url": "https://pastcustoms.com/expat/poland",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/poland",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.ELC.ACCS.ZS",
+          "name": "Access to electricity (% pop)",
+          "year": "2024",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.FEC.RNEW.ZS",
+          "name": "Renewable energy consumption (% total)",
+          "year": "2021",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "utility_reliability_rank": 54,
+      "utility_reliability_score": 74.56,
+      "electricity_access_pct": 100.0,
+      "renewables_share_pct": 15.2,
+      "solo_modest_usd": 1240
+    },
+    {
+      "slug": "portugal",
+      "country": "Portugal",
+      "iso2": "PT",
+      "iso3": "PRT",
+      "iso3_unit": "PRT",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/portugal",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "WRK",
+          "url": "https://pastcustoms.com/expat/portugal",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/portugal",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.ELC.ACCS.ZS",
+          "name": "Access to electricity (% pop)",
+          "year": "2024",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.FEC.RNEW.ZS",
+          "name": "Renewable energy consumption (% total)",
+          "year": "2021",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "utility_reliability_rank": 24,
+      "utility_reliability_score": 79.69,
+      "electricity_access_pct": 100.0,
+      "renewables_share_pct": 32.3,
+      "solo_modest_usd": 1474
+    },
+    {
+      "slug": "qatar",
+      "country": "Qatar",
+      "iso2": "QA",
+      "iso3": "QAT",
+      "iso3_unit": "QAT",
+      "region": "Middle East",
+      "hub_url": "https://pastcustoms.com/expat/qatar",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "WRK",
+          "url": "https://pastcustoms.com/expat/qatar",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/qatar",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.ELC.ACCS.ZS",
+          "name": "Access to electricity (% pop)",
+          "year": "2024",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.FEC.RNEW.ZS",
+          "name": "Renewable energy consumption (% total)",
+          "year": "2021",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "utility_reliability_rank": 100,
+      "utility_reliability_score": 70.0,
+      "electricity_access_pct": 100.0,
+      "renewables_share_pct": 0.0,
+      "solo_modest_usd": 1726
+    },
+    {
+      "slug": "romania",
+      "country": "Romania",
+      "iso2": "RO",
+      "iso3": "ROU",
+      "iso3_unit": "ROU",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/romania",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "WRK",
+          "url": "https://pastcustoms.com/expat/romania",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/romania",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.ELC.ACCS.ZS",
+          "name": "Access to electricity (% pop)",
+          "year": "2024",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.FEC.RNEW.ZS",
+          "name": "Renewable energy consumption (% total)",
+          "year": "2021",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "utility_reliability_rank": 34,
+      "utility_reliability_score": 77.08,
+      "electricity_access_pct": 100.0,
+      "renewables_share_pct": 23.6,
+      "solo_modest_usd": 1092
+    },
+    {
+      "slug": "rwanda",
+      "country": "Rwanda",
+      "iso2": "RW",
+      "iso3": "RWA",
+      "iso3_unit": "RWA",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/rwanda",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "WRK",
+          "url": "https://pastcustoms.com/expat/rwanda",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/rwanda",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.ELC.ACCS.ZS",
+          "name": "Access to electricity (% pop)",
+          "year": "2024",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.FEC.RNEW.ZS",
+          "name": "Renewable energy consumption (% total)",
+          "year": "2022",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "utility_reliability_rank": 110,
+      "utility_reliability_score": 54.77,
+      "electricity_access_pct": 72.0,
+      "renewables_share_pct": 79.9,
+      "solo_modest_usd": 558
+    },
+    {
+      "slug": "saint-kitts-and-nevis",
+      "country": "Saint Kitts and Nevis",
+      "iso2": "KN",
+      "iso3": "KNA",
+      "iso3_unit": "KNA",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/saint-kitts-and-nevis",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "WRK",
+          "url": "https://pastcustoms.com/expat/saint-kitts-and-nevis",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/saint-kitts-and-nevis",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.ELC.ACCS.ZS",
+          "name": "Access to electricity (% pop)",
+          "year": "2024",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.FEC.RNEW.ZS",
+          "name": "Renewable energy consumption (% total)",
+          "year": "2022",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "utility_reliability_rank": 88,
+      "utility_reliability_score": 70.45,
+      "electricity_access_pct": 100.0,
+      "renewables_share_pct": 1.5,
+      "solo_modest_usd": 1699
+    },
+    {
+      "slug": "saint-lucia",
+      "country": "Saint Lucia",
+      "iso2": "LC",
+      "iso3": "LCA",
+      "iso3_unit": "LCA",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/saint-lucia",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "WRK",
+          "url": "https://pastcustoms.com/expat/saint-lucia",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/saint-lucia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.ELC.ACCS.ZS",
+          "name": "Access to electricity (% pop)",
+          "year": "2024",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.FEC.RNEW.ZS",
+          "name": "Renewable energy consumption (% total)",
+          "year": "2022",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "utility_reliability_rank": 71,
+      "utility_reliability_score": 72.91,
+      "electricity_access_pct": 100.0,
+      "renewables_share_pct": 9.7,
+      "solo_modest_usd": 1336
+    },
+    {
+      "slug": "saudi-arabia",
+      "country": "Saudi Arabia",
+      "iso2": "SA",
+      "iso3": "SAU",
+      "iso3_unit": "SAU",
+      "region": "Middle East",
+      "hub_url": "https://pastcustoms.com/expat/saudi-arabia",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "WRK",
+          "url": "https://pastcustoms.com/expat/saudi-arabia",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/saudi-arabia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.ELC.ACCS.ZS",
+          "name": "Access to electricity (% pop)",
+          "year": "2024",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.FEC.RNEW.ZS",
+          "name": "Renewable energy consumption (% total)",
+          "year": "2021",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "utility_reliability_rank": 98,
+      "utility_reliability_score": 70.03,
+      "electricity_access_pct": 100.0,
+      "renewables_share_pct": 0.1,
+      "solo_modest_usd": 1118
+    },
+    {
+      "slug": "scotland",
+      "country": "Scotland",
+      "iso2": "GB",
+      "iso3": "GBR",
+      "iso3_unit": "GBR-SCT",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/scotland",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "WRK",
+          "url": "https://pastcustoms.com/expat/scotland",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/scotland",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.ELC.ACCS.ZS",
+          "name": "Access to electricity (% pop)",
+          "year": "2024",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.FEC.RNEW.ZS",
+          "name": "Renewable energy consumption (% total)",
+          "year": "2021",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "sovereign (UK-wide)",
+      "uk_national_proxy": true,
+      "utility_reliability_rank": 60,
+      "utility_reliability_score": 73.66,
+      "electricity_access_pct": 100.0,
+      "renewables_share_pct": 12.2,
+      "solo_modest_usd": 2120
+    },
+    {
+      "slug": "serbia",
+      "country": "Serbia",
+      "iso2": "RS",
+      "iso3": "SRB",
+      "iso3_unit": "SRB",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/serbia",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "WRK",
+          "url": "https://pastcustoms.com/expat/serbia",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/serbia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.ELC.ACCS.ZS",
+          "name": "Access to electricity (% pop)",
+          "year": "2024",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.FEC.RNEW.ZS",
+          "name": "Renewable energy consumption (% total)",
+          "year": "2021",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "utility_reliability_rank": 28,
+      "utility_reliability_score": 78.16,
+      "electricity_access_pct": 100.0,
+      "renewables_share_pct": 27.2,
+      "solo_modest_usd": 1142
+    },
+    {
+      "slug": "singapore",
+      "country": "Singapore",
+      "iso2": "SG",
+      "iso3": "SGP",
+      "iso3_unit": "SGP",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/singapore",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "WRK",
+          "url": "https://pastcustoms.com/expat/singapore",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/singapore",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.ELC.ACCS.ZS",
+          "name": "Access to electricity (% pop)",
+          "year": "2024",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.FEC.RNEW.ZS",
+          "name": "Renewable energy consumption (% total)",
+          "year": "2021",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "utility_reliability_rank": 90,
+      "utility_reliability_score": 70.33,
+      "electricity_access_pct": 100.0,
+      "renewables_share_pct": 1.1,
+      "solo_modest_usd": 1789
+    },
+    {
+      "slug": "slovakia",
+      "country": "Slovakia",
+      "iso2": "SK",
+      "iso3": "SVK",
+      "iso3_unit": "SVK",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/slovakia",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "WRK",
+          "url": "https://pastcustoms.com/expat/slovakia",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/slovakia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.ELC.ACCS.ZS",
+          "name": "Access to electricity (% pop)",
+          "year": "2024",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.FEC.RNEW.ZS",
+          "name": "Renewable energy consumption (% total)",
+          "year": "2021",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "utility_reliability_rank": 46,
+      "utility_reliability_score": 75.37,
+      "electricity_access_pct": 100.0,
+      "renewables_share_pct": 17.9,
+      "solo_modest_usd": 1449
+    },
+    {
+      "slug": "slovenia",
+      "country": "Slovenia",
+      "iso2": "SI",
+      "iso3": "SVN",
+      "iso3_unit": "SVN",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/slovenia",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "WRK",
+          "url": "https://pastcustoms.com/expat/slovenia",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/slovenia",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.ELC.ACCS.ZS",
+          "name": "Access to electricity (% pop)",
+          "year": "2024",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.FEC.RNEW.ZS",
+          "name": "Renewable energy consumption (% total)",
+          "year": "2021",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "utility_reliability_rank": 35,
+      "utility_reliability_score": 77.02,
+      "electricity_access_pct": 100.0,
+      "renewables_share_pct": 23.4,
+      "solo_modest_usd": 1522
+    },
+    {
+      "slug": "south-africa",
+      "country": "South Africa",
+      "iso2": "ZA",
+      "iso3": "ZAF",
+      "iso3_unit": "ZAF",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/south-africa",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "WRK",
+          "url": "https://pastcustoms.com/expat/south-africa",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/south-africa",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.ELC.ACCS.ZS",
+          "name": "Access to electricity (% pop)",
+          "year": "2024",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.FEC.RNEW.ZS",
+          "name": "Renewable energy consumption (% total)",
+          "year": "2021",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "utility_reliability_rank": 108,
+      "utility_reliability_score": 59.19,
+      "electricity_access_pct": 90.2,
+      "renewables_share_pct": 9.7,
+      "solo_modest_usd": 962
+    },
+    {
+      "slug": "south-korea",
+      "country": "South Korea",
+      "iso2": "KR",
+      "iso3": "KOR",
+      "iso3_unit": "KOR",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/south-korea",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "WRK",
+          "url": "https://pastcustoms.com/expat/south-korea",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/south-korea",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.ELC.ACCS.ZS",
+          "name": "Access to electricity (% pop)",
+          "year": "2024",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.FEC.RNEW.ZS",
+          "name": "Renewable energy consumption (% total)",
+          "year": "2021",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "utility_reliability_rank": 85,
+      "utility_reliability_score": 71.08,
+      "electricity_access_pct": 100.0,
+      "renewables_share_pct": 3.6,
+      "solo_modest_usd": 1400
+    },
+    {
+      "slug": "spain",
+      "country": "Spain",
+      "iso2": "ES",
+      "iso3": "ESP",
+      "iso3_unit": "ESP",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/spain",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "WRK",
+          "url": "https://pastcustoms.com/expat/spain",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/spain",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.ELC.ACCS.ZS",
+          "name": "Access to electricity (% pop)",
+          "year": "2024",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.FEC.RNEW.ZS",
+          "name": "Renewable energy consumption (% total)",
+          "year": "2021",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "utility_reliability_rank": 43,
+      "utility_reliability_score": 75.7,
+      "electricity_access_pct": 100.0,
+      "renewables_share_pct": 19.0,
+      "solo_modest_usd": 1559
+    },
+    {
+      "slug": "sri-lanka",
+      "country": "Sri Lanka",
+      "iso2": "LK",
+      "iso3": "LKA",
+      "iso3_unit": "LKA",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/sri-lanka",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "WRK",
+          "url": "https://pastcustoms.com/expat/sri-lanka",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/sri-lanka",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.ELC.ACCS.ZS",
+          "name": "Access to electricity (% pop)",
+          "year": "2024",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.FEC.RNEW.ZS",
+          "name": "Renewable energy consumption (% total)",
+          "year": "2021",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "utility_reliability_rank": 9,
+      "utility_reliability_score": 84.64,
+      "electricity_access_pct": 100.0,
+      "renewables_share_pct": 48.8,
+      "solo_modest_usd": 578
+    },
+    {
+      "slug": "sweden",
+      "country": "Sweden",
+      "iso2": "SE",
+      "iso3": "SWE",
+      "iso3_unit": "SWE",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/sweden",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "WRK",
+          "url": "https://pastcustoms.com/expat/sweden",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/sweden",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.ELC.ACCS.ZS",
+          "name": "Access to electricity (% pop)",
+          "year": "2024",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.FEC.RNEW.ZS",
+          "name": "Renewable energy consumption (% total)",
+          "year": "2021",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "utility_reliability_rank": 5,
+      "utility_reliability_score": 87.37,
+      "electricity_access_pct": 100.0,
+      "renewables_share_pct": 57.9,
+      "solo_modest_usd": 2085
+    },
+    {
+      "slug": "switzerland",
+      "country": "Switzerland",
+      "iso2": "CH",
+      "iso3": "CHE",
+      "iso3_unit": "CHE",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/switzerland",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "WRK",
+          "url": "https://pastcustoms.com/expat/switzerland",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/switzerland",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.ELC.ACCS.ZS",
+          "name": "Access to electricity (% pop)",
+          "year": "2024",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.FEC.RNEW.ZS",
+          "name": "Renewable energy consumption (% total)",
+          "year": "2021",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "utility_reliability_rank": 27,
+      "utility_reliability_score": 78.31,
+      "electricity_access_pct": 100.0,
+      "renewables_share_pct": 27.7,
+      "solo_modest_usd": 2956
+    },
+    {
+      "slug": "taiwan",
+      "country": "Taiwan",
+      "iso2": "TW",
+      "iso3": "TWN",
+      "iso3_unit": "TWN",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/taiwan",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "WRK",
+          "url": "https://pastcustoms.com/expat/taiwan",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/taiwan",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.ELC.ACCS.ZS",
+          "name": "Access to electricity (% pop)",
+          "year": "N/A",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.FEC.RNEW.ZS",
+          "name": "Renewable energy consumption (% total)",
+          "year": "N/A",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "utility_reliability_rank": null,
+      "utility_reliability_score": null,
+      "electricity_access_pct": null,
+      "renewables_share_pct": null,
+      "solo_modest_usd": null
+    },
+    {
+      "slug": "tanzania",
+      "country": "Tanzania",
+      "iso2": "TZ",
+      "iso3": "TZA",
+      "iso3_unit": "TZA",
+      "region": "Africa",
+      "hub_url": "https://pastcustoms.com/expat/tanzania",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "WRK",
+          "url": "https://pastcustoms.com/expat/tanzania",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/tanzania",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.ELC.ACCS.ZS",
+          "name": "Access to electricity (% pop)",
+          "year": "2024",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.FEC.RNEW.ZS",
+          "name": "Renewable energy consumption (% total)",
+          "year": "2021",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "utility_reliability_rank": 111,
+      "utility_reliability_score": 26.85,
+      "electricity_access_pct": 52.4,
+      "renewables_share_pct": 78.3,
+      "solo_modest_usd": 556
+    },
+    {
+      "slug": "thailand",
+      "country": "Thailand",
+      "iso2": "TH",
+      "iso3": "THA",
+      "iso3_unit": "THA",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/thailand",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "WRK",
+          "url": "https://pastcustoms.com/expat/thailand",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/thailand",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.ELC.ACCS.ZS",
+          "name": "Access to electricity (% pop)",
+          "year": "2024",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.FEC.RNEW.ZS",
+          "name": "Renewable energy consumption (% total)",
+          "year": "2021",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "utility_reliability_rank": 43,
+      "utility_reliability_score": 75.7,
+      "electricity_access_pct": 100.0,
+      "renewables_share_pct": 19.0,
+      "solo_modest_usd": 703
+    },
+    {
+      "slug": "trinidad-and-tobago",
+      "country": "Trinidad and Tobago",
+      "iso2": "TT",
+      "iso3": "TTO",
+      "iso3_unit": "TTO",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/trinidad-and-tobago",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "WRK",
+          "url": "https://pastcustoms.com/expat/trinidad-and-tobago",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/trinidad-and-tobago",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.ELC.ACCS.ZS",
+          "name": "Access to electricity (% pop)",
+          "year": "2024",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.FEC.RNEW.ZS",
+          "name": "Renewable energy consumption (% total)",
+          "year": "2021",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "utility_reliability_rank": 96,
+      "utility_reliability_score": 70.15,
+      "electricity_access_pct": 100.0,
+      "renewables_share_pct": 0.5,
+      "solo_modest_usd": 1282
+    },
+    {
+      "slug": "turkey",
+      "country": "Turkey",
+      "iso2": "TR",
+      "iso3": "TUR",
+      "iso3_unit": "TUR",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/turkey",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "WRK",
+          "url": "https://pastcustoms.com/expat/turkey",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/turkey",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.ELC.ACCS.ZS",
+          "name": "Access to electricity (% pop)",
+          "year": "2024",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.FEC.RNEW.ZS",
+          "name": "Renewable energy consumption (% total)",
+          "year": "2021",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "utility_reliability_rank": 66,
+      "utility_reliability_score": 73.6,
+      "electricity_access_pct": 100.0,
+      "renewables_share_pct": 12.0,
+      "solo_modest_usd": 1002
+    },
+    {
+      "slug": "turks-and-caicos",
+      "country": "Turks and Caicos",
+      "iso2": "TC",
+      "iso3": "TCA",
+      "iso3_unit": "TCA",
+      "region": "Central America & Caribbean",
+      "hub_url": "https://pastcustoms.com/expat/turks-and-caicos",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "WRK",
+          "url": "https://pastcustoms.com/expat/turks-and-caicos",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/turks-and-caicos",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.ELC.ACCS.ZS",
+          "name": "Access to electricity (% pop)",
+          "year": "2024",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.FEC.RNEW.ZS",
+          "name": "Renewable energy consumption (% total)",
+          "year": "2022",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "utility_reliability_rank": 95,
+      "utility_reliability_score": 70.24,
+      "electricity_access_pct": 100.0,
+      "renewables_share_pct": 0.8,
+      "solo_modest_usd": 3048
+    },
+    {
+      "slug": "united-arab-emirates",
+      "country": "United Arab Emirates",
+      "iso2": "AE",
+      "iso3": "ARE",
+      "iso3_unit": "ARE",
+      "region": "Middle East",
+      "hub_url": "https://pastcustoms.com/expat/united-arab-emirates",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "WRK",
+          "url": "https://pastcustoms.com/expat/united-arab-emirates",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/united-arab-emirates",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.ELC.ACCS.ZS",
+          "name": "Access to electricity (% pop)",
+          "year": "2024",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.FEC.RNEW.ZS",
+          "name": "Renewable energy consumption (% total)",
+          "year": "2021",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "utility_reliability_rank": 92,
+      "utility_reliability_score": 70.3,
+      "electricity_access_pct": 100.0,
+      "renewables_share_pct": 1.0,
+      "solo_modest_usd": 1564
+    },
+    {
+      "slug": "uruguay",
+      "country": "Uruguay",
+      "iso2": "UY",
+      "iso3": "URY",
+      "iso3_unit": "URY",
+      "region": "South America",
+      "hub_url": "https://pastcustoms.com/expat/uruguay",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "WRK",
+          "url": "https://pastcustoms.com/expat/uruguay",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/uruguay",
+          "verified_date": "Dec 4, 202"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.ELC.ACCS.ZS",
+          "name": "Access to electricity (% pop)",
+          "year": "2024",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.FEC.RNEW.ZS",
+          "name": "Renewable energy consumption (% total)",
+          "year": "2021",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "utility_reliability_rank": 7,
+      "utility_reliability_score": 87.34,
+      "electricity_access_pct": 100.0,
+      "renewables_share_pct": 57.8,
+      "solo_modest_usd": 1631
+    },
+    {
+      "slug": "vietnam",
+      "country": "Vietnam",
+      "iso2": "VN",
+      "iso3": "VNM",
+      "iso3_unit": "VNM",
+      "region": "Asia",
+      "hub_url": "https://pastcustoms.com/expat/vietnam",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "WRK",
+          "url": "https://pastcustoms.com/expat/vietnam",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/vietnam",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.ELC.ACCS.ZS",
+          "name": "Access to electricity (% pop)",
+          "year": "2024",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.FEC.RNEW.ZS",
+          "name": "Renewable energy consumption (% total)",
+          "year": "2021",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "country",
+      "uk_national_proxy": false,
+      "utility_reliability_rank": 32,
+      "utility_reliability_score": 77.26,
+      "electricity_access_pct": 100.0,
+      "renewables_share_pct": 24.2,
+      "solo_modest_usd": 640
+    },
+    {
+      "slug": "wales",
+      "country": "Wales",
+      "iso2": "GB",
+      "iso3": "GBR",
+      "iso3_unit": "GBR-WLS",
+      "region": "Europe",
+      "hub_url": "https://pastcustoms.com/expat/wales",
+      "receipts": [
+        {
+          "pillar": "AFF",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "WRK",
+          "url": "https://pastcustoms.com/expat/wales",
+          "verified_date": "2026-12-20"
+        },
+        {
+          "pillar": "QOL",
+          "url": "https://pastcustoms.com/expat/wales",
+          "verified_date": "Dec 21, 20"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.ELC.ACCS.ZS",
+          "name": "Access to electricity (% pop)",
+          "year": "2024",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS"
+        },
+        {
+          "source": "World Bank WDI",
+          "indicator": "EG.FEC.RNEW.ZS",
+          "name": "Renewable energy consumption (% total)",
+          "year": "2021",
+          "license": "CC BY 4.0",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS"
+        }
+      ],
+      "receipts_count": 5,
+      "oldest_verified_date": "2026-12-20",
+      "external_geo_level": "sovereign (UK-wide)",
+      "uk_national_proxy": true,
+      "utility_reliability_rank": 60,
+      "utility_reliability_score": 73.66,
+      "electricity_access_pct": 100.0,
+      "renewables_share_pct": 12.2,
+      "solo_modest_usd": 2120
+    }
+  ]
+}
