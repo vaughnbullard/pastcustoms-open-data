@@ -1,0 +1,2930 @@
+{
+  "name": "Past Customs Open Data and Research",
+  "version": "v2027.4",
+  "publication_date": "2026-12-24",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "creator": "Bullard, Vaughn",
+  "publisher": "Past Customs",
+  "concept_doi": "10.5281/zenodo.25455775",
+  "version_doi": "10.5281/zenodo.25615955",
+  "zenodo_record_url": "https://zenodo.org/records/25615955",
+  "previous_version": "v2027.2",
+  "previous_version_doi": "10.5281/zenodo.25547388",
+  "canonical_url": "https://pastcustoms.com/research",
+  "country_count": 113,
+  "dataset_count": 70,
+  "base_dataset_count": 10,
+  "correlation_dataset_count": 60,
+  "supporting_files": [
+    "data/all-countries-2027.json",
+    "data/countries/*.json (113 per-country records)",
+    "data/research-hub-stats.json",
+    "countries.json",
+    "schema/country-data.schema.json",
+    "research/index.html",
+    "research/changelog.html",
+    "methodology/external_sources_manifest.json",
+    "CITATION.cff",
+    "LICENSE",
+    "README.md",
+    "METHODOLOGY.md"
+  ],
+  "datasets": [
+    {
+      "dataset_number": 1,
+      "slug": "2027-us-expat-affordability-index",
+      "title": "2027 US Expat Cost and Visa Affordability Index",
+      "category": "base",
+      "group": "Base pillar studies (v2027.2)",
+      "study_page": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+      "files": [
+        "data/2027-us-expat-affordability-index.csv",
+        "data/2027-us-expat-affordability-index.json"
+      ],
+      "rows": 113,
+      "license": "CC BY 4.0",
+      "sha256": {
+        "data/2027-us-expat-affordability-index.csv": "1dd477099df7d876cb23472ca86400633c04d714805acb23ecfe823946e757ab",
+        "data/2027-us-expat-affordability-index.json": "4d02893b1999d6d81bb392ff247a0e8a6eb1e3873bc3feab071c193b0e14b327"
+      }
+    },
+    {
+      "dataset_number": 2,
+      "slug": "us-tax-treaties-2027",
+      "title": "2027 US Tax Treaties and Totalization Agreements",
+      "category": "base",
+      "group": "Base pillar studies (v2027.2)",
+      "study_page": "https://pastcustoms.com/research/us-tax-treaties-2027",
+      "files": [
+        "data/us-tax-treaties-2027.csv",
+        "data/us-tax-treaties-2027.json"
+      ],
+      "rows": 113,
+      "license": "CC BY 4.0",
+      "sha256": {
+        "data/us-tax-treaties-2027.csv": "ac6249b0424b33ea877049aa36873303367df247fec5ef8ec6d21b7b774ec1a8",
+        "data/us-tax-treaties-2027.json": "f12c0c847bc48ea6acaa788fddf2035c405a3ff1e7a07bbc3f77a390e3cf8316"
+      }
+    },
+    {
+      "dataset_number": 3,
+      "slug": "visa-income-thresholds-2027",
+      "title": "2027 Visa Income Thresholds",
+      "category": "base",
+      "group": "Base pillar studies (v2027.2)",
+      "study_page": "https://pastcustoms.com/research/visa-income-thresholds-2027",
+      "files": [
+        "data/visa-income-thresholds-2027.csv",
+        "data/visa-income-thresholds-2027.json"
+      ],
+      "rows": 113,
+      "license": "CC BY 4.0",
+      "sha256": {
+        "data/visa-income-thresholds-2027.csv": "22cd1e95c0a6d836726a76d263e84e10418e35aa2ca578b5d1a2ad88613f0ba4",
+        "data/visa-income-thresholds-2027.json": "51ec2c011ed32b80eab865898752ff900f1675defcc20a0f920757d3edf5db03"
+      }
+    },
+    {
+      "dataset_number": 4,
+      "slug": "social-security-purchasing-power-2027",
+      "title": "2027 Social Security Purchasing Power",
+      "category": "base",
+      "group": "Base pillar studies (v2027.2)",
+      "study_page": "https://pastcustoms.com/research/social-security-purchasing-power-2027",
+      "files": [
+        "data/social-security-purchasing-power-2027.csv",
+        "data/social-security-purchasing-power-2027.json"
+      ],
+      "rows": 113,
+      "license": "CC BY 4.0",
+      "sha256": {
+        "data/social-security-purchasing-power-2027.csv": "50cd6eb1d781281ddfedf95b9371e258bec53281c677f40a548a5acc9cc0bbfa",
+        "data/social-security-purchasing-power-2027.json": "784467f4030c36542d2179cd0bfa37c5b1207e771a395918ed157568e57b292f"
+      }
+    },
+    {
+      "dataset_number": 5,
+      "slug": "citizenship-residency-clock-2027",
+      "title": "2027 Citizenship and Residency Clock",
+      "category": "base",
+      "group": "Base pillar studies (v2027.2)",
+      "study_page": "https://pastcustoms.com/research/citizenship-residency-clock-2027",
+      "files": [
+        "data/citizenship-residency-clock-2027.csv",
+        "data/citizenship-residency-clock-2027.json"
+      ],
+      "rows": 113,
+      "license": "CC BY 4.0",
+      "sha256": {
+        "data/citizenship-residency-clock-2027.csv": "4ca6511a879442f65fe7d9ee68b18f081524240c56144ceca01324f853dc2c12",
+        "data/citizenship-residency-clock-2027.json": "4715cf8fc95c0db85a656cdaf55ba235fa03bd46856e10dfe016cb26f4cfb2c3"
+      }
+    },
+    {
+      "dataset_number": 6,
+      "slug": "expat-healthcare-benchmark-2027",
+      "title": "2027 Expat Healthcare Benchmark",
+      "category": "base",
+      "group": "Base pillar studies (v2027.2)",
+      "study_page": "https://pastcustoms.com/research/expat-healthcare-benchmark-2027",
+      "files": [
+        "data/expat-healthcare-benchmark-2027.csv",
+        "data/expat-healthcare-benchmark-2027.json"
+      ],
+      "rows": 113,
+      "license": "CC BY 4.0",
+      "sha256": {
+        "data/expat-healthcare-benchmark-2027.csv": "a6437ff8288c2368ef0b046e3cb25cf9f91674c47beb2b9986a4bddd8d9653d2",
+        "data/expat-healthcare-benchmark-2027.json": "c2f81376848b605b2ff936014ba7ffe38a1dd561de6646b3e42330d33b96d77d"
+      }
+    },
+    {
+      "dataset_number": 7,
+      "slug": "us-banking-fatca-friction-2027",
+      "title": "2027 US Banking and FATCA Friction Index",
+      "category": "base",
+      "group": "Base pillar studies (v2027.2)",
+      "study_page": "https://pastcustoms.com/research/us-banking-fatca-friction-2027",
+      "files": [
+        "data/us-banking-fatca-friction-2027.csv",
+        "data/us-banking-fatca-friction-2027.json"
+      ],
+      "rows": 113,
+      "license": "CC BY 4.0",
+      "sha256": {
+        "data/us-banking-fatca-friction-2027.csv": "c80f2f56e9e742e179009cd48cd97c745c936a6d5c17695321e449766e5f1f67",
+        "data/us-banking-fatca-friction-2027.json": "f28392d67c84b88f50fd386372d40609fba411345d4d90f2fcd5d020167e9736"
+      }
+    },
+    {
+      "dataset_number": 8,
+      "slug": "relocation-paperwork-apostille-2027",
+      "title": "2027 Relocation Paperwork and Apostille Friction Index",
+      "category": "base",
+      "group": "Base pillar studies (v2027.2)",
+      "study_page": "https://pastcustoms.com/research/relocation-paperwork-apostille-2027",
+      "files": [
+        "data/relocation-paperwork-apostille-2027.csv",
+        "data/relocation-paperwork-apostille-2027.json"
+      ],
+      "rows": 113,
+      "license": "CC BY 4.0",
+      "sha256": {
+        "data/relocation-paperwork-apostille-2027.csv": "c18bf97abbf6f1ad7d52ddc7765842f2f7def4ac20952e3e70522564aa28a413",
+        "data/relocation-paperwork-apostille-2027.json": "57a1369c3b6a083973a9698db82e408b808698e0dcfc471d9249dd57e65cb4c6"
+      }
+    },
+    {
+      "dataset_number": 9,
+      "slug": "expat-family-school-costs-2027",
+      "title": "2027 Expat Family and International School Cost Index",
+      "category": "base",
+      "group": "Base pillar studies (v2027.2)",
+      "study_page": "https://pastcustoms.com/research/expat-family-school-costs-2027",
+      "files": [
+        "data/expat-family-school-costs-2027.csv",
+        "data/expat-family-school-costs-2027.json"
+      ],
+      "rows": 113,
+      "license": "CC BY 4.0",
+      "sha256": {
+        "data/expat-family-school-costs-2027.csv": "25eccf8b43aa60e5c3e8ab8600e835c5fcd861c214714f157e64027d420d8c94",
+        "data/expat-family-school-costs-2027.json": "01168424199978b17fb1b5c4f92969146b94052a96be6103bceebd526f367522"
+      }
+    },
+    {
+      "dataset_number": 10,
+      "slug": "pet-import-quarantine-2027",
+      "title": "2027 US Pet Import and Quarantine Matrix",
+      "category": "base",
+      "group": "Base pillar studies (v2027.2)",
+      "study_page": "https://pastcustoms.com/research/pet-import-quarantine-2027",
+      "files": [
+        "data/pet-import-quarantine-2027.csv",
+        "data/pet-import-quarantine-2027.json"
+      ],
+      "rows": 113,
+      "license": "CC BY 4.0",
+      "sha256": {
+        "data/pet-import-quarantine-2027.csv": "363157a2f31888492e873a002953457887d87f238f70d9f1930f45022be9b0b4",
+        "data/pet-import-quarantine-2027.json": "45f32671ff79ca4889a413b9405fe68afb74af903b45e883ea693109f2b5d43d"
+      }
+    },
+    {
+      "dataset_number": 11,
+      "slug": "us-retiree-net-income-abroad-2027",
+      "title": "2027 US Retiree Net Income Abroad: Social Security Purchasing Power After Local Tax, Treaty Relief, and Healthcare",
+      "category": "correlation",
+      "group": "Group 1: US Tax and Retirement",
+      "phase": "phase 1 internal",
+      "description": "Deterministic 113-country comparison of 2027 US Social Security purchasing power after assumed local tax treatment, bilateral treaty relief, and age-60 or statutory healthcare costs.",
+      "methodology_note": "Assumes 0% local Social Security tax where SSA.local_tax_exempt is Yes, 10% benchmark assumption where a US tax treaty is active, and 15% otherwise (illustrative benchmark, not personalized tax advice). Uses statutory buy-in where public access is Universal on Residency or Contributory / Buy-In with a published buy-in; otherwise uses private age-60 midpoint. Subtracting retiree_health_monthly_usd from solo_monthly_cost_usd is deliberately conservative because base living cost already embeds basic healthcare.",
+      "study_page": "https://pastcustoms.com/research/us-retiree-net-income-abroad-2027",
+      "files": [
+        "data/us-retiree-net-income-abroad-2027.csv",
+        "data/us-retiree-net-income-abroad-2027.json",
+        "research/us-retiree-net-income-abroad-2027.html"
+      ],
+      "rows": 113,
+      "country_count": 113,
+      "license": "CC BY 4.0",
+      "sources": [
+        {
+          "name": "2027 US Social Security Purchasing Power Index",
+          "url": "https://pastcustoms.com/research/social-security-purchasing-power-2027",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "2027 US Tax Treaty, Totalization & Special Expat Tax Regimes Matrix",
+          "url": "https://pastcustoms.com/research/us-tax-treaties-2027",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "2027 Expat Healthcare Benchmark",
+          "url": "https://pastcustoms.com/research/expat-healthcare-benchmark-2027",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "2027 US Expat Cost & Visa Affordability Index",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "license": "CC BY 4.0"
+        }
+      ],
+      "sha256": {
+        "data/us-retiree-net-income-abroad-2027.csv": "3a4a856f10dd3a421d323c874030085d4f132ff35053ec4d7f9fd82f56c02edc",
+        "data/us-retiree-net-income-abroad-2027.json": "b88239976b7fb735a7ca1aca2528103327f15464dc9931eeead980d0da62970c",
+        "research/us-retiree-net-income-abroad-2027.html": "0431b003753b302d81b0eb27e0430668fd28d78a8d0205ad89ea6a01aa2aab95"
+      }
+    },
+    {
+      "dataset_number": 12,
+      "slug": "treaty-totalization-stack-2027",
+      "title": "2027 US Tax Treaty and Social Security Totalization Stack for Americans Abroad",
+      "category": "correlation",
+      "group": "Group 1: US Tax and Retirement",
+      "phase": "phase 1 internal",
+      "description": "Full 113-country bilateral coordination stack combining US income tax treaties, SSA Totalization agreements, treaty ages, Roth IRA protection class, and local Social Security tax exemption.",
+      "methodology_note": "stack_score = 40*treaty + 30*totalization + 15*local_tax_exempt + 15*roth_protected. UK bilateral treaties apply to all four UK nation rows (GBR-ENG, GBR-SCT, GBR-WLS, GBR-NIR).",
+      "study_page": "https://pastcustoms.com/research/treaty-totalization-stack-2027",
+      "files": [
+        "data/treaty-totalization-stack-2027.csv",
+        "data/treaty-totalization-stack-2027.json",
+        "research/treaty-totalization-stack-2027.html"
+      ],
+      "rows": 113,
+      "country_count": 113,
+      "license": "CC BY 4.0",
+      "sources": [
+        {
+          "name": "2027 US Tax Treaty, Totalization & Special Expat Tax Regimes Matrix",
+          "url": "https://pastcustoms.com/research/us-tax-treaties-2027",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "2027 US Social Security Purchasing Power Index",
+          "url": "https://pastcustoms.com/research/social-security-purchasing-power-2027",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "2027 US Expat Visa Income Threshold Tracker",
+          "url": "https://pastcustoms.com/research/visa-income-thresholds-2027",
+          "license": "CC BY 4.0"
+        }
+      ],
+      "sha256": {
+        "data/treaty-totalization-stack-2027.csv": "1d1702799bb87913063b679e3e334cb982b860d80ce68ceb1d4b7cef068bf89a",
+        "data/treaty-totalization-stack-2027.json": "1ed612a3a09136019da52c8971c24a686370e96596bcc2ae50f29ff641d31c56",
+        "research/treaty-totalization-stack-2027.html": "6a39c8fec16a0d90d6293a7b00c7867265f98792e617996046eebb815d075f0d"
+      }
+    },
+    {
+      "dataset_number": 13,
+      "slug": "retirement-visa-ssa-eligibility-2027",
+      "title": "2027 Retirement Visa Eligibility on US Social Security: Income Floors Versus the Average SSA Benefit",
+      "category": "correlation",
+      "group": "Group 1: US Tax and Retirement",
+      "phase": "phase 1 internal",
+      "description": "Compares published 2027 retirement and passive-income visa floors across 113 countries against the 2027 average US Social Security single ($2,170/mo) and couple ($3,355/mo) benefits, alongside years to permanent residency.",
+      "methodology_note": "ssa_to_passive_floor_ratio = ssa_single_2027_usd / passive_monthly_usd. Countries without a published numeric monthly passive floor keep null ratios and are categorized via eligibility_basis.",
+      "study_page": "https://pastcustoms.com/research/retirement-visa-ssa-eligibility-2027",
+      "files": [
+        "data/retirement-visa-ssa-eligibility-2027.csv",
+        "data/retirement-visa-ssa-eligibility-2027.json",
+        "research/retirement-visa-ssa-eligibility-2027.html"
+      ],
+      "rows": 113,
+      "country_count": 113,
+      "license": "CC BY 4.0",
+      "sources": [
+        {
+          "name": "2027 US Expat Visa Income Threshold Tracker",
+          "url": "https://pastcustoms.com/research/visa-income-thresholds-2027",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "2027 US Social Security Purchasing Power Index",
+          "url": "https://pastcustoms.com/research/social-security-purchasing-power-2027",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "2027 Citizenship & Permanent Residency Clock Index",
+          "url": "https://pastcustoms.com/research/citizenship-residency-clock-2027",
+          "license": "CC BY 4.0"
+        }
+      ],
+      "sha256": {
+        "data/retirement-visa-ssa-eligibility-2027.csv": "c215d0308b4c4f12cdc5a39cdfa7564e13ec83a33915fbe6477dda5812ab3c48",
+        "data/retirement-visa-ssa-eligibility-2027.json": "493850a8d643f7891e3937237b5b09ccdf06a45eeff2482567dddcf61ab69688",
+        "research/retirement-visa-ssa-eligibility-2027.html": "30e1f08ab8203a6d4bad14ee1d78946becc541e8d721dd0d7c587a540084a3fe"
+      }
+    },
+    {
+      "dataset_number": 14,
+      "slug": "roth-territorial-tax-exposure-2027",
+      "title": "2027 Roth IRA and Territorial Tax Exposure Matrix for US Retirees and Savers Abroad",
+      "category": "correlation",
+      "group": "Group 1: US Tax and Retirement",
+      "phase": "phase 1 internal",
+      "description": "Classifies local tax exposure on US Roth IRA distributions and foreign-source retirement income across 113 countries using tax system type, bilateral treaty status, Social Security exemptions, and top personal income tax rates.",
+      "methodology_note": "Exposure tiers use fixed deterministic rules: Low (territorial/remittance systems, or local SS exemption paired with Roth protection), Moderate (active treaty, local SS exemption, or special expat regime), High (worldwide taxation without treaty or local exemption). Missing top_pit values remain null and do not alter tier.",
+      "study_page": "https://pastcustoms.com/research/roth-territorial-tax-exposure-2027",
+      "files": [
+        "data/roth-territorial-tax-exposure-2027.csv",
+        "data/roth-territorial-tax-exposure-2027.json",
+        "research/roth-territorial-tax-exposure-2027.html"
+      ],
+      "rows": 113,
+      "country_count": 113,
+      "license": "CC BY 4.0",
+      "sources": [
+        {
+          "name": "2027 US Tax Treaty, Totalization & Special Expat Tax Regimes Matrix",
+          "url": "https://pastcustoms.com/research/us-tax-treaties-2027",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "2027 US Social Security Purchasing Power Index",
+          "url": "https://pastcustoms.com/research/social-security-purchasing-power-2027",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "Past Customs Country Quality of Life Indicators",
+          "url": "https://pastcustoms.com/research",
+          "license": "CC BY 4.0"
+        }
+      ],
+      "sha256": {
+        "data/roth-territorial-tax-exposure-2027.csv": "cd471fa50363797e476b0e3b04ae8d0f04cbc38bf9fcefa65735214a4b70cbfd",
+        "data/roth-territorial-tax-exposure-2027.json": "8f5deb39961fd31ef266321ac82d1b9e55f6f6c44bb0106aa05022cb4904d6a0",
+        "research/roth-territorial-tax-exposure-2027.html": "62106a50b6dbf813223cc41c98eeca855f0863a4fb165ba5e81c452363809beb"
+      }
+    },
+    {
+      "dataset_number": 15,
+      "slug": "special-regime-affordability-2027",
+      "title": "2027 Special Expat Tax Regimes Versus Cost of Living for Americans",
+      "category": "correlation",
+      "group": "Group 1: US Tax and Retirement",
+      "phase": "phase 1 internal",
+      "description": "Pairs 2027 special expat tax regimes and territorial systems with World Bank Price Level Index affordability and lowest long-stay visa income floors across 113 countries.",
+      "methodology_note": "regime_value_index = (100 - price_level_index_us_100) + 20*regime_available + 10*us_income_tax_treaty. Monaco and Taiwan have null World Bank PLI and emit explicit null for regime_value_index and rank.",
+      "study_page": "https://pastcustoms.com/research/special-regime-affordability-2027",
+      "files": [
+        "data/special-regime-affordability-2027.csv",
+        "data/special-regime-affordability-2027.json",
+        "research/special-regime-affordability-2027.html"
+      ],
+      "rows": 113,
+      "country_count": 113,
+      "license": "CC BY 4.0",
+      "sources": [
+        {
+          "name": "2027 US Tax Treaty, Totalization & Special Expat Tax Regimes Matrix",
+          "url": "https://pastcustoms.com/research/us-tax-treaties-2027",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "2027 US Expat Cost & Visa Affordability Index",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "2027 US Expat Visa Income Threshold Tracker",
+          "url": "https://pastcustoms.com/research/visa-income-thresholds-2027",
+          "license": "CC BY 4.0"
+        }
+      ],
+      "sha256": {
+        "data/special-regime-affordability-2027.csv": "5473da71e792e614dea556f769df98e7af2b8e2ba09a3548b9dfc3992aad36b1",
+        "data/special-regime-affordability-2027.json": "2b216d91d312c1f73b97f77e36392dbff9457bdc27a4668e3abe7ba2f3131cf2",
+        "research/special-regime-affordability-2027.html": "36fc5592ba0f084497d9d175b63dbdd44d667a315ba890e9bf89414438ad286c"
+      }
+    },
+    {
+      "dataset_number": 16,
+      "slug": "lowest-cost-legal-residency-2027",
+      "title": "2027 Lowest-Cost Legal Residency Routes for Americans: Income Floors, Living Costs, and Paperwork Friction",
+      "category": "correlation",
+      "group": "Group 2: Visa and Citizenship",
+      "phase": "phase 1 internal",
+      "description": "Ranks legal long-stay residency access for Americans across 113 countries by combining lowest monthly visa income floors, first-year solo living costs, and relocation paperwork friction.",
+      "methodology_note": "residency_access_score weights inverse lowest_monthly_income_usd (50%), inverse solo_modest_usd (35%), and inverse paperwork_friction_score (15%). Countries lacking a published monthly floor are renormalized over cost and paperwork with floor_status recorded; Monaco and Taiwan emit null for cost-dependent fields.",
+      "study_page": "https://pastcustoms.com/research/lowest-cost-legal-residency-2027",
+      "files": [
+        "data/lowest-cost-legal-residency-2027.csv",
+        "data/lowest-cost-legal-residency-2027.json",
+        "research/lowest-cost-legal-residency-2027.html"
+      ],
+      "rows": 113,
+      "country_count": 113,
+      "license": "CC BY 4.0",
+      "sources": [
+        {
+          "name": "2027 US Expat Visa Income Threshold Tracker",
+          "url": "https://pastcustoms.com/research/visa-income-thresholds-2027",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "2027 US Expat Cost & Visa Affordability Index",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "2027 Relocation Paperwork & Apostille Friction Index",
+          "url": "https://pastcustoms.com/research/relocation-paperwork-apostille-2027",
+          "license": "CC BY 4.0"
+        }
+      ],
+      "sha256": {
+        "data/lowest-cost-legal-residency-2027.csv": "4aef3d1e05cc34a122c2c2886ae64f0487a10cbd8e7c1951f3386565e8029ad1",
+        "data/lowest-cost-legal-residency-2027.json": "8862feb7314f81d0a018988345f5a5dad58246093b9fc6bb10c3ba1af095ab67",
+        "research/lowest-cost-legal-residency-2027.html": "9962e83379399f377acdc90a80bc08495c9762c404b6957c74bfaa6d8f14ca8a"
+      }
+    },
+    {
+      "dataset_number": 17,
+      "slug": "digital-nomad-visa-value-2027",
+      "title": "2027 Digital Nomad Visa Value Index for US Remote Workers",
+      "category": "correlation",
+      "group": "Group 2: Visa and Citizenship",
+      "phase": "phase 1 internal",
+      "description": "Evaluates digital nomad visas across 113 countries by comparing required monthly income floors to solo living costs, visa duration, and fixed broadband speed.",
+      "methodology_note": "dnv_value_score weights active DNV availability (40%), inverse dnv_floor_to_cost_ratio (30%), duration months (15%), and broadband_mbps (15%), renormalized over available components. Enacted (Not Active) programs are scored as unavailable with status preserved.",
+      "study_page": "https://pastcustoms.com/research/digital-nomad-visa-value-2027",
+      "files": [
+        "data/digital-nomad-visa-value-2027.csv",
+        "data/digital-nomad-visa-value-2027.json",
+        "research/digital-nomad-visa-value-2027.html"
+      ],
+      "rows": 113,
+      "country_count": 113,
+      "license": "CC BY 4.0",
+      "sources": [
+        {
+          "name": "2027 US Expat Visa Income Threshold Tracker",
+          "url": "https://pastcustoms.com/research/visa-income-thresholds-2027",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "2027 US Expat Cost & Visa Affordability Index",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "Past Customs Country Quality of Life Indicators",
+          "url": "https://pastcustoms.com/research",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "Past Customs Work & Remote Visa Reference",
+          "url": "https://pastcustoms.com/research",
+          "license": "CC BY 4.0"
+        }
+      ],
+      "sha256": {
+        "data/digital-nomad-visa-value-2027.csv": "2dd5a2907559f6a21c44088e49889e0ea0e67df9fce076ae9f1e231b3f3ca48a",
+        "data/digital-nomad-visa-value-2027.json": "aa9b08202dac5e0436a24b53ae2ab05a0f1375ecbe9e39b6b440e18e1c5bd05a",
+        "research/digital-nomad-visa-value-2027.html": "b60ce3cca7db82ebbba4f9b7c4804da5519432eb59ce097e10f59f56393f68da"
+      }
+    },
+    {
+      "dataset_number": 18,
+      "slug": "citizenship-clock-vs-cost-2027",
+      "title": "2027 Citizenship Clock Versus Cost of Living for US Citizens",
+      "category": "correlation",
+      "group": "Group 2: Visa and Citizenship",
+      "phase": "phase 1 internal",
+      "description": "Compares statutory years to naturalization, dual citizenship rules, and annual couple living costs across 113 countries to identify fast, affordable second-citizenship paths for Americans.",
+      "methodology_note": "citizenship_value_score weights inverse years_to_citizenship (45%), cost advantage vs US baseline (35%), and dual citizenship allowance (20%). Monaco and Taiwan emit explicit null for cost-derived fields.",
+      "study_page": "https://pastcustoms.com/research/citizenship-clock-vs-cost-2027",
+      "files": [
+        "data/citizenship-clock-vs-cost-2027.csv",
+        "data/citizenship-clock-vs-cost-2027.json",
+        "research/citizenship-clock-vs-cost-2027.html"
+      ],
+      "rows": 113,
+      "country_count": 113,
+      "license": "CC BY 4.0",
+      "sources": [
+        {
+          "name": "2027 Citizenship & Permanent Residency Clock Index",
+          "url": "https://pastcustoms.com/research/citizenship-residency-clock-2027",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "2027 US Expat Cost & Visa Affordability Index",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "2027 US Expat Visa Income Threshold Tracker",
+          "url": "https://pastcustoms.com/research/visa-income-thresholds-2027",
+          "license": "CC BY 4.0"
+        }
+      ],
+      "sha256": {
+        "data/citizenship-clock-vs-cost-2027.csv": "d4e0ea89c153e727e9701757ad2cfea7e148bf7dca9a8f1b6eabcc443d3bd18b",
+        "data/citizenship-clock-vs-cost-2027.json": "e60cf3da9b067a3db920e35f9565c732b7eb4cafef56872ba963b935079bc5cb",
+        "research/citizenship-clock-vs-cost-2027.html": "3ca0cc75c84b9e4b54443b8b1d1d74c76b85197334f6ce75fb73bca9d478104b"
+      }
+    },
+    {
+      "dataset_number": 19,
+      "slug": "settlement-friction-index-2027",
+      "title": "2027 Settlement Friction Index: Paperwork, Apostille, Residency Cards, and US License Exchange",
+      "category": "correlation",
+      "group": "Group 2: Visa and Citizenship",
+      "phase": "phase 1 internal",
+      "description": "Scores practical relocation settlement friction across 113 countries using Hague Apostille membership, FBI background check mandates, sworn translations, residency card wait times, and US driver's license reciprocity.",
+      "methodology_note": "settlement_friction_score (0 to 100, higher = more friction) = 0.50*normalized_paperwork_score + 0.20*non_hague_penalty + 0.15*fbi_penalty + 0.15*license_exchange_penalty. Rank 1 is lowest friction.",
+      "study_page": "https://pastcustoms.com/research/settlement-friction-index-2027",
+      "files": [
+        "data/settlement-friction-index-2027.csv",
+        "data/settlement-friction-index-2027.json",
+        "research/settlement-friction-index-2027.html"
+      ],
+      "rows": 113,
+      "country_count": 113,
+      "license": "CC BY 4.0",
+      "sources": [
+        {
+          "name": "2027 Relocation Paperwork & Apostille Friction Index",
+          "url": "https://pastcustoms.com/research/relocation-paperwork-apostille-2027",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "2027 Citizenship & Permanent Residency Clock Index",
+          "url": "https://pastcustoms.com/research/citizenship-residency-clock-2027",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "2027 US Expat Visa Income Threshold Tracker",
+          "url": "https://pastcustoms.com/research/visa-income-thresholds-2027",
+          "license": "CC BY 4.0"
+        }
+      ],
+      "sha256": {
+        "data/settlement-friction-index-2027.csv": "1a3a2768825b4fcbd101ef2c447213d867f8089cf8a0af9af7cfe120fac63d6b",
+        "data/settlement-friction-index-2027.json": "e5c60f0420659e59b077b2492c496158147802b816a8305dad21ea60ddae3ab3",
+        "research/settlement-friction-index-2027.html": "ea57ebdef2f0e137f0f84224dcd3dceca313c305b88d2c89f09f0482a6e3fde9"
+      }
+    },
+    {
+      "dataset_number": 20,
+      "slug": "ancestry-dual-citizenship-routes-2027",
+      "title": "2027 Ancestry and Dual Citizenship Routes for US Citizens",
+      "category": "correlation",
+      "group": "Group 2: Visa and Citizenship",
+      "phase": "phase 1 internal",
+      "description": "Maps citizenship-by-descent eligibility, dual citizenship preservation, and apostille/translation document burden across 113 countries for Americans exploring ancestral nationality.",
+      "methodology_note": "ancestry_route_score = 50% descent openness + 30% dual citizenship allowance + 20% inverse document burden (FBI check + sworn translation + non-Hague Apostille penalty, 0 to 3).",
+      "study_page": "https://pastcustoms.com/research/ancestry-dual-citizenship-routes-2027",
+      "files": [
+        "data/ancestry-dual-citizenship-routes-2027.csv",
+        "data/ancestry-dual-citizenship-routes-2027.json",
+        "research/ancestry-dual-citizenship-routes-2027.html"
+      ],
+      "rows": 113,
+      "country_count": 113,
+      "license": "CC BY 4.0",
+      "sources": [
+        {
+          "name": "2027 Citizenship & Permanent Residency Clock Index",
+          "url": "https://pastcustoms.com/research/citizenship-residency-clock-2027",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "2027 Relocation Paperwork & Apostille Friction Index",
+          "url": "https://pastcustoms.com/research/relocation-paperwork-apostille-2027",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "Past Customs Country Quality of Life Indicators",
+          "url": "https://pastcustoms.com/research",
+          "license": "CC BY 4.0"
+        }
+      ],
+      "sha256": {
+        "data/ancestry-dual-citizenship-routes-2027.csv": "be90170a308c9922ecb66afda704830ea60f543d8616e692dd7a186b3e2e7bb4",
+        "data/ancestry-dual-citizenship-routes-2027.json": "fb6751c05d2a8acfd30c3b482e805c566dcedaceb367175db3470310efd9b558",
+        "research/ancestry-dual-citizenship-routes-2027.html": "257d5389066ecea866271d2e6ce768b18d8f06c6ec6d25744131e6e1c2ee3011"
+      }
+    },
+    {
+      "dataset_number": 21,
+      "slug": "fatca-banking-access-2027",
+      "title": "2027 FATCA Banking Access for US Citizens Abroad",
+      "category": "correlation",
+      "group": "Group 3: Financial and FATCA",
+      "phase": "phase 1 internal",
+      "description": "Scores practical retail banking access for US citizens across 113 countries using FATCA IGA model, account-opening friction, non-resident eligibility, EU basic account rights, and typical days to open.",
+      "methodology_note": "access_score = clamp(0, 100, (100 - 25*(friction_score - 1)) + 10*non_resident_possible + 5*eu_basic_right - 10*local_tax_id_required).",
+      "study_page": "https://pastcustoms.com/research/fatca-banking-access-2027",
+      "files": [
+        "data/fatca-banking-access-2027.csv",
+        "data/fatca-banking-access-2027.json",
+        "research/fatca-banking-access-2027.html"
+      ],
+      "rows": 113,
+      "country_count": 113,
+      "license": "CC BY 4.0",
+      "sources": [
+        {
+          "name": "2027 US Banking & FATCA Friction Index",
+          "url": "https://pastcustoms.com/research/us-banking-fatca-friction-2027",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "2027 US Expat Cost & Visa Affordability Index",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "2027 US Tax Treaty, Totalization & Special Expat Tax Regimes Matrix",
+          "url": "https://pastcustoms.com/research/us-tax-treaties-2027",
+          "license": "CC BY 4.0"
+        }
+      ],
+      "sha256": {
+        "data/fatca-banking-access-2027.csv": "6c0967df31cdacacb5c17828c461a27be4f08adafd8b5f72e0fdef9e05d6978f",
+        "data/fatca-banking-access-2027.json": "2e1b604fa933c30ce69367dcbef65db32b45ea0ce6802b733943dce491aed856",
+        "research/fatca-banking-access-2027.html": "3f4df9ec71b3f4133c8b99cdc91862ffc08e3f9c7180f9c319e6b0da9de7e8d7"
+      }
+    },
+    {
+      "dataset_number": 22,
+      "slug": "us-investor-brokerage-access-2027",
+      "title": "2027 US Investor and Brokerage Access Abroad: FATCA, Treaty Withholding, and Local Tax Systems",
+      "category": "correlation",
+      "group": "Group 3: Financial and FATCA",
+      "phase": "phase 1 internal",
+      "description": "Compares brokerage account friction for US investors across 113 countries alongside FATCA IGA model, US tax treaty presence, local tax system, and top personal income tax rates.",
+      "methodology_note": "investor_access_score = 50% inverse brokerage friction + 30% US tax treaty presence + 20% FATCA IGA coordination (Model 1=100, Model 2=65, No IGA=25). Statutory withholding rates are not in base tables; treaty presence is used explicitly.",
+      "study_page": "https://pastcustoms.com/research/us-investor-brokerage-access-2027",
+      "files": [
+        "data/us-investor-brokerage-access-2027.csv",
+        "data/us-investor-brokerage-access-2027.json",
+        "research/us-investor-brokerage-access-2027.html"
+      ],
+      "rows": 113,
+      "country_count": 113,
+      "license": "CC BY 4.0",
+      "sources": [
+        {
+          "name": "2027 US Banking & FATCA Friction Index",
+          "url": "https://pastcustoms.com/research/us-banking-fatca-friction-2027",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "2027 US Tax Treaty, Totalization & Special Expat Tax Regimes Matrix",
+          "url": "https://pastcustoms.com/research/us-tax-treaties-2027",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "Past Customs Country Quality of Life Indicators",
+          "url": "https://pastcustoms.com/research",
+          "license": "CC BY 4.0"
+        }
+      ],
+      "sha256": {
+        "data/us-investor-brokerage-access-2027.csv": "ab0aa81b9aad5d641b5b17bb43b5f5e0c77d7633805a3b6445328e7ec9ff5403",
+        "data/us-investor-brokerage-access-2027.json": "5fd8543bb90d92a0b58e8a32e4f00e277352f494f46efde61706a972b18d4330",
+        "research/us-investor-brokerage-access-2027.html": "895d125230f72dfb0aeb410321c450072fd432a12cfbb8715fc160628ce53eda"
+      }
+    },
+    {
+      "dataset_number": 23,
+      "slug": "banking-residency-onboarding-2027",
+      "title": "2027 Banking Onboarding Timeline for New US Residents Abroad",
+      "category": "correlation",
+      "group": "Group 3: Financial and FATCA",
+      "phase": "phase 1 internal",
+      "description": "Estimates end-to-end banking onboarding time for newly arriving US residents across 113 countries by combining bank account opening times, residency card dependencies, biometrics waits, and local tax ID requirements.",
+      "methodology_note": "onboarding_days_estimate = days_to_open_mid + (card_wait_weeks * 7) where residency_card_required is Yes (Resident Only), else days_to_open_mid. Countries requiring a residency card without a numeric biometrics wait emit null.",
+      "study_page": "https://pastcustoms.com/research/banking-residency-onboarding-2027",
+      "files": [
+        "data/banking-residency-onboarding-2027.csv",
+        "data/banking-residency-onboarding-2027.json",
+        "research/banking-residency-onboarding-2027.html"
+      ],
+      "rows": 113,
+      "country_count": 113,
+      "license": "CC BY 4.0",
+      "sources": [
+        {
+          "name": "2027 US Banking & FATCA Friction Index",
+          "url": "https://pastcustoms.com/research/us-banking-fatca-friction-2027",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "2027 Relocation Paperwork & Apostille Friction Index",
+          "url": "https://pastcustoms.com/research/relocation-paperwork-apostille-2027",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "2027 US Expat Visa Income Threshold Tracker",
+          "url": "https://pastcustoms.com/research/visa-income-thresholds-2027",
+          "license": "CC BY 4.0"
+        }
+      ],
+      "sha256": {
+        "data/banking-residency-onboarding-2027.csv": "d7c952bd9140729f6ec704634034e119a372352010d62e7eec8a7b5c0633d977",
+        "data/banking-residency-onboarding-2027.json": "6008d4531ab9bf3aa5a0031e229884e3461e6c1308504ad0d6664d8f938328fb",
+        "research/banking-residency-onboarding-2027.html": "6d74672efd0a4abe6bcbdac2e625519832b9c216c47bae441099b20abb11b1d2"
+      }
+    },
+    {
+      "dataset_number": 24,
+      "slug": "cross-border-money-friction-2027",
+      "title": "2027 Cross-Border Money Friction for Americans: Banking Access, Currency Stability, and Price Levels",
+      "category": "correlation",
+      "group": "Group 3: Financial and FATCA",
+      "phase": "phase 1 internal",
+      "description": "Combines US citizen banking friction with local consumer price inflation, FX benchmarks, and World Bank price levels across 113 countries.",
+      "methodology_note": "inflation_pct uses calculator-data.json inflation falling back to QoL inflation. currency_stability_score is winsorized inverse normalized inflation. money_friction_score = 0.60*normalized_banking_friction + 0.40*(100 - currency_stability_score). Higher score = more friction; Rank 1 = lowest friction.",
+      "study_page": "https://pastcustoms.com/research/cross-border-money-friction-2027",
+      "files": [
+        "data/cross-border-money-friction-2027.csv",
+        "data/cross-border-money-friction-2027.json",
+        "research/cross-border-money-friction-2027.html"
+      ],
+      "rows": 113,
+      "country_count": 113,
+      "license": "CC BY 4.0",
+      "sources": [
+        {
+          "name": "2027 US Banking & FATCA Friction Index",
+          "url": "https://pastcustoms.com/research/us-banking-fatca-friction-2027",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "Past Customs Cost of Living Calculator Data",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "2027 US Expat Cost & Visa Affordability Index",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "Past Customs Country Quality of Life Indicators",
+          "url": "https://pastcustoms.com/research",
+          "license": "CC BY 4.0"
+        }
+      ],
+      "sha256": {
+        "data/cross-border-money-friction-2027.csv": "e0f04023054f0ac31f05668cd7f4328b7dabc8f5c4aa26af12d05e1c5b73c55e",
+        "data/cross-border-money-friction-2027.json": "f9aec5f28734589f0404e859e9fc85e989a073b014ceb1d47b8e2cca14e4af83",
+        "research/cross-border-money-friction-2027.html": "d1e2e8fc218db8fbc7142d04befe59db817aefeed25b5890bdbc45375e9d328f"
+      }
+    },
+    {
+      "dataset_number": 25,
+      "slug": "financial-compliance-load-2027",
+      "title": "2027 US Financial Compliance Load Abroad: FBAR, Form 8938, FATCA Self-Certification, and Treaty Position",
+      "category": "correlation",
+      "group": "Group 3: Financial and FATCA",
+      "phase": "phase 1 internal",
+      "description": "Measures the local financial compliance burden Americans carry on top of universal US FBAR and Form 8938 obligations across 113 countries.",
+      "methodology_note": "compliance_items = fbar_8938 (1) + w9_self_cert + local_tax_id_required + (1 - treaty) + (1 - totalization). compliance_load_score blends normalized compliance_items (50%) and banking friction_score (50%). Tiers use fixed cut points: Low (<35), Moderate (35 to <65), High (>=65). US filing duties apply worldwide regardless of country.",
+      "study_page": "https://pastcustoms.com/research/financial-compliance-load-2027",
+      "files": [
+        "data/financial-compliance-load-2027.csv",
+        "data/financial-compliance-load-2027.json",
+        "research/financial-compliance-load-2027.html"
+      ],
+      "rows": 113,
+      "country_count": 113,
+      "license": "CC BY 4.0",
+      "sources": [
+        {
+          "name": "2027 US Banking & FATCA Friction Index",
+          "url": "https://pastcustoms.com/research/us-banking-fatca-friction-2027",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "2027 US Tax Treaty, Totalization & Special Expat Tax Regimes Matrix",
+          "url": "https://pastcustoms.com/research/us-tax-treaties-2027",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "2027 US Social Security Purchasing Power Index",
+          "url": "https://pastcustoms.com/research/social-security-purchasing-power-2027",
+          "license": "CC BY 4.0"
+        }
+      ],
+      "sha256": {
+        "data/financial-compliance-load-2027.csv": "f3869ada90a601cfe7663a841ee98a569fbafa46ca9164dabf42dd383124fe4a",
+        "data/financial-compliance-load-2027.json": "3e72da4dea55c780375264d6fa455a7428874a896c6f87a9eb03a6aacc0bc3cf",
+        "research/financial-compliance-load-2027.html": "955ce03580b56f3aa225b7c50152c0a6d4bc6e6ab1c321f0040c8ec6d153643b"
+      }
+    },
+    {
+      "dataset_number": 26,
+      "slug": "retiree-healthcare-cost-coverage-2027",
+      "title": "2027 Healthcare Cost and Coverage for US Retirees Abroad",
+      "category": "correlation",
+      "group": "Group 4: Healthcare and Family",
+      "phase": "phase 1 internal",
+      "description": "Benchmarks age-60 private premiums, statutory public buy-ins, residency wait periods, and healthcare share of the average 2027 US Social Security benefit across 113 countries.",
+      "methodology_note": "Uses statutory_buy_in_usd_monthly when public_access_tier is Universal on Residency or Contributory / Buy-In with a published buy-in; otherwise private_age_60_usd_mid. health_share_of_single_ssa_pct = retiree_health_monthly_usd / 2170 * 100. Medicare is not covered abroad in all 113 countries.",
+      "study_page": "https://pastcustoms.com/research/retiree-healthcare-cost-coverage-2027",
+      "files": [
+        "data/retiree-healthcare-cost-coverage-2027.csv",
+        "data/retiree-healthcare-cost-coverage-2027.json",
+        "research/retiree-healthcare-cost-coverage-2027.html"
+      ],
+      "rows": 113,
+      "country_count": 113,
+      "license": "CC BY 4.0",
+      "sources": [
+        {
+          "name": "2027 Expat Healthcare Benchmark",
+          "url": "https://pastcustoms.com/research/expat-healthcare-benchmark-2027",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "2027 US Social Security Purchasing Power Index",
+          "url": "https://pastcustoms.com/research/social-security-purchasing-power-2027",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "2027 US Expat Cost & Visa Affordability Index",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "license": "CC BY 4.0"
+        }
+      ],
+      "sha256": {
+        "data/retiree-healthcare-cost-coverage-2027.csv": "9510ee043ffad48e165caff906bbe20012cd2f0ec95e50b67eb40931520884e9",
+        "data/retiree-healthcare-cost-coverage-2027.json": "936a360a47f74940a401e43d49d61b4120429b48f805b0c5cffd86f686a6d56a",
+        "research/retiree-healthcare-cost-coverage-2027.html": "2daba076cd03dd23ab9f635e0b6023ecd99db61cef9ef9cce7ed4a6dfd964b0a"
+      }
+    },
+    {
+      "dataset_number": 27,
+      "slug": "family-relocation-total-cost-2027",
+      "title": "2027 Total Monthly Cost for a US Family of Four Relocating Abroad",
+      "category": "correlation",
+      "group": "Group 4: Healthcare and Family",
+      "phase": "phase 1 internal",
+      "description": "Compares total monthly living costs for a US family of four across 113 countries with and without international school tuition for two children, alongside estimated family private healthcare and US baseline ratios.",
+      "methodology_note": "family_vs_us_baseline_pct = family_4_monthly_cost_no_school_usd / 6140 * 100. family_health_monthly_usd uses declared benchmark loading of 2.8x private_age_40_usd_mid (two adults + two children at 0.4x each). Monaco and Taiwan emit explicit null on cost-dependent columns.",
+      "study_page": "https://pastcustoms.com/research/family-relocation-total-cost-2027",
+      "files": [
+        "data/family-relocation-total-cost-2027.csv",
+        "data/family-relocation-total-cost-2027.json",
+        "research/family-relocation-total-cost-2027.html"
+      ],
+      "rows": 113,
+      "country_count": 113,
+      "license": "CC BY 4.0",
+      "sources": [
+        {
+          "name": "2027 Expat Family & International School Costs Index",
+          "url": "https://pastcustoms.com/research/expat-family-school-costs-2027",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "2027 US Expat Cost & Visa Affordability Index",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "2027 Expat Healthcare Benchmark",
+          "url": "https://pastcustoms.com/research/expat-healthcare-benchmark-2027",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "2027 US Expat Visa Income Threshold Tracker",
+          "url": "https://pastcustoms.com/research/visa-income-thresholds-2027",
+          "license": "CC BY 4.0"
+        }
+      ],
+      "sha256": {
+        "data/family-relocation-total-cost-2027.csv": "b91575c2dc425b66ee3f30f352f3810d24014f16b75c944e1116db787566a21f",
+        "data/family-relocation-total-cost-2027.json": "eb5cf60d6491a0c551e57402bf382ce792c8a482623f49aa057d37606b0008d8",
+        "research/family-relocation-total-cost-2027.html": "8fdfee69cc38cacfb2ff70edf61bb55effcde230ee387c4e2e24bce36596ed8e"
+      }
+    },
+    {
+      "dataset_number": 28,
+      "slug": "schooling-value-for-money-2027",
+      "title": "2027 International Schooling Value for Money for US Families Abroad",
+      "category": "correlation",
+      "group": "Group 4: Healthcare and Family",
+      "phase": "phase 1 internal",
+      "description": "Pairs median annual international school tuition with national OECD PISA math, reading, and science outcomes, public school access, and monthly childcare costs across 113 countries.",
+      "methodology_note": "pisa_mean is the mean of available PISA Math, Reading, and Science scores. schooling_value = pisa_mean / (tuition_median_usd / 1000). Countries not participating in OECD PISA emit explicit null for pisa_mean and schooling_value while retaining tuition data.",
+      "study_page": "https://pastcustoms.com/research/schooling-value-for-money-2027",
+      "files": [
+        "data/schooling-value-for-money-2027.csv",
+        "data/schooling-value-for-money-2027.json",
+        "research/schooling-value-for-money-2027.html"
+      ],
+      "rows": 113,
+      "country_count": 113,
+      "license": "CC BY 4.0",
+      "sources": [
+        {
+          "name": "2027 Expat Family & International School Costs Index",
+          "url": "https://pastcustoms.com/research/expat-family-school-costs-2027",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "Past Customs Country Quality of Life Indicators",
+          "url": "https://pastcustoms.com/research",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "2027 US Expat Cost & Visa Affordability Index",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "license": "CC BY 4.0"
+        }
+      ],
+      "sha256": {
+        "data/schooling-value-for-money-2027.csv": "19c5cb0cc5214aef5cb6702a829ef969684bd13f37df30653a7692a5357347c8",
+        "data/schooling-value-for-money-2027.json": "167e9140a3122662064c64b7d44697f4db7c6250e5f7812c0699aa92b1c2f780",
+        "research/schooling-value-for-money-2027.html": "ccf0cc573fbb23d5dddedb88e5f02fd8c5d4eac477bfe148ad3759d550789e55"
+      }
+    },
+    {
+      "dataset_number": 29,
+      "slug": "family-visa-dependent-cost-2027",
+      "title": "2027 Family Visa and Dependent Costs for US Households Moving Abroad",
+      "category": "correlation",
+      "group": "Group 4: Healthcare and Family",
+      "phase": "phase 1 internal",
+      "description": "Tracks dependent income add-ons for spouses and children across 113 countries alongside base monthly visa floors and years to permanent residency.",
+      "methodology_note": "Where dependent percentage add-ons are explicitly stated, estimated_family_floor_usd = lowest_monthly_income_usd * (1 + spouse_pct + 2*child_pct). Where add-on rules are non-percentage or case-by-case, estimated_family_floor_usd stays explicit null and the full rule note is retained.",
+      "study_page": "https://pastcustoms.com/research/family-visa-dependent-cost-2027",
+      "files": [
+        "data/family-visa-dependent-cost-2027.csv",
+        "data/family-visa-dependent-cost-2027.json",
+        "research/family-visa-dependent-cost-2027.html"
+      ],
+      "rows": 113,
+      "country_count": 113,
+      "license": "CC BY 4.0",
+      "sources": [
+        {
+          "name": "2027 US Expat Visa Income Threshold Tracker",
+          "url": "https://pastcustoms.com/research/visa-income-thresholds-2027",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "2027 Expat Family & International School Costs Index",
+          "url": "https://pastcustoms.com/research/expat-family-school-costs-2027",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "2027 Citizenship & Permanent Residency Clock Index",
+          "url": "https://pastcustoms.com/research/citizenship-residency-clock-2027",
+          "license": "CC BY 4.0"
+        }
+      ],
+      "sha256": {
+        "data/family-visa-dependent-cost-2027.csv": "fec08276e5aaea8aef7ea34e83f40546101df5925868b59b4466287804059388",
+        "data/family-visa-dependent-cost-2027.json": "dd9f60586b4b8da4546c44b1d388488991e0bec65230ebe62e0df4303f940971",
+        "research/family-visa-dependent-cost-2027.html": "6cc52d7369cde2207a9b0952474434db03b19c4245e579ed20b357b22dd1ffe6"
+      }
+    },
+    {
+      "dataset_number": 30,
+      "slug": "pet-relocation-burden-2027",
+      "title": "2027 Pet Relocation Burden for Americans Moving Abroad",
+      "category": "correlation",
+      "group": "Group 4: Healthcare and Family",
+      "phase": "phase 1 internal",
+      "description": "Scores the administrative and lead-time burden of moving a dog or cat from the US across all 113 countries, combining USDA APHIS friction, rabies titer tests, quarantine rules, and breed restrictions.",
+      "methodology_note": "pet_burden_score (0 to 100, higher = harder) = 70% normalized pet_friction_score (fixed 1 to 5) + 30% normalized prep_lead_days (rabies vaccine wait days + 90 days when RNATT titer is required). All 113 countries including Monaco and Taiwan are fully scored.",
+      "study_page": "https://pastcustoms.com/research/pet-relocation-burden-2027",
+      "files": [
+        "data/pet-relocation-burden-2027.csv",
+        "data/pet-relocation-burden-2027.json",
+        "research/pet-relocation-burden-2027.html"
+      ],
+      "rows": 113,
+      "country_count": 113,
+      "license": "CC BY 4.0",
+      "sources": [
+        {
+          "name": "2027 Pet Import & Quarantine Rules Index",
+          "url": "https://pastcustoms.com/research/pet-import-quarantine-2027",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "2027 US Expat Cost & Visa Affordability Index",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "2027 Relocation Paperwork & Apostille Friction Index",
+          "url": "https://pastcustoms.com/research/relocation-paperwork-apostille-2027",
+          "license": "CC BY 4.0"
+        }
+      ],
+      "sha256": {
+        "data/pet-relocation-burden-2027.csv": "56a71451291127d0dd13f2c3244c7eb51ae9ecc0a239aa1765207598d2742f64",
+        "data/pet-relocation-burden-2027.json": "01223bc3020db96c17166dd8ca301ba0d67731dae0737b390fb1ca1184506664",
+        "research/pet-relocation-burden-2027.html": "58947a9a013002e2147d76730cd6b3e5ea2d2e1b2babaa6a2d1e16955b4ff3b4"
+      }
+    },
+    {
+      "dataset_number": 31,
+      "slug": "remote-worker-runway-2027",
+      "title": "2027 Remote Worker Runway: Digital Nomad Floors, Living Costs, and Tax Position",
+      "category": "correlation",
+      "group": "Group 5: Remote Work and Lifestyle",
+      "phase": "phase 1 internal",
+      "description": "Measures how far a US remote worker's required Digital Nomad Visa income stretches against local solo living costs and bilateral tax position across 113 countries.",
+      "methodology_note": "runway_ratio = solo_modest_usd / dnv_monthly_usd (lower = more disposable cushion above local living costs). nomad_runway_score weights inverse runway_ratio (50%), PLI cost advantage (35%), and US tax treaty (15%).",
+      "study_page": "https://pastcustoms.com/research/remote-worker-runway-2027",
+      "files": [
+        "data/remote-worker-runway-2027.csv",
+        "data/remote-worker-runway-2027.json",
+        "research/remote-worker-runway-2027.html"
+      ],
+      "rows": 113,
+      "country_count": 113,
+      "license": "CC BY 4.0",
+      "sources": [
+        {
+          "name": "2027 US Expat Visa Income Threshold Tracker",
+          "url": "https://pastcustoms.com/research/visa-income-thresholds-2027",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "2027 US Expat Cost & Visa Affordability Index",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "2027 US Tax Treaty, Totalization & Special Expat Tax Regimes Matrix",
+          "url": "https://pastcustoms.com/research/us-tax-treaties-2027",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "Past Customs Work & Remote Visa Reference",
+          "url": "https://pastcustoms.com/research",
+          "license": "CC BY 4.0"
+        }
+      ],
+      "sha256": {
+        "data/remote-worker-runway-2027.csv": "401d45b99ed4313cdbdd2b66d6ac5427b55abe528ae969d493e8af218ec0293b",
+        "data/remote-worker-runway-2027.json": "802d566659d95019caf5f568df2d6c6df601aabc85ca4957cae35da3b5eb5157",
+        "research/remote-worker-runway-2027.html": "063986439f4864ec220a803562e21de4be90e28a34f57cea495c147664ca1d23"
+      }
+    },
+    {
+      "dataset_number": 32,
+      "slug": "broadband-and-cost-remote-work-2027",
+      "title": "2027 Broadband Speed and Cost of Living for US Remote Workers Abroad",
+      "category": "correlation",
+      "group": "Group 5: Remote Work and Lifestyle",
+      "phase": "phase 1 internal",
+      "description": "Combines fixed broadband speeds with solo living costs and Digital Nomad Visa availability across 113 countries, preserving explicit nulls where QoL broadband speed is unpublished.",
+      "methodology_note": "mbps_per_1000usd_cost = broadband_mbps / solo_modest_usd * 1000. remote_readiness_score = 60% normalized broadband + 40% PLI cost advantage. Countries without QoL net_mbps emit explicit null (scheduled for external Ookla/M-Lab refresh in Phase 2 Dataset 44).",
+      "study_page": "https://pastcustoms.com/research/broadband-and-cost-remote-work-2027",
+      "files": [
+        "data/broadband-and-cost-remote-work-2027.csv",
+        "data/broadband-and-cost-remote-work-2027.json",
+        "research/broadband-and-cost-remote-work-2027.html"
+      ],
+      "rows": 113,
+      "country_count": 113,
+      "license": "CC BY 4.0",
+      "sources": [
+        {
+          "name": "Past Customs Country Quality of Life Indicators",
+          "url": "https://pastcustoms.com/research",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "2027 US Expat Cost & Visa Affordability Index",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "2027 US Expat Visa Income Threshold Tracker",
+          "url": "https://pastcustoms.com/research/visa-income-thresholds-2027",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "Past Customs Cost of Living Calculator Data",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "license": "CC BY 4.0"
+        }
+      ],
+      "sha256": {
+        "data/broadband-and-cost-remote-work-2027.csv": "0f684b82f9665640442df1ff0d457f206c7b5f1d451706e8e7325167700e820a",
+        "data/broadband-and-cost-remote-work-2027.json": "3aefd81d3f9c75b6275d2f2fdfdeaea85b0f4f343e1e7cc73fc88d2ec8336934",
+        "research/broadband-and-cost-remote-work-2027.html": "f3c1efc4e9821e39476f9308b5ac3e16524c95893f918e0e4f84e4333cf781c3"
+      }
+    },
+    {
+      "dataset_number": 33,
+      "slug": "quality-of-life-vs-affordability-2027",
+      "title": "2027 Quality of Life Versus Affordability for Americans Abroad",
+      "category": "correlation",
+      "group": "Group 5: Remote Work and Lifestyle",
+      "phase": "phase 1 internal",
+      "description": "Balances a five-indicator Quality of Life composite (life expectancy, HDI, Global Peace Index, PM2.5 air quality, homicide rate) against World Bank price-level affordability across 113 countries.",
+      "methodology_note": "qol_composite weights life_exp (25%), HDI (25%), inverse GPI (20%), inverse PM2.5 (15%), and inverse winsorized homicide (15%) with 70% minimum weight coverage. value_score = 50% qol_composite + 50% affordability_score. Monaco and Taiwan emit null for value_score but retain qol_composite where covered.",
+      "study_page": "https://pastcustoms.com/research/quality-of-life-vs-affordability-2027",
+      "files": [
+        "data/quality-of-life-vs-affordability-2027.csv",
+        "data/quality-of-life-vs-affordability-2027.json",
+        "research/quality-of-life-vs-affordability-2027.html"
+      ],
+      "rows": 113,
+      "country_count": 113,
+      "license": "CC BY 4.0",
+      "sources": [
+        {
+          "name": "Past Customs Country Quality of Life Indicators",
+          "url": "https://pastcustoms.com/research",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "2027 US Expat Cost & Visa Affordability Index",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "2027 US Social Security Purchasing Power Index",
+          "url": "https://pastcustoms.com/research/social-security-purchasing-power-2027",
+          "license": "CC BY 4.0"
+        }
+      ],
+      "sha256": {
+        "data/quality-of-life-vs-affordability-2027.csv": "483b3236b70efc149f2475aa82a073d0f7c9aa71cc1635c9d882c0d4a591824b",
+        "data/quality-of-life-vs-affordability-2027.json": "267fa6251c795b8c1356c5447059e81b6620686bbc5796356069c0955face82d",
+        "research/quality-of-life-vs-affordability-2027.html": "7ce137ab401e92bbcea6024d7ae70f7904d79782b75a62548af1896128e2984d"
+      }
+    },
+    {
+      "dataset_number": 34,
+      "slug": "safety-and-stability-for-us-expats-2027",
+      "title": "2027 Safety and Stability for US Expats: Peace Index, Homicide Rates, and State Department Advisories",
+      "category": "correlation",
+      "group": "Group 5: Remote Work and Lifestyle",
+      "phase": "phase 1 internal",
+      "description": "Combines Global Peace Index scores, UNODC homicide rates, and US State Department Travel Advisory levels (1 to 4) with cost of living across 113 countries.",
+      "methodology_note": "safety_score = 50% inverse GPI + 30% inverse winsorized homicide + 20% US State Dept Advisory (Level 1=100, Level 2=66.7, Level 3=33.3, Level 4=0). safe_and_affordable_flag uses fixed cut safety_score >= 70 and couple_pct_vs_us_baseline < 0.",
+      "study_page": "https://pastcustoms.com/research/safety-and-stability-for-us-expats-2027",
+      "files": [
+        "data/safety-and-stability-for-us-expats-2027.csv",
+        "data/safety-and-stability-for-us-expats-2027.json",
+        "research/safety-and-stability-for-us-expats-2027.html"
+      ],
+      "rows": 113,
+      "country_count": 113,
+      "license": "CC BY 4.0",
+      "sources": [
+        {
+          "name": "Past Customs Country Quality of Life Indicators",
+          "url": "https://pastcustoms.com/research",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "2027 US Expat Cost & Visa Affordability Index",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "license": "CC BY 4.0"
+        }
+      ],
+      "sha256": {
+        "data/safety-and-stability-for-us-expats-2027.csv": "68462581e947e2e9457f12395e41268fac32a94e3c743d6b5e7dbc67e27d30c3",
+        "data/safety-and-stability-for-us-expats-2027.json": "91740fe1cc5243aa3e6557efb86b1b887598346be894f2b4135bbf4ebf157446",
+        "research/safety-and-stability-for-us-expats-2027.html": "b62d83cd9d6af7f666753dcce2da6bc0a1cd1210a7981cb8f45b61608a32002a"
+      }
+    },
+    {
+      "dataset_number": 35,
+      "slug": "english-and-language-integration-2027",
+      "title": "2027 Language Integration for Americans: English Proficiency, Citizenship Language Exams, and Public School Language",
+      "category": "correlation",
+      "group": "Group 5: Remote Work and Lifestyle",
+      "phase": "phase 1 internal",
+      "description": "Combines EF English Proficiency Index scores, naturalization language exam tiers, and public school instruction languages across 113 countries.",
+      "methodology_note": "language_ease_score = 60% normalized EF EPI + 40% inverse citizenship language exam burden (0=none/English official, 35=A1-A2/basic, 65=B1/conversational, 100=B2+/fluent). English-official destinations absent from EF EPI are flagged via epi_status rather than silently imputed.",
+      "study_page": "https://pastcustoms.com/research/english-and-language-integration-2027",
+      "files": [
+        "data/english-and-language-integration-2027.csv",
+        "data/english-and-language-integration-2027.json",
+        "research/english-and-language-integration-2027.html"
+      ],
+      "rows": 113,
+      "country_count": 113,
+      "license": "CC BY 4.0",
+      "sources": [
+        {
+          "name": "Past Customs Country Quality of Life Indicators",
+          "url": "https://pastcustoms.com/research",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "2027 Citizenship & Permanent Residency Clock Index",
+          "url": "https://pastcustoms.com/research/citizenship-residency-clock-2027",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "2027 Expat Family & International School Costs Index",
+          "url": "https://pastcustoms.com/research/expat-family-school-costs-2027",
+          "license": "CC BY 4.0"
+        }
+      ],
+      "sha256": {
+        "data/english-and-language-integration-2027.csv": "b6c7aecb6e21abf71ecdf017bbb6d228ab08b8865ea945b3d18217d9ad6f6f88",
+        "data/english-and-language-integration-2027.json": "e6fd1e60d6703998deb2174803d4c345222460af984b004b77e680bd0a64bf19",
+        "research/english-and-language-integration-2027.html": "28303268799139fc5a555f0ef53ef01b7daee23a207ac14e8e90da9b51aed98c"
+      }
+    },
+    {
+      "dataset_number": 36,
+      "slug": "us-expat-decision-engine-2027",
+      "title": "2027 US Expat Decision Engine: Composite Score Across Cost, Visa, Tax, Healthcare, Banking, and Paperwork",
+      "category": "correlation",
+      "group": "Group 6: Macro and Decision-Engine",
+      "phase": "phase 1 internal",
+      "description": "Unified 10-pillar composite decision engine scoring all 113 countries across default, retiree, remote worker, and family personas using Past Customs' 10 live Open Data pillars.",
+      "methodology_note": "Default weights: cost 20%, visa 15%, healthcare 15%, tax 10%, retirement 10%, banking 10%, citizenship 5%, paperwork 5%, family 5%, pet 5%. Also publishes Retiree, Remote Worker, and Family persona composites. Monaco and Taiwan emit null for PLI-dependent composites while showing all non-cost subscores.",
+      "study_page": "https://pastcustoms.com/research/us-expat-decision-engine-2027",
+      "files": [
+        "data/us-expat-decision-engine-2027.csv",
+        "data/us-expat-decision-engine-2027.json",
+        "research/us-expat-decision-engine-2027.html"
+      ],
+      "rows": 113,
+      "country_count": 113,
+      "license": "CC BY 4.0",
+      "sources": [
+        {
+          "name": "2027 US Expat Cost & Visa Affordability Index",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "2027 US Expat Visa Income Threshold Tracker",
+          "url": "https://pastcustoms.com/research/visa-income-thresholds-2027",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "2027 US Tax Treaty, Totalization & Special Expat Tax Regimes Matrix",
+          "url": "https://pastcustoms.com/research/us-tax-treaties-2027",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "2027 US Social Security Purchasing Power Index",
+          "url": "https://pastcustoms.com/research/social-security-purchasing-power-2027",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "2027 Citizenship & Permanent Residency Clock Index",
+          "url": "https://pastcustoms.com/research/citizenship-residency-clock-2027",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "2027 Expat Healthcare Benchmark",
+          "url": "https://pastcustoms.com/research/expat-healthcare-benchmark-2027",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "2027 US Banking & FATCA Friction Index",
+          "url": "https://pastcustoms.com/research/us-banking-fatca-friction-2027",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "2027 Relocation Paperwork & Apostille Friction Index",
+          "url": "https://pastcustoms.com/research/relocation-paperwork-apostille-2027",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "2027 Expat Family & International School Costs Index",
+          "url": "https://pastcustoms.com/research/expat-family-school-costs-2027",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "2027 Pet Import & Quarantine Rules Index",
+          "url": "https://pastcustoms.com/research/pet-import-quarantine-2027",
+          "license": "CC BY 4.0"
+        }
+      ],
+      "sha256": {
+        "data/us-expat-decision-engine-2027.csv": "7bc9c5f6597c61393e427548249d1525479d679d9ee659e2613e4708c900035d",
+        "data/us-expat-decision-engine-2027.json": "ecb08ca0116da28a1bd2dd08a89be7ef87e812a760e35b65871b6419d84311be",
+        "research/us-expat-decision-engine-2027.html": "d958dccee9d08506153b43290c4db71ef959f6010655c7d2d5870fe958930ecc"
+      }
+    },
+    {
+      "dataset_number": 37,
+      "slug": "macro-affordability-adjusted-income-2027",
+      "title": "2027 Macro Context for US Expats: Income Levels, Inflation, and Affordability",
+      "category": "correlation",
+      "group": "Group 6: Macro and Decision-Engine",
+      "phase": "phase 1 internal",
+      "description": "Combines local GDP per capita (PPP), consumer price inflation vs the US benchmark, unemployment, and World Bank price levels across 113 countries.",
+      "methodology_note": "purchasing_power_ratio = gdp_pc_ppp / (solo_modest_usd * 12). macro_affordability_score = 60% PLI cost advantage + 25% inverse winsorized inflation + 15% winsorized GDP per capita PPP. Monaco and Taiwan emit explicit null on PLI-dependent metrics.",
+      "study_page": "https://pastcustoms.com/research/macro-affordability-adjusted-income-2027",
+      "files": [
+        "data/macro-affordability-adjusted-income-2027.csv",
+        "data/macro-affordability-adjusted-income-2027.json",
+        "research/macro-affordability-adjusted-income-2027.html"
+      ],
+      "rows": 113,
+      "country_count": 113,
+      "license": "CC BY 4.0",
+      "sources": [
+        {
+          "name": "Past Customs Country Quality of Life Indicators",
+          "url": "https://pastcustoms.com/research",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "2027 US Expat Cost & Visa Affordability Index",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "Past Customs Cost of Living Calculator Data",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "license": "CC BY 4.0"
+        }
+      ],
+      "sha256": {
+        "data/macro-affordability-adjusted-income-2027.csv": "951cc6ba2ddab19051f40a770e9814aec1700600d560bba4d67a40f8d3237f58",
+        "data/macro-affordability-adjusted-income-2027.json": "d8a09a082721981fc0e8506a2df138f1bb2259f76a6b848ab8b67f7d3cbbf229",
+        "research/macro-affordability-adjusted-income-2027.html": "acbcaff1c7cb83d470284299efbd92cb9f2f4bddf2d5415b08299c38140bf5a9"
+      }
+    },
+    {
+      "dataset_number": 38,
+      "slug": "relocation-friction-total-2027",
+      "title": "2027 Total Relocation Friction for Americans: Paperwork, Banking, Pets, and Healthcare Access",
+      "category": "correlation",
+      "group": "Group 6: Macro and Decision-Engine",
+      "phase": "phase 1 internal",
+      "description": "Measures the full administrative friction of moving abroad from the US across all 113 countries: paperwork, FATCA banking, pet import, public healthcare access, and structured visa availability.",
+      "methodology_note": "total_friction_score = 35% paperwork + 25% banking + 15% pet + 15% healthcare access penalty + 10% visa availability penalty (all 0 to 100, higher = more friction). Fixed tiers: Low (<35), Moderate (35 to <60), High (>=60). All 113 countries covered with zero PLI dependency.",
+      "study_page": "https://pastcustoms.com/research/relocation-friction-total-2027",
+      "files": [
+        "data/relocation-friction-total-2027.csv",
+        "data/relocation-friction-total-2027.json",
+        "research/relocation-friction-total-2027.html"
+      ],
+      "rows": 113,
+      "country_count": 113,
+      "license": "CC BY 4.0",
+      "sources": [
+        {
+          "name": "2027 Relocation Paperwork & Apostille Friction Index",
+          "url": "https://pastcustoms.com/research/relocation-paperwork-apostille-2027",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "2027 US Banking & FATCA Friction Index",
+          "url": "https://pastcustoms.com/research/us-banking-fatca-friction-2027",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "2027 Pet Import & Quarantine Rules Index",
+          "url": "https://pastcustoms.com/research/pet-import-quarantine-2027",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "2027 Expat Healthcare Benchmark",
+          "url": "https://pastcustoms.com/research/expat-healthcare-benchmark-2027",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "2027 US Expat Visa Income Threshold Tracker",
+          "url": "https://pastcustoms.com/research/visa-income-thresholds-2027",
+          "license": "CC BY 4.0"
+        }
+      ],
+      "sha256": {
+        "data/relocation-friction-total-2027.csv": "6187c2c80d7f12ce47d9c37c93cf918f036de78cece1c12bcaf0cb7e5a0fde24",
+        "data/relocation-friction-total-2027.json": "23a79b4804f56a5c4c706e96ac7cac186024ae6be50bb5535c4fc5e8856c913e",
+        "research/relocation-friction-total-2027.html": "0fcb4b22bb2230cac2d04c25b49ac53516b69639dd4e7863a7d47808ec60abfa"
+      }
+    },
+    {
+      "dataset_number": 39,
+      "slug": "us-metro-savings-opportunity-2027",
+      "title": "2027 Savings Opportunity for Americans Leaving New York, San Francisco, and Miami",
+      "category": "correlation",
+      "group": "Group 6: Macro and Decision-Engine",
+      "phase": "phase 1 internal",
+      "description": "Quantifies monthly and annual living-cost savings for a couple leaving New York, San Francisco, or Miami for each of 113 destinations, grounded in BEA Regional Price Parities and World Bank PLI.",
+      "methodology_note": "annual_savings = 12 * monthly_savings from the 2027 Past Customs US Expat Affordability Index. Monaco and Taiwan lack World Bank PLI and emit explicit null across all metro savings columns.",
+      "study_page": "https://pastcustoms.com/research/us-metro-savings-opportunity-2027",
+      "files": [
+        "data/us-metro-savings-opportunity-2027.csv",
+        "data/us-metro-savings-opportunity-2027.json",
+        "research/us-metro-savings-opportunity-2027.html"
+      ],
+      "rows": 113,
+      "country_count": 113,
+      "license": "CC BY 4.0",
+      "sources": [
+        {
+          "name": "2027 US Expat Cost & Visa Affordability Index",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "2027 US Social Security Purchasing Power Index",
+          "url": "https://pastcustoms.com/research/social-security-purchasing-power-2027",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "2027 Expat Family & International School Costs Index",
+          "url": "https://pastcustoms.com/research/expat-family-school-costs-2027",
+          "license": "CC BY 4.0"
+        }
+      ],
+      "sha256": {
+        "data/us-metro-savings-opportunity-2027.csv": "6b5afdcf6c6dd39ec20516b9f99eee4461fb0bdafffc655642df75eb7b6f6d2f",
+        "data/us-metro-savings-opportunity-2027.json": "8234756ddef384f294b84b53fabfc39bd4c5aa3a9011033e2a24e714c0dc3fb5",
+        "research/us-metro-savings-opportunity-2027.html": "5ddd15670354c2e9405242d846a12f23a366ee67b8b0d66d4fe5caa2025a235c"
+      }
+    },
+    {
+      "dataset_number": 40,
+      "slug": "country-correlation-matrix-2027",
+      "title": "2027 Cross-Pillar Correlation Matrix for US Expat Open Data",
+      "category": "correlation",
+      "group": "Group 6: Macro and Decision-Engine",
+      "phase": "phase 1 internal",
+      "description": "Wide 113-country cross-pillar dataset and full 66-pair Pearson r / Spearman rho correlation matrix with two-sided p-values across all 10 Past Customs Open Data pillars and Quality of Life indicators.",
+      "methodology_note": "Each row provides 12 core numeric indicators across all 113 countries (wide companion format). _meta.correlation_matrix and the study page table report all 66 unique pairwise Pearson r, Spearman rho, n_pairs, and two-sided p-values using pairwise deletion (no imputation; pairs with n_pairs < 30 flagged low_confidence).",
+      "study_page": "https://pastcustoms.com/research/country-correlation-matrix-2027",
+      "files": [
+        "data/country-correlation-matrix-2027.csv",
+        "data/country-correlation-matrix-2027.json",
+        "research/country-correlation-matrix-2027.html"
+      ],
+      "rows": 113,
+      "country_count": 113,
+      "license": "CC BY 4.0",
+      "sources": [
+        {
+          "name": "2027 US Expat Cost & Visa Affordability Index",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "2027 US Expat Visa Income Threshold Tracker",
+          "url": "https://pastcustoms.com/research/visa-income-thresholds-2027",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "2027 US Tax Treaty, Totalization & Special Expat Tax Regimes Matrix",
+          "url": "https://pastcustoms.com/research/us-tax-treaties-2027",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "2027 US Social Security Purchasing Power Index",
+          "url": "https://pastcustoms.com/research/social-security-purchasing-power-2027",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "2027 Citizenship & Permanent Residency Clock Index",
+          "url": "https://pastcustoms.com/research/citizenship-residency-clock-2027",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "2027 Expat Healthcare Benchmark",
+          "url": "https://pastcustoms.com/research/expat-healthcare-benchmark-2027",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "2027 US Banking & FATCA Friction Index",
+          "url": "https://pastcustoms.com/research/us-banking-fatca-friction-2027",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "2027 Relocation Paperwork & Apostille Friction Index",
+          "url": "https://pastcustoms.com/research/relocation-paperwork-apostille-2027",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "2027 Expat Family & International School Costs Index",
+          "url": "https://pastcustoms.com/research/expat-family-school-costs-2027",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "2027 Pet Import & Quarantine Rules Index",
+          "url": "https://pastcustoms.com/research/pet-import-quarantine-2027",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "Past Customs Country Quality of Life Indicators",
+          "url": "https://pastcustoms.com/research",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "Past Customs Cost of Living Calculator Data",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "license": "CC BY 4.0"
+        }
+      ],
+      "sha256": {
+        "data/country-correlation-matrix-2027.csv": "5cf2a6d8955e70ee1749d957e57f58e8fb8a0e9349af811306004130ae796e7f",
+        "data/country-correlation-matrix-2027.json": "1b034ba65fbdbc34a03b229a4d2413ea3dbacf75113b602b3a15b560479252fd",
+        "research/country-correlation-matrix-2027.html": "3a848ba340c0eed1f7eec9a95ac59dd60a3452a7df47736a93838f3b3522e1bd"
+      }
+    },
+    {
+      "dataset_number": 41,
+      "slug": "ssa-beneficiaries-feie-filers-abroad-2027",
+      "title": "2027 Americans Abroad: International Migrant Presence, Retirement Demographics, and US Social Security Purchasing Power",
+      "category": "correlation",
+      "group": "External World-Open-Data Pairings (Datasets 41 to 70)",
+      "phase": "phase 2 external",
+      "description": "Pairs World Bank/UN DESA international migrant stock, 65+ demographic share, and remittance inflows with 2027 US Social Security purchasing power, International Direct Deposit, and US tax/totalization treaties across 113 countries.",
+      "methodology_note": "Because SSA foreign-country beneficiary PDFs and IRS SOI Form 2555 country tables are not exposed via machine-readable ISO-3 APIs, this open-data release pairs UN DESA/World Bank WDI international migrant stock (SM.POP.TOTL.ZS), 65+ demographic share (SP.POP.65UP.TO.ZS), and remittances (BX.TRF.PWKR.DT.GD.ZS) with Past Customs SSA purchasing power and treaty tables. Monaco and Taiwan emit explicit null on PLI-dependent metrics.",
+      "study_page": "https://pastcustoms.com/research/ssa-beneficiaries-feie-filers-abroad-2027",
+      "files": [
+        "data/ssa-beneficiaries-feie-filers-abroad-2027.csv",
+        "data/ssa-beneficiaries-feie-filers-abroad-2027.json",
+        "research/ssa-beneficiaries-feie-filers-abroad-2027.html"
+      ],
+      "rows": 113,
+      "country_count": 113,
+      "license": "CC BY 4.0",
+      "sources": [
+        {
+          "name": "2027 US Social Security Purchasing Power Index",
+          "url": "https://pastcustoms.com/research/social-security-purchasing-power-2027",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "2027 US Tax Treaty, Totalization & Special Expat Tax Regimes Matrix",
+          "url": "https://pastcustoms.com/research/us-tax-treaties-2027",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "2027 US Expat Cost & Visa Affordability Index",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "World Bank WDI / UN DESA International Migrant Stock (SM.POP.TOTL.ZS)",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/SM.POP.TOTL.ZS",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "World Bank WDI Population 65+ (SP.POP.65UP.TO.ZS) & Remittances (BX.TRF.PWKR.DT.GD.ZS)",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/SP.POP.65UP.TO.ZS",
+          "license": "CC BY 4.0"
+        }
+      ],
+      "sha256": {
+        "data/ssa-beneficiaries-feie-filers-abroad-2027.csv": "2f3799af7d327be41efe4fa3289edb70e00670c16d69c00b3be83619ca3a670c",
+        "data/ssa-beneficiaries-feie-filers-abroad-2027.json": "6b754ed39e001edfcea60cd27073dc85b94e54d21faea139ea3de8a05349bfa0",
+        "research/ssa-beneficiaries-feie-filers-abroad-2027.html": "e954ddf986ea4f7f8b3b9af61e798ccd543729f1989736fe74f60b6b34782e87"
+      }
+    },
+    {
+      "dataset_number": 42,
+      "slug": "health-system-outcomes-vs-expat-costs-2027",
+      "title": "2027 Health System Outcomes Versus Expat Healthcare Costs",
+      "category": "correlation",
+      "group": "External World-Open-Data Pairings (Datasets 41 to 70)",
+      "phase": "phase 2 external",
+      "description": "Pairs World Bank/WHO physician density, hospital bed capacity, per-capita health expenditure, and life expectancy against 2027 age-60 expat insurance premiums across 113 countries.",
+      "methodology_note": "health_outcome_composite weights life expectancy (50%), physicians per 1,000 (30%), and hospital beds per 1,000 (20%) using World Bank WDI CC BY 4.0 mirrors of WHO data. health_value_score = health_outcome_composite / (private_age_60_usd_mid / 100).",
+      "study_page": "https://pastcustoms.com/research/health-system-outcomes-vs-expat-costs-2027",
+      "files": [
+        "data/health-system-outcomes-vs-expat-costs-2027.csv",
+        "data/health-system-outcomes-vs-expat-costs-2027.json",
+        "research/health-system-outcomes-vs-expat-costs-2027.html"
+      ],
+      "rows": 113,
+      "country_count": 113,
+      "license": "CC BY 4.0",
+      "sources": [
+        {
+          "name": "2027 Expat Healthcare Benchmark",
+          "url": "https://pastcustoms.com/research/expat-healthcare-benchmark-2027",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "2027 US Expat Cost & Visa Affordability Index",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "Past Customs Country Quality of Life Indicators",
+          "url": "https://pastcustoms.com/research",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "World Bank WDI / WHO Health Indicators (SH.MED.PHYS.ZS, SH.MED.BEDS.ZS, SH.XPD.CHEX.PC.CD, SP.DYN.LE00.IN)",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/SH.MED.PHYS.ZS",
+          "license": "CC BY 4.0"
+        }
+      ],
+      "sha256": {
+        "data/health-system-outcomes-vs-expat-costs-2027.csv": "5974d8dff7ec756fb4f727621fe6dbba2695536698fa11deff9ddbb43661fc69",
+        "data/health-system-outcomes-vs-expat-costs-2027.json": "ac745a33f2e59b8f6a30a4440efad17b0c49c76f04af3440b948db307966e702",
+        "research/health-system-outcomes-vs-expat-costs-2027.html": "09b4034a5cf5412cb64f60a48cb1201bfafb74fa5a377858c659aea25aedc80b"
+      }
+    },
+    {
+      "dataset_number": 43,
+      "slug": "currency-and-inflation-risk-2027",
+      "title": "2027 Currency and Inflation Risk for US Dollar Earners Abroad",
+      "category": "correlation",
+      "group": "External World-Open-Data Pairings (Datasets 41 to 70)",
+      "phase": "phase 2 external",
+      "description": "Combines IMF WEO 2027 inflation forecasts with 3-year World Bank/IMF USD exchange-rate volatility and Real Effective Exchange Rate shifts across 113 countries.",
+      "methodology_note": "usd_volatility_3y_pct is the population standard deviation of annual LCU/USD percentage moves over the latest 4 observed years in WB PA.NUS.FCRF. currency_risk_index = min(100, 4*abs(imf_2027_inflation) + 3*usd_volatility_3y_pct). Fixed tiers: Low (<20), Moderate (20 to <45), High (>=45).",
+      "study_page": "https://pastcustoms.com/research/currency-and-inflation-risk-2027",
+      "files": [
+        "data/currency-and-inflation-risk-2027.csv",
+        "data/currency-and-inflation-risk-2027.json",
+        "research/currency-and-inflation-risk-2027.html"
+      ],
+      "rows": 113,
+      "country_count": 113,
+      "license": "CC BY 4.0",
+      "sources": [
+        {
+          "name": "Past Customs Cost of Living Calculator Data",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "2027 US Expat Cost & Visa Affordability Index",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "2027 US Social Security Purchasing Power Index",
+          "url": "https://pastcustoms.com/research/social-security-purchasing-power-2027",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "IMF World Economic Outlook DataMapper (PCPIPCH 2027 inflation forecast)",
+          "url": "https://www.imf.org/external/datamapper/api/v1/PCPIPCH",
+          "license": "IMF Attribution"
+        },
+        {
+          "name": "World Bank WDI Exchange Rate & REER (PA.NUS.FCRF, PX.REX.REER)",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/PA.NUS.FCRF",
+          "license": "CC BY 4.0"
+        }
+      ],
+      "sha256": {
+        "data/currency-and-inflation-risk-2027.csv": "38302e223c5e87b145a85fa67fe051e15f1ba9bcce881298a7fb26fdeeaaf508",
+        "data/currency-and-inflation-risk-2027.json": "c6ebe8717c8c2fbd15064eee06a026239c435863ec1e5d1f461ab98959381fd0",
+        "research/currency-and-inflation-risk-2027.html": "ff666be5fc42421a15c7bcf6b496a40ae61b7b85bc8175d1d2be3dbe93e9ee67"
+      }
+    },
+    {
+      "dataset_number": 44,
+      "slug": "broadband-remote-work-readiness-2027",
+      "title": "2027 Broadband and Remote Work Readiness for Americans Abroad",
+      "category": "correlation",
+      "group": "External World-Open-Data Pairings (Datasets 41 to 70)",
+      "phase": "phase 2 external",
+      "description": "Pairs ITU/World Bank fixed broadband penetration, internet adoption, and mobile subscriptions with QoL broadband speeds, Digital Nomad Visas, and affordability across 113 countries.",
+      "methodology_note": "Uses ITU/World Bank WDI CC BY 4.0 telecom indicators (IT.NET.BBND.P2, IT.NET.USER.ZS, IT.CEL.SETS.P2) alongside Past Customs QoL speed data. remote_readiness_score weights fixed broadband penetration (35%), internet users % (25%), QoL download Mbps (20%), and PLI affordability (20%) with 50% minimum coverage.",
+      "study_page": "https://pastcustoms.com/research/broadband-remote-work-readiness-2027",
+      "files": [
+        "data/broadband-remote-work-readiness-2027.csv",
+        "data/broadband-remote-work-readiness-2027.json",
+        "research/broadband-remote-work-readiness-2027.html"
+      ],
+      "rows": 113,
+      "country_count": 113,
+      "license": "CC BY 4.0",
+      "sources": [
+        {
+          "name": "Past Customs Country Quality of Life Indicators",
+          "url": "https://pastcustoms.com/research",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "2027 US Expat Visa Income Threshold Tracker",
+          "url": "https://pastcustoms.com/research/visa-income-thresholds-2027",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "2027 US Expat Cost & Visa Affordability Index",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "Past Customs Work & Remote Visa Reference",
+          "url": "https://pastcustoms.com/research",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "World Bank WDI / ITU Telecom Statistics (IT.NET.BBND.P2, IT.NET.USER.ZS, IT.CEL.SETS.P2)",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/IT.NET.BBND.P2",
+          "license": "CC BY 4.0"
+        }
+      ],
+      "sha256": {
+        "data/broadband-remote-work-readiness-2027.csv": "d7d977c01f1d45154982fe84e4d3aaafc3e6186d8142cc772e277d73494915d2",
+        "data/broadband-remote-work-readiness-2027.json": "b1a31d38f33da4fa1ebdeab82646f5ecbd036a648621950456566a1160ba5e80",
+        "research/broadband-remote-work-readiness-2027.html": "944f844283f5e5737fee2ee8f33ad32817036a06f1a7e55ca2a586089bcc92e7"
+      }
+    },
+    {
+      "dataset_number": 45,
+      "slug": "air-quality-and-climate-comfort-2027",
+      "title": "2027 Air Quality and Climate Comfort for Americans Abroad",
+      "category": "correlation",
+      "group": "External World-Open-Data Pairings (Datasets 41 to 70)",
+      "phase": "phase 2 external",
+      "description": "Pairs World Bank/WHO PM2.5 ambient air pollution with Copernicus ERA5 2020-2025 surface temperatures and cooling degree days across 113 countries.",
+      "methodology_note": "Generated using Copernicus Climate Change Service information (2020-2025 ERA5 reanalysis via OWID) and World Bank EN.ATM.PM25.MC.M3. climate_comfort_score weights clean air (55% inverse winsorized PM2.5) and mild annual temperature proximity to 19C (45%).",
+      "study_page": "https://pastcustoms.com/research/air-quality-and-climate-comfort-2027",
+      "files": [
+        "data/air-quality-and-climate-comfort-2027.csv",
+        "data/air-quality-and-climate-comfort-2027.json",
+        "research/air-quality-and-climate-comfort-2027.html"
+      ],
+      "rows": 113,
+      "country_count": 113,
+      "license": "CC BY 4.0",
+      "sources": [
+        {
+          "name": "Past Customs Country Quality of Life Indicators",
+          "url": "https://pastcustoms.com/research",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "2027 US Expat Cost & Visa Affordability Index",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "World Bank WDI PM2.5 Air Pollution (EN.ATM.PM25.MC.M3)",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EN.ATM.PM25.MC.M3",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "Copernicus Climate Change Service ERA5 Monthly Surface Temperature (via OWID)",
+          "url": "https://ourworldindata.org/grapher/average-monthly-surface-temperature.csv",
+          "license": "CC BY 4.0 / Copernicus"
+        }
+      ],
+      "sha256": {
+        "data/air-quality-and-climate-comfort-2027.csv": "de7c21507bcb082019a305a5024f6470308f49d0df78766d985a3fc626725151",
+        "data/air-quality-and-climate-comfort-2027.json": "091901a8e8480e83de21100b1764273b862efe5e17bf9b9be52c4109315e0e4c",
+        "research/air-quality-and-climate-comfort-2027.html": "8e4e91bf1e7bde7b878d3872db6148f77cfadfb6dfb5f61a7bcbf0edf770b6fc"
+      }
+    },
+    {
+      "dataset_number": 46,
+      "slug": "safety-crime-and-advisory-2027",
+      "title": "2027 Safety for Americans Abroad: UNODC Homicide, Global Peace Index, and State Department Advisories",
+      "category": "correlation",
+      "group": "External World-Open-Data Pairings (Datasets 41 to 70)",
+      "phase": "phase 2 external",
+      "description": "Triangulates live US Department of State Travel Advisory levels with UNODC homicide statistics (via World Bank WDI) and Global Peace Index benchmarks across 113 countries.",
+      "methodology_note": "safety_composite weights inverse winsorized UNODC homicide rate (40%), inverse Global Peace Index (35%), and live US State Department Travel Advisory level (25%).",
+      "study_page": "https://pastcustoms.com/research/safety-crime-and-advisory-2027",
+      "files": [
+        "data/safety-crime-and-advisory-2027.csv",
+        "data/safety-crime-and-advisory-2027.json",
+        "research/safety-crime-and-advisory-2027.html"
+      ],
+      "rows": 113,
+      "country_count": 113,
+      "license": "CC BY 4.0",
+      "sources": [
+        {
+          "name": "Past Customs Country Quality of Life Indicators",
+          "url": "https://pastcustoms.com/research",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "2027 US Expat Cost & Visa Affordability Index",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "World Bank WDI / UNODC Intentional Homicides (VC.IHR.PSRC.P5)",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/VC.IHR.PSRC.P5",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "US Department of State Travel Advisories API",
+          "url": "https://cadataapi.state.gov/api/TravelAdvisories",
+          "license": "US Public Domain"
+        }
+      ],
+      "sha256": {
+        "data/safety-crime-and-advisory-2027.csv": "501167986c03925be34eec605048f42b549f3d74017d076c59987b00edd50c5f",
+        "data/safety-crime-and-advisory-2027.json": "3be39dac3a8cbdedcafbf4f418b6a0a8e84d673dbafbe8b90b5242564160ad34",
+        "research/safety-crime-and-advisory-2027.html": "d1a2137b8f33efd5f2453caaa276b9a019e60966d284467239d897137ab69ee3"
+      }
+    },
+    {
+      "dataset_number": 47,
+      "slug": "governance-and-corruption-2027",
+      "title": "2027 Governance and Corruption Context for Americans Relocating Abroad",
+      "category": "correlation",
+      "group": "External World-Open-Data Pairings (Datasets 41 to 70)",
+      "phase": "phase 2 external",
+      "description": "Pairs V-Dem Rule of Law and Political Corruption indices (CC BY 4.0) and Transparency International CPI reference scores with Past Customs paperwork and FATCA banking friction across 113 countries.",
+      "methodology_note": "Because World Bank WGI API indicators were archived under legacy codes, this dataset uses CC BY 4.0 V-Dem Rule of Law and Political Corruption indices (via OWID) to compute governance_score (50% Rule of Law + 50% inverse Political Corruption). TI CPI is included unmodified as a reference column only (respecting CC BY-ND 4.0).",
+      "study_page": "https://pastcustoms.com/research/governance-and-corruption-2027",
+      "files": [
+        "data/governance-and-corruption-2027.csv",
+        "data/governance-and-corruption-2027.json",
+        "research/governance-and-corruption-2027.html"
+      ],
+      "rows": 113,
+      "country_count": 113,
+      "license": "CC BY 4.0",
+      "sources": [
+        {
+          "name": "2027 Relocation Paperwork & Apostille Friction Index",
+          "url": "https://pastcustoms.com/research/relocation-paperwork-apostille-2027",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "2027 US Banking & FATCA Friction Index",
+          "url": "https://pastcustoms.com/research/us-banking-fatca-friction-2027",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "2027 Citizenship & Permanent Residency Clock Index",
+          "url": "https://pastcustoms.com/research/citizenship-residency-clock-2027",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "V-Dem Rule of Law & Political Corruption Indices (via OWID)",
+          "url": "https://ourworldindata.org/grapher/rule-of-law-index.csv",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "Transparency International CPI (via OWID, unmodified reference)",
+          "url": "https://ourworldindata.org/grapher/ti-corruption-perception-index.csv",
+          "license": "CC BY-ND 4.0"
+        }
+      ],
+      "sha256": {
+        "data/governance-and-corruption-2027.csv": "068ec2bb75ed359cc46e75abecc7a1cae15da519418e3c6f86b8284db31c35c4",
+        "data/governance-and-corruption-2027.json": "e0c71de69b2d204127aef7e57a77aabbbc4daa9d350147d5f2d888e47cfb8d1c",
+        "research/governance-and-corruption-2027.html": "d2b9ee407a2ba90713cdac871b84affcd4a7f3b760ec54021e9222fc80f55d3a"
+      }
+    },
+    {
+      "dataset_number": 48,
+      "slug": "air-connectivity-to-the-us-2027",
+      "title": "2027 Air Connectivity Between US Gateways and Expat Destinations",
+      "category": "correlation",
+      "group": "External World-Open-Data Pairings (Datasets 41 to 70)",
+      "phase": "phase 2 external",
+      "description": "Measures nonstop US gateway air connectivity and total national aviation volume across 113 expat destinations using OpenFlights route topology and ICAO/World Bank passenger data.",
+      "methodology_note": "connectivity_score weights winsorized US gateways with nonstop flights (45%), destination airports with US nonstop service (35%), and ICAO total air passenger volume (20%).",
+      "study_page": "https://pastcustoms.com/research/air-connectivity-to-the-us-2027",
+      "files": [
+        "data/air-connectivity-to-the-us-2027.csv",
+        "data/air-connectivity-to-the-us-2027.json",
+        "research/air-connectivity-to-the-us-2027.html"
+      ],
+      "rows": 113,
+      "country_count": 113,
+      "license": "CC BY 4.0",
+      "sources": [
+        {
+          "name": "2027 US Expat Cost & Visa Affordability Index",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "2027 US Expat Visa Income Threshold Tracker",
+          "url": "https://pastcustoms.com/research/visa-income-thresholds-2027",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "OpenFlights Airports & Routes Database (US nonstop gateway summary)",
+          "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat",
+          "license": "ODbL 1.0"
+        },
+        {
+          "name": "World Bank WDI / ICAO Air Transport Passengers (IS.AIR.PSGR)",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/IS.AIR.PSGR",
+          "license": "CC BY 4.0"
+        }
+      ],
+      "sha256": {
+        "data/air-connectivity-to-the-us-2027.csv": "0d8cb18d72afdc07cce7424edcf9c2a7b265cacce6235048bb479aa5338c3f49",
+        "data/air-connectivity-to-the-us-2027.json": "5044870b06a20a2eda8427bdcb4a7dd1797416effc7672ba0325673914dd32dc",
+        "research/air-connectivity-to-the-us-2027.html": "cf7eff2e40284b4bafe704615d54c827a23d0c37440e062f159cff56de46bfca"
+      }
+    },
+    {
+      "dataset_number": 49,
+      "slug": "education-outcomes-and-school-costs-2027",
+      "title": "2027 Education Outcomes and School Costs for US Families Abroad",
+      "category": "correlation",
+      "group": "External World-Open-Data Pairings (Datasets 41 to 70)",
+      "phase": "phase 2 external",
+      "description": "Pairs UNESCO/World Bank public education expenditure (% GDP) and tertiary enrollment with OECD PISA scores and 2027 international school tuition across 113 countries.",
+      "methodology_note": "schooling_value = pisa_mean / (intl_school_tuition_median_usd / 1000). Uses World Bank WDI CC BY 4.0 mirrors of UNESCO UIS education spending and enrollment.",
+      "study_page": "https://pastcustoms.com/research/education-outcomes-and-school-costs-2027",
+      "files": [
+        "data/education-outcomes-and-school-costs-2027.csv",
+        "data/education-outcomes-and-school-costs-2027.json",
+        "research/education-outcomes-and-school-costs-2027.html"
+      ],
+      "rows": 113,
+      "country_count": 113,
+      "license": "CC BY 4.0",
+      "sources": [
+        {
+          "name": "2027 Expat Family & International School Costs Index",
+          "url": "https://pastcustoms.com/research/expat-family-school-costs-2027",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "Past Customs Country Quality of Life Indicators",
+          "url": "https://pastcustoms.com/research",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "World Bank WDI / UNESCO UIS Education Indicators (SE.XPD.TOTL.GD.ZS, SE.TER.ENRR)",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/SE.XPD.TOTL.GD.ZS",
+          "license": "CC BY 4.0"
+        }
+      ],
+      "sha256": {
+        "data/education-outcomes-and-school-costs-2027.csv": "fe8fbfef1a54a565de9303798d1bb27fbdf4e36166e1a2c80be1e8c910b0694b",
+        "data/education-outcomes-and-school-costs-2027.json": "e85b6c64da6dfef222007bb2f87bd5f0bb49685da34859d8d8da50efe11d23d4",
+        "research/education-outcomes-and-school-costs-2027.html": "6f272180ab184e94fc11e8120b2c6dd851f3b3a57e139dde096da91a49aeec93"
+      }
+    },
+    {
+      "dataset_number": 50,
+      "slug": "electricity-reliability-and-cost-2027",
+      "title": "2027 Electricity Access, Reliability, and Cost Context for Americans Abroad",
+      "category": "correlation",
+      "group": "External World-Open-Data Pairings (Datasets 41 to 70)",
+      "phase": "phase 2 external",
+      "description": "Pairs IEA/World Bank electricity access rates and renewable energy shares with 2027 solo living costs across 113 countries.",
+      "methodology_note": "utility_reliability_score weights electricity access (70%, fixed scale 50% to 100%) and renewable energy share (30%, fixed scale 0% to 100%). World Bank Enterprise Survey firm outage counts (IC.ELC.OUTG) were archived in WB API v2 and are omitted rather than imputed.",
+      "study_page": "https://pastcustoms.com/research/electricity-reliability-and-cost-2027",
+      "files": [
+        "data/electricity-reliability-and-cost-2027.csv",
+        "data/electricity-reliability-and-cost-2027.json",
+        "research/electricity-reliability-and-cost-2027.html"
+      ],
+      "rows": 113,
+      "country_count": 113,
+      "license": "CC BY 4.0",
+      "sources": [
+        {
+          "name": "2027 US Expat Cost & Visa Affordability Index",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "Past Customs Work & Remote Visa Reference",
+          "url": "https://pastcustoms.com/research",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "Past Customs Country Quality of Life Indicators",
+          "url": "https://pastcustoms.com/research",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "World Bank WDI / IEA Electricity Access & Renewables (EG.ELC.ACCS.ZS, EG.FEC.RNEW.ZS)",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS",
+          "license": "CC BY 4.0"
+        }
+      ],
+      "sha256": {
+        "data/electricity-reliability-and-cost-2027.csv": "e291aca642466741535fe3552a530d87cf2e581b319852acc655b8da20777eb5",
+        "data/electricity-reliability-and-cost-2027.json": "1bd0112dafe3c48509eafa33cc1345a240e9766db598ffb3fb4ec743b53bb653",
+        "research/electricity-reliability-and-cost-2027.html": "83a94da4bd5fc9d87562913e9917296a65718ca9b035d1f5360f6ecb74868d24"
+      }
+    },
+    {
+      "dataset_number": 51,
+      "slug": "healthy-diet-affordability-2027",
+      "title": "2027 Cost and Affordability of a Healthy Diet for Americans Abroad",
+      "category": "correlation",
+      "group": "External World-Open-Data Pairings (Datasets 41 to 70)",
+      "phase": "phase 2 external",
+      "description": "Pairs FAO/World Bank daily Cost of a Healthy Diet (PPP USD) with 2027 Past Customs solo monthly living budgets across 113 countries.",
+      "methodology_note": "monthly_healthy_diet_ppp_usd = cost_healthy_diet_usd_ppp_day * 30.4375. diet_cost_share_of_solo_budget_pct = monthly_healthy_diet_ppp_usd / solo_modest_usd * 100.",
+      "study_page": "https://pastcustoms.com/research/healthy-diet-affordability-2027",
+      "files": [
+        "data/healthy-diet-affordability-2027.csv",
+        "data/healthy-diet-affordability-2027.json",
+        "research/healthy-diet-affordability-2027.html"
+      ],
+      "rows": 113,
+      "country_count": 113,
+      "license": "CC BY 4.0",
+      "sources": [
+        {
+          "name": "2027 US Expat Cost & Visa Affordability Index",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "2027 US Social Security Purchasing Power Index",
+          "url": "https://pastcustoms.com/research/social-security-purchasing-power-2027",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "2027 Expat Family & International School Costs Index",
+          "url": "https://pastcustoms.com/research/expat-family-school-costs-2027",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "FAO / World Bank Cost and Affordability of a Healthy Diet (via OWID)",
+          "url": "https://ourworldindata.org/grapher/cost-healthy-diet.csv",
+          "license": "CC BY 4.0"
+        }
+      ],
+      "sha256": {
+        "data/healthy-diet-affordability-2027.csv": "ec50fc44bec35119d37b486efc7f7018e4f5924b0a3c338f418bb20a778646e3",
+        "data/healthy-diet-affordability-2027.json": "9719f12335beceab8b6c3ecd934be1e348d8959d0a2cfea7708658d7adef6946",
+        "research/healthy-diet-affordability-2027.html": "71f5ce5289a9470193685eab9fdcc04f4d9a8ae78b5e475b7fcb75dadd26f66e"
+      }
+    },
+    {
+      "dataset_number": 52,
+      "slug": "housing-prices-and-rents-2027",
+      "title": "2027 Housing Cost Pressure, Price Levels, and Cumulative Inflation for Americans Abroad",
+      "category": "correlation",
+      "group": "External World-Open-Data Pairings (Datasets 41 to 70)",
+      "phase": "phase 2 external",
+      "description": "Measures multi-year housing and living-cost pressure across 113 countries by pairing World Bank PLI, 5-year cumulative CPI inflation, fixed capital investment (% GDP), and IMF 2027 growth projections.",
+      "methodology_note": "Because BIS SDMX returned HTTP 503 and OECD RHPI covers <40 of our 113 countries, this release computes a 111-country housing_cost_pressure_index combining World Bank PLI (60%) and compounded 5-year CPI inflation from WB FP.CPI.TOTL.ZG (40%). Fixed tiers: Low (<40), Moderate (40 to <70), High (>=70).",
+      "study_page": "https://pastcustoms.com/research/housing-prices-and-rents-2027",
+      "files": [
+        "data/housing-prices-and-rents-2027.csv",
+        "data/housing-prices-and-rents-2027.json",
+        "research/housing-prices-and-rents-2027.html"
+      ],
+      "rows": 113,
+      "country_count": 113,
+      "license": "CC BY 4.0",
+      "sources": [
+        {
+          "name": "2027 US Expat Cost & Visa Affordability Index",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "Past Customs Cost of Living Calculator Data",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "2027 Expat Family & International School Costs Index",
+          "url": "https://pastcustoms.com/research/expat-family-school-costs-2027",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "World Bank WDI CPI Inflation & Fixed Investment (FP.CPI.TOTL.ZG, NE.GDI.FTOT.ZS)",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/FP.CPI.TOTL.ZG",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "IMF World Economic Outlook Real GDP Growth (NGDP_RPCH)",
+          "url": "https://www.imf.org/external/datamapper/api/v1/NGDP_RPCH",
+          "license": "IMF Attribution"
+        }
+      ],
+      "sha256": {
+        "data/housing-prices-and-rents-2027.csv": "0c718cd1bd1748c4108e162d80e40c2b1943048667f9f897fb0a1f51c91fc858",
+        "data/housing-prices-and-rents-2027.json": "1a70c2b65450905a9f401ec2dce919941ce36336a689e1416ef83e7166c7f566",
+        "research/housing-prices-and-rents-2027.html": "6bac0c9b682ba8465824b11f05039abaeb52c661b38def5b1fcf0ed490498867"
+      }
+    },
+    {
+      "dataset_number": 53,
+      "slug": "safe-tap-water-2027",
+      "title": "2027 Safely Managed Drinking Water for Americans Abroad",
+      "category": "correlation",
+      "group": "External World-Open-Data Pairings (Datasets 41 to 70)",
+      "phase": "phase 2 external",
+      "description": "Tracks WHO/UNICEF JMP safely managed and basic drinking water coverage across 113 expat destinations paired with World Bank cost of living.",
+      "methodology_note": "Uses World Bank WDI CC BY 4.0 mirrors of WHO/UNICEF Joint Monitoring Programme (JMP) drinking water indicators. Fixed tiers: High (>=95% safely managed), Moderate (75% to <95%), Caution (<75%).",
+      "study_page": "https://pastcustoms.com/research/safe-tap-water-2027",
+      "files": [
+        "data/safe-tap-water-2027.csv",
+        "data/safe-tap-water-2027.json",
+        "research/safe-tap-water-2027.html"
+      ],
+      "rows": 113,
+      "country_count": 113,
+      "license": "CC BY 4.0",
+      "sources": [
+        {
+          "name": "Past Customs Country Quality of Life Indicators",
+          "url": "https://pastcustoms.com/research",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "2027 US Expat Cost & Visa Affordability Index",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "WHO/UNICEF JMP via World Bank WDI (SH.H2O.SMDW.ZS, SH.H2O.BASW.ZS)",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/SH.H2O.SMDW.ZS",
+          "license": "CC BY 4.0"
+        }
+      ],
+      "sha256": {
+        "data/safe-tap-water-2027.csv": "591979fd12e018144b3fbfa3a33564f05419842a6ed1768d9d77dd603863eab2",
+        "data/safe-tap-water-2027.json": "cbd3eabc65a65c992a2fd3e1d63a5f948ebc4de63f63c5f94b90cbe4db4c5ee4",
+        "research/safe-tap-water-2027.html": "dd6a3915206ef06e021bde1611796efa142b0ba0e2cc450b31154477f087293b"
+      }
+    },
+    {
+      "dataset_number": 54,
+      "slug": "car-free-transit-access-2027",
+      "title": "2027 Car-Free Living and Public Transit Access for Americans Abroad",
+      "category": "correlation",
+      "group": "External World-Open-Data Pairings (Datasets 41 to 70)",
+      "phase": "phase 2 external",
+      "description": "Combines rail network density (route-km per 1,000 sq km), urbanization share, and US driver's license reciprocity across 113 countries to assess car-free livability.",
+      "methodology_note": "car_free_score weights winsorized rail network density (55%) and urban population share (45%) using World Bank WDI CC BY 4.0 indicators (renormalized when rail data is not reported).",
+      "study_page": "https://pastcustoms.com/research/car-free-transit-access-2027",
+      "files": [
+        "data/car-free-transit-access-2027.csv",
+        "data/car-free-transit-access-2027.json",
+        "research/car-free-transit-access-2027.html"
+      ],
+      "rows": 113,
+      "country_count": 113,
+      "license": "CC BY 4.0",
+      "sources": [
+        {
+          "name": "2027 Relocation Paperwork & Apostille Friction Index",
+          "url": "https://pastcustoms.com/research/relocation-paperwork-apostille-2027",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "2027 US Expat Cost & Visa Affordability Index",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "World Bank WDI / UN Urbanization & UIC Rail Network (SP.URB.TOTL.IN.ZS, IS.RRS.TOTL.KM, AG.LND.TOTL.K2)",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/IS.RRS.TOTL.KM",
+          "license": "CC BY 4.0"
+        }
+      ],
+      "sha256": {
+        "data/car-free-transit-access-2027.csv": "e78b7599714849d7dfa31ad683d8dfa7f223764864e688b9ef10728cc0d08888",
+        "data/car-free-transit-access-2027.json": "1d474b0b43120cc945a747bc604a6db8ca05dfc05e55652adb2ce57415d155c2",
+        "research/car-free-transit-access-2027.html": "6ec6854afb383526e32f2a126cee06aa5c1469854c9d15dec459dd00a9894714"
+      }
+    },
+    {
+      "dataset_number": 55,
+      "slug": "disaster-risk-history-2027",
+      "title": "2027 Natural Disaster Risk History for Americans Abroad",
+      "category": "correlation",
+      "group": "External World-Open-Data Pairings (Datasets 41 to 70)",
+      "phase": "phase 2 external",
+      "description": "Pairs EM-DAT decadal natural disaster mortality rates (all disasters, earthquakes, floods, extreme weather) with healthcare access and cost of living across 113 countries.",
+      "methodology_note": "Uses the latest decadal average death rate per 100,000 people from EM-DAT (via OWID, CC BY 4.0). Fixed tiers: Low (<0.2 per 100k), Moderate (0.2 to <1.0), Elevated (>=1.0).",
+      "study_page": "https://pastcustoms.com/research/disaster-risk-history-2027",
+      "files": [
+        "data/disaster-risk-history-2027.csv",
+        "data/disaster-risk-history-2027.json",
+        "research/disaster-risk-history-2027.html"
+      ],
+      "rows": 113,
+      "country_count": 113,
+      "license": "CC BY 4.0",
+      "sources": [
+        {
+          "name": "2027 US Expat Cost & Visa Affordability Index",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "Past Customs Country Quality of Life Indicators",
+          "url": "https://pastcustoms.com/research",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "2027 Expat Healthcare Benchmark",
+          "url": "https://pastcustoms.com/research/expat-healthcare-benchmark-2027",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "EM-DAT International Disaster Database Decadal Death Rates (via OWID)",
+          "url": "https://ourworldindata.org/grapher/decadal-average-death-rates-from-natural-disasters.csv",
+          "license": "CC BY 4.0"
+        }
+      ],
+      "sha256": {
+        "data/disaster-risk-history-2027.csv": "0b817eff66f3a841f11693bf212be1bdfc31ccbeeb4e919ddae153b2075bffc3",
+        "data/disaster-risk-history-2027.json": "2f92579cf888ff7f0138dad3a6ebe797f89137d934c4bba27f1694b6d2d68ebc",
+        "research/disaster-risk-history-2027.html": "0e4bcb75c0290dd8df014e04f0a1018a6a029df7d55e402d4adaf257a134d853"
+      }
+    },
+    {
+      "dataset_number": 56,
+      "slug": "coastal-and-heat-outlook-2027-2045",
+      "title": "2027 to 2045 Coastal Elevation Exposure and Observed Heat Trend for US Expats",
+      "category": "correlation",
+      "group": "External World-Open-Data Pairings (Datasets 41 to 70)",
+      "phase": "phase 2 external",
+      "description": "Combines CIESIN/World Bank low-elevation coastal population & land exposure (<5m) with Copernicus ERA5 hottest-month temperatures and 1990s-to-2020s observed warming across 113 countries.",
+      "methodology_note": "Combines CIESIN/World Bank population below 5m elevation (EN.POP.EL5M.ZS) with Copernicus ERA5 2020-2025 hottest-month mean temperature and observed warming since the 1990s. Fixed tiers: Low (<25), Moderate (25 to <55), Elevated (>=55).",
+      "study_page": "https://pastcustoms.com/research/coastal-and-heat-outlook-2027-2045",
+      "files": [
+        "data/coastal-and-heat-outlook-2027-2045.csv",
+        "data/coastal-and-heat-outlook-2027-2045.json",
+        "research/coastal-and-heat-outlook-2027-2045.html"
+      ],
+      "rows": 113,
+      "country_count": 113,
+      "license": "CC BY 4.0",
+      "sources": [
+        {
+          "name": "2027 US Expat Cost & Visa Affordability Index",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "Past Customs Country Quality of Life Indicators",
+          "url": "https://pastcustoms.com/research",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "Past Customs Cost of Living Calculator Data",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "World Bank WDI / CIESIN Low-Elevation Coastal Zones (EN.POP.EL5M.ZS, AG.LND.EL5M.ZS)",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/EN.POP.EL5M.ZS",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "Copernicus ERA5 1990s-to-2020s Observed Surface Warming (via OWID)",
+          "url": "https://ourworldindata.org/grapher/average-monthly-surface-temperature.csv",
+          "license": "CC BY 4.0 / Copernicus"
+        }
+      ],
+      "sha256": {
+        "data/coastal-and-heat-outlook-2027-2045.csv": "e31c5a9a4dbef977e84dddc6cdb8083697ef5d57b29b2d4c9d410daa47d69f7d",
+        "data/coastal-and-heat-outlook-2027-2045.json": "4c23a87212fe66b4bf58475a53cf6f8af34661ae603da5ac7cd740e67c588e71",
+        "research/coastal-and-heat-outlook-2027-2045.html": "533be10c929f0c4fceb5033cf9abf702468302cd4db2f843df3e6f04c8432d66"
+      }
+    },
+    {
+      "dataset_number": 57,
+      "slug": "protected-lands-and-nature-access-2027",
+      "title": "2027 Protected Lands and Nature Access for Americans Abroad",
+      "category": "correlation",
+      "group": "External World-Open-Data Pairings (Datasets 41 to 70)",
+      "phase": "phase 2 external",
+      "description": "Pairs UNEP-WCMC/World Bank terrestrial and marine protected area shares and FAO forest cover with air quality and affordability across 113 countries.",
+      "methodology_note": "nature_access_score weights terrestrial protected land % (50%), FAO forest cover % (30%), and marine protected waters % (20%), renormalized when landlocked countries lack marine areas.",
+      "study_page": "https://pastcustoms.com/research/protected-lands-and-nature-access-2027",
+      "files": [
+        "data/protected-lands-and-nature-access-2027.csv",
+        "data/protected-lands-and-nature-access-2027.json",
+        "research/protected-lands-and-nature-access-2027.html"
+      ],
+      "rows": 113,
+      "country_count": 113,
+      "license": "CC BY 4.0",
+      "sources": [
+        {
+          "name": "Past Customs Country Quality of Life Indicators",
+          "url": "https://pastcustoms.com/research",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "2027 US Expat Cost & Visa Affordability Index",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "World Bank WDI / UNEP-WCMC WDPA Protected Areas & FAO Forest Area (ER.LND.PTLD.ZS, ER.MRN.PTMR.ZS, AG.LND.FRST.ZS)",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS",
+          "license": "CC BY 4.0"
+        }
+      ],
+      "sha256": {
+        "data/protected-lands-and-nature-access-2027.csv": "a1a08dc264040d03a9b15f327f316a9d2a0ae23fa197eff33fa35abf88e8d556",
+        "data/protected-lands-and-nature-access-2027.json": "2fd0f7324c2cb89d14c4ba69f45cfb3682bd7a3eceac61cd8c7f292ba432c393",
+        "research/protected-lands-and-nature-access-2027.html": "f727335d79fb57c1f83474decc351d377efabb40e24bfb5da5791fd149b58431"
+      }
+    },
+    {
+      "dataset_number": 58,
+      "slug": "happiness-and-wellbeing-2027",
+      "title": "2027 Happiness and Well-Being Versus Cost for Americans Abroad",
+      "category": "correlation",
+      "group": "External World-Open-Data Pairings (Datasets 41 to 70)",
+      "phase": "phase 2 external",
+      "description": "Pairs World Happiness Report Cantril Ladder life-evaluation scores with 2027 solo monthly living costs, UN HDI, and life expectancy across 113 countries.",
+      "methodology_note": "wellbeing_per_1000usd_mo = cantril_ladder_score / (solo_modest_usd / 1000). Countries absent from the World Happiness Report or World Bank PLI emit explicit null.",
+      "study_page": "https://pastcustoms.com/research/happiness-and-wellbeing-2027",
+      "files": [
+        "data/happiness-and-wellbeing-2027.csv",
+        "data/happiness-and-wellbeing-2027.json",
+        "research/happiness-and-wellbeing-2027.html"
+      ],
+      "rows": 113,
+      "country_count": 113,
+      "license": "CC BY 4.0",
+      "sources": [
+        {
+          "name": "2027 US Expat Cost & Visa Affordability Index",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "Past Customs Country Quality of Life Indicators",
+          "url": "https://pastcustoms.com/research",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "World Happiness Report Cantril Ladder Life Evaluation (via OWID)",
+          "url": "https://ourworldindata.org/grapher/happiness-cantril-ladder.csv",
+          "license": "CC BY 4.0"
+        }
+      ],
+      "sha256": {
+        "data/happiness-and-wellbeing-2027.csv": "0c924f21b0bc6e1d601cf2b88774c5169765c3dd2142a2278fb67f275e73260a",
+        "data/happiness-and-wellbeing-2027.json": "dc8d325aaa4f2e8d5f0632fa9024d16702f96dae18619954f9abebc4fff0fb2e",
+        "research/happiness-and-wellbeing-2027.html": "a2cb5a9d4873070557ce22e02211cd9aed4a00400b39048d2ed8d25bc7af12cc"
+      }
+    },
+    {
+      "dataset_number": 59,
+      "slug": "us-migrant-stock-abroad-2027",
+      "title": "2027 International Migrant Stock and Expat Communities Abroad",
+      "category": "correlation",
+      "group": "External World-Open-Data Pairings (Datasets 41 to 70)",
+      "phase": "phase 2 external",
+      "description": "Pairs UN DESA/World Bank international migrant stock counts and population shares with visa income floors, citizenship clocks, and cost of living across 113 countries.",
+      "methodology_note": "Uses World Bank WDI CC BY 4.0 mirrors of UN DESA International Migrant Stock (SM.POP.TOTL.ZS and SM.POP.TOTL). Bilateral US-born-only origin matrices are not exposed via ISO-3 REST API and are not imputed.",
+      "study_page": "https://pastcustoms.com/research/us-migrant-stock-abroad-2027",
+      "files": [
+        "data/us-migrant-stock-abroad-2027.csv",
+        "data/us-migrant-stock-abroad-2027.json",
+        "research/us-migrant-stock-abroad-2027.html"
+      ],
+      "rows": 113,
+      "country_count": 113,
+      "license": "CC BY 4.0",
+      "sources": [
+        {
+          "name": "2027 US Expat Cost & Visa Affordability Index",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "2027 US Expat Visa Income Threshold Tracker",
+          "url": "https://pastcustoms.com/research/visa-income-thresholds-2027",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "2027 Citizenship & Permanent Residency Clock Index",
+          "url": "https://pastcustoms.com/research/citizenship-residency-clock-2027",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "UN DESA International Migrant Stock via World Bank WDI (SM.POP.TOTL.ZS, SM.POP.TOTL)",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/SM.POP.TOTL.ZS",
+          "license": "CC BY 4.0"
+        }
+      ],
+      "sha256": {
+        "data/us-migrant-stock-abroad-2027.csv": "d4c27948e7ea36a2ffd9c8933bf51886fcce23f7e5af1f5613e6f4777dacc0a3",
+        "data/us-migrant-stock-abroad-2027.json": "56c2b8ee6bc25e6d528d5f47f5447b05a9a2911e080def58d8d86ec044c2eef0",
+        "research/us-migrant-stock-abroad-2027.html": "9188328157e0db34aefde426dea8db90ba696b4d84f4de26cab6cd9b044323dd"
+      }
+    },
+    {
+      "dataset_number": 60,
+      "slug": "language-distance-and-english-2027",
+      "title": "2027 Language Distance From English and English Proficiency for Americans",
+      "category": "correlation",
+      "group": "External World-Open-Data Pairings (Datasets 41 to 70)",
+      "phase": "phase 2 external",
+      "description": "Maps official languages across 113 countries to US Foreign Service Institute (FSI) learning difficulty categories (0=English official through 4=Category IV) alongside EF EPI scores and citizenship language exams.",
+      "methodology_note": "Official languages from mledoze/countries are mapped deterministically to US FSI difficulty categories for native English speakers (0=English official, 1=24 weeks Romance/Germanic, 2=36 weeks, 3=44 weeks, 4=88 weeks). language_ease_score blends inverse FSI distance (45%), English proficiency (35%), and inverse citizenship exam burden (20%).",
+      "study_page": "https://pastcustoms.com/research/language-distance-and-english-2027",
+      "files": [
+        "data/language-distance-and-english-2027.csv",
+        "data/language-distance-and-english-2027.json",
+        "research/language-distance-and-english-2027.html"
+      ],
+      "rows": 113,
+      "country_count": 113,
+      "license": "CC BY 4.0",
+      "sources": [
+        {
+          "name": "Past Customs Country Quality of Life Indicators",
+          "url": "https://pastcustoms.com/research",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "2027 Citizenship & Permanent Residency Clock Index",
+          "url": "https://pastcustoms.com/research/citizenship-residency-clock-2027",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "2027 Expat Family & International School Costs Index",
+          "url": "https://pastcustoms.com/research/expat-family-school-costs-2027",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "mledoze/countries Official Languages mapped to US Foreign Service Institute (FSI) Difficulty Categories",
+          "url": "https://raw.githubusercontent.com/mledoze/countries/master/countries.json",
+          "license": "ODbL / US Public Domain"
+        }
+      ],
+      "sha256": {
+        "data/language-distance-and-english-2027.csv": "9efebde1b1442cceb063a10f32d9d4fea97e07099d0442107b01417c81dbd7fd",
+        "data/language-distance-and-english-2027.json": "909ae752bf4d4f24dba99390d02221d3f0ecf5f777db0ea7f3508bd6bd21f6e0",
+        "research/language-distance-and-english-2027.html": "47843af67bb0fa10d44410a95a313d9ebe8af9dd3c1d58f32a5e2128dbaf895f"
+      }
+    },
+    {
+      "dataset_number": 61,
+      "slug": "gender-equality-and-inclusion-2027",
+      "title": "2027 Gender Equality and Legal Inclusion for Americans Abroad",
+      "category": "correlation",
+      "group": "External World-Open-Data Pairings (Datasets 41 to 70)",
+      "phase": "phase 2 external",
+      "description": "Pairs World Bank Women, Business and the Law legal equality scores and UNDP Gender Inequality Index values with parliamentary representation and UN HDI across 113 countries.",
+      "methodology_note": "inclusion_score weights World Bank WBL legal equality (50%, fixed 0 to 100) and inverse UNDP Gender Inequality Index (50%).",
+      "study_page": "https://pastcustoms.com/research/gender-equality-and-inclusion-2027",
+      "files": [
+        "data/gender-equality-and-inclusion-2027.csv",
+        "data/gender-equality-and-inclusion-2027.json",
+        "research/gender-equality-and-inclusion-2027.html"
+      ],
+      "rows": 113,
+      "country_count": 113,
+      "license": "CC BY 4.0",
+      "sources": [
+        {
+          "name": "Past Customs Country Quality of Life Indicators",
+          "url": "https://pastcustoms.com/research",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "2027 Citizenship & Permanent Residency Clock Index",
+          "url": "https://pastcustoms.com/research/citizenship-residency-clock-2027",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "World Bank Women, Business and the Law Index (via OWID)",
+          "url": "https://ourworldindata.org/grapher/women-business-and-the-law-index.csv",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "UNDP Gender Inequality Index (via OWID)",
+          "url": "https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report.csv",
+          "license": "CC BY 4.0"
+        }
+      ],
+      "sha256": {
+        "data/gender-equality-and-inclusion-2027.csv": "93120f184be2123c7255dbedf359f9009ea3a69949076ca9bb9daf4dfe666ac4",
+        "data/gender-equality-and-inclusion-2027.json": "4fe277419e8d946798bc4f8b672cfaa6f4f944db12409346ff537137b454e854",
+        "research/gender-equality-and-inclusion-2027.html": "274c50b423abe1ecd782796b373748a4d0cfbc1980a2525bc2f55ac6a90b6293"
+      }
+    },
+    {
+      "dataset_number": 62,
+      "slug": "business-climate-and-entrepreneurship-2027",
+      "title": "2027 Business Climate and Entrepreneurship for US Founders Abroad",
+      "category": "correlation",
+      "group": "External World-Open-Data Pairings (Datasets 41 to 70)",
+      "phase": "phase 2 external",
+      "description": "Pairs World Bank Entrepreneurship new-business density and V-Dem Rule of Law with investor visa tracks and US tax treaty status across 113 countries.",
+      "methodology_note": "business_setup_score weights winsorized World Bank new business density (35%), V-Dem Rule of Law (30%), active investor visa availability (20%), and US tax treaty presence (15%).",
+      "study_page": "https://pastcustoms.com/research/business-climate-and-entrepreneurship-2027",
+      "files": [
+        "data/business-climate-and-entrepreneurship-2027.csv",
+        "data/business-climate-and-entrepreneurship-2027.json",
+        "research/business-climate-and-entrepreneurship-2027.html"
+      ],
+      "rows": 113,
+      "country_count": 113,
+      "license": "CC BY 4.0",
+      "sources": [
+        {
+          "name": "2027 US Expat Visa Income Threshold Tracker",
+          "url": "https://pastcustoms.com/research/visa-income-thresholds-2027",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "2027 US Tax Treaty, Totalization & Special Expat Tax Regimes Matrix",
+          "url": "https://pastcustoms.com/research/us-tax-treaties-2027",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "Past Customs Work & Remote Visa Reference",
+          "url": "https://pastcustoms.com/research",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "World Bank WDI Entrepreneurship Database New Business Density (IC.BUS.NDNS.ZS)",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/IC.BUS.NDNS.ZS",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "V-Dem Rule of Law Index (via OWID)",
+          "url": "https://ourworldindata.org/grapher/rule-of-law-index.csv",
+          "license": "CC BY 4.0"
+        }
+      ],
+      "sha256": {
+        "data/business-climate-and-entrepreneurship-2027.csv": "6c0d2f242279db4a1e55ad3b4cf8b28e6bcd1b58d900752b35ff83ee05ff5f4c",
+        "data/business-climate-and-entrepreneurship-2027.json": "0848c13217fa2cf61e9f2bb9b5039e4a4f4b71f82ba2aae0fe5563f6cfe99d78",
+        "research/business-climate-and-entrepreneurship-2027.html": "9258317c3ab1dca05137a042deb992451a9147fd7f450e9095d234312c9917b7"
+      }
+    },
+    {
+      "dataset_number": 63,
+      "slug": "innovation-and-remote-careers-2027",
+      "title": "2027 Innovation Ecosystems and Remote Career Hubs for Americans",
+      "category": "correlation",
+      "group": "External World-Open-Data Pairings (Datasets 41 to 70)",
+      "phase": "phase 2 external",
+      "description": "Combines R&D expenditure (% GDP), high-technology export share, tertiary education enrollment, and Digital Nomad Visa availability across 113 countries.",
+      "methodology_note": "innovation_remote_score weights R&D spend % GDP (35%), high-tech export share (25%), tertiary enrollment (20%), and active Digital Nomad Visa availability (20%) using World Bank WDI CC BY 4.0 data.",
+      "study_page": "https://pastcustoms.com/research/innovation-and-remote-careers-2027",
+      "files": [
+        "data/innovation-and-remote-careers-2027.csv",
+        "data/innovation-and-remote-careers-2027.json",
+        "research/innovation-and-remote-careers-2027.html"
+      ],
+      "rows": 113,
+      "country_count": 113,
+      "license": "CC BY 4.0",
+      "sources": [
+        {
+          "name": "2027 US Expat Visa Income Threshold Tracker",
+          "url": "https://pastcustoms.com/research/visa-income-thresholds-2027",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "Past Customs Country Quality of Life Indicators",
+          "url": "https://pastcustoms.com/research",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "2027 US Expat Cost & Visa Affordability Index",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "World Bank WDI / UNESCO R&D Spend & UN Comtrade High-Tech Exports (GB.XPD.RSDV.GD.ZS, TX.VAL.TECH.MF.ZS)",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/GB.XPD.RSDV.GD.ZS",
+          "license": "CC BY 4.0"
+        }
+      ],
+      "sha256": {
+        "data/innovation-and-remote-careers-2027.csv": "de99dcd81bbcdadabe2c2c391fd3191a96d2b5a45449697e970226afd0d4d5f6",
+        "data/innovation-and-remote-careers-2027.json": "d80c89e02bbf58beb972fe7409c62d889c05bb2154e5c138403179b33c2b3097",
+        "research/innovation-and-remote-careers-2027.html": "f2cd57a18ce1e499ecae4d4b813e0d2f1e6a19690e07dd2318bf8ca81ff0c74f"
+      }
+    },
+    {
+      "dataset_number": 64,
+      "slug": "cashless-payments-access-2027",
+      "title": "2027 Cashless Payments and Financial Access for Americans Abroad",
+      "category": "correlation",
+      "group": "External World-Open-Data Pairings (Datasets 41 to 70)",
+      "phase": "phase 2 external",
+      "description": "Pairs World Bank Global Findex account ownership and IMF FAS ATM/branch density with US citizen FATCA banking friction across 113 countries.",
+      "methodology_note": "cashless_score weights Global Findex account ownership (45%), inverse FATCA banking friction (30%), and winsorized ATM density per 100k adults (25%).",
+      "study_page": "https://pastcustoms.com/research/cashless-payments-access-2027",
+      "files": [
+        "data/cashless-payments-access-2027.csv",
+        "data/cashless-payments-access-2027.json",
+        "research/cashless-payments-access-2027.html"
+      ],
+      "rows": 113,
+      "country_count": 113,
+      "license": "CC BY 4.0",
+      "sources": [
+        {
+          "name": "2027 US Banking & FATCA Friction Index",
+          "url": "https://pastcustoms.com/research/us-banking-fatca-friction-2027",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "2027 US Expat Cost & Visa Affordability Index",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "World Bank Global Findex & IMF Financial Access Survey via WDI (FX.OWN.TOTL.ZS, FB.ATM.TOTL.P5, FB.CBK.BRCH.P5)",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/FX.OWN.TOTL.ZS",
+          "license": "CC BY 4.0"
+        }
+      ],
+      "sha256": {
+        "data/cashless-payments-access-2027.csv": "20f04a797ba2de74201d2ba0835623394b3cf883ea7b105bd0e1f9b13f137458",
+        "data/cashless-payments-access-2027.json": "0eb16243de0582b6347dd0843882ac3a8bd8db6a8a2337f171aee74c43edd9a6",
+        "research/cashless-payments-access-2027.html": "8cc902c5d84a2d586d8835b0b9590caeb56b59c03f14872b7ffd13e590e3e9a2"
+      }
+    },
+    {
+      "dataset_number": 65,
+      "slug": "fiscal-and-macro-stability-2027",
+      "title": "2027 Fiscal and Macro Stability for Americans Abroad",
+      "category": "correlation",
+      "group": "External World-Open-Data Pairings (Datasets 41 to 70)",
+      "phase": "phase 2 external",
+      "description": "Scores sovereign fiscal and macro stability across 113 countries using IMF Fiscal Monitor debt & balance ratios, IMF 2027 inflation forecasts, and World Bank FX reserve buffers.",
+      "methodology_note": "macro_stability_score weights inverse government debt % GDP (30%), inverse IMF 2027 inflation (30%), fiscal balance % GDP (25%), and FX reserves in months of imports (15%).",
+      "study_page": "https://pastcustoms.com/research/fiscal-and-macro-stability-2027",
+      "files": [
+        "data/fiscal-and-macro-stability-2027.csv",
+        "data/fiscal-and-macro-stability-2027.json",
+        "research/fiscal-and-macro-stability-2027.html"
+      ],
+      "rows": 113,
+      "country_count": 113,
+      "license": "CC BY 4.0",
+      "sources": [
+        {
+          "name": "2027 US Expat Cost & Visa Affordability Index",
+          "url": "https://pastcustoms.com/2027-us-expat-cost-visa-affordability-index",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "Past Customs Cost of Living Calculator Data",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "2027 US Social Security Purchasing Power Index",
+          "url": "https://pastcustoms.com/research/social-security-purchasing-power-2027",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "IMF Fiscal Monitor & WEO DataMapper (GGXWDG_NGDP, GGXCNL_NGDP, PCPIPCH)",
+          "url": "https://www.imf.org/external/datamapper/api/v1/GGXWDG_NGDP",
+          "license": "IMF Attribution"
+        },
+        {
+          "name": "World Bank WDI Total Reserves in Months of Imports (FI.RES.TOTL.MO)",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/FI.RES.TOTL.MO",
+          "license": "CC BY 4.0"
+        }
+      ],
+      "sha256": {
+        "data/fiscal-and-macro-stability-2027.csv": "c237605584ada5c34878aa5d385e9f1485bc5102212245da28fde854aee2a9e6",
+        "data/fiscal-and-macro-stability-2027.json": "f34990675f503fa6d6fb2406522d9fac17b33c25f2d3a85328865762fe9716a1",
+        "research/fiscal-and-macro-stability-2027.html": "1bda36cb5b0a0407c94c37451b99a51b361a666db315e011ef5a143d5974ec24"
+      }
+    },
+    {
+      "dataset_number": 66,
+      "slug": "investment-income-tax-abroad-2027",
+      "title": "2027 Investment Income Tax Context and Brokerage Access for US Investors Abroad",
+      "category": "correlation",
+      "group": "External World-Open-Data Pairings (Datasets 41 to 70)",
+      "phase": "phase 2 external",
+      "description": "Pairs IMF/World Bank income & capital-gains tax share of revenue and overall tax-to-GDP ratios with US tax treaty status, territorial rules, and brokerage friction across 113 countries.",
+      "methodology_note": "Because OECD individual statutory capital-gains/dividend tables cover only ~38 OECD countries, this 113-country release pairs World Bank/IMF GC.TAX.YPKG.ZS and GC.TAX.TOTL.GD.ZS with Past Customs TAX and BNK tables. investor_tax_score = 40% territorial/system score + 35% US tax treaty + 25% inverse brokerage friction.",
+      "study_page": "https://pastcustoms.com/research/investment-income-tax-abroad-2027",
+      "files": [
+        "data/investment-income-tax-abroad-2027.csv",
+        "data/investment-income-tax-abroad-2027.json",
+        "research/investment-income-tax-abroad-2027.html"
+      ],
+      "rows": 113,
+      "country_count": 113,
+      "license": "CC BY 4.0",
+      "sources": [
+        {
+          "name": "2027 US Tax Treaty, Totalization & Special Expat Tax Regimes Matrix",
+          "url": "https://pastcustoms.com/research/us-tax-treaties-2027",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "2027 US Banking & FATCA Friction Index",
+          "url": "https://pastcustoms.com/research/us-banking-fatca-friction-2027",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "World Bank WDI / IMF Government Finance Tax Indicators (GC.TAX.YPKG.ZS, GC.TAX.TOTL.GD.ZS)",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/GC.TAX.YPKG.ZS",
+          "license": "CC BY 4.0"
+        }
+      ],
+      "sha256": {
+        "data/investment-income-tax-abroad-2027.csv": "3bca2500c02d9d1c93a24c135c4be6e644c09f6990d7c298d00ceff4964da759",
+        "data/investment-income-tax-abroad-2027.json": "15aee4f117d6a52d0a0b2261e59d52e215df53f31da7e94295754dde514d73cb",
+        "research/investment-income-tax-abroad-2027.html": "0376c27e0efa0093d6c92601913123ac19ab1f7021f980e232ead998a528eb7d"
+      }
+    },
+    {
+      "dataset_number": 67,
+      "slug": "us-consular-footprint-2027",
+      "title": "2027 US Consular Filing Rules, Apostille Legalization, and State Department Advisories",
+      "category": "correlation",
+      "group": "External World-Open-Data Pairings (Datasets 41 to 70)",
+      "phase": "phase 2 external",
+      "description": "Pairs live US Department of State advisory records with consular vs in-country visa filing mandates, Hague Apostille membership, and FBI federal apostille requirements across 113 countries.",
+      "methodology_note": "consular_access_score weights in-country filing flexibility (40%), Hague Apostille membership (35%), and US State Department Travel Advisory safety level (25%).",
+      "study_page": "https://pastcustoms.com/research/us-consular-footprint-2027",
+      "files": [
+        "data/us-consular-footprint-2027.csv",
+        "data/us-consular-footprint-2027.json",
+        "research/us-consular-footprint-2027.html"
+      ],
+      "rows": 113,
+      "country_count": 113,
+      "license": "CC BY 4.0",
+      "sources": [
+        {
+          "name": "2027 Relocation Paperwork & Apostille Friction Index",
+          "url": "https://pastcustoms.com/research/relocation-paperwork-apostille-2027",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "2027 Citizenship & Permanent Residency Clock Index",
+          "url": "https://pastcustoms.com/research/citizenship-residency-clock-2027",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "US Department of State Travel Advisories & Consular Feed",
+          "url": "https://cadataapi.state.gov/api/TravelAdvisories",
+          "license": "US Public Domain"
+        }
+      ],
+      "sha256": {
+        "data/us-consular-footprint-2027.csv": "1acd9645d953b44d2dd20c0a58205b9045ee4ecba86f2a4019bc22dee277a3ea",
+        "data/us-consular-footprint-2027.json": "a957f2e2478d38fefc3ee02b9ca71747374db5d2a1116ab32f1c096a76895375",
+        "research/us-consular-footprint-2027.html": "bfea090c3c122a4d0f100d23360d110349019f1b2e4dac0f2dbba400bc3404b0"
+      }
+    },
+    {
+      "dataset_number": 68,
+      "slug": "passport-and-visa-uplift-2027",
+      "title": "2027 Second Passport Travel Uplift for US Citizens",
+      "category": "correlation",
+      "group": "External World-Open-Data Pairings (Datasets 41 to 70)",
+      "phase": "phase 2 external",
+      "description": "Measures visa-free, visa-on-arrival, and eTA destination counts for all 113 countries relative to a US passport, paired with dual citizenship legality and naturalization timelines.",
+      "methodology_note": "Counts destinations with visa-free, visa-on-arrival, eTA, or numeric visa-free day allowances in the MIT-licensed Passport Index ISO-3 matrix. passport_uplift_vs_us = second_passport_visa_free_count - us_passport_visa_free_count.",
+      "study_page": "https://pastcustoms.com/research/passport-and-visa-uplift-2027",
+      "files": [
+        "data/passport-and-visa-uplift-2027.csv",
+        "data/passport-and-visa-uplift-2027.json",
+        "research/passport-and-visa-uplift-2027.html"
+      ],
+      "rows": 113,
+      "country_count": 113,
+      "license": "CC BY 4.0",
+      "sources": [
+        {
+          "name": "2027 Citizenship & Permanent Residency Clock Index",
+          "url": "https://pastcustoms.com/research/citizenship-residency-clock-2027",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "Passport Index Open Dataset (ISO-3 Tidy Visa-Free Matrix)",
+          "url": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso3.csv",
+          "license": "MIT License"
+        }
+      ],
+      "sha256": {
+        "data/passport-and-visa-uplift-2027.csv": "ecd11fcd572da5cbd56ed91f81e1c840a2926bf71169b40bea558811cb957f75",
+        "data/passport-and-visa-uplift-2027.json": "7852d51df6e2cb3008d667f3af26e503937d1fd0506ca792ff16836f583d7bee",
+        "research/passport-and-visa-uplift-2027.html": "b5f665c9b0d48499b14465a8a6590be1481c1a0b87c4524eb7d244a44621b5a8"
+      }
+    },
+    {
+      "dataset_number": 69,
+      "slug": "civic-and-internet-freedom-2027",
+      "title": "2027 Civic and Digital Freedom Context for Americans Abroad",
+      "category": "correlation",
+      "group": "External World-Open-Data Pairings (Datasets 41 to 70)",
+      "phase": "phase 2 external",
+      "description": "Pairs V-Dem Liberal Democracy Index scores (CC BY 4.0) with ITU/World Bank internet penetration and US State Department Travel Advisories across 113 countries.",
+      "methodology_note": "Uses V-Dem Liberal Democracy Index (0 to 1, CC BY 4.0 via OWID) with fixed cut points: High Civic Freedom (>=0.65), Moderate / Mixed (0.35 to <0.65), Restricted (<0.35).",
+      "study_page": "https://pastcustoms.com/research/civic-and-internet-freedom-2027",
+      "files": [
+        "data/civic-and-internet-freedom-2027.csv",
+        "data/civic-and-internet-freedom-2027.json",
+        "research/civic-and-internet-freedom-2027.html"
+      ],
+      "rows": 113,
+      "country_count": 113,
+      "license": "CC BY 4.0",
+      "sources": [
+        {
+          "name": "Past Customs Country Quality of Life Indicators",
+          "url": "https://pastcustoms.com/research",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "Past Customs Work & Remote Visa Reference",
+          "url": "https://pastcustoms.com/research",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "V-Dem Liberal Democracy Index (via OWID)",
+          "url": "https://ourworldindata.org/grapher/liberal-democracy-index.csv",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "World Bank WDI / ITU Internet Penetration (IT.NET.USER.ZS)",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/IT.NET.USER.ZS",
+          "license": "CC BY 4.0"
+        }
+      ],
+      "sha256": {
+        "data/civic-and-internet-freedom-2027.csv": "91eef90ab618f08611fb65507c29c5572f961a1d11cff14431c53617c8a1f151",
+        "data/civic-and-internet-freedom-2027.json": "e97a9049b1907386d91363986bd4a896f6d9bc970fecbdcaf91e35701e14fd70",
+        "research/civic-and-internet-freedom-2027.html": "11cacd1a213b8abb0735b8967df84096564064488cf6fbe6b1ba93b5374a6f69"
+      }
+    },
+    {
+      "dataset_number": 70,
+      "slug": "daylight-and-us-market-hours-overlap-2027",
+      "title": "2027 Daylight Hours and US Market-Hours Overlap for American Remote Workers",
+      "category": "correlation",
+      "group": "External World-Open-Data Pairings (Datasets 41 to 70)",
+      "phase": "phase 2 external",
+      "description": "Computes exact annual daylight hours, shortest winter day length, standard UTC offset, and local 09:00-18:00 workday overlap with NYSE (09:30-16:00 ET) and US Pacific hours across all 113 countries.",
+      "methodology_note": "Annual daylight and winter solstice shortest-day hours are computed analytically from country latitude using standard USNO solar declination equations. Overlap hours measure intersection of a local 09:00-18:00 workday with NYSE (14:30-21:00 UTC) and US Pacific (17:00-01:00 UTC). remote_schedule_score weights NYSE overlap (50%), US Pacific overlap (25%), and shortest winter day length (25%).",
+      "study_page": "https://pastcustoms.com/research/daylight-and-us-market-hours-overlap-2027",
+      "files": [
+        "data/daylight-and-us-market-hours-overlap-2027.csv",
+        "data/daylight-and-us-market-hours-overlap-2027.json",
+        "research/daylight-and-us-market-hours-overlap-2027.html"
+      ],
+      "rows": 113,
+      "country_count": 113,
+      "license": "CC BY 4.0",
+      "sources": [
+        {
+          "name": "Past Customs Work & Remote Visa Reference",
+          "url": "https://pastcustoms.com/research",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "2027 US Expat Visa Income Threshold Tracker",
+          "url": "https://pastcustoms.com/research/visa-income-thresholds-2027",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "Past Customs Cost of Living Calculator Data",
+          "url": "https://pastcustoms.com/assets/calculator-data.json",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "USNO Astronomical Solar Declination Formula + mledoze/countries Coordinates",
+          "url": "https://raw.githubusercontent.com/mledoze/countries/master/countries.json",
+          "license": "US Public Domain / ODbL"
+        }
+      ],
+      "sha256": {
+        "data/daylight-and-us-market-hours-overlap-2027.csv": "eeee1d88d90dc0be70b84d53ee0fa162d0d5d74bc193ba53e172e890b7323d9f",
+        "data/daylight-and-us-market-hours-overlap-2027.json": "dd8fd80f3b7aa2151269e321860db14ed2eea0f82abc6ea640ffef19746b892b",
+        "research/daylight-and-us-market-hours-overlap-2027.html": "c860347720ee383b3cd60521986dc9add380057fe71336c49cba1dffbdcf4825"
+      }
+    }
+  ]
+}

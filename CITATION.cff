@@ -2,27 +2,29 @@ cff-version: 1.2.0
 message: "If you use Past Customs Open Data, please cite it as below and link the canonical URL."
 title: "Past Customs Open Data and Research"
 type: dataset
+version: "v2027.4"
 authors:
   - family-names: Bullard
     given-names: Vaughn
     affiliation: "Past Customs: The Professional Expat"
-abstract: "Decision-grade, primary-sourced datasets for Americans moving and living abroad, covering all 113 Expat Abroad Country Guides destinations across 10 studies (111 countries have World Bank price level data; Monaco and Taiwan are unranked). The GitHub main branch holds the current 113-country data. The DOI below points to the archived Zenodo version v2027.1 (December 20, 2026), which holds the original 37-country release; the concept DOI 10.5281/zenodo.25455775 resolves to the latest Zenodo version."
-url: "https://zenodo.org/records/25455776"
-repository-artifact: "https://pastcustoms.com/research"
-doi: 10.5281/zenodo.25455776
+abstract: "Decision-grade, primary-sourced datasets for Americans moving and living abroad: 70 CC BY 4.0 datasets (10 base pillar studies plus 60 cross-pillar correlation studies) covering 113 foreign countries in the Expat Abroad Country Guides, 111 of them ranked by World Bank PLI."
+doi: "10.5281/zenodo.25615955"
 identifiers:
   - type: doi
-    value: 10.5281/zenodo.25455776
-    description: "Zenodo version DOI for v2027.1 (December 20, 2026, 37 countries)"
+    value: "10.5281/zenodo.25615955"
+    description: "Zenodo version DOI for v2027.4 (70 datasets, 113 countries)"
   - type: doi
-    value: 10.5281/zenodo.25455775
-    description: "Zenodo concept DOI for all versions"
+    value: "10.5281/zenodo.25455775"
+    description: "Zenodo concept DOI (all versions)"
+url: "https://pastcustoms.com/research"
+repository-artifact: "https://pastcustoms.com/research"
 repository-code: "https://github.com/vaughnbullard/pastcustoms-open-data"
 license: CC-BY-4.0
-date-released: "2026-12-20"
+date-released: "2026-12-24"
 keywords:
   - expat
   - Americans abroad
   - cost of living
   - visas
   - US taxes
+  - open data
