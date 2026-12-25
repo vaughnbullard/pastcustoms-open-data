@@ -1,16 +1,16 @@
 {
   "name": "Past Customs Open Data and Research",
-  "version": "v2027.4",
+  "version": "v2027.4.1",
   "publication_date": "2026-12-24",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "creator": "Bullard, Vaughn",
   "publisher": "Past Customs",
   "concept_doi": "10.5281/zenodo.25455775",
-  "version_doi": "10.5281/zenodo.25615955",
-  "zenodo_record_url": "https://zenodo.org/records/25615955",
-  "previous_version": "v2027.2",
-  "previous_version_doi": "10.5281/zenodo.25547388",
+  "version_doi": "10.5281/zenodo.25616950",
+  "zenodo_record_url": "https://zenodo.org/records/25616950",
+  "previous_version": "v2027.4",
+  "previous_version_doi": "10.5281/zenodo.25615955",
   "canonical_url": "https://pastcustoms.com/research",
   "country_count": 113,
   "dataset_count": 70,
@@ -1217,7 +1217,7 @@
       "sha256": {
         "data/safety-and-stability-for-us-expats-2027.csv": "68462581e947e2e9457f12395e41268fac32a94e3c743d6b5e7dbc67e27d30c3",
         "data/safety-and-stability-for-us-expats-2027.json": "91740fe1cc5243aa3e6557efb86b1b887598346be894f2b4135bbf4ebf157446",
-        "research/safety-and-stability-for-us-expats-2027.html": "b62d83cd9d6af7f666753dcce2da6bc0a1cd1210a7981cb8f45b61608a32002a"
+        "research/safety-and-stability-for-us-expats-2027.html": "96a0316e820164a872ea043e9c00d88e7f2d54e2025039cd7f9d01c5a981a012"
       }
     },
     {
@@ -2926,5 +2926,10 @@
         "research/daylight-and-us-market-hours-overlap-2027.html": "c860347720ee383b3cd60521986dc9add380057fe71336c49cba1dffbdcf4825"
       }
     }
+  ],
+  "patch_notes": [
+    "Dataset 34 (safety-and-stability-for-us-expats-2027): aligned gpi_score and gpi_rank for 9 countries to the verified IEP Global Peace Index 2026 report, correcting 3 corrupted ranks (Taiwan 42, Greece 53, South Africa 123) and updating 6 legacy GPI 2024 rows (Mongolia, Laos, Sri Lanka, Cambodia, Nepal, India). The Safe and Cheaper Than US KPI is now 61 / 111.",
+    "Dataset 47 (governance-and-corruption-2027): aligned the ti_cpi_reference_score column license label to CC BY-ND 4.0, matching the Transparency International CPI source license.",
+    "Research pages (index, changelog, pet import, safety and stability) match the live pastcustoms.com versions, which cite v2027.4.1 and show the corrected Dataset 34 KPI."
   ]
 }

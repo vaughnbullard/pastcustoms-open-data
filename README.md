@@ -1,13 +1,21 @@
-# Past Customs Open Data and Research (v2027.4)
+# Past Customs Open Data and Research (v2027.4.1)
 
 Decision-grade, primary-sourced datasets for Americans moving, retiring, and working abroad, covering all 113 foreign countries and territories in the Expat Abroad Country Guides on [pastcustoms.com](https://pastcustoms.com/expat).
 
 Canonical home: https://pastcustoms.com/research  
 Author and creator: Vaughn Bullard, Past Customs: The Professional Expat.  
-Version: v2027.4. Release date: December 24, 2026.  
+Version: v2027.4.1. Release date: December 24, 2026.  
 License: CC BY 4.0 (see LICENSE).
 
-## What is new in v2027.4
+## What is new in v2027.4.1
+
+v2027.4.1 is a data quality patch to v2027.4. It keeps the same 70 CC BY 4.0 datasets across the same 113 countries, and applies two post-audit fixes:
+
+- Dataset 34 (Safety and Stability for US Expats): aligned the Global Peace Index score and global rank for 9 countries to the verified Institute for Economics and Peace (IEP) Global Peace Index 2026 report. This corrects 3 corrupted ranks (Taiwan to 42, Greece to 53, South Africa to 123) and updates 6 legacy GPI 2024 rows (Mongolia, Laos, Sri Lanka, Cambodia, Nepal, and India). GPI ranks are now monotonic with GPI scores across all 92 GPI-covered rows, and the Safe and Cheaper Than US KPI is 61 / 111.
+- Dataset 47 (Governance and Corruption Context): aligned the `ti_cpi_reference_score` column license label to CC BY-ND 4.0, matching the Transparency International CPI source license. The column remains an unmodified reference column and is not used in any derived score.
+- Refreshed SHA-256 checksums in `catalog.json` for all files.
+
+## What was new in v2027.4
 
 v2027.4 adds 60 correlation studies (datasets 11 to 70) to the 10 base studies published in v2027.2, for 70 CC BY 4.0 datasets in total:
 
@@ -96,7 +104,7 @@ Coverage footnote: the World Bank publishes no household Price Level Index (PLI)
 ## Layout
 
 ```
-CITATION.cff                 Citation metadata (version v2027.4)
+CITATION.cff                 Citation metadata (version v2027.4.1)
 LICENSE                      CC BY 4.0
 README.md                    This file
 METHODOLOGY.md               Methods, null policy, and per-study methodology notes
@@ -111,10 +119,11 @@ methodology/                 External source manifest (source URLs, fetch status
 
 ## How to cite
 
-Bullard, V. (2026). Past Customs Open Data and Research (v2027.4) [Data set]. Past Customs: The Professional Expat. https://pastcustoms.com/research
+Bullard, V. (2026). Past Customs Open Data and Research (v2027.4.1) [Data set]. Past Customs: The Professional Expat. https://pastcustoms.com/research
 
-- Version DOI (v2027.4, December 24, 2026): [10.5281/zenodo.25615955](https://doi.org/10.5281/zenodo.25615955) ([Zenodo record](https://zenodo.org/records/25615955))
+- Version DOI (v2027.4.1, December 24, 2026): [10.5281/zenodo.25616950](https://doi.org/10.5281/zenodo.25616950) ([Zenodo record](https://zenodo.org/records/25616950))
 - Concept DOI (all versions, resolves to the latest version): [10.5281/zenodo.25455775](https://doi.org/10.5281/zenodo.25455775)
+- Previous version DOI (v2027.4, December 24, 2026): [10.5281/zenodo.25615955](https://doi.org/10.5281/zenodo.25615955)
 - Previous version DOI (v2027.2, December 23, 2026): [10.5281/zenodo.25547388](https://doi.org/10.5281/zenodo.25547388)
 - GitHub: https://github.com/vaughnbullard/pastcustoms-open-data
 

@@ -1,4 +1,6 @@
-# Methodology: Past Customs Open Data v2027.4
+# Methodology: Past Customs Open Data v2027.4.1
+
+Patch v2027.4.1 (December 24, 2026) keeps the v2027.4 methods unchanged. It aligns the Dataset 34 Global Peace Index scores and global ranks for 9 countries to the verified IEP Global Peace Index 2026 report, and aligns the Dataset 47 ti_cpi_reference_score column license label to CC BY-ND 4.0. No formula, weight, or scoring rule changed.
 
 ## Shared rules
 

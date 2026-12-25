@@ -2,17 +2,17 @@ cff-version: 1.2.0
 message: "If you use Past Customs Open Data, please cite it as below and link the canonical URL."
 title: "Past Customs Open Data and Research"
 type: dataset
-version: "v2027.4"
+version: "v2027.4.1"
 authors:
   - family-names: Bullard
     given-names: Vaughn
     affiliation: "Past Customs: The Professional Expat"
 abstract: "Decision-grade, primary-sourced datasets for Americans moving and living abroad: 70 CC BY 4.0 datasets (10 base pillar studies plus 60 cross-pillar correlation studies) covering 113 foreign countries in the Expat Abroad Country Guides, 111 of them ranked by World Bank PLI."
-doi: "10.5281/zenodo.25615955"
+doi: "10.5281/zenodo.25616950"
 identifiers:
   - type: doi
-    value: "10.5281/zenodo.25615955"
-    description: "Zenodo version DOI for v2027.4 (70 datasets, 113 countries)"
+    value: "10.5281/zenodo.25616950"
+    description: "Zenodo version DOI for v2027.4.1 (70 datasets, 113 countries)"
   - type: doi
     value: "10.5281/zenodo.25455775"
     description: "Zenodo concept DOI (all versions)"

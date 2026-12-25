@@ -6,11 +6,11 @@ on:
       tag:
         description: Release tag
         required: true
-        default: v2027.4
+        default: v2027.4.1
       title:
         description: Release title
         required: true
-        default: "v2027.4: 70 Open Datasets Across 113 Countries (CC BY 4.0)"
+        default: "v2027.4.1: Data Quality Patch for Datasets 34 and 47 (CC BY 4.0)"
       notes:
         description: Release notes
         required: false
@@ -32,7 +32,7 @@ jobs:
           NOTES: ${{ github.event.inputs.notes }}
         run: |
           if [ -z "$NOTES" ]; then
-            NOTES="Past Customs Open Data and Research $TAG (70 CC BY 4.0 datasets across 113 countries). Research Hub: https://pastcustoms.com/research | Zenodo: https://zenodo.org/records/25615955"
+            NOTES="Past Customs Open Data and Research $TAG (70 CC BY 4.0 datasets across 113 countries). Research Hub: https://pastcustoms.com/research | Zenodo: https://zenodo.org/records/25616950"
           fi
           if gh release view "$TAG" >/dev/null 2>&1; then
             gh release edit "$TAG" --title "$TITLE" --notes "$NOTES"
