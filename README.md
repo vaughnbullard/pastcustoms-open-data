@@ -125,5 +125,7 @@ Bullard, V. (2026). Past Customs Open Data and Research (v2027.4.1) [Data set]. 
 - Concept DOI (all versions, resolves to the latest version): [10.5281/zenodo.25455775](https://doi.org/10.5281/zenodo.25455775)
 - Previous version DOI (v2027.4, December 24, 2026): [10.5281/zenodo.25615955](https://doi.org/10.5281/zenodo.25615955)
 - Previous version DOI (v2027.2, December 23, 2026): [10.5281/zenodo.25547388](https://doi.org/10.5281/zenodo.25547388)
-- GitHub: https://github.com/vaughnbullard/pastcustoms-open-data
+- Zenodo community: https://zenodo.org/communities/pastcustoms
+- GitHub: https://github.com/pastcustoms/pastcustoms-open-data
+- Hugging Face: https://huggingface.co/datasets/pastcustoms/past-customs-2027-expat-open-data
 

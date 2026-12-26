@@ -18,7 +18,7 @@ identifiers:
     description: "Zenodo concept DOI (all versions)"
 url: "https://pastcustoms.com/research"
 repository-artifact: "https://pastcustoms.com/research"
-repository-code: "https://github.com/vaughnbullard/pastcustoms-open-data"
+repository-code: "https://github.com/pastcustoms/pastcustoms-open-data"
 license: CC-BY-4.0
 date-released: "2026-12-24"
 keywords:
