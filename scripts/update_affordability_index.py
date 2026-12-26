@@ -25,7 +25,7 @@ SLUG = '2027-us-expat-cost-visa-affordability-index'
 URL = 'https://pastcustoms.com/' + SLUG
 CSV_URL = 'https://pastcustoms.com/assets/data/2027-us-expat-affordability-index.csv'
 JSON_URL = 'https://pastcustoms.com/assets/data/2027-us-expat-affordability-index.json'
-GITHUB = 'https://github.com/vaughnbullard/pastcustoms-open-data'
+GITHUB = 'https://github.com/pastcustoms/pastcustoms-open-data'
 
 # Calculator model (identical to live /assets/calculator.js and the Dec 20 index build)
 STYLE_MULT = [0.74, 1.0, 1.58]; RENT_MULT = [0.78, 1.0, 1.42]
