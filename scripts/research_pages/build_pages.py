@@ -7,7 +7,7 @@ STAGE = os.path.join(BASE, "stage")
 os.makedirs(os.path.join(STAGE, "research"), exist_ok=True)
 os.makedirs(os.path.join(STAGE, "assets"), exist_ok=True)
 HUB = open(os.path.join(BASE, "live", "research", "index.html"), encoding="utf-8").read()
-GH = "https://github.com/vaughnbullard/pastcustoms-open-data"
+GH = "https://github.com/pastcustoms/pastcustoms-open-data"
 E = html.escape
 
 countries = sorted(json.load(open(os.path.join(BASE, "allc.json")))["countries"], key=lambda c: c["name"])
@@ -231,7 +231,7 @@ changelog_body = '''<main id="main" class="pc-od pc-rp-style">
         </tbody>
       </table>
     </div>
-    <p>Combined file: <a href="/data/all-countries-2027.json">all-countries-2027.json</a> (''' + str(N_COUNTRIES) + ''' country records across the datasets). Citation metadata: <a href="/data/CITATION.cff">CITATION.cff</a>. License: <a href="/data/LICENSE.txt">LICENSE.txt</a>. Schema for the per-country records: <a href="https://raw.githubusercontent.com/vaughnbullard/pastcustoms-open-data/main/schema/country-data.schema.json" rel="noopener">country-data.schema.json</a>.</p>
+    <p>Combined file: <a href="/data/all-countries-2027.json">all-countries-2027.json</a> (''' + str(N_COUNTRIES) + ''' country records across the datasets). Citation metadata: <a href="/data/CITATION.cff">CITATION.cff</a>. License: <a href="/data/LICENSE.txt">LICENSE.txt</a>. Schema for the per-country records: <a href="https://raw.githubusercontent.com/pastcustoms/pastcustoms-open-data/main/schema/country-data.schema.json" rel="noopener">country-data.schema.json</a>.</p>
 
     <h2 id="formats">File Formats and Schema Notes</h2>
     <ul>
